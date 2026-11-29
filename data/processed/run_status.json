@@ -1,48 +1,48 @@
 {
   "eps": {
-    "checked_at": "2026-11-28T08:01:01+00:00",
+    "checked_at": "2026-11-29T07:41:30+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:01:01+00:00",
+    "last_success_at": "2026-11-29T07:41:30+00:00",
     "targets": 3,
     "observations": 6,
     "failures": [],
     "provider": "yahoo"
   },
   "collect": {
-    "checked_at": "2026-11-28T08:00:13+00:00",
+    "checked_at": "2026-11-29T07:39:59+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:00:13+00:00",
+    "last_success_at": "2026-11-29T07:39:59+00:00",
     "item_count": 16,
     "errors": [],
-    "collected_at": "2026-11-28T08:00:13.705787+00:00"
+    "collected_at": "2026-11-29T07:39:59.806891+00:00"
   },
   "extract": {
-    "checked_at": "2026-11-28T08:00:59+00:00",
-    "status": "degraded",
-    "last_success_at": "2026-11-27T08:47:48+00:00",
-    "accepted": 0,
-    "deferred_budget": 1,
-    "rejected": 0,
-    "validation_rejected": 0,
-    "validation_rejected_total": 110,
-    "failed": 2,
-    "unserved_failed": 2,
-    "overload_deferred": 1,
+    "checked_at": "2026-11-29T07:41:28+00:00",
+    "status": "success",
+    "last_success_at": "2026-11-29T07:41:28+00:00",
+    "accepted": 1,
+    "deferred_budget": 0,
+    "rejected": 4,
+    "validation_rejected": 4,
+    "validation_rejected_total": 114,
+    "failed": 0,
+    "unserved_failed": 0,
+    "overload_deferred": 0,
     "expired": 0,
-    "processed_today": 0,
+    "processed_today": 1,
     "open_errors": 0,
-    "open_unserved": 3,
-    "pending": 48,
-    "outcome": "model_unavailable",
-    "day": "2026-11-28",
-    "run_id": "46123694284-1",
+    "open_unserved": 0,
+    "pending": 43,
+    "outcome": "ok",
+    "day": "2026-11-29",
+    "run_id": "46238987019-1",
     "model": "gemini-2.5-flash",
     "prompt_version": "research-v2-20260906"
   },
   "commands": {
-    "checked_at": "2026-11-28T20:20:05+00:00",
+    "checked_at": "2026-11-29T07:39:49+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T20:20:05+00:00",
+    "last_success_at": "2026-11-29T07:39:49+00:00",
     "processed": 0,
     "failed": 0
   },
@@ -58,39 +58,39 @@
     "last_success_at": "2026-11-23T08:07:10+00:00"
   },
   "notify": {
-    "checked_at": "2026-11-27T08:47:51+00:00",
+    "checked_at": "2026-11-29T07:41:30+00:00",
     "status": "success",
-    "last_success_at": "2026-11-27T08:47:51+00:00"
+    "last_success_at": "2026-11-29T07:41:30+00:00"
   },
   "prices": {
-    "checked_at": "2026-11-28T08:15:20+00:00",
+    "checked_at": "2026-11-29T07:55:39+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:15:20+00:00",
+    "last_success_at": "2026-11-29T07:55:39+00:00",
     "targets": 3,
     "observations": 3,
     "failures": []
   },
   "returns": {
-    "checked_at": "2026-11-28T08:15:42+00:00",
+    "checked_at": "2026-11-29T07:56:02+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:15:42+00:00",
+    "last_success_at": "2026-11-29T07:56:02+00:00",
     "targets": 4,
     "failures": []
   },
   "quarterly": {
-    "checked_at": "2026-11-28T08:01:03+00:00",
+    "checked_at": "2026-11-29T07:41:32+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:01:03+00:00",
+    "last_success_at": "2026-11-29T07:41:32+00:00",
     "targets": 3,
     "observations": 12,
     "failures": []
   },
   "revision_screen": {
-    "checked_at": "2026-11-28T08:15:19+00:00",
+    "checked_at": "2026-11-29T07:55:39+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:15:19+00:00",
-    "snapshot": "20261128T080103Z_46123694284-1.json.gz",
-    "candidates": 118,
+    "last_success_at": "2026-11-29T07:55:39+00:00",
+    "snapshot": "20261129T074133Z_46238987019-1.json.gz",
+    "candidates": 117,
     "alert": false,
     "stages": {
       "universe": {
@@ -106,13 +106,13 @@
         "success": 7611
       },
       "earnings": {
-        "requested": 3186,
-        "success": 2407,
-        "unavailable": 779
+        "requested": 3147,
+        "success": 2399,
+        "unavailable": 748
       },
       "profile": {
-        "requested": 118,
-        "success": 118
+        "requested": 117,
+        "success": 117
       },
       "price": {
         "requested": 28,
@@ -121,9 +121,9 @@
     }
   },
   "cards": {
-    "checked_at": "2026-11-28T08:15:31+00:00",
+    "checked_at": "2026-11-29T07:55:57+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:15:31+00:00",
+    "last_success_at": "2026-11-29T07:55:57+00:00",
     "translation": {
       "requested": 0,
       "translated": 0,
@@ -131,7 +131,7 @@
       "failed_calls": 0,
       "calls": 0
     },
-    "new_versions": 1,
+    "new_versions": 2,
     "new_observations": 33,
     "migrated_legacy": 0,
     "cards": 28,
@@ -139,33 +139,31 @@
     "stale": []
   },
   "candidate_alerts": {
-    "checked_at": "2026-11-28T08:15:41+00:00",
+    "checked_at": "2026-11-29T07:56:02+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:15:41+00:00",
+    "last_success_at": "2026-11-29T07:56:02+00:00",
     "slots": 3,
     "bootstrap": false,
-    "material_eligible": 1,
+    "material_eligible": 0,
     "legacy_unknown_entity": 0,
     "retry_pending": 0,
     "quarantined": 0,
-    "sent": 1,
+    "sent": 0,
     "failed": 0,
     "uncertain": 0,
     "held_unconfirmed": [],
     "released_unconfirmed": [],
     "hold_not_compared": 0,
-    "reservation_persisted": true,
-    "receipts_persisted": true,
-    "selected": 1
+    "selected": 0
   },
   "candidate_context": {
-    "checked_at": "2026-11-28T08:15:27+00:00",
+    "checked_at": "2026-11-29T07:55:54+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:15:27+00:00",
+    "last_success_at": "2026-11-29T07:55:54+00:00",
     "held": [],
-    "researched": 3,
+    "researched": 1,
     "statuses": {
-      "success": 3
+      "success": 1
     },
     "targets": 33,
     "current": {
@@ -211,16 +209,16 @@
       "CAN-DEEE3039EE887F32"
     ],
     "alert_first": [],
-    "http_attempts": 15,
+    "http_attempts": 5,
     "coverage": {
       "success": 33
     },
     "drafts": {
-      "requests": 0,
-      "drafted": 0,
+      "requests": 2,
+      "drafted": 2,
       "insufficient_earnings_context": 0,
       "no_supported_claims": 0,
-      "deferred": 1,
+      "deferred": 0,
       "failed": 0
     }
   },
@@ -233,20 +231,18 @@
     "protected_state_unchanged": true
   },
   "candidate_prices": {
-    "checked_at": "2026-11-28T08:15:51+00:00",
+    "checked_at": "2026-11-29T07:56:07+00:00",
     "status": "success",
-    "last_success_at": "2026-11-28T08:15:51+00:00",
-    "due": 8,
-    "fresh": 6,
+    "last_success_at": "2026-11-29T07:56:07+00:00",
+    "due": 2,
+    "fresh": 0,
     "retry_waiting": 2,
     "retry_ready": 0,
     "retries": 0,
-    "requests": 7,
-    "collected": 6,
+    "requests": 0,
+    "collected": 0,
     "failures": 0,
-    "stopped": null,
-    "retry_share_left": 5,
-    "day_requests": 7,
-    "day_retries": 0
+    "stopped": "nothing_due",
+    "retry_share_left": 5
   }
 }

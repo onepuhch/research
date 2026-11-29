@@ -19259,7 +19259,7 @@
     "reason": "missing, future, or stale publication date"
   },
   "0001654954-26-009852": {
-    "status": "retry",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -19270,21 +19270,61 @@
       "url": "https://www.sec.gov/Archives/edgar/data/924719/000165495426009852/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/924719/000165495426009852/smid_ex991.htm",
       "published_at": "2026-11-16",
-      "raw_text": "SMITH MIDLAND CORP (SMID) (CIK 0000924719) EX-99.1 2026-11-16. EX-99.1 2 smid_ex991.htm PRESS RELEASE document.htm EXHIBIT 99.1 Smith-Midland Reports Third Quarter 2026 Financial Results Record Backlog of $72.4 Million, Up 26% Sequentially and 32% Year-Over-Year MIDLAND, VA – November 16, 2026 – Smith-Midland Corporation (NASDAQ: SMID), a provider of innovative, high-quality proprietary and patented precast concrete products and systems, today announced financial results for the third quarter ended September 30, 2026. Third Quarter 2026 Summary (compared to prior-year third quarter) • Revenue of $22.8 million, up 6%, compared to $21.5 million • Gross profit of $6.8 million compared to $5.8 million; gross margin of 29.8% compared to 26.8% • Operating income of $4.0 million compared to $3.9 million • Net income of $3.0 million, or $0.56 per diluted share, compared to $2.9 million or $0.54 per diluted share • Record backlog of approximately $72.4 million as of November 1, 2026, up 26% from the prior measurement and 32% year-over-year Contract Announcements During and Subsequent to the End of the Third Quarter • $10 million for the I-81 project with the Virginia Department of Transportation • $2.2 million for Newport News, VA project used by U.S."
+      "raw_text": "SMITH MIDLAND CORP (SMID) (CIK 0000924719) EX-99.1 2026-11-16. EX-99.1 2 smid_ex991.htm PRESS RELEASE document.htm EXHIBIT 99.1 Smith-Midland Reports Third Quarter 2026 Financial Results Record Backlog of $72.4 Million, Up 26% Sequentially and 32% Year-Over-Year MIDLAND, VA – November 16, 2026 – Smith-Midland Corporation (NASDAQ: SMID), a provider of innovative, high-quality proprietary and patented precast concrete products and systems, today announced financial results for the third quarter ended September 30, 2026. Third Quarter 2026 Summary (compared to prior-year third quarter) • Revenue of $22.8 million, up 6%, compared to $21.5 million • Gross profit of $6.8 million compared to $5.8 million; gross margin of 29.8% compared to 26.8% • Operating income of $4.0 million compared to $3.9 million • Net income of $3.0 million, or $0.56 per diluted share, compared to $2.9 million or $0.54 per diluted share • Record backlog of approximately $72.4 million as of November 1, 2026, up 26% from the prior measurement and 32% year-over-year Contract Announcements During and Subsequent to the End of the Third Quarter • $10 million for the I-81 project with the Virginia Department of Transportation • $2.2 million for Newport News, VA project used by U.S.",
+      "_model_response": {
+        "evidence_quote": "Record Backlog of $72.4 Million, Up 26% Sequentially and 32% Year-Over-Year MIDLAND, VA – November 16, 2026 – Smith-Midland Corporation (NASDAQ: SMID), a provider of innovative, high-quality proprietary and patented precast concrete products and systems, today announced financial results for the third quarter ended September 30, 2026. ... Record backlog of approximately $72.4 million as of November 1, 2026, up 26% from the prior measurement and 32% year-over-year Contract Announcements During and Subsequent to the End of the Third Quarter • $10 million for the I-81 project with the Virginia Department of Transportation • $2.2 million for Newport News, VA project used by U.S.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Smith-Midland Corporation (NASDAQ: SMID), a provider of innovative, high-quality proprietary and patented precast concrete products and systems",
+          "earnings_leverage": "Record Backlog of $72.4 Million, Up 26% Sequentially and 32% Year-Over-Year",
+          "supply_demand_tightness": "Record Backlog of $72.4 Million, Up 26% Sequentially and 32% Year-Over-Year",
+          "structural_ai_demand": "",
+          "revision_momentum": "Record Backlog of $72.4 Million, Up 26% Sequentially and 32% Year-Over-Year",
+          "catalyst_visibility": "Record backlog of approximately $72.4 million as of November 1, 2026, up 26% from the prior measurement and 32% year-over-year Contract Announcements During and Subsequent to the End of the Third Quarter • $10 million for the I-81 project with the Virginia Department of Transportation • $2.2 million for Newport News, VA project used by U.S."
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "SMID",
+        "theme": "인프라/건설 자재",
+        "signal_type": "수주/백로그",
+        "what_happened": "Smith-Midland Corporation이 3분기 실적 발표에서 사상 최대인 7,240만 달러의 수주잔고를 기록했으며, 이는 전분기 대비 26%, 전년 동기 대비 32% 증가한 수치입니다.",
+        "why_it_matters": "사상 최대 수주잔고는 향후 매출 성장을 견인할 강력한 기반을 마련하며, 이는 시장에 아직 충분히 반영되지 않았을 수 있는 긍정적인 실적 레버리지로 이어질 수 있습니다.",
+        "what_to_watch": "향후 분기별 매출액 및 수주잔고 추가 증가 여부, 신규 계약의 마진율 변화.",
+        "upside_axes": {
+          "underfollowed_pure_play": 2,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 0,
+          "revision_momentum": 1,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 8,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "수주잔고 (Backlog): 기업이 계약을 맺었으나 아직 수행하지 않은 일감의 총액.\n프리캐스트 콘크리트 (Precast Concrete): 공장에서 미리 제작된 후 현장에서 조립되는 콘크리트 제품."
+      }
     },
     "content_hash": "557858c0d7deb29356852607a082b41cb72a77cfcf94beafceb1402ba5940ea6",
     "prompt_version": "research-v2-20260906",
-    "attempts": 1,
-    "updated_at": "2026-11-28T08:00:50+00:00",
-    "reason": "provider_overloaded",
+    "attempts": 2,
+    "updated_at": "2026-11-29T07:40:14+00:00",
+    "reason": "evidence_grounding_failed",
     "http_status": 503,
     "next_retry_at": "2026-11-28T08:30:13.927637+00:00",
-    "failure_class": "unserved",
-    "failure_day": "2026-11-28",
-    "failure_run": "46123694284-1"
+    "validation_rejected": true,
+    "resolved": {
+      "failure_class": "unserved",
+      "failure_day": "2026-11-28",
+      "failure_run": "46123694284-1",
+      "day": "2026-11-29",
+      "run": "46238987019-1",
+      "by": "evidence check"
+    }
   },
   "0001104659-26-128300": {
-    "status": "retry",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -19295,21 +19335,61 @@
       "url": "https://www.sec.gov/Archives/edgar/data/868857/000110465926128300/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/868857/000110465926128300/tm2629784d1_ex99-1.htm",
       "published_at": "2026-11-16",
-      "raw_text": "AECOM (ACM) (CIK 0000868857) EX-99.1 2026-11-16. EX-99.1 2 tm2629784d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Press Release Investor Contact : Will Gabrielski Senior Vice President, Finance, Treasurer 213.593.8208 William.Gabrielski@aecom.com Media Contact: Brendan Ranson-Walsh Senior Vice President, Global Communications 213.996.2367 Brendan.Ranson-Walsh@aecom.com AECOM reports fourth quarter and full year fiscal 2026 results · Delivered record full year wins with 13% backlog growth to a new all-time high · Design business growth accelerated to 6% in the fourth quarter, reflecting the benefits of the Company’s competitive advantage and a record backlog · Fourth quarter margins set new all-time highs, driven by strong execution and the initial benefits from strategic investments · The two Construction Management projects discussed last quarter are performing consistent with expectations, including the achievement of substantial completion of phase one of one project · Free cash flow exceeded prior guidance · Announced a 10% increase in the quarterly dividend · Initiated fiscal 2027 guidance for strong NSR growth and earnings performance built on strong end market trends and an expectation for record margins DALLAS (November 16, 2026) — AECOM (NYSE:ACM), the trusted global infrastructure leader, today reported fourth quarter and full year fiscal 2026 results. Fiscal 2027 Financial Guidance · AECOM initiated financial guidance for fiscal 2027 that contemplates the benefits from the Company’s record backlog and pipeline, strong end market trends, and expected margin expansion to a new all-time high: ‒ Organic NSR 2 growth of between 4% and 6%."
+      "raw_text": "AECOM (ACM) (CIK 0000868857) EX-99.1 2026-11-16. EX-99.1 2 tm2629784d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Press Release Investor Contact : Will Gabrielski Senior Vice President, Finance, Treasurer 213.593.8208 William.Gabrielski@aecom.com Media Contact: Brendan Ranson-Walsh Senior Vice President, Global Communications 213.996.2367 Brendan.Ranson-Walsh@aecom.com AECOM reports fourth quarter and full year fiscal 2026 results · Delivered record full year wins with 13% backlog growth to a new all-time high · Design business growth accelerated to 6% in the fourth quarter, reflecting the benefits of the Company’s competitive advantage and a record backlog · Fourth quarter margins set new all-time highs, driven by strong execution and the initial benefits from strategic investments · The two Construction Management projects discussed last quarter are performing consistent with expectations, including the achievement of substantial completion of phase one of one project · Free cash flow exceeded prior guidance · Announced a 10% increase in the quarterly dividend · Initiated fiscal 2027 guidance for strong NSR growth and earnings performance built on strong end market trends and an expectation for record margins DALLAS (November 16, 2026) — AECOM (NYSE:ACM), the trusted global infrastructure leader, today reported fourth quarter and full year fiscal 2026 results. Fiscal 2027 Financial Guidance · AECOM initiated financial guidance for fiscal 2027 that contemplates the benefits from the Company’s record backlog and pipeline, strong end market trends, and expected margin expansion to a new all-time high: ‒ Organic NSR 2 growth of between 4% and 6%.",
+      "_model_response": {
+        "evidence_quote": "AECOM reports fourth quarter and full year fiscal 2026 results · Delivered record full year wins with 13% backlog growth to a new all-time high · Design business growth accelerated to 6% in the fourth quarter, reflecting the benefits of the Company’s competitive advantage and a record backlog · Fourth quarter margins set new all-time highs, driven by strong execution and the initial benefits from strategic investments · Free cash flow exceeded prior guidance · Announced a 10% increase in the quarterly dividend · Initiated fiscal 2027 guidance for strong NSR growth and earnings performance built on strong end market trends and an expectation for record margins DALLAS (November 16, 2026) — AECOM (NYSE:ACM), the trusted global infrastructure leader, today reported fourth quarter and full year fiscal 2026 results. Fiscal 2027 Financial Guidance · AECOM initiated financial guidance for fiscal 2027 that contemplates the benefits from the Company’s record backlog and pipeline, strong end market trends, and expected margin expansion to a new all-time high: ‒ Organic NSR 2 growth of between 4% and 6%.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "Fourth quarter margins set new all-time highs, driven by strong execution and the initial benefits from strategic investments · Initiated fiscal 2027 guidance for strong NSR growth and earnings performance built on strong end market trends and an expectation for record margins",
+          "supply_demand_tightness": "strong end market trends · Delivered record full year wins with 13% backlog growth to a new all-time high",
+          "structural_ai_demand": "",
+          "revision_momentum": "Free cash flow exceeded prior guidance · Initiated fiscal 2027 guidance for strong NSR growth and earnings performance built on strong end market trends and an expectation for record margins",
+          "catalyst_visibility": "Initiated fiscal 2027 guidance for strong NSR growth and earnings performance built on strong end market trends and an expectation for record margins · Announced a 10% increase in the quarterly dividend"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "AECOM",
+        "theme": "인프라",
+        "signal_type": "가이던스상향",
+        "what_happened": "AECOM이 기록적인 연간 수주와 13%의 백로그 성장을 달성하고, 4분기 마진이 사상 최고치를 기록했으며, 2027 회계연도에 4~6%의 유기적 NSR 성장과 기록적인 마진을 포함한 강력한 가이던스를 제시했습니다.",
+        "why_it_matters": "기록적인 백로그와 강력한 2027년 가이던스는 AECOM이 인프라 시장의 견조한 수요를 바탕으로 안정적인 성장과 수익성 개선을 지속할 것임을 시사하며, 이는 시장에 아직 충분히 반영되지 않은 긍정적인 투자 기회일 수 있습니다.",
+        "what_to_watch": "2027 회계연도 분기별 NSR 성장률 및 마진 추이; 신규 수주 및 백로그 추가 성장 여부",
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 0,
+          "revision_momentum": 2,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 7,
+        "tier": "B",
+        "stage": "초기후반",
+        "glossary": "NSR (Net Service Revenue): 순 서비스 매출; 백로그 (Backlog): 수주 잔고"
+      }
     },
     "content_hash": "31c3eca1b9099874b69c3fba6c463123dd4069ae46323978bc0a070caf062d72",
     "prompt_version": "research-v2-20260906",
-    "attempts": 1,
-    "updated_at": "2026-11-28T08:00:55+00:00",
-    "reason": "provider_overloaded",
+    "attempts": 2,
+    "updated_at": "2026-11-29T07:40:31+00:00",
+    "reason": "evidence_grounding_failed",
     "http_status": 503,
     "next_retry_at": "2026-11-28T08:31:00+00:00",
-    "failure_class": "unserved",
-    "failure_day": "2026-11-28",
-    "failure_run": "46123694284-1"
+    "validation_rejected": true,
+    "resolved": {
+      "failure_class": "unserved",
+      "failure_day": "2026-11-28",
+      "failure_run": "46123694284-1",
+      "day": "2026-11-29",
+      "run": "46238987019-1",
+      "by": "evidence check"
+    }
   },
   "0001213900-26-120168": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -19320,19 +19400,61 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026120168/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026120168/ea031185401ex99-1.htm",
       "published_at": "2026-11-16",
-      "raw_text": "Corvex, Inc. (MOVE) (CIK 0001734750) EX-99.1 2026-11-16. EX-99.1 2 ea031185401ex99-1.htm PRESS RELEASE DATED NOVEMBER 16, 2026 Exhibit 99.1 Corvex Signs $103 Million Take-or-Pay Agreement for NVIDIA Blackwell Capacity; $21 Million of Annual Contract Revenue per Megawatt 3-Year Agreement Will More than Double Mid-Atlantic 1 Contracted Annual Recurring Revenue from $22 Million to Approximately $56 Million Customer Prepayment and Debt Financing Fund More Than 80% of Deployment Corvex Diversifies Its Customer Base With Another Scaled Inference Platform Customer Deployment Expected to Be Fully in Service in the First Quarter of 2027 ARLINGTON, Va., Nov. A $26 million customer prepayment and $38 million in committed debt financing from USD.AI, a leading platform financing the Compute Middle Market, cover $64 million, or more than 80% of that cost. We’re diversifying our customer base with another scaled inference platform, and this agreement is a blueprint for how we scale Corvex by securing multi-year take-or-pay revenue alongside non-recourse debt and customer prepayments to expand our footprint efficiently without straining our balance sheet."
+      "raw_text": "Corvex, Inc. (MOVE) (CIK 0001734750) EX-99.1 2026-11-16. EX-99.1 2 ea031185401ex99-1.htm PRESS RELEASE DATED NOVEMBER 16, 2026 Exhibit 99.1 Corvex Signs $103 Million Take-or-Pay Agreement for NVIDIA Blackwell Capacity; $21 Million of Annual Contract Revenue per Megawatt 3-Year Agreement Will More than Double Mid-Atlantic 1 Contracted Annual Recurring Revenue from $22 Million to Approximately $56 Million Customer Prepayment and Debt Financing Fund More Than 80% of Deployment Corvex Diversifies Its Customer Base With Another Scaled Inference Platform Customer Deployment Expected to Be Fully in Service in the First Quarter of 2027 ARLINGTON, Va., Nov. A $26 million customer prepayment and $38 million in committed debt financing from USD.AI, a leading platform financing the Compute Middle Market, cover $64 million, or more than 80% of that cost. We’re diversifying our customer base with another scaled inference platform, and this agreement is a blueprint for how we scale Corvex by securing multi-year take-or-pay revenue alongside non-recourse debt and customer prepayments to expand our footprint efficiently without straining our balance sheet.",
+      "_model_response": {
+        "evidence_quote": "Corvex Signs $103 Million Take-or-Pay Agreement for NVIDIA Blackwell Capacity; $21 Million of Annual Contract Revenue per Megawatt 3-Year Agreement Will More than Double Mid-Atlantic 1 Contracted Annual Recurring Revenue from $22 Million to Approximately $56 Million Customer Prepayment and Debt Financing Fund More Than 80% of Deployment Corvex Diversifies Its Customer Base With Another Scaled Inference Platform Customer Deployment Expected to Be Fully in Service in the First Quarter of 2027",
+        "axes_evidence": {
+          "underfollowed_pure_play": "A $26 million customer prepayment and $38 million in committed debt financing from USD.AI, a leading platform financing the Compute Middle Market, cover $64 million, or more than 80% of that cost.",
+          "earnings_leverage": "3-Year Agreement Will More than Double Mid-Atlantic 1 Contracted Annual Recurring Revenue from $22 Million to Approximately $56 Million Customer Prepayment and Debt Financing Fund More Than 80% of Deployment",
+          "supply_demand_tightness": "Corvex Signs $103 Million Take-or-Pay Agreement for NVIDIA Blackwell Capacity",
+          "structural_ai_demand": "Corvex Signs $103 Million Take-or-Pay Agreement for NVIDIA Blackwell Capacity; ... Corvex Diversifies Its Customer Base With Another Scaled Inference Platform Customer",
+          "revision_momentum": "3-Year Agreement Will More than Double Mid-Atlantic 1 Contracted Annual Recurring Revenue from $22 Million to Approximately $56 Million",
+          "catalyst_visibility": "Corvex Signs $103 Million Take-or-Pay Agreement for NVIDIA Blackwell Capacity; ... Deployment Expected to Be Fully in Service in the First Quarter of 2027"
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "AI Infrastructure / Data Center",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "Corvex, Inc.",
+        "theme": "AI Data Center / Compute",
+        "signal_type": "수주/백로그",
+        "what_happened": "Corvex가 NVIDIA Blackwell 용량에 대한 1억 3백만 달러 규모의 3년 선지급 약정을 체결하여 연간 계약 매출이 두 배 이상 증가할 것으로 예상됩니다.",
+        "why_it_matters": "Corvex가 NVIDIA와 같은 주요 AI 기업으로부터 대규모 장기 계약을 확보하며 AI 인프라 시장에서의 강력한 수요와 사업 모델의 성공적 확장을 입증하여 향후 매출 성장과 시장 점유율 확대 가능성이 높습니다.",
+        "what_to_watch": "2027년 1분기 예정된 서비스 개시 및 추가적인 고객 확보 여부, 그리고 계약이 재무제표에 미치는 실제 영향.",
+        "upside_axes": {
+          "underfollowed_pure_play": 2,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 1,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 11,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "Take-or-Pay Agreement: 구매자가 특정 상품이나 서비스를 사용하지 않더라도 최소한의 금액을 지불하기로 약정하는 계약. Blackwell Capacity: NVIDIA의 차세대 GPU인 Blackwell을 활용한 컴퓨팅 용량."
+      }
     },
     "content_hash": "b3b0a0691fb3a8c7ec017c1f083c07832db5b7e02d3ed2802a6dffab9057ab33",
     "prompt_version": "research-v2-20260906",
-    "attempts": 1,
-    "updated_at": "2026-11-28T08:00:59+00:00",
-    "reason": "provider_overloaded",
-    "failure_class": "unserved",
-    "failure_day": "2026-11-28",
-    "failure_run": "46123694284-1"
+    "attempts": 2,
+    "updated_at": "2026-11-29T07:40:50+00:00",
+    "reason": "grounded extraction",
+    "signal_id": "SIG-0975",
+    "processed_day": "2026-11-29",
+    "processed_run": "46238987019-1",
+    "resolved": {
+      "failure_class": "unserved",
+      "failure_day": "2026-11-28",
+      "failure_run": "46123694284-1",
+      "day": "2026-11-29",
+      "run": "46238987019-1",
+      "by": "model answer"
+    }
   },
   "0001213900-26-120828": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -19343,15 +19465,51 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026120828/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026120828/ea031249601ex99-1.htm",
       "published_at": "2026-11-16",
-      "raw_text": "Evolution Metals & Technologies Corp. (EMAT) (CIK 0001866226) EX-99.1 2026-11-16. EM&T (Nasdaq: EMAT) is a U.S.-headquartered rare earth magnet manufacturer with commercial stage operations in South Korea, near-term Korean capacity expansion plans and a proposed integrated U.S. expansion 4 IN VESTMEN T HIGHLIGHTS Significant Capacity Expansion Meets Growing Western Demand EM& T MAGN ET MAN UFACTURIN G CAPACITY · TPA CURRENT 1,000 Operating in Korea 2026E 10,000 Target installed capacity 2028- 30E 65,000 Target combined output capacity 359k TPA Current global rare earth magnet demand +50% Ex-China demand growth by 2035 <20% Of ex-China magnet demand covered by non-China capacity by 2035 $60bn Investment required to diversify rare earth magnet supply chains by 2035 EXPAN SION DRIVERS 01 Korean Capacity Expansion 13 ULVAC lines supporting expansion to 10,000 TPA 02 U.S. Expansion 2007 400 tpa 2026YE 10,000 tpa 2028- 30E 65,000 tpa KOREAN OPERATIN G HISTORY · 18 YEARS EM& T WHAT' S AHEAD 2007 First Korean magnet plant 400 TPA bonded magnet 2008 Tier-1 OEM approvals Ford, Hyundai, LG, Samsung 2021 Integrated metal & alloy production In-house refining capabilities 2024 Second magnet plant Sintered magnets Q1 2026 Korean platform acquired Nasdaq listing Q4 2026 Korean capacity expansion 13 ULVAC lines; 10K TPA installed 2027E U.S."
+      "raw_text": "Evolution Metals & Technologies Corp. (EMAT) (CIK 0001866226) EX-99.1 2026-11-16. EM&T (Nasdaq: EMAT) is a U.S.-headquartered rare earth magnet manufacturer with commercial stage operations in South Korea, near-term Korean capacity expansion plans and a proposed integrated U.S. expansion 4 IN VESTMEN T HIGHLIGHTS Significant Capacity Expansion Meets Growing Western Demand EM& T MAGN ET MAN UFACTURIN G CAPACITY · TPA CURRENT 1,000 Operating in Korea 2026E 10,000 Target installed capacity 2028- 30E 65,000 Target combined output capacity 359k TPA Current global rare earth magnet demand +50% Ex-China demand growth by 2035 <20% Of ex-China magnet demand covered by non-China capacity by 2035 $60bn Investment required to diversify rare earth magnet supply chains by 2035 EXPAN SION DRIVERS 01 Korean Capacity Expansion 13 ULVAC lines supporting expansion to 10,000 TPA 02 U.S. Expansion 2007 400 tpa 2026YE 10,000 tpa 2028- 30E 65,000 tpa KOREAN OPERATIN G HISTORY · 18 YEARS EM& T WHAT' S AHEAD 2007 First Korean magnet plant 400 TPA bonded magnet 2008 Tier-1 OEM approvals Ford, Hyundai, LG, Samsung 2021 Integrated metal & alloy production In-house refining capabilities 2024 Second magnet plant Sintered magnets Q1 2026 Korean platform acquired Nasdaq listing Q4 2026 Korean capacity expansion 13 ULVAC lines; 10K TPA installed 2027E U.S.",
+      "_model_response": {
+        "evidence_quote": "Significant Capacity Expansion Meets Growing Western Demand EM& T MAGN ET MAN UFACTURIN G CAPACITY · TPA CURRENT 1,000 Operating in Korea 2026E 10,000 Target installed capacity 2028- 30E 65,000 Target combined output capacity ... Korean Capacity Expansion 13 ULVAC lines supporting expansion to 10,000 TPA",
+        "axes_evidence": {
+          "underfollowed_pure_play": "EM&T (Nasdaq: EMAT) is a U.S.-headquartered rare earth magnet manufacturer with commercial stage operations in South Korea",
+          "earnings_leverage": "CURRENT 1,000 Operating in Korea 2026E 10,000 Target installed capacity 2028- 30E 65,000 Target combined output capacity",
+          "supply_demand_tightness": "+50% Ex-China demand growth by 2035 <20% Of ex-China magnet demand covered by non-China capacity by 2035",
+          "structural_ai_demand": "Current global rare earth magnet demand +50% Ex-China demand growth by 2035",
+          "revision_momentum": "",
+          "catalyst_visibility": "2026E 10,000 Target installed capacity ... Q4 2026 Korean capacity expansion 13 ULVAC lines; 10K TPA installed"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "희토류 자석 공급망",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "Evolution Metals & Technologies Corp. (EMAT)",
+        "theme": "희토류 자석",
+        "signal_type": "CAPEX",
+        "what_happened": "EMAT이 한국과 미국에서 희토류 자석 생산 능력을 현재 1,000 TPA에서 2026년 10,000 TPA, 2028-30년 65,000 TPA로 대폭 증설할 계획을 발표했습니다.",
+        "why_it_matters": "희토류 자석은 전기차, 풍력 터빈 등 첨단 산업의 핵심 부품으로, 중국 의존도를 낮추려는 서방의 수요가 급증하고 있어 EMAT의 대규모 증설은 구조적 성장 기회와 시장 점유율 확대로 이어질 수 있습니다.",
+        "what_to_watch": "한국 및 미국 공장 증설 진행 상황과 주요 고객사와의 신규 계약 체결 여부",
+        "upside_axes": {
+          "underfollowed_pure_play": 2,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 1,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 9,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "TPA: Tons Per Annum (연간 생산량 톤), ULVAC: 일본의 진공 기술 및 장비 제조업체"
+      }
     },
     "content_hash": "e8823c24c713833f275f925d22375f3912b8541f064779751d75c3c69183ec01",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-17T08:04:51.902827+00:00"
+    "attempts": 1,
+    "updated_at": "2026-11-29T07:41:09+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0000918541-26-000122": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -19362,12 +19520,48 @@
       "url": "https://www.sec.gov/Archives/edgar/data/918541/000091854126000122/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/918541/000091854126000122/nninccraig-hallumnovembe.htm",
       "published_at": "2026-11-16",
-      "raw_text": "NN INC (NNBR) (CIK 0000918541) EX-99.2 2026-11-16. EBITDA Growth Q3 YTD New Business Awards NN Delivering Great Results in 2026; Increased Guidance in Q3 Information 5 Key Messages 1 2 3 Growing sales and increasing profits Winning new business in strategic areas for 2026 and into 2027 & 2028 4 Increasing Gross Margin rates and increasing adjusted EBITDA rates Reconfirming financial guidance for 2026, solid momentum into 2027 6 Resolved 5-Year-Old Balance Sheet Problem, Achieved Shareholder Alignment Adjusted EBITDA is up, Preferred Stock is Gone, Leverage is Corrected Significant Reduction in Net Leverage Eliminated Preferred Stock instrument, fixed obligation dating back to 2021 Adj EBITDA has grown significantly over the last 3 ½ years Next Step is to lower interest rates significantly Shareholder Alignment $160 million in equity investments over 3 separate transactions Alignment with value-creation plan amongst shareholders (*) Net Debt = Total debt - cash and cash equivalents (**) Proforma reflects Preferred Stock and Net Debt of $192M as of September 30, 2026 less $53M final redemption of series D preferred stock $261 million $139 million Year-End 2025 Q3 2026 Proforma Significant Reduction in Net Debt Significant Increase in Adjusted EBITDA Significant Reduction in Net Leverage 7 • Sustained strategic growth in targeted end markets by new products, new customers, new capabilities, new certifications • Continue to exit low-value auto Reduced by $50m 2023 to 2026, eliminate 2026 and 2029. Pipeline Size ~$270M Pipeline data as of 10/9/26 15 Data Center and Electric Grid - Business Highlights ~$87M TTM Q3 Net Sales NN’s #2 Largest Market: Electric Grid and Data Center $48M New Awards New Product Line: Data Center AI chip cooling ~$100M Quoted Opportunities in Pipeline; Greater Amounts in Prospecting New Capacity: Adding Machines for AI Demand • Parts for AI data center racks, grid and site transformers, disconnects, breakers and smart meters • Grid edge power and"
+      "raw_text": "NN INC (NNBR) (CIK 0000918541) EX-99.2 2026-11-16. EBITDA Growth Q3 YTD New Business Awards NN Delivering Great Results in 2026; Increased Guidance in Q3 Information 5 Key Messages 1 2 3 Growing sales and increasing profits Winning new business in strategic areas for 2026 and into 2027 & 2028 4 Increasing Gross Margin rates and increasing adjusted EBITDA rates Reconfirming financial guidance for 2026, solid momentum into 2027 6 Resolved 5-Year-Old Balance Sheet Problem, Achieved Shareholder Alignment Adjusted EBITDA is up, Preferred Stock is Gone, Leverage is Corrected Significant Reduction in Net Leverage Eliminated Preferred Stock instrument, fixed obligation dating back to 2021 Adj EBITDA has grown significantly over the last 3 ½ years Next Step is to lower interest rates significantly Shareholder Alignment $160 million in equity investments over 3 separate transactions Alignment with value-creation plan amongst shareholders (*) Net Debt = Total debt - cash and cash equivalents (**) Proforma reflects Preferred Stock and Net Debt of $192M as of September 30, 2026 less $53M final redemption of series D preferred stock $261 million $139 million Year-End 2025 Q3 2026 Proforma Significant Reduction in Net Debt Significant Increase in Adjusted EBITDA Significant Reduction in Net Leverage 7 • Sustained strategic growth in targeted end markets by new products, new customers, new capabilities, new certifications • Continue to exit low-value auto Reduced by $50m 2023 to 2026, eliminate 2026 and 2029. Pipeline Size ~$270M Pipeline data as of 10/9/26 15 Data Center and Electric Grid - Business Highlights ~$87M TTM Q3 Net Sales NN’s #2 Largest Market: Electric Grid and Data Center $48M New Awards New Product Line: Data Center AI chip cooling ~$100M Quoted Opportunities in Pipeline; Greater Amounts in Prospecting New Capacity: Adding Machines for AI Demand • Parts for AI data center racks, grid and site transformers, disconnects, breakers and smart meters • Grid edge power and",
+      "_model_response": {
+        "evidence_quote": "NN Delivering Great Results in 2026; Increased Guidance in Q3 Information 5 Key Messages 1 2 3 Growing sales and increasing profits Winning new business in strategic areas for 2026 and into 2027 & 2028 4 Increasing Gross Margin rates and increasing adjusted EBITDA rates Reconfirming financial guidance for 2026, solid momentum into 2027... $48M New Awards New Product Line: Data Center AI chip cooling ~$100M Quoted Opportunities in Pipeline; Greater Amounts in Prospecting New Capacity: Adding Machines for AI Demand",
+        "axes_evidence": {
+          "underfollowed_pure_play": "NN’s #2 Largest Market: Electric Grid and Data Center $48M New Awards New Product Line: Data Center AI chip cooling",
+          "earnings_leverage": "Increased Guidance in Q3 Information... Growing sales and increasing profits... Increasing Gross Margin rates and increasing adjusted EBITDA rates",
+          "supply_demand_tightness": "New Capacity: Adding Machines for AI Demand... Pipeline Size ~$270M Pipeline data as of 10/9/26",
+          "structural_ai_demand": "New Product Line: Data Center AI chip cooling... Parts for AI data center racks... New Capacity: Adding Machines for AI Demand",
+          "revision_momentum": "Increased Guidance in Q3 Information... Reconfirming financial guidance for 2026, solid momentum into 2027",
+          "catalyst_visibility": "Increased Guidance in Q3 Information... $48M New Awards... New Capacity: Adding Machines for AI Demand"
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "AI 인프라, 데이터센터, 전력망",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "NN INC (NNBR)",
+        "theme": "AI 인프라, 데이터센터, 전력망",
+        "signal_type": "가이던스상향",
+        "what_happened": "NN INC가 3분기 가이던스를 상향하고, AI 칩 냉각 및 데이터센터 랙 부품 등 AI 및 전력망 관련 신규 사업 수주 4,800만 달러를 확보했으며, AI 수요에 대응하기 위한 신규 생산 능력 증설을 진행 중이라고 발표했다.",
+        "why_it_matters": "NN INC는 AI 및 전력망 시장의 구조적 성장에 직접적으로 노출되어 있으며, 신규 수주와 생산 능력 증설을 통해 향후 실적 개선과 시장 점유율 확대가 기대된다.",
+        "what_to_watch": "향후 AI 및 전력망 관련 신규 수주 규모 및 가이던스 추가 상향 여부; 신규 생산 능력 증설의 구체적인 진행 상황 및 가동률.",
+        "upside_axes": {
+          "underfollowed_pure_play": 2,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 2,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 12,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "가이던스: 기업이 투자자들에게 제시하는 미래 실적 전망치. EBITDA: 이자, 세금, 감가상각비, 무형자산상각비 차감 전 이익으로, 기업의 실제 현금 창출 능력을 보여주는 지표."
+      }
     },
     "content_hash": "0bc4b21e2a01c15493291392de300ee7ed4f53995d9ab51c9b046de6d3bf2faa",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-17T08:04:51.902827+00:00"
+    "attempts": 1,
+    "updated_at": "2026-11-29T07:41:28+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0000080420-26-000139": {
     "status": "deferred",

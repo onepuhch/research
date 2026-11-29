@@ -1,0 +1,171 @@
+{
+  "context_id": "CTX-39E12DB258272FF5",
+  "candidate_id": "CAN-DEEE3039EE887F32",
+  "ticker": "CMBT",
+  "issuer_cik": "0001604481",
+  "document_ids": [
+    "DOC-12728B514CA9D83C"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-12728B514CA9D83C#t4",
+    "DOC-12728B514CA9D83C#t5",
+    "DOC-12728B514CA9D83C#p9",
+    "DOC-12728B514CA9D83C#t23",
+    "DOC-12728B514CA9D83C#t24",
+    "DOC-12728B514CA9D83C#t26",
+    "DOC-12728B514CA9D83C#t31",
+    "DOC-12728B514CA9D83C#p17",
+    "DOC-12728B514CA9D83C#p21",
+    "DOC-12728B514CA9D83C#p22",
+    "DOC-12728B514CA9D83C#p29",
+    "DOC-12728B514CA9D83C#p36",
+    "DOC-12728B514CA9D83C#p43",
+    "DOC-12728B514CA9D83C#t42",
+    "DOC-12728B514CA9D83C#p48",
+    "DOC-12728B514CA9D83C#p52",
+    "DOC-12728B514CA9D83C#p56",
+    "DOC-12728B514CA9D83C#p57",
+    "DOC-12728B514CA9D83C#p58",
+    "DOC-12728B514CA9D83C#p59",
+    "DOC-12728B514CA9D83C#p62",
+    "DOC-12728B514CA9D83C#p81",
+    "DOC-12728B514CA9D83C#p88",
+    "DOC-12728B514CA9D83C#p101",
+    "DOC-12728B514CA9D83C#p106",
+    "DOC-12728B514CA9D83C#p109",
+    "DOC-12728B514CA9D83C#t85"
+  ],
+  "input_sha": "39e12db258272ff5d5b88b6e48737f72f6402865a8b38df7b4dfd7479b8ba582",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-11-29T07:55:42+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [
+    {
+      "text_ko": "net profit · third quarter of 2026: USD 373.9 million — 회사는 해당 기간에 순이익을 실현했다",
+      "note_ko": "회사는 해당 기간에 순이익을 실현했다",
+      "kind": "fact",
+      "quote": "For the third quarter of 2026, the company realised a net profit of USD 373.9 million or USD 1.29 per share (third quarter 2025: a net profit of 17.3 USD million or USD 0.08 per share attributable to the owners of the company).",
+      "document_id": "DOC-12728B514CA9D83C",
+      "block_id": "p9",
+      "metric": "net profit",
+      "figures": [
+        "USD 373.9 million"
+      ],
+      "period": "third quarter of 2026",
+      "currency": null,
+      "gaap": "unknown",
+      "subject": "issuer",
+      "subject_name": null,
+      "core": true,
+      "figure_roles": [
+        "level"
+      ],
+      "figure_readings": [
+        {
+          "role": "level",
+          "unit": "amount",
+          "direction": null
+        }
+      ],
+      "drivers": [
+        "unknown"
+      ],
+      "direction": "positive"
+    },
+    {
+      "text_ko": "net profit · third quarter 2025: 17.3 USD million — 회사는 해당 기간에 순이익을 실현했다",
+      "note_ko": "회사는 해당 기간에 순이익을 실현했다",
+      "kind": "fact",
+      "quote": "For the third quarter of 2026, the company realised a net profit of USD 373.9 million or USD 1.29 per share (third quarter 2025: a net profit of 17.3 USD million or USD 0.08 per share attributable to the owners of the company).",
+      "document_id": "DOC-12728B514CA9D83C",
+      "block_id": "p9",
+      "metric": "net profit",
+      "figures": [
+        "17.3 USD million"
+      ],
+      "period": "third quarter 2025",
+      "currency": null,
+      "gaap": "unknown",
+      "subject": "issuer",
+      "subject_name": null,
+      "core": true,
+      "figure_roles": [
+        "level"
+      ],
+      "figure_readings": [
+        {
+          "role": "level",
+          "unit": "amount",
+          "direction": null
+        }
+      ],
+      "drivers": [
+        "unknown"
+      ],
+      "direction": "positive"
+    },
+    {
+      "text_ko": "contract backlog: USD 3.1 billion — 회사의 계약 잔고는 안정적이다",
+      "note_ko": "회사의 계약 잔고는 안정적이다",
+      "kind": "fact",
+      "quote": "CMB.TECH’s contract backlog stable at USD 3.1 billion.",
+      "document_id": "DOC-12728B514CA9D83C",
+      "block_id": "t5",
+      "metric": "contract backlog",
+      "figures": [
+        "USD 3.1 billion"
+      ],
+      "period": "unknown",
+      "currency": null,
+      "gaap": "unknown",
+      "subject": "issuer",
+      "subject_name": "CMB.TECH",
+      "core": true,
+      "figure_roles": [
+        "level"
+      ],
+      "figure_readings": [
+        {
+          "role": "level",
+          "unit": "amount",
+          "direction": null
+        }
+      ],
+      "drivers": [
+        "unknown"
+      ],
+      "direction": "unknown"
+    }
+  ],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "figure_from_another_period",
+      "note_ko": "해당 기간의 이자, 세금, 감가상각비 차감 전 이익이다",
+      "figures": [
+        "USD 562.3 million"
+      ],
+      "quote": "EBITDA (a non-IFRS measure) for the same period was USD 562.3 million (third quarter 2025: USD 238.4 million).",
+      "where": "DOC-12728B514CA9D83C#p9"
+    },
+    {
+      "what": "claim",
+      "reason": "gaap_not_as_stated",
+      "note_ko": "해당 기간의 이자, 세금, 감가상각비 차감 전 이익이다",
+      "figures": [
+        "USD 238.4 million"
+      ],
+      "quote": "EBITDA (a non-IFRS measure) for the same period was USD 562.3 million (third quarter 2025: USD 238.4 million).",
+      "where": "DOC-12728B514CA9D83C#p9"
+    }
+  ],
+  "context_status": "draft_ready"
+}

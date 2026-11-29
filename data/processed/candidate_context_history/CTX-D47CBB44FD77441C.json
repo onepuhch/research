@@ -1,0 +1,179 @@
+{
+  "context_id": "CTX-D47CBB44FD77441C",
+  "candidate_id": "CAN-53CAB32910212188",
+  "ticker": "MSTR",
+  "issuer_cik": "0001050446",
+  "document_ids": [
+    "DOC-C5325D1208A3B12A"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-C5325D1208A3B12A#p10",
+    "DOC-C5325D1208A3B12A#p13",
+    "DOC-C5325D1208A3B12A#p16",
+    "DOC-C5325D1208A3B12A#p18",
+    "DOC-C5325D1208A3B12A#p26",
+    "DOC-C5325D1208A3B12A#p29",
+    "DOC-C5325D1208A3B12A#p30",
+    "DOC-C5325D1208A3B12A#p32",
+    "DOC-C5325D1208A3B12A#p33",
+    "DOC-C5325D1208A3B12A#p38",
+    "DOC-C5325D1208A3B12A#p56",
+    "DOC-C5325D1208A3B12A#p57",
+    "DOC-C5325D1208A3B12A#p58",
+    "DOC-C5325D1208A3B12A#p59",
+    "DOC-C5325D1208A3B12A#p71",
+    "DOC-C5325D1208A3B12A#p72",
+    "DOC-C5325D1208A3B12A#p94",
+    "DOC-C5325D1208A3B12A#p97",
+    "DOC-C5325D1208A3B12A#p98",
+    "DOC-C5325D1208A3B12A#t3"
+  ],
+  "input_sha": "d47cbb44fd77441c00f57eef2d3d982249e7baea11c47c2e9b7da8ab08fa90e6",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-11-29T07:55:42+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [
+    {
+      "text_ko": "영업이익(Operating Income) · Q3: $21 billion — 회사 역사상 가장 큰 영업 이익을 기록했다",
+      "note_ko": "회사 역사상 가장 큰 영업 이익을 기록했다",
+      "kind": "fact",
+      "quote": "Q3 operating income of $21 billion was the largest ever in Strategy’s history.",
+      "document_id": "DOC-C5325D1208A3B12A",
+      "block_id": "p26",
+      "metric": "Operating Income",
+      "figures": [
+        "$21 billion"
+      ],
+      "period": "Q3",
+      "currency": "USD",
+      "gaap": "unknown",
+      "subject": "issuer",
+      "subject_name": null,
+      "core": true,
+      "figure_roles": [
+        "level"
+      ],
+      "figure_readings": [
+        {
+          "role": "level",
+          "unit": "amount",
+          "direction": null
+        }
+      ],
+      "drivers": [
+        "unknown"
+      ],
+      "direction": "positive"
+    }
+  ],
+  "limitations": [
+    {
+      "text_ko": "영업이익(Operating income) · third quarter of 2026: $20.91 billion — 디지털 자산 이익을 포함한다",
+      "note_ko": "디지털 자산 이익을 포함한다",
+      "kind": "fact",
+      "quote": "Operating income for the third quarter of 2026 includes a gain on the Company’s digital assets of $20.91 billion, compared to a gain on the Company’s digital assets of $3.89 billion for the third quarter of 2025.",
+      "document_id": "DOC-C5325D1208A3B12A",
+      "block_id": "p29",
+      "metric": "Operating income",
+      "figures": [
+        "$20.91 billion"
+      ],
+      "period": "third quarter of 2026",
+      "currency": "USD",
+      "gaap": "unknown",
+      "subject": "issuer",
+      "subject_name": null,
+      "core": true,
+      "figure_roles": [
+        "level"
+      ],
+      "figure_readings": [
+        {
+          "role": "level",
+          "unit": "amount",
+          "direction": null
+        }
+      ],
+      "drivers": [
+        "unknown"
+      ],
+      "direction": "unknown"
+    }
+  ],
+  "next_check": [
+    "내년 EPS 예상치 상향의 원인이 무엇인지 확인해야 한다",
+    "디지털 자산 이익을 제외한 영업 이익은 얼마인지 확인해야 한다"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "figure_from_another_period",
+      "note_ko": "전년 같은 분기보다 늘었다",
+      "figures": [
+        "$20.91 billion",
+        "$3.89 billion"
+      ],
+      "quote": "Operating income for the third quarter of 2026 was $20.91 billion, compared to $3.89 billion of operating income for the third quarter of 2025.",
+      "where": "DOC-C5325D1208A3B12A#p29"
+    },
+    {
+      "what": "claim",
+      "reason": "figure_from_another_period",
+      "note_ko": "전년 같은 분기보다 늘었다",
+      "figures": [
+        "$44.75",
+        "$8.42"
+      ],
+      "quote": "For the third quarter of 2026, the Company reported a net income of $19.53 billion, or diluted earnings per common share of $44.75, as compared to a net income of $2.79 billion, or diluted earnings pe",
+      "where": "DOC-C5325D1208A3B12A#p30"
+    },
+    {
+      "what": "claim",
+      "reason": "figure_from_another_period",
+      "note_ko": "전년 같은 분기보다 줄었다",
+      "figures": [
+        "$125.4 million",
+        "$128.7 million",
+        "3%"
+      ],
+      "quote": "Total revenues for the third quarter of 2026 were $125.4 million, compared to total revenues of $128.7 million for the third quarter of 2025, a 3% decrease year-over-year.",
+      "where": "DOC-C5325D1208A3B12A#p32"
+    },
+    {
+      "what": "claim",
+      "reason": "figure_belongs_to_another_metric",
+      "note_ko": "전년 같은 분기보다 줄었으나 총 마진율은 늘었다",
+      "figures": [
+        "$89.6 million",
+        "71%",
+        "$90.7 million",
+        "70%"
+      ],
+      "quote": "Gross profit for the third quarter of 2026 was $89.6 million, representing a 71% gross margin, compared to $90.7 million, representing a gross margin of 70%, for the third quarter of 2025.",
+      "where": "DOC-C5325D1208A3B12A#p33"
+    },
+    {
+      "what": "limitation",
+      "reason": "period_not_a_period",
+      "note_ko": "디지털 자산의 공정 가치 변동으로 인한 손익을 포함한다",
+      "figures": [],
+      "quote": "ASU 2023-08 requires the Company to measure its bitcoin at fair value in its statement of financial position as of the end of a reported period, and to recognize gains and losses from changes in the f",
+      "where": "DOC-C5325D1208A3B12A#p94"
+    },
+    {
+      "what": "limitation",
+      "reason": "metric_not_in_quote",
+      "note_ko": "희석 주식 수 증가가 비트코인 보유량 증가에 상응하지 않아 주당 가치가 감소할 수 있다",
+      "figures": [],
+      "quote": "As a result, the Company has experienced, and may experience in the future, increases in Assumed Diluted Shares Outstanding without corresponding increases in its bitcoin holdings, resulting in decrea",
+      "where": "DOC-C5325D1208A3B12A#p98"
+    }
+  ],
+  "context_status": "draft_ready"
+}

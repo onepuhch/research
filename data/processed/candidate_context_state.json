@@ -4819,28 +4819,26 @@
         "exchange": "Nasdaq",
         "name": "Strategy Inc",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "9551d90d1c328044ef12c8db2191cde43aa4806b331f4ec5c0309b417289eeaa",
-        "mapping_observed_at": "2026-11-21T07:24:03+00:00"
+        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
+        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
       },
-      "attempted_at": "2026-11-22T07:17:58+00:00",
+      "attempted_at": "2026-11-29T07:55:40+00:00",
       "eps_key": "2027-12-31|21.34548",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-C5325D1208A3B12A",
-        "DOC-1BBF829888895A2D"
+        "DOC-C5325D1208A3B12A"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
+        "DOC-A1301DA315DC8060",
         "DOC-20DE2B343892D536",
-        "DOC-C6E0FD5546B3C45A",
-        "DOC-C5325D1208A3B12A",
-        "DOC-1BBF829888895A2D"
+        "DOC-C5325D1208A3B12A"
       ],
       "notes": [],
       "update_checks": [
         {
-          "document_id": "DOC-20DE2B343892D536",
+          "document_id": "DOC-A1301DA315DC8060",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -4848,7 +4846,7 @@
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-C6E0FD5546B3C45A",
+          "document_id": "DOC-20DE2B343892D536",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -4862,20 +4860,12 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-1BBF829888895A2D",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-11-29T07:17:58+00:00",
+      "next_eligible_at": "2026-12-06T07:55:40+00:00",
       "draft_status": "draft_ready",
-      "context_id": "CTX-7CF998B754968F70",
-      "context_input_sha": "7cf998b754968f70f566713c3bf713364242eb06bf46cbbb04491504dbf68a30"
+      "context_id": "CTX-D47CBB44FD77441C",
+      "context_input_sha": "d47cbb44fd77441c00f57eef2d3d982249e7baea11c47c2e9b7da8ab08fa90e6"
     },
     "CAN-5289D6512C83E305": {
       "status": "success",
@@ -5362,8 +5352,9 @@
         }
       ],
       "next_eligible_at": "2026-12-05T08:15:20+00:00",
-      "draft_status": "provider_overloaded",
-      "draft_next_at": "2026-11-28T08:31:00+00:00"
+      "draft_status": "draft_ready",
+      "context_id": "CTX-39E12DB258272FF5",
+      "context_input_sha": "39e12db258272ff5d5b88b6e48737f72f6402865a8b38df7b4dfd7479b8ba582"
     },
     "CAN-6791FD80ACF947E8": {
       "status": "success",
@@ -5895,6 +5886,10 @@
       "companies": 3,
       "http_attempts": 15,
       "folded_companies": 1
+    },
+    "2026-11-29": {
+      "companies": 1,
+      "http_attempts": 5
     }
   },
   "documents_by_source": {
@@ -6276,6 +6271,7 @@
     "0000919574-26-008238|https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm": "DOC-12728B514CA9D83C",
     "0000919574-26-006891|https://www.sec.gov/Archives/edgar/data/1604481/000091957426006891/p15111557_ex99-1.htm": "DOC-C79D2B74828A7FE6",
     "0000919574-26-006891|https://www.sec.gov/Archives/edgar/data/1604481/000091957426006891/p15111557_6-k.htm": "DOC-B232569A6CA80A60",
-    "0000919574-26-006836|https://www.sec.gov/Archives/edgar/data/1604481/000091957426006836/p15110415_ex99-1.htm": "DOC-88FD9EA62168F384"
+    "0000919574-26-006836|https://www.sec.gov/Archives/edgar/data/1604481/000091957426006836/p15110415_ex99-1.htm": "DOC-88FD9EA62168F384",
+    "0001193125-26-470961|https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm": "DOC-A1301DA315DC8060"
   }
 }
