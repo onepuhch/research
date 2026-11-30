@@ -27320,6 +27320,21 @@
           "finished_at": "2026-11-30T08:55:10+00:00",
           "code_version": "2acfba882b0f",
           "policy_hash": "171cefb46b8c"
+        },
+        {
+          "run_id": "46391678076-1",
+          "mode": "auto",
+          "event": "workflow_dispatch",
+          "planned": [
+            "community"
+          ],
+          "reasons": {
+            "community": "failed"
+          },
+          "started_at": "2026-11-30T09:34:08+00:00",
+          "finished_at": "2026-11-30T09:34:08+00:00",
+          "code_version": "c6d256bae8ce",
+          "policy_hash": "171cefb46b8c"
         }
       ],
       "steps": {
@@ -27718,15 +27733,15 @@
         },
         "community": {
           "execution_status": "failed",
-          "planned_by": "46383417579-1",
-          "planned_at": "2026-11-30T08:38:47+00:00",
-          "plan_reason": "not_run",
-          "run_id": "46383417579-1",
-          "started_at": "2026-11-30T08:55:06+00:00",
-          "finished_at": "2026-11-30T08:55:07+00:00",
+          "planned_by": "46391678076-1",
+          "planned_at": "2026-11-30T09:34:08+00:00",
+          "plan_reason": "failed",
+          "run_id": "46391678076-1",
+          "started_at": "2026-11-30T09:34:08+00:00",
+          "finished_at": "2026-11-30T09:34:08+00:00",
           "exit_code": 1,
           "quality_status": "unknown",
-          "revision": "46383417579-1@2026-11-30T08:55:07+00:00",
+          "revision": "46391678076-1@2026-11-30T09:34:08+00:00",
           "attempts": [
             {
               "run_id": "46383417579-1",
@@ -27736,6 +27751,16 @@
               "finished_at": "2026-11-30T08:55:07+00:00",
               "exit_code": 1,
               "revision": "46383417579-1@2026-11-30T08:55:07+00:00",
+              "blocked_reason": null
+            },
+            {
+              "run_id": "46391678076-1",
+              "execution_status": "failed",
+              "quality_status": "unknown",
+              "started_at": "2026-11-30T09:34:08+00:00",
+              "finished_at": "2026-11-30T09:34:08+00:00",
+              "exit_code": 1,
+              "revision": "46391678076-1@2026-11-30T09:34:08+00:00",
               "blocked_reason": null
             }
           ]
