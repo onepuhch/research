@@ -19564,7 +19564,7 @@
     "validation_rejected": true
   },
   "0000080420-26-000139": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -19575,15 +19575,51 @@
       "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000139/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000139/ex991-powlq4xfy2026earning.htm",
       "published_at": "2026-11-16",
-      "raw_text": "POWELL INDUSTRIES INC (POWL) (CIK 0000080420) EX-99.1 2026-11-16. At the same time, we ended the year with record backlog (4) of $2.7 billion and a full-year book-to-bill ratio (3) of 2.0x.” Fourth Quarter Fiscal 2026 Results Revenues totaled $397 million, an increase of 33% compared to $298 million in the prior year, and a sequential increase of 27% compared to $312 million in the third quarter of Fiscal 2026. EX-99.1 2 ex991-powlq4xfy2026earning.htm EX-99.1 Document EXHIBIT 99.1 PRESS RELEASE For Immediate Release Contacts: Michael W. Metcalf, CFO Powell Industries, Inc. 713-947-4422 Robert Winters Alpha IR Group POWL@alpha-ir.com 312-445-2870 POWELL INDUSTRIES ANNOUNCES FOURTH QUARTER AND FULL YEAR FISCAL 2026 RESULTS HOUSTON — November 16, 2026 — Powell Industries, Inc. (NASDAQ: POWL) (“Powell” or the “Company”), a leading supplier of custom-engineered solutions for the management, control and distribution of electrical energy, today announced results for the fourth quarter and full year Fiscal 2026 ended September 30, 2026. All comparisons are to the comparable period of Fiscal 2025, unless otherwise noted. Fourth Quarter Key Highlights: • Revenues of $397 million increased 33% • Gross profit of $138 million, or 34.9% of revenue, increased 48% • Net income of $82 million, or $2.23 per diluted share (1) , increased 59% • New orders (2) totaled $710 million, an increase of 162%, representing a fourth-quarter book-to-bill ratio (3) of 1.8x • Backlog (4) as of September 30, 2026 totaled $2.7 billion, an increase of 96% • Cash and short-term investments as of September 30, 2026 totaled $861 million • Powell was awarded two mega (5) orders during the fiscal fourth quarter, one in the LNG end market amounting to approximately $250 million and a data center order valued at approximately $85 million Full Year Key Highlights • Revenues totaled $1.3 billion, an increase of 14% • Gross profit of $393 million, or 31.3% of revenue, increased 21% • Net income of $221 million,"
+      "raw_text": "POWELL INDUSTRIES INC (POWL) (CIK 0000080420) EX-99.1 2026-11-16. At the same time, we ended the year with record backlog (4) of $2.7 billion and a full-year book-to-bill ratio (3) of 2.0x.” Fourth Quarter Fiscal 2026 Results Revenues totaled $397 million, an increase of 33% compared to $298 million in the prior year, and a sequential increase of 27% compared to $312 million in the third quarter of Fiscal 2026. EX-99.1 2 ex991-powlq4xfy2026earning.htm EX-99.1 Document EXHIBIT 99.1 PRESS RELEASE For Immediate Release Contacts: Michael W. Metcalf, CFO Powell Industries, Inc. 713-947-4422 Robert Winters Alpha IR Group POWL@alpha-ir.com 312-445-2870 POWELL INDUSTRIES ANNOUNCES FOURTH QUARTER AND FULL YEAR FISCAL 2026 RESULTS HOUSTON — November 16, 2026 — Powell Industries, Inc. (NASDAQ: POWL) (“Powell” or the “Company”), a leading supplier of custom-engineered solutions for the management, control and distribution of electrical energy, today announced results for the fourth quarter and full year Fiscal 2026 ended September 30, 2026. All comparisons are to the comparable period of Fiscal 2025, unless otherwise noted. Fourth Quarter Key Highlights: • Revenues of $397 million increased 33% • Gross profit of $138 million, or 34.9% of revenue, increased 48% • Net income of $82 million, or $2.23 per diluted share (1) , increased 59% • New orders (2) totaled $710 million, an increase of 162%, representing a fourth-quarter book-to-bill ratio (3) of 1.8x • Backlog (4) as of September 30, 2026 totaled $2.7 billion, an increase of 96% • Cash and short-term investments as of September 30, 2026 totaled $861 million • Powell was awarded two mega (5) orders during the fiscal fourth quarter, one in the LNG end market amounting to approximately $250 million and a data center order valued at approximately $85 million Full Year Key Highlights • Revenues totaled $1.3 billion, an increase of 14% • Gross profit of $393 million, or 31.3% of revenue, increased 21% • Net income of $221 million,",
+      "_model_response": {
+        "evidence_quote": "At the same time, we ended the year with record backlog (4) of $2.7 billion and a full-year book-to-bill ratio (3) of 2.0x.” Fourth Quarter Fiscal 2026 Results Revenues totaled $397 million, an increase of 33% compared to $298 million in the prior year, and a sequential increase of 27% compared to $312 million in the third quarter of Fiscal 2026. ... New orders (2) totaled $710 million, an increase of 162%, representing a fourth-quarter book-to-bill ratio (3) of 1.8x • Backlog (4) as of September 30, 2026 totaled $2.7 billion, an increase of 96% • Powell was awarded two mega (5) orders during the fiscal fourth quarter, one in the LNG end market amounting to approximately $250 million and a data center order valued at approximately $85 million",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "Revenues totaled $397 million, an increase of 33% compared to $298 million in the prior year, and a sequential increase of 27%... Net income of $82 million, or $2.23 per diluted share (1) , increased 59%",
+          "supply_demand_tightness": "Powell was awarded two mega (5) orders during the fiscal fourth quarter, one in the LNG end market amounting to approximately $250 million and a data center order valued at approximately $85 million",
+          "structural_ai_demand": "a data center order valued at approximately $85 million",
+          "revision_momentum": "",
+          "catalyst_visibility": "record backlog (4) of $2.7 billion and a full-year book-to-bill ratio (3) of 2.0x.” ... \"Powell was awarded two mega (5) orders during the fiscal fourth quarter, one in the LNG end market amounting to approximately $250 million and a data center order valued at approximately $85 million"
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "전력 관리/분배",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "POWL",
+        "theme": "전력 인프라, 데이터센터, LNG",
+        "signal_type": "수주/백로그",
+        "what_happened": "Powell Industries가 2026년 4분기에 162% 증가한 7.1억 달러의 신규 수주를 기록하고, 사상 최대인 27억 달러의 백로그를 달성했으며, LNG 및 데이터센터 분야에서 각각 2.5억 달러와 0.85억 달러 규모의 메가 수주를 확보했습니다.",
+        "why_it_matters": "사상 최대 백로그와 높은 수주잔고 비율은 향후 몇 년간 Powell Industries의 안정적인 매출 성장과 수익성 개선을 강력히 시사하며, 특히 데이터센터 및 LNG 시장의 구조적 성장에 따른 수혜가 기대됩니다.",
+        "what_to_watch": "향후 분기별 백로그 추이 및 신규 수주 공시, 데이터센터 및 LNG 프로젝트 진행 상황.",
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 9,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "백로그 (Backlog): 기업이 수주했으나 아직 매출로 인식되지 않은 계약 잔고. 향후 매출의 기반이 됨.\n북투빌 (Book-to-bill): 신규 수주액을 매출액으로 나눈 비율. 1보다 크면 수주가 매출보다 많아 향후 성장을 기대할 수 있음."
+      }
     },
     "content_hash": "f6592232d66d0dc3b09c7161015d6517fa4accdb2ad391cc64a4225e12c55614",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-17T08:04:51.902827+00:00"
+    "attempts": 1,
+    "updated_at": "2026-11-30T08:39:16+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0000067716-26-000089": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -19594,15 +19630,51 @@
       "url": "https://www.sec.gov/Archives/edgar/data/67716/000006771626000089/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/67716/000006771626000089/a2026ex99-capexforecast.htm",
       "published_at": "2026-11-16",
-      "raw_text": "MDU RESOURCES GROUP INC (MDU) (CIK 0000067716) EX-99 2026-11-16. Planned investments include new service extensions and capacity expansions to support economic and population growth across the company’s eight-state service territory. Pipeline investments are designed to support customer-driven projects, system maintenance and capacity expansion where market conditions support investment. EX-99 2 a2026ex99-capexforecast.htm MDU RESOURCES EXHIBIT 99 CAP EX Document MDU Resources Group Announces Increased Capital Investment Plan for 2027-2031 BISMARCK, N.D. — Nov. 16, 2026 — MDU Resources Group, Inc. (NYSE: MDU) today announced a five-year capital investment plan for the current utility and pipeline business of approximately $3.5 billion for 2027 through 2031, an increase of about 12% from its previous $3.1 billion plan for 2026 through 2030. This is exclusive of the recently announced final investment decision on the Bakken East pipeline project that is expected to add an additional $2.8 billion to $3.1 billion of capital expenditures over the same period. The plan supports investments in safe, reliable and environmentally responsible energy delivery infrastructure across the company’s regulated electric, natural gas distribution and pipeline businesses. The 2027-2031 capital plan for existing operations also represents an approximately 22% increase from capital investment during the 2022-2026 period, reflecting MDU Resources’ focus on disciplined growth as a pure-play regulated energy delivery business. The estimated $2.8 billion to $3.1 billion of incremental capital expenditures for the Bakken East Pipeline Project is presented separately as the company actively evaluates funding structures, including potential participation by financial or strategic investors, while maintaining its expectation that it will retain majority ownership and operational control. “This investment plan reflects the opportunities we see to strengthen our systems, serve growing customer nee"
+      "raw_text": "MDU RESOURCES GROUP INC (MDU) (CIK 0000067716) EX-99 2026-11-16. Planned investments include new service extensions and capacity expansions to support economic and population growth across the company’s eight-state service territory. Pipeline investments are designed to support customer-driven projects, system maintenance and capacity expansion where market conditions support investment. EX-99 2 a2026ex99-capexforecast.htm MDU RESOURCES EXHIBIT 99 CAP EX Document MDU Resources Group Announces Increased Capital Investment Plan for 2027-2031 BISMARCK, N.D. — Nov. 16, 2026 — MDU Resources Group, Inc. (NYSE: MDU) today announced a five-year capital investment plan for the current utility and pipeline business of approximately $3.5 billion for 2027 through 2031, an increase of about 12% from its previous $3.1 billion plan for 2026 through 2030. This is exclusive of the recently announced final investment decision on the Bakken East pipeline project that is expected to add an additional $2.8 billion to $3.1 billion of capital expenditures over the same period. The plan supports investments in safe, reliable and environmentally responsible energy delivery infrastructure across the company’s regulated electric, natural gas distribution and pipeline businesses. The 2027-2031 capital plan for existing operations also represents an approximately 22% increase from capital investment during the 2022-2026 period, reflecting MDU Resources’ focus on disciplined growth as a pure-play regulated energy delivery business. The estimated $2.8 billion to $3.1 billion of incremental capital expenditures for the Bakken East Pipeline Project is presented separately as the company actively evaluates funding structures, including potential participation by financial or strategic investors, while maintaining its expectation that it will retain majority ownership and operational control. “This investment plan reflects the opportunities we see to strengthen our systems, serve growing customer nee",
+      "_model_response": {
+        "evidence_quote": "MDU Resources Group Announces Increased Capital Investment Plan for 2027-2031 BISMARCK, N.D. — Nov. 16, 2026 — MDU Resources Group, Inc. (NYSE: MDU) today announced a five-year capital investment plan for the current utility and pipeline business of approximately $3.5 billion for 2027 through 2031, an increase of about 12% from its previous $3.1 billion plan for 2026 through 2030. This is exclusive of the recently announced final investment decision on the Bakken East pipeline project that is expected to add an additional $2.8 billion to $3.1 billion of capital expenditures over the same period. The plan supports investments in safe, reliable and environmentally responsible energy delivery infrastructure across the company’s regulated electric, natural gas distribution and pipeline businesses. The 2027-2031 capital plan for existing operations also represents an approximately 22% increase from capital investment during the 2022-2026 period, reflecting MDU Resources’ focus on disciplined growth as a pure-play regulated energy delivery business.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "reflecting MDU Resources’ focus on disciplined growth as a pure-play regulated energy delivery business.",
+          "earnings_leverage": "an increase of about 12% from its previous $3.1 billion plan for 2026 through 2030. This is exclusive of the recently announced final investment decision on the Bakken East pipeline project that is expected to add an additional $2.8 billion to $3.1 billion of capital expenditures over the same period.",
+          "supply_demand_tightness": "Planned investments include new service extensions and capacity expansions to support economic and population growth across the company’s eight-state service territory. Pipeline investments are designed to support customer-driven projects, system maintenance and capacity expansion where market conditions support investment.",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "recently announced final investment decision on the Bakken East pipeline project that is expected to add an additional $2.8 billion to $3.1 billion of capital expenditures over the same period."
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "에너지 인프라",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "MDU",
+        "theme": "에너지 인프라",
+        "signal_type": "CAPEX",
+        "what_happened": "MDU Resources Group이 2027-2031년 5개년 자본 투자 계획을 기존 대비 12% 증가한 35억 달러로 발표했으며, Bakken East 파이프라인 프로젝트에 28억~31억 달러를 추가 투자할 계획이다.",
+        "why_it_matters": "증가된 CAPEX는 회사의 성장 기회와 미래 수익 잠재력을 시사하며, 특히 Bakken East 파이프라인 같은 대규모 프로젝트는 장기적인 에너지 수요 증가에 대응하는 중요한 인프라 투자를 의미한다.",
+        "what_to_watch": "Bakken East 파이프라인 프로젝트의 최종 투자 결정 및 진행 상황; CAPEX 증가가 실제 매출 및 이익 성장으로 이어지는지 여부.",
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 5,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "CAPEX (Capital Expenditures): 기업이 미래의 이익을 창출하기 위해 토지, 건물, 설비 등 고정 자산을 구매하거나 개선하는 데 지출하는 비용.\nBakken East pipeline project: MDU Resources Group이 계획 중인 대규모 파이프라인 건설 프로젝트."
+      }
     },
     "content_hash": "12516eb1649edf2747e2913f02d2330af8bf652229db64bb4984ba2f192aed02",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-17T08:04:51.902827+00:00"
+    "attempts": 1,
+    "updated_at": "2026-11-30T08:39:35+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0001493152-26-052352": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -19613,15 +19685,46 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2067767/000149315226052352/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/2067767/000149315226052352/ex99-1.htm",
       "published_at": "2026-11-16",
-      "raw_text": "NextBoat Inc. (NXB) (CIK 0002067767) EX-99.1 2026-11-16. Condensed Consolidated Balance Sheets As of September 30, 2026 and December 31, 2025 September 30, 2026 December 31, 2025 (Unaudited) (Audited) Assets Current Assets Cash and cash equivalents $ 4,296,433 $ 12,428,774 Accounts receivable, net 1,302,710 269,938 Inventory 50,842,626 26,035,844 Prepaid expense 1,008,755 706,256 Other current assets 497,026 434,584 Total Current Assets 57,947,550 39,875,396 Non-Current Assets Property, plant and equipment, net 4,075,462 823,231 Other receivable - 27,486 Due from related party 84,790 44,623 Right-of-use assets 18,156,880 6,516,415 Goodwill 5,489,816 570,000 Intangible assets, net 536,277 560,406 Total Non-Current Assets 28,343,225 8,542,161 Total Assets $ 86,290,775 $ 48,417,557 Liabilities and Stockholders’ Equity Current Liabilities Accounts payable $ 3,047,145 $ 1,471,198 Accrued liabilities 2,922,404 790,804 Lease liabilities, current 2,193,353 963,731 Current portion of long-term debt 1,984,457 32,453 Due to related party 2,373,251 315,088 Customer deposits 2,607,699 1,210,447 Short-term debt 1,028,227 - Floor plan notes payable 40,962,207 25,312,694 Other current liabilities 604,465 773,821 Total Current Liabilities 57,723,208 30,870,236 Long-Term Liabilities Long-term debt, noncurrent 2,889,657 62,003 Convertible note payable, net of discount 366,657 - Lease liabilities, noncurrent 16,046,422 5,650,165 Total Long-Term Liabilities 19,302,736 5,712,168 Total Liabilities 77,025,944 36,582,404 Stockholders’ Equity Common stock, $0.001 par value; 100,000,000 shares authorized; 25,142,895 and 24,020,000 shares issued and outstanding as of September 30, 2026, and December 31, 2025, respectively 25,143 24,020 Additional paid-in capital 25,526,268 17,964,567 Common stock payable 379,097 350,000 Non-controlling interest (187,331 ) - Accumulated deficit (16,478,346 ) (6,503,434 ) Total Stockholders’ Equity 9,264,831 11,835,153 Total Liabilities and Stockholders’ Equity "
+      "raw_text": "NextBoat Inc. (NXB) (CIK 0002067767) EX-99.1 2026-11-16. Condensed Consolidated Balance Sheets As of September 30, 2026 and December 31, 2025 September 30, 2026 December 31, 2025 (Unaudited) (Audited) Assets Current Assets Cash and cash equivalents $ 4,296,433 $ 12,428,774 Accounts receivable, net 1,302,710 269,938 Inventory 50,842,626 26,035,844 Prepaid expense 1,008,755 706,256 Other current assets 497,026 434,584 Total Current Assets 57,947,550 39,875,396 Non-Current Assets Property, plant and equipment, net 4,075,462 823,231 Other receivable - 27,486 Due from related party 84,790 44,623 Right-of-use assets 18,156,880 6,516,415 Goodwill 5,489,816 570,000 Intangible assets, net 536,277 560,406 Total Non-Current Assets 28,343,225 8,542,161 Total Assets $ 86,290,775 $ 48,417,557 Liabilities and Stockholders’ Equity Current Liabilities Accounts payable $ 3,047,145 $ 1,471,198 Accrued liabilities 2,922,404 790,804 Lease liabilities, current 2,193,353 963,731 Current portion of long-term debt 1,984,457 32,453 Due to related party 2,373,251 315,088 Customer deposits 2,607,699 1,210,447 Short-term debt 1,028,227 - Floor plan notes payable 40,962,207 25,312,694 Other current liabilities 604,465 773,821 Total Current Liabilities 57,723,208 30,870,236 Long-Term Liabilities Long-term debt, noncurrent 2,889,657 62,003 Convertible note payable, net of discount 366,657 - Lease liabilities, noncurrent 16,046,422 5,650,165 Total Long-Term Liabilities 19,302,736 5,712,168 Total Liabilities 77,025,944 36,582,404 Stockholders’ Equity Common stock, $0.001 par value; 100,000,000 shares authorized; 25,142,895 and 24,020,000 shares issued and outstanding as of September 30, 2026, and December 31, 2025, respectively 25,143 24,020 Additional paid-in capital 25,526,268 17,964,567 Common stock payable 379,097 350,000 Non-controlling interest (187,331 ) - Accumulated deficit (16,478,346 ) (6,503,434 ) Total Stockholders’ Equity 9,264,831 11,835,153 Total Liabilities and Stockholders’ Equity ",
+      "_model_response": {
+        "evidence_quote": "NextBoat Inc. (NXB) (CIK 0002067767) EX-99.1 2026-11-16. Condensed Consolidated Balance Sheets As of September 30, 2026 and December 31, 2025 September 30, 2026 December 31, 2025 (Unaudited) (Audited) Assets Current Assets Cash and cash equivalents $ 4,296,433 $ 12,428,774 Accounts receivable, net 1,302,710 269,938 Inventory 50,842,626 26,035,844 Prepaid expense 1,008,755 706,256 Other current assets 497,026 434,584 Total Current Assets 57,947,550 39,875,396 Non-Current Assets Property, plant and equipment, net 4,075,462 823,231",
+        "axes_evidence": {},
+        "event_state": "realized",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "제공된 항목은 NextBoat Inc.의 요약 연결 대차대조표로, 이는 루틴 재무 공시이며 가이던스 상향, 수주 변화, 생산능력 증설 등 구체적인 조기 투자 발굴 신호에 해당하지 않습니다.",
+        "subject": "NextBoat Inc.",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "NextBoat Inc.의 2026년 9월 30일 기준 요약 연결 대차대조표가 SEC에 공시되었습니다.",
+        "why_it_matters": "이는 기업의 특정 시점 재무 상태를 보여주는 루틴 공시로, 시장에 알려지지 않은 구체적인 투자 발굴 신호로 해석하기 어렵습니다.",
+        "what_to_watch": "",
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": ""
+      },
+      "_reject_reason": "제공된 항목은 NextBoat Inc.의 요약 연결 대차대조표로, 이는 루틴 재무 공시이며 가이던스 상향, 수주 변화, 생산능력 증설 등 구체적인 조기 투자 발굴 신호에 해당하지 않습니다."
     },
     "content_hash": "769371cbb499f75914d2ee62ed482d2c03e0fb5b6db09d1004657bb900ad8b7a",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-17T08:04:51.902827+00:00"
+    "attempts": 1,
+    "updated_at": "2026-11-30T08:39:50+00:00",
+    "reason": "제공된 항목은 NextBoat Inc.의 요약 연결 대차대조표로, 이는 루틴 재무 공시이며 가이던스 상향, 수주 변화, 생산능력 증설 등 구체적인 조기 투자 발굴 신호에 해당하지 않습니다.",
+    "processed_day": "2026-11-30",
+    "processed_run": "46383417579-1"
   },
   "0001628280-26-074006": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -19632,12 +19735,48 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026074006/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026074006/a3q2026earningsreleasedate.htm",
       "published_at": "2026-11-16",
-      "raw_text": "Accelevation Holdings Corp. (ACCV) (CIK 0002141406) EX-99.1 2026-11-16. Forward-looking statements include all statements that are not historical facts, including our guidance, the conversion of our backlog into revenue, demand in our end markets and for our products, increases in market share, our capabilities to satisfy demand, continued investment in our business, including capacity expansion and our modular and power product offerings, the diversification of our customer base and expansion of our addressable market, our estimated and projected costs, expenditures, cash flows, growth rates and margin improvements, our future leverage, the expected benefits from the entry into the new facilities, our plans and objectives for future operations and the execution of our growth strategy and long-term strategic priorities. EX-99.1 2 a3q2026earningsreleasedate.htm EX-99.1 3Q 2026 Earnings Release dated November 16, 2026, revised 1 FOR IMMEDIATE RELEASE Accelevation Holdings Corp. Reports Strong Third Quarter 2026 with Revenue Growth of 66% , Bookings Growth of over 350%, and Robust Cash Generation November 12, 2026 Third Quarter 2026 Business Highlights • Revenue grew 65.9% year over year to $202.2 million . • Bookings of $768.9 million , an increase of 364% year over year. • Backlog of $1.7 billion , an increase of 329% and 51.0% over prior year and prior quarter, respectively. • Book-to-bill ratio of 3.8x. • Net income was $3.2 million , a decline of $10.5 million ; net income margin was 1.6% . • Adjusted net income* was $20.9 million , a decline of 7.0% . • Adjusted EBITDA* increased by $8.9 million to $37.7 million ; Adjusted EBITDA margin* was 18.7% . • Operating cash flow increased to $62.5 million from an outflow of $0.6 million in the prior year. • Subsequent to quarter end, the Company entered into a new $650 million senior secured credit agreement with significant pricing improvement. Full Year 2026 Guidance** • Revenue in the range of $ 905 -$ 915 million, re"
+      "raw_text": "Accelevation Holdings Corp. (ACCV) (CIK 0002141406) EX-99.1 2026-11-16. Forward-looking statements include all statements that are not historical facts, including our guidance, the conversion of our backlog into revenue, demand in our end markets and for our products, increases in market share, our capabilities to satisfy demand, continued investment in our business, including capacity expansion and our modular and power product offerings, the diversification of our customer base and expansion of our addressable market, our estimated and projected costs, expenditures, cash flows, growth rates and margin improvements, our future leverage, the expected benefits from the entry into the new facilities, our plans and objectives for future operations and the execution of our growth strategy and long-term strategic priorities. EX-99.1 2 a3q2026earningsreleasedate.htm EX-99.1 3Q 2026 Earnings Release dated November 16, 2026, revised 1 FOR IMMEDIATE RELEASE Accelevation Holdings Corp. Reports Strong Third Quarter 2026 with Revenue Growth of 66% , Bookings Growth of over 350%, and Robust Cash Generation November 12, 2026 Third Quarter 2026 Business Highlights • Revenue grew 65.9% year over year to $202.2 million . • Bookings of $768.9 million , an increase of 364% year over year. • Backlog of $1.7 billion , an increase of 329% and 51.0% over prior year and prior quarter, respectively. • Book-to-bill ratio of 3.8x. • Net income was $3.2 million , a decline of $10.5 million ; net income margin was 1.6% . • Adjusted net income* was $20.9 million , a decline of 7.0% . • Adjusted EBITDA* increased by $8.9 million to $37.7 million ; Adjusted EBITDA margin* was 18.7% . • Operating cash flow increased to $62.5 million from an outflow of $0.6 million in the prior year. • Subsequent to quarter end, the Company entered into a new $650 million senior secured credit agreement with significant pricing improvement. Full Year 2026 Guidance** • Revenue in the range of $ 905 -$ 915 million, re",
+      "_model_response": {
+        "evidence_quote": "Accelevation Holdings Corp. Reports Strong Third Quarter 2026 with Revenue Growth of 66% , Bookings Growth of over 350%, and Robust Cash Generation ... Bookings of $768.9 million , an increase of 364% year over year. • Backlog of $1.7 billion , an increase of 329% and 51.0% over prior year and prior quarter, respectively. • Book-to-bill ratio of 3.8x.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "Bookings Growth of over 350%, and Robust Cash Generation ... Bookings of $768.9 million , an increase of 364% year over year. • Backlog of $1.7 billion , an increase of 329% and 51.0% over prior year and prior quarter, respectively.",
+          "supply_demand_tightness": "Book-to-bill ratio of 3.8x.",
+          "structural_ai_demand": "",
+          "revision_momentum": "Accelevation Holdings Corp. Reports Strong Third Quarter 2026 with Revenue Growth of 66% ... Full Year 2026 Guidance** • Revenue in the range of $ 905 -$ 915 million, re",
+          "catalyst_visibility": "Bookings of $768.9 million , an increase of 364% year over year. • Backlog of $1.7 billion , an increase of 329% and 51.0% over prior year and prior quarter, respectively."
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "ACCV",
+        "theme": "미분류",
+        "signal_type": "수주/백로그",
+        "what_happened": "Accelevation Holdings Corp.이 2026년 3분기에 전년 대비 364% 증가한 7억 6,890만 달러의 수주를 기록하고, 백로그가 17억 달러로 전년 대비 329%, 전 분기 대비 51% 증가했다고 발표했다.",
+        "why_it_matters": "높은 수주 증가율과 견고한 백로그는 향후 매출 성장을 강력하게 뒷받침하며, 시장의 예상치를 상회할 가능성을 시사한다.",
+        "what_to_watch": "향후 분기별 수주 및 백로그 추이; 2026년 연간 가이던스 상향 여부 및 실제 매출 전환율",
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 0,
+          "revision_momentum": 1,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 7,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "Bookings: 고객으로부터 확정된 주문 금액. Backlog: 아직 매출로 인식되지 않은 수주 잔고. Book-to-bill ratio: 수주액을 매출액으로 나눈 비율로, 1보다 크면 수주가 매출보다 빠르게 증가함을 의미."
+      }
     },
     "content_hash": "d4d5a44cc127e99b9677b3aa7c15c453e0d2531168c9ab9b7415ba7e047aae15",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-17T08:04:51.902827+00:00"
+    "attempts": 1,
+    "updated_at": "2026-11-30T08:40:07+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0001628280-26-074049": {
     "status": "deferred",
@@ -19655,8 +19794,9 @@
     },
     "content_hash": "6ae2198b41015434d16398f65a8a754684928e72b48e4434e502f7a77e3684c3",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-17T08:04:51.902827+00:00"
+    "attempts": 1,
+    "updated_at": "2026-11-30T08:40:18+00:00",
+    "reason": "deferred_budget"
   },
   "0001104659-26-128282": {
     "status": "deferred",
