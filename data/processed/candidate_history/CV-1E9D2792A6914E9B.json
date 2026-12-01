@@ -1,0 +1,205 @@
+{
+  "candidate_id": "CAN-53CAB32910212188",
+  "candidate_version": "CV-1E9D2792A6914E9B",
+  "identity": {
+    "entity_id": "NASDAQ:MSTR",
+    "ticker": "MSTR",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Strategy Inc",
+  "industry": "Software - Application",
+  "sector": "Technology",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A",
+    "B"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "비트코인을 보유하고 관련 증권을 제공하며, AI 기반 기업 분석 소프트웨어를 판매하여 수익을 얻습니다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Strategy Inc, together with its subsidiaries, operates as a bitcoin treasury company in the United States, Europe, the Middle East, Africa, and internationally. It offers investors varying degrees of economic exposure to Bitcoin by offering a range of securities, including equity and fixed income instruments. The company also provides AI-powered enterprise analytics software, including Strategy One, which provides non-technical users with the ability to directly access novel and actionable insights for decision-making. In addition, the company provides Strategy Mosaic, a universal intelligence"
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "MSTR analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MSTR/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-01T16:18:56+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "MSTR daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MSTR/history",
+      "published_at": null,
+      "observed_at": "2026-12-01T16:18:56+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "MSTR company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MSTR/profile",
+      "published_at": null,
+      "observed_at": "2026-12-01T16:18:56+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-C5325D1208A3B12A",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+      "title": "SEC 8-K EX-99.1",
+      "published_at": null,
+      "filed_at": "2026-10-29",
+      "observed_at": "2026-11-13T07:11:35+00:00",
+      "fields": "8-K EX-99.1"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-D47CBB44FD77441C",
+    "input_sha": "d47cbb44fd77441c00f57eef2d3d982249e7baea11c47c2e9b7da8ab08fa90e6",
+    "context_status": "draft_ready",
+    "claims": [
+      {
+        "text_ko": "영업이익(Operating Income) · Q3: $21 billion — 회사 역사상 가장 큰 영업 이익을 기록했다",
+        "note_ko": "회사 역사상 가장 큰 영업 이익을 기록했다",
+        "kind": "fact",
+        "quote": "Q3 operating income of $21 billion was the largest ever in Strategy’s history.",
+        "document_id": "DOC-C5325D1208A3B12A",
+        "block_id": "p26",
+        "metric": "Operating Income",
+        "figures": [
+          "$21 billion"
+        ],
+        "period": "Q3",
+        "currency": "USD",
+        "gaap": "unknown",
+        "subject": "issuer",
+        "subject_name": null,
+        "core": true,
+        "figure_roles": [
+          "level"
+        ],
+        "figure_readings": [
+          {
+            "role": "level",
+            "unit": "amount",
+            "direction": null
+          }
+        ],
+        "drivers": [
+          "unknown"
+        ],
+        "direction": "positive"
+      }
+    ],
+    "limitations": [
+      {
+        "text_ko": "영업이익(Operating income) · third quarter of 2026: $20.91 billion — 디지털 자산 이익을 포함한다",
+        "note_ko": "디지털 자산 이익을 포함한다",
+        "kind": "fact",
+        "quote": "Operating income for the third quarter of 2026 includes a gain on the Company’s digital assets of $20.91 billion, compared to a gain on the Company’s digital assets of $3.89 billion for the third quarter of 2025.",
+        "document_id": "DOC-C5325D1208A3B12A",
+        "block_id": "p29",
+        "metric": "Operating income",
+        "figures": [
+          "$20.91 billion"
+        ],
+        "period": "third quarter of 2026",
+        "currency": "USD",
+        "gaap": "unknown",
+        "subject": "issuer",
+        "subject_name": null,
+        "core": true,
+        "figure_roles": [
+          "level"
+        ],
+        "figure_readings": [
+          {
+            "role": "level",
+            "unit": "amount",
+            "direction": null
+          }
+        ],
+        "drivers": [
+          "unknown"
+        ],
+        "direction": "unknown"
+      }
+    ],
+    "next_check": [
+      "내년 EPS 예상치 상향의 원인이 무엇인지 확인해야 한다",
+      "디지털 자산 이익을 제외한 영업 이익은 얼마인지 확인해야 한다"
+    ],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-C5325D1208A3B12A",
+        "title": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+        "filed_at": "2026-10-29",
+        "observed_at": "2026-11-13T07:11:35+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-11-29T07:55:42+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 24.06866,
+    "eps_30d": 19.03297,
+    "eps_90d": 15.79042,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 8,
+    "up30": 3,
+    "down30": 2,
+    "pct_90": 52.4,
+    "steady": false,
+    "turnaround": false
+  }
+}

@@ -3429,7 +3429,26 @@
   },
   "material": {
     "version": "material-update-v3",
-    "pending": {},
+    "pending": {
+      "NASDAQ:MSTR|eps-revision-review:v1": {
+        "baseline_id": "OB-95E707900782C956",
+        "first": {
+          "observation_id": "OB-0E6064C08F822A5D",
+          "baseline_id": "OB-0E6064C08F822A5D",
+          "observed_at": "2026-12-01T16:31:07+00:00",
+          "day": "2026-12-02",
+          "snapshot_sha256": "f4a887a5f98f0f3269fe930c79be079584e8e4cea3ac91852e13c75eee921d65",
+          "eps_now": 24.06866,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        }
+      }
+    },
     "rebases": {
       "NASDAQ:MU|eps-revision-review:v1": {
         "observation_id": "OB-F33774954D06D02F",

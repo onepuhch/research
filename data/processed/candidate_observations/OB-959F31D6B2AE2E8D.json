@@ -1,0 +1,85 @@
+{
+  "observation_id": "OB-959F31D6B2AE2E8D",
+  "candidate_id": "CAN-1CA530B11452E8C2",
+  "candidate_version": "CV-E7B7043D54152B5B",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NASDAQ:SATL",
+    "ticker": "SATL",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-01T16:29:33+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261201T161655Z_46688710824-1.json.gz",
+    "sha256": "f4a887a5f98f0f3269fe930c79be079584e8e4cea3ac91852e13c75eee921d65",
+    "run_id": "46688710824-1",
+    "finished_at": "2026-12-01T16:31:07+00:00"
+  },
+  "eps": {
+    "eps_now": 0.124,
+    "eps_30d": -0.03,
+    "eps_90d": -0.03,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 5,
+    "up30": 3,
+    "down30": 0,
+    "pct_90": null,
+    "steady": true,
+    "turnaround": true,
+    "yield_change_90_pp": 5.53,
+    "yield_change_30_pp": 5.53
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-02",
+    "price_start_date": "2026-09-02",
+    "price_end_expected": "2026-11-30",
+    "price_end_date": "2026-11-30",
+    "close_start": 4.730000019073486,
+    "close_end": 2.7699999809265137,
+    "price_pct_90": -41.4,
+    "adj_return_pct_90": -41.4,
+    "pe_change_pct": null
+  },
+  "display_rank": 21,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 15
+    }
+  ],
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 433771136,
+  "context_id": "CTX-1BC244D06D51129B",
+  "research_status": "draft_ready",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-11-27T09:02:08+00:00",
+  "source_status": "success",
+  "last_valid_context": {
+    "context_id": "CTX-1BC244D06D51129B",
+    "generated_at": "2026-11-14T06:56:41+00:00",
+    "eps_target_period": "2027-12-31"
+  },
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NASDAQ:SATL",
+  "approval_version": null,
+  "rendered_at": "2026-12-01T16:31:45+00:00"
+}

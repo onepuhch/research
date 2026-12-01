@@ -248,7 +248,8 @@
     "RS",
     "AMRC",
     "EMBJ",
-    "SBC"
+    "SBC",
+    "SB"
   ],
   "days": {
     "2026-10-06": {
@@ -474,13 +475,17 @@
     "2026-11-30": {
       "requests": 0,
       "retries": 0
+    },
+    "2026-12-02": {
+      "requests": 8,
+      "retries": 2
     }
   },
   "fixed_at": "2026-10-06T06:49:07+00:00",
   "tickers": {
     "SPY": {
-      "attempts": 54,
-      "last_attempt_at": "2026-11-28T08:15:47.005658+00:00",
+      "attempts": 55,
+      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -631,11 +636,11 @@
       "reason": null
     },
     "INDV": {
-      "attempts": 7,
-      "last_attempt_at": "2026-11-24T10:18:13.245782+00:00",
+      "attempts": 8,
+      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
       "state": "failed",
-      "failures": 5,
-      "next_eligible_at": "2026-12-01T10:18:13.245782+00:00",
+      "failures": 6,
+      "next_eligible_at": "2026-12-08T16:31:59.147942+00:00",
       "reason": "ValueError"
     },
     "IPI": {
@@ -655,8 +660,8 @@
       "reason": null
     },
     "MPC": {
-      "attempts": 4,
-      "last_attempt_at": "2026-10-31T06:12:29.601057+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -1847,24 +1852,24 @@
       "reason": null
     },
     "CHYM": {
-      "attempts": 1,
-      "last_attempt_at": "2026-11-02T06:38:40.150080+00:00",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "GKOS": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-03T07:14:34.178176+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "SIMO": {
-      "attempts": 3,
-      "last_attempt_at": "2026-11-04T06:56:29.889197+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -2455,16 +2460,24 @@
       "reason": null
     },
     "EMBJ": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-27T09:03:19.891265+00:00",
-      "failures": 2,
+      "attempts": 3,
+      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
+      "failures": 3,
       "state": "failed",
       "reason": "ValueError",
-      "next_eligible_at": "2026-11-30T09:03:19.891265+00:00"
+      "next_eligible_at": "2026-12-08T16:31:59.147942+00:00"
     },
     "SBC": {
       "attempts": 3,
       "last_attempt_at": "2026-11-28T08:15:47.005658+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "SB": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
