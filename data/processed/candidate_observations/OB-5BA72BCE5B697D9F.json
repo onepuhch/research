@@ -1,0 +1,90 @@
+{
+  "observation_id": "OB-5BA72BCE5B697D9F",
+  "candidate_id": "CAN-B50C69675A4DBCEA",
+  "candidate_version": "CV-5155D5F1F23EC68F",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NASDAQ:CHRD",
+    "ticker": "CHRD",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-02T21:47:10+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261202T214220Z_46976966696-1.json.gz",
+    "sha256": "e4e58dd5c3af6362cbcc2450b7af33d5f574f4a5cc294054584aa2164dff568c",
+    "run_id": "46976966696-1",
+    "finished_at": "2026-12-02T21:56:32+00:00"
+  },
+  "eps": {
+    "eps_now": 21.82777,
+    "eps_30d": 20.01615,
+    "eps_90d": 14.15228,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 17,
+    "up30": 15,
+    "down30": 1,
+    "pct_90": 54.2,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 5.883,
+    "yield_change_30_pp": 1.388
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-03",
+    "price_start_date": "2026-09-03",
+    "price_end_expected": "2026-12-01",
+    "price_end_date": "2026-12-01",
+    "close_start": 148.0,
+    "close_end": 134.27999877929688,
+    "price_pct_90": -9.3,
+    "adj_return_pct_90": -8.4,
+    "pe_change_pct": -41.2
+  },
+  "display_rank": 17,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 11
+    },
+    {
+      "list": "A",
+      "rank": 12
+    }
+  ],
+  "lists": [
+    "A",
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 6939342848,
+  "context_id": "CTX-6536853ADCF9EE21",
+  "research_status": "draft_ready",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-02T21:56:36+00:00",
+  "source_status": "success",
+  "last_valid_context": {
+    "context_id": "CTX-6536853ADCF9EE21",
+    "generated_at": "2026-11-05T12:05:55+00:00",
+    "eps_target_period": "2027-12-31"
+  },
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NASDAQ:CHRD",
+  "approval_version": null,
+  "rendered_at": "2026-12-02T21:57:12+00:00"
+}

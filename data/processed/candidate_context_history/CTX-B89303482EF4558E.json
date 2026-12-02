@@ -1,0 +1,134 @@
+{
+  "context_id": "CTX-B89303482EF4558E",
+  "candidate_id": "CAN-0C65BA885B2610F1",
+  "ticker": "CVE",
+  "issuer_cik": "0001475260",
+  "document_ids": [
+    "DOC-0E5C3020C004A05E"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-0E5C3020C004A05E#p8",
+    "DOC-0E5C3020C004A05E#p11",
+    "DOC-0E5C3020C004A05E#p23",
+    "DOC-0E5C3020C004A05E#p24",
+    "DOC-0E5C3020C004A05E#p25",
+    "DOC-0E5C3020C004A05E#p29",
+    "DOC-0E5C3020C004A05E#p31",
+    "DOC-0E5C3020C004A05E#p34",
+    "DOC-0E5C3020C004A05E#p35",
+    "DOC-0E5C3020C004A05E#p40",
+    "DOC-0E5C3020C004A05E#p49",
+    "DOC-0E5C3020C004A05E#p60",
+    "DOC-0E5C3020C004A05E#p69",
+    "DOC-0E5C3020C004A05E#p70",
+    "DOC-0E5C3020C004A05E#p71",
+    "DOC-0E5C3020C004A05E#t6",
+    "DOC-0E5C3020C004A05E#t7",
+    "DOC-0E5C3020C004A05E#p88",
+    "DOC-0E5C3020C004A05E#t8"
+  ],
+  "input_sha": "b89303482ef4558e57bc121500a67dbcf0e5b15a495eae42437f978a364f8dc1",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-02T21:56:59+00:00",
+  "source_coverage": "complete",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "오일샌드 운영 비용이 이전 분기보다 감소했다.",
+      "figures": [
+        "$10.23/bbl",
+        "$0.50/bbl"
+      ],
+      "quote": "•Delivered Oil Sands operating costs of $10.23/bbl, a decrease of over $0.50/bbl from Q2 2026.",
+      "where": "DOC-0E5C3020C004A05E#p8"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "전체 매출이 이전 분기보다 줄었다.",
+      "figures": [
+        "$16.0 billion",
+        "$17.4 billion"
+      ],
+      "quote": "Cenovus’s total revenues were $16.0 billion in the third quarter, down from $17.4 billion in the second quarter of 2026.",
+      "where": "DOC-0E5C3020C004A05E#p23"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "영업이익이 이전 분기보다 늘었다.",
+      "figures": [
+        "$6.3 billion",
+        "$5.9 billion"
+      ],
+      "quote": "Operating margin6 was $6.3 billion compared with $5.9 billion in the prior quarter.",
+      "where": "DOC-0E5C3020C004A05E#p24"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "순이익이 이전 분기보다 증가했다.",
+      "figures": [
+        "$3.4 billion",
+        "$2.9 billion"
+      ],
+      "quote": "Net earnings rose to $3.4 billion from $2.9 billion in the prior quarter.",
+      "where": "DOC-0E5C3020C004A05E#p34"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "순부채가 이전 분기보다 감소했다.",
+      "figures": [
+        "$3.0 billion",
+        "$2.4 billion"
+      ],
+      "quote": "Net debt was $3.0 billion as at September 30, 2026, a decrease of $2.4 billion from the prior quarter, as a result of strong financial results and a $624 million decrease in non-cash working capital.",
+      "where": "DOC-0E5C3020C004A05E#p35"
+    },
+    {
+      "what": "limitation",
+      "reason": "figure_belongs_to_another_metric",
+      "note_ko": "미국 정제 부문 영업이익에는 일회성 면제 승인과 재고 평가 손실이 포함되어 있다.",
+      "figures": [
+        "$1.4 billion",
+        "$30 million"
+      ],
+      "quote": "Operating margin in the U.S. Refining segment was $1.4 billion, which included the receipt of small refinery exemption (SRE) waivers related to the Superior Refinery and a $30 million inventory holdin",
+      "where": "DOC-0E5C3020C004A05E#p24"
+    },
+    {
+      "what": "limitation",
+      "reason": "figure_cut_from_source",
+      "note_ko": "조정 시장 포착률에는 비운영 항목의 영향이 반영되어 있으며 이를 제외하면 수치가 달라진다.",
+      "figures": [
+        "88%",
+        "67%",
+        "7%"
+      ],
+      "quote": "Adjusted market capture in U.S. Refining was 88% compared with 67% in the prior quarter, driven by strong operational performance and the impact of certain non-operational items including SRE waivers ",
+      "where": "DOC-0E5C3020C004A05E#p31"
+    },
+    {
+      "what": "limitation",
+      "reason": "figure_not_verbatim",
+      "note_ko": "에너지 환산 비율은 원유와 천연가스의 실제 가치 비율을 정확히 반영하지 않는다.",
+      "figures": [
+        "6:1"
+      ],
+      "quote": "A conversion ratio of one bbl to six Mcf is based on an energy equivalency conversion method primarily applicable at the burner tip and does not represent value equivalency at the wellhead.",
+      "where": "DOC-0E5C3020C004A05E#p60"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

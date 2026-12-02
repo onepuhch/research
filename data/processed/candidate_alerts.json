@@ -3385,6 +3385,109 @@
       "payload_text": "<b>🔁 기존 후보의 재검토 변화 · FRO Frontline plc</b>\n기준: 2026-10-10 새 발굴 알림 관측\n내년 EPS 예상(2027-12-31 회계연도 말) 기준 $5.24 → 현재 $7.26 (+38%), 2026-11-27·2026-11-28 두 정상 일간 스크린에서 유지\n제공처 평균 추정치(회계기준 미표시)의 직접 보관값 비교이며 원문 GAAP 실적과 같은 기준이 아님\n사업 원인: 원문 미확인\n상세 <code>/candidate CAN-7506B6BECE695B39</code> · 추적 <code>/track CAN-7506B6BECE695B39</code>\n이미 본 후보의 새 변화를 다시 검토하라는 알림이며 투자 권유가 아닙니다.",
       "payload_sha256": "6042df83c9a6c6ca9830bab2628565d011d9abd4a83186019f18e5777acef9c6",
       "message_id": 274
+    },
+    "NASDAQ:MSTR|eps-revision-review:v1|material_update|B:OB-95E707900782C956>OB-0E6064C08F822A5D": {
+      "channel": "screen",
+      "event": "material_update",
+      "entity_id": "NASDAQ:MSTR",
+      "thesis_key": "eps-revision-review:v1",
+      "candidate_id": "CAN-53CAB32910212188",
+      "candidate_version": "CV-1E9D2792A6914E9B",
+      "observation_id": "OB-BB1BEB8E63272D1F",
+      "signal_id": null,
+      "material": {
+        "version": "material-update-v3",
+        "triggers": [
+          "B"
+        ],
+        "comparison_key": [
+          "eps_next_fy_per_share",
+          "2027-12-31",
+          "Yahoo Finance earningsTrend (+1y)",
+          "USD",
+          "provider-unspecified"
+        ],
+        "baseline": {
+          "source": "new_discovery",
+          "baseline_id": "OB-95E707900782C956",
+          "observed_at": "2026-11-13T07:11:31+00:00",
+          "day": "2026-11-13",
+          "observation_id": "OB-95E707900782C956",
+          "snapshot_sha256": "ef8ff48f647445dab38ddf236478cc1aff31be76db2dd0882ea8dd28bc57b669",
+          "eps_now": 18.84693,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "first": {
+          "observation_id": "OB-0E6064C08F822A5D",
+          "baseline_id": "OB-0E6064C08F822A5D",
+          "observed_at": "2026-12-01T16:31:07+00:00",
+          "day": "2026-12-02",
+          "snapshot_sha256": "f4a887a5f98f0f3269fe930c79be079584e8e4cea3ac91852e13c75eee921d65",
+          "eps_now": 24.06866,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "current": {
+          "observation_id": "OB-BB1BEB8E63272D1F",
+          "baseline_id": "OB-BB1BEB8E63272D1F",
+          "observed_at": "2026-12-02T21:56:32+00:00",
+          "day": "2026-12-03",
+          "snapshot_sha256": "e4e58dd5c3af6362cbcc2450b7af33d5f574f4a5cc294054584aa2164dff568c",
+          "eps_now": 24.06866,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "pct": 27.71,
+        "thresholds": {
+          "min_growth_pct": 25.0,
+          "min_growth_base_eps": 0.25
+        },
+        "documents": [],
+        "parts": [
+          "B:OB-95E707900782C956>OB-0E6064C08F822A5D"
+        ]
+      },
+      "day": "2026-12-03",
+      "status": "reserved",
+      "attempts": [],
+      "reserved_by": "46976966696-1",
+      "reserved_at": "2026-12-02T21:57:19+00:00",
+      "payload_text": "<b>🔁 기존 후보의 재검토 변화 · MSTR Strategy Inc</b>\n기준: 2026-11-13 새 발굴 알림 관측\n내년 EPS 예상(2027-12-31 회계연도 말) 기준 $18.85 → 현재 $24.07 (+28%), 2026-12-02·2026-12-03 두 정상 일간 스크린에서 유지\n제공처 평균 추정치(회계기준 미표시)의 직접 보관값 비교이며 원문 GAAP 실적과 같은 기준이 아님\n사업 원인: 원문 미확인\n상세 <code>/candidate CAN-53CAB32910212188</code> · 추적 <code>/track CAN-53CAB32910212188</code>\n이미 본 후보의 새 변화를 다시 검토하라는 알림이며 투자 권유가 아닙니다.",
+      "payload_sha256": "c94f6a6a410d441bb2bddc6af6b4769738a8744e1b17abb1a4228df19592e0bf"
+    },
+    "NYSE:CVE|eps-revision-review:v1|new_discovery": {
+      "channel": "screen",
+      "event": "new_discovery",
+      "entity_id": "NYSE:CVE",
+      "thesis_key": "eps-revision-review:v1",
+      "candidate_id": "CAN-0C65BA885B2610F1",
+      "candidate_version": "CV-4D3C625FD56C3B4B",
+      "observation_id": "OB-9B140CA84269A318",
+      "signal_id": null,
+      "verdict": "watch",
+      "day": "2026-12-03",
+      "status": "reserved",
+      "attempts": [],
+      "reserved_by": "46976966696-1",
+      "reserved_at": "2026-12-02T21:57:19+00:00",
+      "payload_text": "<b>🆕 새 발굴 후보 · CVE Cenovus Energy Inc.</b>\n<b>🟡 시스템 판단: 지켜보기</b>\n캐나다, 미국, 중국에서 원유와 천연가스, 정유 제품을 개발, 생산, 정제, 운송 및 판매한다.\n내년 이익 예상(EPS, 2027-12-31 회계연도 말) 90일 전 $2.51 → 지금 $3.54 (+41%) · 주가 같은 기간 -13.4%\n\n👍 최근 30일 분석가 5명 중 3명이 올림(내린 사람 없음)\n👍 주가는 같은 90일에 -13%로, 이익 예상 상향(+41%)보다 덜 움직임\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 20위로 들어옴\n❓ 11/4 회사 공식 발표(SEC 6-K) 무렵에 예상이 대부분 올라감 — 발표 내용이 원인일 가능성(내용은 아직 확인 전)\n→ 지금은 답장 안 하셔도 됩니다. 이익 예상이 알림 때보다 25% 이상 더 오르거나 새 공식 발표가 확인되면 &#x27;재검토&#x27; 알림으로 다시 알려 드립니다.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-0C65BA885B2610F1</code> · 추적 <code>/track CAN-0C65BA885B2610F1</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
+      "payload_sha256": "218e4cffcc1c784637f1e04bc1f5ac2c70d4b29c618c1e2fafd70be372f17dde"
     }
   },
   "bootstrap": {
@@ -3439,6 +3542,24 @@
           "day": "2026-12-02",
           "snapshot_sha256": "f4a887a5f98f0f3269fe930c79be079584e8e4cea3ac91852e13c75eee921d65",
           "eps_now": 24.06866,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        }
+      },
+      "NYSE:NBR|eps-revision-review:v1": {
+        "baseline_id": "bootstrap:2026-09-25:48e01e7fb156",
+        "first": {
+          "observation_id": "OB-0E5A4D4597AE8B23",
+          "baseline_id": "OB-0E5A4D4597AE8B23",
+          "observed_at": "2026-12-02T21:56:32+00:00",
+          "day": "2026-12-03",
+          "snapshot_sha256": "e4e58dd5c3af6362cbcc2450b7af33d5f574f4a5cc294054584aa2164dff568c",
+          "eps_now": 5.23994,
           "comparison_key": [
             "eps_next_fy_per_share",
             "2027-12-31",

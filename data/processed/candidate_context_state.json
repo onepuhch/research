@@ -146,10 +146,10 @@
         "exchange": "NYSE",
         "name": "Delek US Holdings, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
+        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
       },
-      "attempted_at": "2026-11-25T09:03:25+00:00",
+      "attempted_at": "2026-12-02T21:56:36+00:00",
       "eps_key": "2027-12-31|11.54456",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -161,7 +161,7 @@
         "DOC-B5B07707C8068BEA"
       ],
       "notes": [],
-      "next_eligible_at": "2026-12-02T09:03:25+00:00",
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-71662439605E9CC8",
       "context_input_sha": "71662439605e9cc88c18cf8a740f2a70a3761004150538a6d31953d83a6f7b0f",
@@ -206,31 +206,30 @@
         "exchange": "NYSE",
         "name": "Nabors Industries Ltd.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "f5a8b5c09137999ca3815f91df8b97a3602f24d0818255001e38bc77aae9c472",
-        "mapping_observed_at": "2026-10-27T05:16:38+00:00"
+        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
+        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
       },
-      "attempted_at": "2026-10-28T06:09:33+00:00",
-      "eps_key": "2027-12-31|4.00328",
+      "attempted_at": "2026-12-02T21:56:36+00:00",
+      "eps_key": "2027-12-31|5.23994",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-54C9D7B032959614",
-        "DOC-9B80B26347EA4928"
+        "DOC-54C9D7B032959614"
       ],
       "examined": [
-        "DOC-54C9D7B032959614",
-        "DOC-9B80B26347EA4928"
+        "DOC-BF878AF94172C166",
+        "DOC-54C9D7B032959614"
       ],
       "notes": [],
-      "next_eligible_at": "2026-11-04T06:09:33+00:00",
-      "draft_status": "draft_ready",
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
+      "draft_status": "no_supported_claims",
       "draft_error": "HTTPError",
-      "context_id": "CTX-1D2C45128E9C3B8B",
-      "context_input_sha": "1d2c45128e9c3b8b2ff02ecb0cbb866bb968d724549b0f2606784b2ec431d1be",
+      "context_id": "CTX-A5C136504F731EA9",
+      "context_input_sha": "a5c136504f731ea984acc55423a3323e3962422f6e948d0cadaf492583e78b1b",
       "quality": "complete",
       "failures": 0,
       "update_checks": [
         {
-          "document_id": "DOC-54C9D7B032959614",
+          "document_id": "DOC-BF878AF94172C166",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -238,7 +237,7 @@
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-9B80B26347EA4928",
+          "document_id": "DOC-54C9D7B032959614",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -1816,10 +1815,10 @@
         "exchange": "NYSE",
         "name": "Cleveland-Cliffs Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
+        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
       },
-      "attempted_at": "2026-11-25T09:03:25+00:00",
+      "attempted_at": "2026-12-02T21:56:36+00:00",
       "eps_key": "2027-12-31|2.02529",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -1831,7 +1830,7 @@
         "DOC-FB738D337778C4F4"
       ],
       "notes": [],
-      "next_eligible_at": "2026-12-02T09:03:25+00:00",
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-A4CFBAA9A2E0C494",
       "context_input_sha": "a4cfbaa9a2e0c49459e62880864ffdf303a982d4148b05e15a815b4d5033fe6f",
@@ -1969,35 +1968,40 @@
         "exchange": "NYSE",
         "name": "CVR Energy, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
+        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
       },
-      "attempted_at": "2026-11-25T09:03:25+00:00",
+      "attempted_at": "2026-12-02T21:56:36+00:00",
       "eps_key": "2027-12-31|8.02076",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-F914F8CCEEB838A9",
-        "DOC-10DCC661422C1107"
+        "DOC-F914F8CCEEB838A9"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
+        "DOC-B7D30E7859CFAF47",
         "DOC-2576DEF3DE5AD041",
         "DOC-2C071BE13400BE0C",
-        "DOC-F914F8CCEEB838A9",
-        "DOC-10DCC661422C1107",
-        "DOC-B7F38C303BF90DF7",
-        "DOC-BDF9A554E6CF4E63"
+        "DOC-F914F8CCEEB838A9"
       ],
       "notes": [],
-      "next_eligible_at": "2026-12-02T09:03:25+00:00",
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
       "draft_status": "no_supported_claims",
       "draft_error": "TimeoutError",
       "draft_failure": "failed",
       "draft_http_status": null,
-      "context_id": "CTX-25614AF312747642",
-      "context_input_sha": "25614af31274764254829eb1ce0861ffc4d38ce8a9946d3ac53e2b97502b8cd7",
+      "context_id": "CTX-31E4CCC3F6B162F1",
+      "context_input_sha": "31e4ccc3f6b162f1fa64876139a495caeae4e13f113fe2b779352344311d4457",
       "update_checks": [
+        {
+          "document_id": "DOC-B7D30E7859CFAF47",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
         {
           "document_id": "DOC-2576DEF3DE5AD041",
           "eligible": false,
@@ -2015,31 +2019,7 @@
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-B7F38C303BF90DF7",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-BDF9A554E6CF4E63",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
           "document_id": "DOC-F914F8CCEEB838A9",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-10DCC661422C1107",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -2288,10 +2268,10 @@
         "exchange": "Nasdaq",
         "name": "Space Exploration Technologies Corp.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
+        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
       },
-      "attempted_at": "2026-11-25T09:03:25+00:00",
+      "attempted_at": "2026-12-02T21:56:36+00:00",
       "eps_key": "2027-12-31|4.23494",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -2335,7 +2315,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-02T09:03:25+00:00",
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
       "draft_status": "insufficient_earnings_context",
       "context_id": "CTX-9B639B0FE568E1DC",
       "context_input_sha": "9b639b0fe568e1dc1313fc0f4b28c7a3ea1490989b2510fd80f8d0374134efbf"
@@ -2611,14 +2591,13 @@
         "exchange": "NYSE",
         "name": "International Seaways, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
+        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
       },
-      "attempted_at": "2026-11-25T09:03:25+00:00",
+      "attempted_at": "2026-12-02T21:56:36+00:00",
       "eps_key": "2027-12-31|9.80778",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-11DE4AC2F687CE1E",
         "DOC-44FEF001AB77C145",
         "DOC-66CDE89BADA482E2"
       ],
@@ -2626,7 +2605,6 @@
       "failures": 0,
       "examined": [
         "DOC-C579217383819549",
-        "DOC-11DE4AC2F687CE1E",
         "DOC-44FEF001AB77C145",
         "DOC-66CDE89BADA482E2"
       ],
@@ -2639,16 +2617,6 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-11DE4AC2F687CE1E",
-          "eligible": true,
-          "search_eligible": true,
-          "alert_eligible": false,
-          "reason": "update-check-v5:acquisition:p7",
-          "alert_reasons": [
-            "event_date_unknown"
-          ]
         },
         {
           "document_id": "DOC-44FEF001AB77C145",
@@ -2667,10 +2635,10 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-02T09:03:25+00:00",
-      "draft_status": "insufficient_earnings_context",
-      "context_id": "CTX-908F118A05B5190B",
-      "context_input_sha": "908f118a05b5190bc1bd4d070f69d19da50cbddc8f10286a300c725625b50b23"
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
+      "draft_status": "no_supported_claims",
+      "context_id": "CTX-6F2D86A95C8B0880",
+      "context_input_sha": "6f2d86a95c8b0880d5dd6123d53f80a854ae6253fb68c0483734b4983ba25b43"
     },
     "CAN-61FEF5DA79A23D65": {
       "status": "success",
@@ -3299,13 +3267,12 @@
         "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
         "mapping_observed_at": "2026-12-01T16:16:55+00:00"
       },
-      "attempted_at": "2026-12-01T16:31:12+00:00",
-      "eps_key": "2027-12-31|3.06927",
+      "attempted_at": "2026-12-02T21:56:36+00:00",
+      "eps_key": "2027-12-31|3.04364",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-8248216B02ABA81A",
-        "DOC-6994CC44D493B12A",
-        "DOC-95C482A2DC3DAF89"
+        "DOC-6994CC44D493B12A"
       ],
       "quality": "complete",
       "failures": 0,
@@ -3314,8 +3281,7 @@
         "DOC-E85890660884DB84",
         "DOC-14BD33CD4FDE8ABB",
         "DOC-7DAB1B88C679C2A6",
-        "DOC-6994CC44D493B12A",
-        "DOC-95C482A2DC3DAF89"
+        "DOC-6994CC44D493B12A"
       ],
       "notes": [],
       "update_checks": [
@@ -3358,20 +3324,12 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-95C482A2DC3DAF89",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-08T16:31:12+00:00",
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
       "draft_status": "no_supported_claims",
-      "context_id": "CTX-D4408A5E23436C66",
-      "context_input_sha": "d4408a5e23436c66a789808b9572feb020e690efe647ab7204808960561912c8"
+      "context_id": "CTX-4A3E7BA54203EA7C",
+      "context_input_sha": "4a3e7ba54203ea7cb0b1b89df787af1ef556d4cef309fb11a322348f66b86d8d"
     },
     "CAN-486C908614BC89B1": {
       "status": "success",
@@ -3470,8 +3428,8 @@
         "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
         "mapping_observed_at": "2026-12-01T16:16:55+00:00"
       },
-      "attempted_at": "2026-12-01T16:31:12+00:00",
-      "eps_key": "2027-12-31|21.35777",
+      "attempted_at": "2026-12-02T21:56:36+00:00",
+      "eps_key": "2027-12-31|21.82777",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-404CEDBB488F070B",
@@ -3522,7 +3480,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-08T16:31:12+00:00",
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-6536853ADCF9EE21",
       "context_input_sha": "6536853adcf9ee2133893521bdddf960eaa38f382ab7b2f2b051b07c712e49f8"
@@ -4106,7 +4064,7 @@
       "context_input_sha": "28f68ef8d3a0e449cf8223613f6dbe47717d56601b796ac774e746d14a15abef"
     },
     "CAN-FE3575B3BB2443B0": {
-      "status": "success",
+      "status": "no_relevant_document",
       "ticker": "EQNR",
       "issuer": {
         "cik": "0001140625",
@@ -4114,31 +4072,27 @@
         "exchange": "NYSE",
         "name": "Equinor ASA",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "67da093c67735ef6dd1182a5ab95040559c99456a8724b740196b7cd00e75f77",
-        "mapping_observed_at": "2026-11-02T06:23:45+00:00"
+        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
+        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
       },
-      "attempted_at": "2026-11-02T06:37:57+00:00",
-      "eps_key": "2027-12-31|4.96859",
+      "attempted_at": "2026-12-02T21:56:36+00:00",
+      "eps_key": "2027-12-31|5.26831",
       "eps_target_period": "2027-12-31",
-      "document_ids": [
-        "DOC-578B9F070746066F"
-      ],
-      "quality": "complete",
+      "document_ids": [],
+      "quality": "unknown",
       "failures": 0,
       "examined": [
-        "DOC-9DDED339E3F0D994",
-        "DOC-E254A2388BF1B4E0",
-        "DOC-578B9F070746066F",
-        "DOC-FEA68FE0B36B69E5",
-        "DOC-FB0975CE787B0B72",
-        "DOC-F0D3A9FCD7FA2037",
-        "DOC-8C54DFE696E94E39",
-        "DOC-4809232F950EB5A8"
+        "DOC-699229ACDD35C2B4",
+        "DOC-72A772886E4479D6",
+        "DOC-FA38999E9334227E",
+        "DOC-0B5776306207E55D"
       ],
-      "notes": [],
+      "notes": [
+        "document budget reached before every results filing was read"
+      ],
       "update_checks": [
         {
-          "document_id": "DOC-9DDED339E3F0D994",
+          "document_id": "DOC-699229ACDD35C2B4",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -4146,7 +4100,7 @@
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-E254A2388BF1B4E0",
+          "document_id": "DOC-72A772886E4479D6",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -4154,7 +4108,7 @@
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-578B9F070746066F",
+          "document_id": "DOC-FA38999E9334227E",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -4162,39 +4116,7 @@
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-FEA68FE0B36B69E5",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-FB0975CE787B0B72",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-F0D3A9FCD7FA2037",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-8C54DFE696E94E39",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-4809232F950EB5A8",
+          "document_id": "DOC-0B5776306207E55D",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -4202,7 +4124,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-11-09T06:37:57+00:00",
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-75A5DA2DC35BD08A",
       "context_input_sha": "75a5da2dc35bd08a7899ad9f010a0c8d3656e5beb4232fff0d1619fce7a88cc9"
@@ -5560,6 +5482,74 @@
       "draft_status": "draft_ready",
       "context_id": "CTX-461AC4D8BDF1DC83",
       "context_input_sha": "461ac4d8bdf1dc839a8f3b8d451675abccfc7bf814a5f0a4e93f08c912c11857"
+    },
+    "CAN-0C65BA885B2610F1": {
+      "status": "success",
+      "ticker": "CVE",
+      "issuer": {
+        "cik": "0001475260",
+        "ticker": "CVE",
+        "exchange": "NYSE",
+        "name": "Cenovus Energy Inc.",
+        "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
+        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
+        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
+      },
+      "attempted_at": "2026-12-02T21:56:36+00:00",
+      "eps_key": "2027-12-31|3.5374",
+      "eps_target_period": "2027-12-31",
+      "document_ids": [
+        "DOC-0E5C3020C004A05E"
+      ],
+      "quality": "complete",
+      "failures": 0,
+      "examined": [
+        "DOC-4471BE323E5AB6B1",
+        "DOC-21FC982307752258",
+        "DOC-0E5C3020C004A05E",
+        "DOC-080F27E3484537BD"
+      ],
+      "notes": [],
+      "update_checks": [
+        {
+          "document_id": "DOC-4471BE323E5AB6B1",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-21FC982307752258",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-0E5C3020C004A05E",
+          "eligible": true,
+          "search_eligible": true,
+          "alert_eligible": true,
+          "reason": "update-check-v5:acquisition:p11",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-080F27E3484537BD",
+          "eligible": true,
+          "search_eligible": true,
+          "alert_eligible": false,
+          "reason": "update-check-v5:acquisition:p5",
+          "alert_reasons": [
+            "event_date_unknown"
+          ]
+        }
+      ],
+      "next_eligible_at": "2026-12-09T21:56:36+00:00",
+      "draft_status": "no_supported_claims",
+      "context_id": "CTX-B89303482EF4558E",
+      "context_input_sha": "b89303482ef4558e57bc121500a67dbcf0e5b15a495eae42437f978a364f8dc1"
     }
   },
   "days": {
@@ -5876,6 +5866,11 @@
     "2026-12-02": {
       "companies": 7,
       "http_attempts": 32,
+      "folded_companies": 1
+    },
+    "2026-12-03": {
+      "companies": 10,
+      "http_attempts": 45,
       "folded_companies": 1
     }
   },
@@ -6260,6 +6255,16 @@
     "0000919574-26-006891|https://www.sec.gov/Archives/edgar/data/1604481/000091957426006891/p15111557_6-k.htm": "DOC-B232569A6CA80A60",
     "0000919574-26-006836|https://www.sec.gov/Archives/edgar/data/1604481/000091957426006836/p15110415_ex99-1.htm": "DOC-88FD9EA62168F384",
     "0001193125-26-470961|https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm": "DOC-A1301DA315DC8060",
-    "0001193125-26-480940|https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm": "DOC-97069AE1CBC7B2D1"
+    "0001193125-26-480940|https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm": "DOC-97069AE1CBC7B2D1",
+    "0001475260-26-000043|https://www.sec.gov/Archives/edgar/data/1475260/000147526026000043/a2026-11x09ncibrenewal.htm": "DOC-4471BE323E5AB6B1",
+    "0001475260-26-000043|https://www.sec.gov/Archives/edgar/data/1475260/000147526026000043/form6-kncibrenewal.htm": "DOC-21FC982307752258",
+    "0001475260-26-000041|https://www.sec.gov/Archives/edgar/data/1475260/000147526026000041/q32026newsrelease.htm": "DOC-0E5C3020C004A05E",
+    "0001193125-26-413353|https://www.sec.gov/Archives/edgar/data/1475260/000119312526413353/d124794dex991.htm": "DOC-080F27E3484537BD",
+    "0001104659-26-130175|https://www.sec.gov/Archives/edgar/data/1163739/000110465926130175/tm2630164d1_8k.htm": "DOC-BF878AF94172C166",
+    "0001376139-26-000049|https://www.sec.gov/Archives/edgar/data/1376139/000137613926000049/cvi-20261125.htm": "DOC-B7D30E7859CFAF47",
+    "0001171843-26-007808|https://www.sec.gov/Archives/edgar/data/1140625/000117184326007808/f6k_120126.htm": "DOC-699229ACDD35C2B4",
+    "0001171843-26-007808|https://www.sec.gov/Archives/edgar/data/1140625/000117184326007808/eqnr_attachment.pdf": "DOC-72A772886E4479D6",
+    "0001171843-26-007710|https://www.sec.gov/Archives/edgar/data/1140625/000117184326007710/exh_991.htm": "DOC-FA38999E9334227E",
+    "0001171843-26-007710|https://www.sec.gov/Archives/edgar/data/1140625/000117184326007710/f6k_112526.htm": "DOC-0B5776306207E55D"
   }
 }

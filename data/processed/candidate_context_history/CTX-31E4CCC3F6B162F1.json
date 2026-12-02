@@ -1,0 +1,95 @@
+{
+  "context_id": "CTX-31E4CCC3F6B162F1",
+  "candidate_id": "CAN-F451582E2056444F",
+  "ticker": "CVI",
+  "issuer_cik": "0001376139",
+  "document_ids": [
+    "DOC-F914F8CCEEB838A9"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-F914F8CCEEB838A9#t1",
+    "DOC-F914F8CCEEB838A9#t2",
+    "DOC-F914F8CCEEB838A9#t3",
+    "DOC-F914F8CCEEB838A9#p5",
+    "DOC-F914F8CCEEB838A9#p6",
+    "DOC-F914F8CCEEB838A9#t6",
+    "DOC-F914F8CCEEB838A9#t7",
+    "DOC-F914F8CCEEB838A9#p12",
+    "DOC-F914F8CCEEB838A9#p25",
+    "DOC-F914F8CCEEB838A9#p37",
+    "DOC-F914F8CCEEB838A9#p38",
+    "DOC-F914F8CCEEB838A9#p39",
+    "DOC-F914F8CCEEB838A9#p43",
+    "DOC-F914F8CCEEB838A9#p46",
+    "DOC-F914F8CCEEB838A9#p52",
+    "DOC-F914F8CCEEB838A9#t9",
+    "DOC-F914F8CCEEB838A9#t12",
+    "DOC-F914F8CCEEB838A9#t14",
+    "DOC-F914F8CCEEB838A9#t21",
+    "DOC-F914F8CCEEB838A9#p72",
+    "DOC-F914F8CCEEB838A9#t31",
+    "DOC-F914F8CCEEB838A9#p76",
+    "DOC-F914F8CCEEB838A9#t34",
+    "DOC-F914F8CCEEB838A9#p77",
+    "DOC-F914F8CCEEB838A9#t35",
+    "DOC-F914F8CCEEB838A9#t36",
+    "DOC-F914F8CCEEB838A9#p80",
+    "DOC-F914F8CCEEB838A9#p83"
+  ],
+  "input_sha": "31e4ccc3f6b162f1fa64876139a495caeae4e13f113fe2b779352344311d4457",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-02T21:56:59+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "주주 귀속 순이익이 발생했다",
+      "figures": [
+        "$570 million"
+      ],
+      "quote": "Third quarter 2026 net income attributable to CVR Energy stockholders of $570 million; Adjusted EBITDA of $582 million",
+      "where": "DOC-F914F8CCEEB838A9#t2"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "조정 상각전 영업이익이 기록되었다",
+      "figures": [
+        "$582 million"
+      ],
+      "quote": "Third quarter 2026 net income attributable to CVR Energy stockholders of $570 million; Adjusted EBITDA of $582 million",
+      "where": "DOC-F914F8CCEEB838A9#t2"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "순매출이 집계되었다",
+      "figures": [
+        "$3,281 million"
+      ],
+      "quote": "Net sales ; $3,281 ; $1,944 ; $8,000 ; $5,352",
+      "where": "DOC-F914F8CCEEB838A9#t9"
+    },
+    {
+      "what": "limitation",
+      "reason": "metric_not_in_quote",
+      "note_ko": "면제 결정으로 인해 부채가 제거되면서 순이익 수치에 일회성 영향이 포함되었다",
+      "figures": [
+        "$253 million"
+      ],
+      "quote": "$253 million liability removed from balance sheet due to the EPA’s August 2026 decision granting a full waiver for Wynnewood Refining Company, LLC (“WRC”) for the 2025 compliance period",
+      "where": "DOC-F914F8CCEEB838A9#t3"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

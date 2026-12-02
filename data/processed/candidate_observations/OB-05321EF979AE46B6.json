@@ -1,0 +1,86 @@
+{
+  "observation_id": "OB-05321EF979AE46B6",
+  "candidate_id": "CAN-D577F2C38FBBCFF7",
+  "candidate_version": "CV-76CE6D2C0826CE4F",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:DK",
+    "ticker": "DK",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-02T21:49:25+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261202T214220Z_46976966696-1.json.gz",
+    "sha256": "e4e58dd5c3af6362cbcc2450b7af33d5f574f4a5cc294054584aa2164dff568c",
+    "run_id": "46976966696-1",
+    "finished_at": "2026-12-02T21:56:32+00:00"
+  },
+  "eps": {
+    "eps_now": 11.54456,
+    "eps_30d": 9.08826,
+    "eps_90d": 4.48907,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 12,
+    "up30": 7,
+    "down30": 1,
+    "pct_90": 157.2,
+    "steady": false,
+    "turnaround": false,
+    "yield_change_90_pp": 12.601,
+    "yield_change_30_pp": 4.387
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-03",
+    "price_start_date": "2026-09-03",
+    "price_end_expected": "2026-12-01",
+    "price_end_date": "2026-12-01",
+    "close_start": 72.4000015258789,
+    "close_end": 56.11000061035156,
+    "price_pct_90": -22.5,
+    "adj_return_pct_90": -22.1,
+    "pe_change_pct": -69.9
+  },
+  "display_rank": 2,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 2
+    },
+    {
+      "list": "B",
+      "rank": 4
+    }
+  ],
+  "lists": [
+    "A",
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 3393786368,
+  "context_id": "CTX-71662439605E9CC8",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-02T21:56:36+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:DK",
+  "approval_version": null,
+  "rendered_at": "2026-12-02T21:57:12+00:00"
+}

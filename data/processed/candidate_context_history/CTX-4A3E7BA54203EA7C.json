@@ -1,0 +1,78 @@
+{
+  "context_id": "CTX-4A3E7BA54203EA7C",
+  "candidate_id": "CAN-FC7BBBC12A5093CF",
+  "ticker": "CRGY",
+  "issuer_cik": "0001866175",
+  "document_ids": [
+    "DOC-8248216B02ABA81A",
+    "DOC-6994CC44D493B12A"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-8248216B02ABA81A#t7",
+    "DOC-8248216B02ABA81A#p57",
+    "DOC-8248216B02ABA81A#p59",
+    "DOC-8248216B02ABA81A#t10",
+    "DOC-6994CC44D493B12A#t5",
+    "DOC-6994CC44D493B12A#p130",
+    "DOC-6994CC44D493B12A#t54",
+    "DOC-6994CC44D493B12A#p284",
+    "DOC-6994CC44D493B12A#t91"
+  ],
+  "input_sha": "4a3e7ba54203ea7cb0b1b89df787af1ef556d4cef309fb11a322348f66b86d8d",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-02T21:56:59+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "비고 항목에 포함된 거래 비용과 비경상적 비용의 세부 내역은 무엇인가?",
+    "파생상품 관련 손익 변동이 현금흐름에 미치는 영향은 어떻게 되는가?"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "해당 기간 조정된 순이익을 기록했다.",
+      "figures": [
+        "$254,047"
+      ],
+      "quote": "Adjusted Net Income (non-GAAP) ; $254,047 ; $91,136 ; $692,546 ; $339,991",
+      "where": "DOC-8248216B02ABA81A#t10"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "해당 기간 주당 순이익 조정치를 기록했다.",
+      "figures": [
+        "$0.77"
+      ],
+      "quote": "Adjusted EPS ; $0.77 ; $0.36 ; $2.03 ; $1.32",
+      "where": "DOC-8248216B02ABA81A#t10"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "영업활동으로 인한 현금흐름을 기록했다.",
+      "figures": [
+        "1,724,474"
+      ],
+      "quote": "Net cash provided by operating activities ; 1,724,474 ; 1,309,140",
+      "where": "DOC-8248216B02ABA81A#t7"
+    },
+    {
+      "what": "limitation",
+      "reason": "period_not_in_source",
+      "note_ko": "일회성 항목이나 비영업적 요인이 주당 수치 변화에 영향을 미쳤을 수 있다.",
+      "figures": [],
+      "quote": "Adjusted EPS ; $0.77 ; $0.36 ; $2.03 ; $1.32",
+      "where": "DOC-8248216B02ABA81A#t10"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

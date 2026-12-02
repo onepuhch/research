@@ -1,0 +1,109 @@
+{
+  "context_id": "CTX-A5C136504F731EA9",
+  "candidate_id": "CAN-E460E34B1D8B66CE",
+  "ticker": "NBR",
+  "issuer_cik": "0001163739",
+  "document_ids": [
+    "DOC-54C9D7B032959614"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-54C9D7B032959614#p4",
+    "DOC-54C9D7B032959614#p5",
+    "DOC-54C9D7B032959614#t2",
+    "DOC-54C9D7B032959614#p8",
+    "DOC-54C9D7B032959614#t8",
+    "DOC-54C9D7B032959614#p12",
+    "DOC-54C9D7B032959614#p13",
+    "DOC-54C9D7B032959614#p14",
+    "DOC-54C9D7B032959614#p16",
+    "DOC-54C9D7B032959614#p17",
+    "DOC-54C9D7B032959614#p19",
+    "DOC-54C9D7B032959614#p24",
+    "DOC-54C9D7B032959614#p27",
+    "DOC-54C9D7B032959614#p28",
+    "DOC-54C9D7B032959614#t11",
+    "DOC-54C9D7B032959614#p36",
+    "DOC-54C9D7B032959614#p43",
+    "DOC-54C9D7B032959614#p46",
+    "DOC-54C9D7B032959614#t27",
+    "DOC-54C9D7B032959614#t29",
+    "DOC-54C9D7B032959614#t30",
+    "DOC-54C9D7B032959614#t42",
+    "DOC-54C9D7B032959614#p78",
+    "DOC-54C9D7B032959614#p79"
+  ],
+  "input_sha": "a5c136504f731ea984acc55423a3323e3962422f6e948d0cadaf492583e78b1b",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-02T21:56:59+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "영업수익이 이전 분기보다 늘었다.",
+      "figures": [
+        "$872 million"
+      ],
+      "quote": "Nabors Industries Ltd. (“Nabors” or the “Company”) (NYSE: NBR) today reported third quarter 2026 operating revenues of $872 million, up 7% sequentially.",
+      "where": "DOC-54C9D7B032959614#p4"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "주주 귀속 순손실이 발생했다.",
+      "figures": [
+        "$11 million"
+      ],
+      "quote": "Net loss attributable to Nabors’ shareholders was $11 million.",
+      "where": "DOC-54C9D7B032959614#p4"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "조정 상각전 영업이익이 이전 분기보다 늘었다.",
+      "figures": [
+        "$246 million"
+      ],
+      "quote": "Adjusted EBITDA was $246 million, up nearly 11% from the second quarter.",
+      "where": "DOC-54C9D7B032959614#p4"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "조정 잉여현금흐름을 기록했다.",
+      "figures": [
+        "$75 million"
+      ],
+      "quote": "Higher profitability, lower capital spending and improved working capital contributed to $75 million in adjusted free cash flow.",
+      "where": "DOC-54C9D7B032959614#p5"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "연간 조정 상각전 영업이익 전망치를 제시했다.",
+      "figures": [
+        "$930 million"
+      ],
+      "quote": "“We anticipate delivering full-year 2026 adjusted EBITDA of approximately $930 million, reaching the upper end of our prior guidance.",
+      "where": "DOC-54C9D7B032959614#p24"
+    },
+    {
+      "what": "limitation",
+      "reason": "metric_not_in_quote",
+      "note_ko": "비 GAAP 재무 지표는 한계가 있으며 단독으로 사용되거나 GAAP 기준 금액을 대체해서는 안 된다.",
+      "figures": [],
+      "quote": "Each of these non-GAAP measures has limitations and therefore should not be used in isolation or as a substitute for the amounts reported in accordance with GAAP.",
+      "where": "DOC-54C9D7B032959614#p46"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

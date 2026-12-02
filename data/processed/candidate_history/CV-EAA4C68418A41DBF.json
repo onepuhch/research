@@ -1,0 +1,157 @@
+{
+  "candidate_id": "CAN-FC7BBBC12A5093CF",
+  "candidate_version": "CV-EAA4C68418A41DBF",
+  "identity": {
+    "entity_id": "NYSE:CRGY",
+    "ticker": "CRGY",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Crescent Energy Company",
+  "industry": "Oil & Gas E&P",
+  "sector": "Energy",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "크레센트 에너지는 원유, 천연가스, 천연가스액을 탐사 및 생산하고 광물 지분을 소유하여 수익을 얻습니다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Crescent Energy Company engages in the exploration and production of crude oil, natural gas, and natural gas liquids in the United States. The company's activities focused in Eagle Ford, Permian, and Uinta Basins. It owns minerals and royalty interests across the U.S. oil and natural gas basins. Crescent Energy Company was founded in 2011 and is headquartered in Houston, Texas."
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "CRGY analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRGY/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-02T21:48:01+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "CRGY daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRGY/history",
+      "published_at": null,
+      "observed_at": "2026-12-02T21:48:01+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "CRGY company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRGY/profile",
+      "published_at": null,
+      "observed_at": "2026-12-02T21:48:01+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-8248216B02ABA81A",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1866175/000186617526000148/exhibit991q32026earningsre.htm",
+      "title": "SEC 8-K EX-99.1",
+      "published_at": null,
+      "filed_at": "2026-11-02",
+      "observed_at": "2026-11-04T06:55:17+00:00",
+      "fields": "8-K EX-99.1"
+    },
+    {
+      "id": "DOC-6994CC44D493B12A",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1866175/000162828026065385/exhibit993-8xkoctober2026.htm",
+      "title": "SEC 8-K EX-99.3",
+      "published_at": null,
+      "filed_at": "2026-10-08",
+      "observed_at": "2026-10-27T05:30:48+00:00",
+      "fields": "8-K EX-99.3"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-4A3E7BA54203EA7C",
+    "input_sha": "4a3e7ba54203ea7cb0b1b89df787af1ef556d4cef309fb11a322348f66b86d8d",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [],
+    "next_check": [
+      "비고 항목에 포함된 거래 비용과 비경상적 비용의 세부 내역은 무엇인가?",
+      "파생상품 관련 손익 변동이 현금흐름에 미치는 영향은 어떻게 되는가?"
+    ],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-8248216B02ABA81A",
+        "title": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1866175/000186617526000148/exhibit991q32026earningsre.htm",
+        "filed_at": "2026-11-02",
+        "observed_at": "2026-11-04T06:55:17+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      },
+      {
+        "document_id": "DOC-6994CC44D493B12A",
+        "title": "EX-99.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1866175/000162828026065385/exhibit993-8xkoctober2026.htm",
+        "filed_at": "2026-10-08",
+        "observed_at": "2026-10-27T05:30:48+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.3"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-02T21:56:59+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 3.04364,
+    "eps_30d": 2.9259,
+    "eps_90d": 2.17956,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 16,
+    "up30": 12,
+    "down30": 0,
+    "pct_90": 39.6,
+    "steady": false,
+    "turnaround": false
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "context_id": "CTX-6F2D86A95C8B0880",
+  "candidate_id": "CAN-71C24817F9DA0FA8",
+  "ticker": "INSW",
+  "issuer_cik": "0001679049",
+  "document_ids": [
+    "DOC-44FEF001AB77C145",
+    "DOC-66CDE89BADA482E2"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-44FEF001AB77C145#t4",
+    "DOC-44FEF001AB77C145#p11",
+    "DOC-44FEF001AB77C145#p14",
+    "DOC-44FEF001AB77C145#p18",
+    "DOC-44FEF001AB77C145#p22",
+    "DOC-44FEF001AB77C145#p23",
+    "DOC-44FEF001AB77C145#p24",
+    "DOC-44FEF001AB77C145#t15",
+    "DOC-44FEF001AB77C145#p60",
+    "DOC-44FEF001AB77C145#t24",
+    "DOC-44FEF001AB77C145#p63",
+    "DOC-66CDE89BADA482E2#t15",
+    "DOC-66CDE89BADA482E2#p58"
+  ],
+  "input_sha": "6f2d86a95c8b0880d5dd6123d53f80a854ae6253fb68c0483734b4983ba25b43",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-02T21:56:59+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "전년 같은 기간보다 순이익이 증가했다",
+      "figures": [
+        "$344 million"
+      ],
+      "quote": "Net income for the third quarter of 2026 was $344 million, or $6.90 per diluted share, compared to net income of $71 million, or $1.42 per diluted share, for the third quarter of 2025.",
+      "where": "DOC-44FEF001AB77C145#DOC-44FEF001AB77C145#p14"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "원유 운반선 부문의 매출이 증가했다",
+      "figures": [
+        "$359 million"
+      ],
+      "quote": "Shipping revenues for the Crude Tankers segment were $359 million for the third quarter of 2026, compared to $96 million for the third quarter of 2025.",
+      "where": "DOC-44FEF001AB77C145#DOC-44FEF001AB77C145#p18"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 주당순이익이 발생했다",
+      "figures": [
+        "$5.84"
+      ],
+      "quote": "Adjusted Net Income per diluted share ; $5.84 ; $1.15 ; $15.65 ; $2.96",
+      "where": "DOC-44FEF001AB77C145#DOC-44FEF001AB77C145#t24"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "현금 지출이나 자본적 지출 요구를 반영하지 않는다",
+      "figures": [],
+      "quote": "(i) EBITDA and Adjusted EBITDA do not reflect our cash expenditures, or future requirements for capital expenditures or contractual commitments;",
+      "where": "DOC-44FEF001AB77C145#DOC-44FEF001AB77C145#p63"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}
