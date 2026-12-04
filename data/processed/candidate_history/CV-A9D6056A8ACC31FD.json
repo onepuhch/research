@@ -1,0 +1,100 @@
+{
+  "candidate_id": "CAN-C7441C81400C10F2",
+  "candidate_version": "CV-A9D6056A8ACC31FD",
+  "identity": {
+    "entity_id": "NYSE:FTW",
+    "ticker": "FTW",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Presidio Production Company",
+  "industry": "Oil & Gas E&P",
+  "sector": "Energy",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "석유와 천연가스를 탐사 및 생산하고 관련 현장 서비스를 제공한다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Presidio Production Company, an independent energy company, engages in the acquisition, development, exploration, and production of oil and natural gas properties in the United States. The company holds operated and non-operated proved developed producing wells that produce oil, natural gas, and natural gas liquids located throughout Texas, Oklahoma, and Kansas. It also provides field services, including compression, FLIR surveys, emissions reduction equipment, tubing scanning, and line locating services, with compression and FLIR surveys. The company is headquartered in Fort Worth, Texas."
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "FTW analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FTW/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-04T01:25:49+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "FTW daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FTW/history",
+      "published_at": null,
+      "observed_at": "2026-12-04T01:25:49+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "FTW company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FTW/profile",
+      "published_at": null,
+      "observed_at": "2026-12-04T01:25:49+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": null,
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 0.53667,
+    "eps_30d": -0.09333,
+    "eps_90d": -0.59,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 3,
+    "up30": 3,
+    "down30": 0,
+    "pct_90": null,
+    "steady": false,
+    "turnaround": true
+  }
+}

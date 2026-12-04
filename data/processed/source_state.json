@@ -20858,7 +20858,7 @@
     "processed_run": "46976966696-1"
   },
   "0001104659-26-129985": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -20874,10 +20874,11 @@
     "content_hash": "9ba28355bfb30773baa8c7ae2d675f2550e0c0d1078988cd008225afe27c3d76",
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
-    "updated_at": "2026-11-20T07:27:25.920393+00:00"
+    "updated_at": "2026-12-04T01:12:01.128390+00:00",
+    "reason": "missing, future, or stale publication date"
   },
   "0001193125-26-469358": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -20888,15 +20889,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/78749/000119312526469358/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/78749/000119312526469358/agys-ex99_1.htm",
       "published_at": "2026-11-20",
-      "raw_text": "AGILYSYS INC (AGYS) (CIK 0000078749) EX-99.1 2026-11-20. Region 92% of Revenue North America 8% of Revenue APAC Plus EMEA Allocation of Revenue Cross Functional $374M - $378M ANNUAL REVENUE 25% ADJUSTED EBITDA/ REVENUE At least 34% YEAR OVER YEAR GROWTH REVENUE July raise to $368M to $373 M Original Guidance $365M to $370M Adjusted EBITDA Original Guidance of 24% SUBSCRIPTION REVENUE July raise to at least 32% year over year growth Original guidance of at least 30% year over year growth FY27 Annual Guidance – RAISED Revenue Guidance October CY2026 FINANCIAL OVERVIEW Share Price (11/10/26) $124.15 Diluted Shares Outstanding 28.6M Diluted Market Capitalization $3,545.4M Cash (as of 09/30/26) $137.6M Debt (as of 09/30/26) $17.2M Enterprise Value $3,425.0M Revenue $344.4M Gross Profit $219.6M Adjusted EBITDA^ $81.2M Earnings per Share $1.55 EV/Revenue 9.9x EV/Gross Profit 15.6x Recurring Revenue* As % of Total Revenue 66% Subscription Revenue* As % of Recurring Revenue 69% Services Revenue* As % of Total Revenue 22% Subscription Revenue Growth Y/Y* 27% New Customer Count* 65 Financial Metrics and Valuation* Business Metrics (as of 9/30/26) Evolving Business, Evolving P&L ^Non-GAAP measure, see reconciliation on slide 23."
+      "raw_text": "AGILYSYS INC (AGYS) (CIK 0000078749) EX-99.1 2026-11-20. Region 92% of Revenue North America 8% of Revenue APAC Plus EMEA Allocation of Revenue Cross Functional $374M - $378M ANNUAL REVENUE 25% ADJUSTED EBITDA/ REVENUE At least 34% YEAR OVER YEAR GROWTH REVENUE July raise to $368M to $373 M Original Guidance $365M to $370M Adjusted EBITDA Original Guidance of 24% SUBSCRIPTION REVENUE July raise to at least 32% year over year growth Original guidance of at least 30% year over year growth FY27 Annual Guidance – RAISED Revenue Guidance October CY2026 FINANCIAL OVERVIEW Share Price (11/10/26) $124.15 Diluted Shares Outstanding 28.6M Diluted Market Capitalization $3,545.4M Cash (as of 09/30/26) $137.6M Debt (as of 09/30/26) $17.2M Enterprise Value $3,425.0M Revenue $344.4M Gross Profit $219.6M Adjusted EBITDA^ $81.2M Earnings per Share $1.55 EV/Revenue 9.9x EV/Gross Profit 15.6x Recurring Revenue* As % of Total Revenue 66% Subscription Revenue* As % of Recurring Revenue 69% Services Revenue* As % of Total Revenue 22% Subscription Revenue Growth Y/Y* 27% New Customer Count* 65 Financial Metrics and Valuation* Business Metrics (as of 9/30/26) Evolving Business, Evolving P&L ^Non-GAAP measure, see reconciliation on slide 23.",
+      "_model_response": {
+        "evidence_quote": "FY27 Annual Guidance – RAISED Revenue Guidance October CY2026 FINANCIAL OVERVIEW Share Price (11/10/26) $124.15 Diluted Shares Outstanding 28.6M Diluted Market Capitalization $3,545.4M Cash (as of 09/30/26) $137.6M Debt (as of 09/30/26) $17.2M Enterprise Value $3,425.0M Revenue $344.4M Gross Profit $219.6M Adjusted EBITDA^ $81.2M Earnings per Share $1.55 EV/Revenue 9.9x EV/Gross Profit 15.6x Recurring Revenue* As % of Total Revenue 66% Subscription Revenue* As % of Recurring Revenue 69% Services Revenue* As % of Total Revenue 22% Subscription Revenue Growth Y/Y* 27% New Customer Count* 65 Financial Metrics and Valuation* Business Metrics (as of 9/30/26)",
+        "axes_evidence": {
+          "underfollowed_pure_play": "AGILYSYS INC (AGYS) (CIK 0000078749) EX-99.1 2026-11-20. Region 92% of Revenue North America 8% of Revenue APAC Plus EMEA Allocation of Revenue Cross Functional $374M - $378M ANNUAL REVENUE",
+          "earnings_leverage": "Allocation of Revenue Cross Functional $374M - $378M ANNUAL REVENUE 25% ADJUSTED EBITDA/ REVENUE At least 34% YEAR OVER YEAR GROWTH REVENUE July raise to $368M to $373 M Original Guidance $365M to $370M",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "FY27 Annual Guidance – RAISED Revenue Guidance October CY2026 FINANCIAL OVERVIEW ... July raise to $368M to $373 M Original Guidance $365M to $370M",
+          "catalyst_visibility": "FY27 Annual Guidance – RAISED Revenue Guidance October CY2026 FINANCIAL OVERVIEW Share Price (11/10/26) $124.15"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "Hospitality Software",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "AGYS",
+        "theme": "Hospitality Software",
+        "signal_type": "가이던스상향",
+        "what_happened": "Agilysys가 연간 매출 및 구독 매출 가이던스를 상향 조정했다.",
+        "why_it_matters": "회사의 실적 전망이 좋아지고 있음을 보여주어 향후 이익 성장 기대를 높인다.",
+        "what_to_watch": [
+          "구독 매출 성장률",
+          "조정 EBITDA 마진"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 2,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 5,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "가이던스: 기업이 향후 예상되는 매출이나 실적을 시장에 미리 알려주는 지표입니다."
+      }
     },
     "content_hash": "6d09c0c6b97cd2d15ab6724350f065de1d93e6c06064499ff09c2fef2b9bcc79",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-21T07:22:21.950804+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-04T01:12:05+00:00",
+    "signal_id": "SIG-0979",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-04",
+    "processed_run": "47241041439-1"
   },
   "0001868941-26-000056": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -20907,15 +20949,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000056/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000056/flncq4andfullfy26earningsp.htm",
       "published_at": "2026-11-23",
-      "raw_text": "Fluence Energy, Inc. (FLNC) (CIK 0001868941) EX-99.1 2026-11-23. The Company's newly constituted executive management team continues to work diligently to both sharpen execution and maintain current momentum on order intake, driven by Smartstack's differentiated technology, high energy density, and modular architecture. Fiscal Year 2026 Financial Highlights • Order intake of more than $6.2 billion for fiscal year 2026 including $3.5 billion signed during the fourth quarter, more than double the levels of fourth quarter and fiscal year 2025 respectively, and representing the largest amounts in the Company's history. All statements other than statements of historical facts contained in this press release and on our earnings call are intended to be forward-looking statements, including, without limitation, statements regarding the Company's future results of operations and financial position, including expectations regarding revenue growth and cash generation, operational performance, the Company's transformation strategy and its expected benefit, expectations related to backlog, pipeline, order intake, and contracted backlog, expectations regarding Smartstack and other new product offerings, expectations regarding customer demand for Company products and solutions, expectations regarding our contract manufacturing partners and related facilities, potential impact from delays in ramp up of production facilities, associated project delays, and cost overruns, and beliefs, assumptions, prospects, plans and objectives of management and timing associated therewith. These forward-looking statements are subject to a number of risks, uncertainties and other important factors that could cause actual results to differ materially from those in the forward-looking statements, including, but are not limited to, manufacturing delays, supply chain disruptions, quality issues and production constraints; the development, delivery, installation, commissioning and interconnection of ener"
+      "raw_text": "Fluence Energy, Inc. (FLNC) (CIK 0001868941) EX-99.1 2026-11-23. The Company's newly constituted executive management team continues to work diligently to both sharpen execution and maintain current momentum on order intake, driven by Smartstack's differentiated technology, high energy density, and modular architecture. Fiscal Year 2026 Financial Highlights • Order intake of more than $6.2 billion for fiscal year 2026 including $3.5 billion signed during the fourth quarter, more than double the levels of fourth quarter and fiscal year 2025 respectively, and representing the largest amounts in the Company's history. All statements other than statements of historical facts contained in this press release and on our earnings call are intended to be forward-looking statements, including, without limitation, statements regarding the Company's future results of operations and financial position, including expectations regarding revenue growth and cash generation, operational performance, the Company's transformation strategy and its expected benefit, expectations related to backlog, pipeline, order intake, and contracted backlog, expectations regarding Smartstack and other new product offerings, expectations regarding customer demand for Company products and solutions, expectations regarding our contract manufacturing partners and related facilities, potential impact from delays in ramp up of production facilities, associated project delays, and cost overruns, and beliefs, assumptions, prospects, plans and objectives of management and timing associated therewith. These forward-looking statements are subject to a number of risks, uncertainties and other important factors that could cause actual results to differ materially from those in the forward-looking statements, including, but are not limited to, manufacturing delays, supply chain disruptions, quality issues and production constraints; the development, delivery, installation, commissioning and interconnection of ener",
+      "_model_response": {
+        "evidence_quote": "Fiscal Year 2026 Financial Highlights • Order intake of more than $6.2 billion for fiscal year 2026 including $3.5 billion signed during the fourth quarter, more than double the levels of fourth quarter and fiscal year 2025 respectively, and representing the largest amounts in the Company's history.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Order intake of more than $6.2 billion for fiscal year 2026 including $3.5 billion signed during the fourth quarter, more than double the levels of fourth quarter and fiscal year 2025 respectively",
+          "earnings_leverage": "Order intake of more than $6.2 billion for fiscal year 2026 including $3.5 billion signed during the fourth quarter, more than double the levels",
+          "supply_demand_tightness": "driven by Smartstack's differentiated technology, high energy density, and modular architecture.",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "Order intake of more than $6.2 billion for fiscal year 2026 including $3.5 billion signed during the fourth quarter"
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "Energy Storage Systems",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "FLNC",
+        "theme": "Energy Storage",
+        "signal_type": "수주/백로그",
+        "what_happened": "플루언스 에너지가 2026 회계연도에 사상 최대 규모인 62억 달러 이상의 수주를 기록했으며, 4분기에만 전년 동기 대비 두 배 이상인 3.5기달러를 달성했다.",
+        "why_it_matters": "에너지 저장 장치(ESS)에 대한 강력한 수요를 증명하며, 향후 매출 성장을 이끌 수주 잔고가 크게 쌓이고 있음을 보여준다.",
+        "what_to_watch": "1. 차기 분기 수주 잔고(Backlog) 추이\n2. 생산 시설 증설 및 공급망 제약 여부",
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 0,
+          "revision_momentum": 1,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 7,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "수주(Order intake): 고객으로부터 주문을 받아 계약이 성사된 금액으로, 향후 매출을 가늠하는 선행 지표입니다."
+      }
     },
     "content_hash": "4830eab0c1798adc0dbdd9b5239d8ef5773a954aac82f277d1ec9206d2349d1a",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-24T10:03:18.178905+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-04T01:12:13+00:00",
+    "signal_id": "SIG-0980",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-04",
+    "processed_run": "47241041439-1"
   },
   "0001493152-26-053832": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -20926,15 +21006,54 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226053832/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226053832/ex99-1.htm",
       "published_at": "2026-11-23",
-      "raw_text": "Vertical Data Inc. (VDTA) (CIK 0002033264) EX-99.1 2026-11-23. data center capacity expansion. EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Vertical Data Completes 4.7 MW Swedish Data Center Transaction Through Vertical Edge Joint Venture Transaction marks Vertical Edge’s Nordic expansion alongside a major global institutional investment partner LAS VEGAS, NV / ACCESS Newswire / November 23, 2026 / Vertical Data Inc. (OTCQB: VDTA) (“Vertical Data” or the “Company”), a vertically integrated AI infrastructure company providing GPU financing, AI hardware, sovereign cloud and edge data center solutions, today announced that it has completed a transaction bringing its recently acquired 4.7 MW data center project in central Sweden into a joint venture involving Vertical Edge and affiliates of a major global private equity investment firm. Vertical Edge is the Company’s data center investment and development platform, through which it participates in the ownership, development, leasing and management of data center projects in North America and Europe. The transaction follows Vertical Data’s September 2026 acquisition of the Hamre property for approximately $6.2 million and advances the Company’s strategy of sourcing data center assets and partnering with institutional investors to pursue their development through the Vertical Edge platform. The transaction included the sale of a 95% interest in the Hamre project company by Vertical Data’s majority-owned Swedish subsidiary, which retained the remaining 5%. In connection with the transaction, Vertical Data and its subsidiary received approximately $5.8 million in cash, including amounts received in September 2026. “Through Vertical Edge, we are building a portfolio of data center investment and development opportunities across major markets in North America and Europe. Bringing our Swedish project into a joint venture with a major institutional investment partner advances this strategy and establishes a foundation for pursuing"
+      "raw_text": "Vertical Data Inc. (VDTA) (CIK 0002033264) EX-99.1 2026-11-23. data center capacity expansion. EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Vertical Data Completes 4.7 MW Swedish Data Center Transaction Through Vertical Edge Joint Venture Transaction marks Vertical Edge’s Nordic expansion alongside a major global institutional investment partner LAS VEGAS, NV / ACCESS Newswire / November 23, 2026 / Vertical Data Inc. (OTCQB: VDTA) (“Vertical Data” or the “Company”), a vertically integrated AI infrastructure company providing GPU financing, AI hardware, sovereign cloud and edge data center solutions, today announced that it has completed a transaction bringing its recently acquired 4.7 MW data center project in central Sweden into a joint venture involving Vertical Edge and affiliates of a major global private equity investment firm. Vertical Edge is the Company’s data center investment and development platform, through which it participates in the ownership, development, leasing and management of data center projects in North America and Europe. The transaction follows Vertical Data’s September 2026 acquisition of the Hamre property for approximately $6.2 million and advances the Company’s strategy of sourcing data center assets and partnering with institutional investors to pursue their development through the Vertical Edge platform. The transaction included the sale of a 95% interest in the Hamre project company by Vertical Data’s majority-owned Swedish subsidiary, which retained the remaining 5%. In connection with the transaction, Vertical Data and its subsidiary received approximately $5.8 million in cash, including amounts received in September 2026. “Through Vertical Edge, we are building a portfolio of data center investment and development opportunities across major markets in North America and Europe. Bringing our Swedish project into a joint venture with a major institutional investment partner advances this strategy and establishes a foundation for pursuing",
+      "_model_response": {
+        "evidence_quote": "Vertical Data Completes 4.7 MW Swedish Data Center Transaction Through Vertical Edge Joint Venture Transaction marks Vertical Edge’s Nordic expansion alongside a major global institutional investment partner LAS VEGAS, NV / ACCESS Newswire / November 23, 2026 / Vertical Data Inc. (OTCQB: VDTA) (“Vertical Data” or the “Company”), a vertically integrated AI infrastructure company providing GPU financing, AI hardware, sovereign cloud and edge data center solutions, today announced that it has completed a transaction bringing its recently acquired 4.7 MW data center project in central Sweden into a joint venture involving Vertical Edge and affiliates of a major global private equity investment firm.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Vertical Data Inc. (OTCQB: VDTA) (“Vertical Data” or the “Company”), a vertically integrated AI infrastructure company providing GPU financing, AI hardware, sovereign cloud and edge data center solutions",
+          "earnings_leverage": "In connection with the transaction, Vertical Data and its subsidiary received approximately $5.8 million in cash, including amounts received in September 2026.",
+          "supply_demand_tightness": "Vertical Data Completes 4.7 MW Swedish Data Center Transaction Through Vertical Edge Joint Venture",
+          "structural_ai_demand": "vertically integrated AI infrastructure company providing GPU financing, AI hardware, sovereign cloud and edge data center solutions",
+          "revision_momentum": "",
+          "catalyst_visibility": "Transaction marks Vertical Edge’s Nordic expansion alongside a major global institutional investment partner"
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "Data Center Capacity",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "VDTA",
+        "theme": "AI 인프라 및 데이터센터",
+        "signal_type": "CAPEX",
+        "what_happened": "Vertical Data가 스웨덴에 4.7MW 규모의 데이터센터 프로젝트를 글로벌 대형 사모펀드와의 합작법인(JV)으로 이전하는 거래를 완료하고 약 580만 달러의 현금을 확보함.",
+        "why_it_matters": "AI 인프라 수요가 급증하는 가운데, 대형 기관 투자자와의 파트너십을 통해 자본 효율성을 높이며 데이터센터 자산 개발 및 확장 전략을 실행하고 있음을 보여줍니다.",
+        "what_to_watch": [
+          "추가적인 북미 및 유럽 데이터센터 JV 확장 여부",
+          "확보한 현금의 AI 인프라 재투자 속도"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 2,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 6,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "데이터센터 JV(합작법인): 두 개 이상의 회사가 공동으로 자금을 출자하여 데이터센터 사업을 추진하는 형태입니다. CAPEX: 미래의 이익을 창출하기 위해 지출하는 자본적 지출을 의미합니다."
+      }
     },
     "content_hash": "914c96cab9bfc38a08c3d6de627488d4a16c667021f56ecafd6abcdbcf8e9c91",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-24T10:03:18.178905+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-04T01:12:20+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0000088941-26-000045": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -20945,15 +21064,54 @@
       "url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000045/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000045/smtc-10252026x8k991.htm",
       "published_at": "2026-11-23",
-      "raw_text": "SEMTECH CORP (SMTC) (CIK 0000088941) EX-99.1 2026-11-23. \"We expect that momentum to continue into Q4 and fiscal year 2028, broadly supported by the record backlog in our FiberEdge, CopperEdge and photonics solutions. EX-99.1 2 smtc-10252026x8k991.htm EX-99.1 Document Exhibit 99.1 FOR IMMEDIATE RELEASE Contact: Mitch Haws Semtech Corporation webir@semtech.com Semtech Announces Third Quarter of Fiscal Year 2027 Results • Record net sales of $423.0 million, up 24% sequentially and up 58% year-over-year • GAAP gross margin of 58.6% and Non-GAAP adjusted gross margin of 59.3% • GAAP operating margin of 26.3% and record Non-GAAP adjusted operating margin of 33.0% • GAAP diluted earnings per share of $0.97 and record Non-GAAP adjusted diluted earnings per share of $1.17 CAMARILLO, Calif., November 23, 2026—Semtech Corporation (Nasdaq: SMTC), a leading provider of high-performance semiconductors powering AI data center networking and intelligent, connected Internet of Things (\"IoT\") devices worldwide, announced today unaudited financial results for its third quarter of fiscal year 2027, which ended October 25, 2026. \"The Semtech team delivered another quarter of record financial results, driven by significant business growth across our broad data center portfolio and LoRa,\" said Hong Hou, president and chief executive officer. \"We expect that momentum to continue into Q4 and fiscal year 2028, broadly supported by the record backlog in our FiberEdge, CopperEdge and photonics solutions. We believe the industry’s increasing demand to move more data with less power positions Semtech as a trusted partner for the signal integrity challenges of each new generation of AI infrastructure.\" \"Third quarter results demonstrate the operating leverage underpinning the financial framework we introduced at our Analyst Day,\" said Mark Lin, executive vice president and chief financial officer. \"Revenue growth and disciplined investment delivered record adjusted operating margin, adjusted EBI"
+      "raw_text": "SEMTECH CORP (SMTC) (CIK 0000088941) EX-99.1 2026-11-23. \"We expect that momentum to continue into Q4 and fiscal year 2028, broadly supported by the record backlog in our FiberEdge, CopperEdge and photonics solutions. EX-99.1 2 smtc-10252026x8k991.htm EX-99.1 Document Exhibit 99.1 FOR IMMEDIATE RELEASE Contact: Mitch Haws Semtech Corporation webir@semtech.com Semtech Announces Third Quarter of Fiscal Year 2027 Results • Record net sales of $423.0 million, up 24% sequentially and up 58% year-over-year • GAAP gross margin of 58.6% and Non-GAAP adjusted gross margin of 59.3% • GAAP operating margin of 26.3% and record Non-GAAP adjusted operating margin of 33.0% • GAAP diluted earnings per share of $0.97 and record Non-GAAP adjusted diluted earnings per share of $1.17 CAMARILLO, Calif., November 23, 2026—Semtech Corporation (Nasdaq: SMTC), a leading provider of high-performance semiconductors powering AI data center networking and intelligent, connected Internet of Things (\"IoT\") devices worldwide, announced today unaudited financial results for its third quarter of fiscal year 2027, which ended October 25, 2026. \"The Semtech team delivered another quarter of record financial results, driven by significant business growth across our broad data center portfolio and LoRa,\" said Hong Hou, president and chief executive officer. \"We expect that momentum to continue into Q4 and fiscal year 2028, broadly supported by the record backlog in our FiberEdge, CopperEdge and photonics solutions. We believe the industry’s increasing demand to move more data with less power positions Semtech as a trusted partner for the signal integrity challenges of each new generation of AI infrastructure.\" \"Third quarter results demonstrate the operating leverage underpinning the financial framework we introduced at our Analyst Day,\" said Mark Lin, executive vice president and chief financial officer. \"Revenue growth and disciplined investment delivered record adjusted operating margin, adjusted EBI",
+      "_model_response": {
+        "evidence_quote": "Semtech Announces Third Quarter of Fiscal Year 2027 Results • Record net sales of $423.0 million, up 24% sequentially and up 58% year-over-year • GAAP gross margin of 58.6% and Non-GAAP adjusted gross margin of 59.3% • GAAP operating margin of 26.3% and record Non-GAAP adjusted operating margin of 33.0% • GAAP diluted earnings per share of $0.97 and record Non-GAAP adjusted diluted earnings per share of $1.17 ... We expect that momentum to continue into Q4 and fiscal year 2028, broadly supported by the record backlog in our FiberEdge, CopperEdge and photonics solutions.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Semtech Corporation (Nasdaq: SMTC), a leading provider of high-performance semiconductors powering AI data center networking and intelligent, connected Internet of Things (\"IoT\") devices worldwide",
+          "earnings_leverage": "Record net sales of $423.0 million, up 24% sequentially and up 58% year-over-year ... record Non-GAAP adjusted operating margin of 33.0%",
+          "supply_demand_tightness": "We expect that momentum to continue into Q4 and fiscal year 2028, broadly supported by the record backlog in our FiberEdge, CopperEdge and photonics solutions.",
+          "structural_ai_demand": "powering AI data center networking and intelligent, connected Internet of Things (\"IoT\") devices worldwide ... industry’s increasing demand to move more data with less power positions Semtech as a trusted partner for the signal integrity challenges of each new generation of AI infrastructure.",
+          "revision_momentum": "We expect that momentum to continue into Q4 and fiscal year 2028, broadly supported by the record backlog in our FiberEdge, CopperEdge and photonics solutions.",
+          "catalyst_visibility": "We expect that momentum to continue into Q4 and fiscal year 2028, broadly supported by the record backlog in our FiberEdge, CopperEdge and photonics solutions."
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "AI Data Center Connectivity / Signal Integrity",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "SMTC",
+        "theme": "AI 인프라 및 광학 솔루션",
+        "signal_type": "수주/백로그",
+        "what_happened": "셈테크가 3분기 역대 최대 순매출과 영업이익을 기록하고, 광대역 및 포토닉스 솔루션의 사상 최대 백로그를 바탕으로 향후 실적 성장 지속을 전망했다.",
+        "why_it_matters": "AI 데이터 센터의 고속 데이터 전송 및 전력 효율화 요구 속에서 핵심 연결 솔루션의 수주가 급증하며 수익성 레버리지가 본격화되고 있음을 보여준다.",
+        "what_to_watch": [
+          "FiberEdge 및 CopperEdge 제품군의 백로그 추이",
+          "4분기 및 FY2028 가이던스 달성 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 2,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 11,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "백로그(Backlog): 앞으로 들어올 주문 잔고로, 향후 매출 성장을 가늠하는 선행 지표입니다. 영업 레버리지(Operating Leverage): 매출이 늘어날 때 고정비 효과로 이익이 더 큰 폭으로 증가하는 현상입니다."
+      }
     },
     "content_hash": "7ec506dea5140018aa31f121074c0d29c88eee88b186f68cc50e2571816f5ca1",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-24T10:03:18.178905+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-04T01:12:27+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0001628280-26-075497": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -20964,12 +21122,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1840780/000162828026075497/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1840780/000162828026075497/earningsrelease-20260930.htm",
       "published_at": "2026-11-23",
-      "raw_text": "Local Bounti Corporation/DE (LOCL, LOCLW) (CIK 0001840780) EX-99.1 2026-11-23. Additional capacity at the Texas facility to be acquired is expected to support growth as that capacity becomes sold out. and Local Bounti's ability to comply therewith; the risk that the concentrated ownership of our common stock will prevent other stockholders from influencing significant decisions; the dilutive effect of the conversion or exercise of outstanding and newly issued convertible notes, warrants, and other securities; the risk that Local Bounti may never achieve or sustain profitability; the risk that Local Bounti could fail to effectively manage its future growth; Local Bounti's ability to complete the build out of its current or additional facilities in the future; Local Bounti's reliance on third parties for construction, the risk of delays relating to material delivery and supply chains, and fluctuating material prices; Local Bounti's ability to scale its operations and decrease its cost of goods sold over time; the potential for damage to or problems with Local Bounti's facilities; the impact that current or future acquisitions, investments or expansions of scope of existing relationships have on Local Bounti's business, financial condition, and results of operations; unknown liabilities that may be assumed in acquisitions; the risk that the planned acquisition of the Revol Greens facilities may not close on the expected timeline or at all, including due to the failure to satisfy closing conditions or to obtain required financing or third-party consents; Local Bounti's ability to realize the anticipated benefits of the planned acquisition, including, without limitation, the risk that run-rate revenue may not be sustained and that additional capacity may not be sold out as expected; the additional indebtedness and interest obligations to be incurred to finance the planned acquisition; Local Bounti's ability to attract and retain qualified employees; Local Bounti's abilit"
+      "raw_text": "Local Bounti Corporation/DE (LOCL, LOCLW) (CIK 0001840780) EX-99.1 2026-11-23. Additional capacity at the Texas facility to be acquired is expected to support growth as that capacity becomes sold out. and Local Bounti's ability to comply therewith; the risk that the concentrated ownership of our common stock will prevent other stockholders from influencing significant decisions; the dilutive effect of the conversion or exercise of outstanding and newly issued convertible notes, warrants, and other securities; the risk that Local Bounti may never achieve or sustain profitability; the risk that Local Bounti could fail to effectively manage its future growth; Local Bounti's ability to complete the build out of its current or additional facilities in the future; Local Bounti's reliance on third parties for construction, the risk of delays relating to material delivery and supply chains, and fluctuating material prices; Local Bounti's ability to scale its operations and decrease its cost of goods sold over time; the potential for damage to or problems with Local Bounti's facilities; the impact that current or future acquisitions, investments or expansions of scope of existing relationships have on Local Bounti's business, financial condition, and results of operations; unknown liabilities that may be assumed in acquisitions; the risk that the planned acquisition of the Revol Greens facilities may not close on the expected timeline or at all, including due to the failure to satisfy closing conditions or to obtain required financing or third-party consents; Local Bounti's ability to realize the anticipated benefits of the planned acquisition, including, without limitation, the risk that run-rate revenue may not be sustained and that additional capacity may not be sold out as expected; the additional indebtedness and interest obligations to be incurred to finance the planned acquisition; Local Bounti's ability to attract and retain qualified employees; Local Bounti's abilit",
+      "_model_response": {
+        "evidence_quote": "Additional capacity at the Texas facility to be acquired is expected to support growth as that capacity becomes sold out. and Local Bounti's ability to comply therewith; the risk that the concentrated ownership of our common stock will prevent other stockholders from influencing significant decisions; the dilutive effect of the conversion or exercise of outstanding and newly issued convertible notes, warrants, and other securities; the risk that Local Bounti may never achieve or sustain profitability; the risk that Local Bounti could fail to effectively manage its future growth; Local Bounti's ability to complete the build out of its current or additional facilities in the future; Local Bounti's reliance on third parties for construction, the risk of delays relating to material delivery and supply chains, and fluctuating material prices; Local Bounti's ability to scale its operations and decrease its cost of goods sold over time; the potential for damage to or problems with Local Bounti's facilities; the impact that current or future acquisitions, investments or expansions of scope of existing relationships have on Local Bounti's business, financial condition, and results of operations; unknown liabilities that may be assumed in acquisitions; the risk that the planned acquisition of the Revol Greens facilities may not close on the expected timeline or at all, including due to the failure to satisfy closing conditions or to obtain required financing or third-party consents; Local Bounti's ability to realize the anticipated benefits of the planned acquisition, including, without limitation, the risk that run-rate revenue may not be sustained and that additional capacity may not be sold out as expected;",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "planned",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "해당 공시 원문은 인수합병 및 증설 계획과 관련된 전형적인 위험 요소(Risk Factors)를 나열한 내용으로, 확정된 수주나 구체적인 실적 변동의 조기 지표로 보기 어렵습니다.",
+        "subject": "Local Bounti Corporation",
+        "theme": "스마트팜",
+        "signal_type": "기타",
+        "what_happened": "Local Bounti가 텍사스 시설 및 Revol Greens 시설 인수를 계획하며 이에 따른 성장 기대와 리스크 요인을 공시했습니다.",
+        "why_it_matters": "인수와 증설 계획은 장기적 성장에 중요하나, 자금 조달 및 인수 완료 여부가 불확실한 일반적인 리스크 안내 문구입니다.",
+        "what_to_watch": [
+          "인수 완료 여부",
+          "추가 생산 시설의 가동 및 판매율"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "위험 요소(Risk Factors): 기업이 직면할 수 있는 잠재적인 사업상 위험을 투자자에게 경고하기 위해 공시하는 항목입니다."
+      },
+      "_reject_reason": "해당 공시 원문은 인수합병 및 증설 계획과 관련된 전형적인 위험 요소(Risk Factors)를 나열한 내용으로, 확정된 수주나 구체적인 실적 변동의 조기 지표로 보기 어렵습니다."
     },
     "content_hash": "9faa5b0abe30e96e5eaa59268bc1234898b42cf33b256fc4088f1ab1fd9aee01",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-11-24T10:03:18.178905+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-04T01:12:35+00:00",
+    "reason": "해당 공시 원문은 인수합병 및 증설 계획과 관련된 전형적인 위험 요소(Risk Factors)를 나열한 내용으로, 확정된 수주나 구체적인 실적 변동의 조기 지표로 보기 어렵습니다.",
+    "processed_day": "2026-12-04",
+    "processed_run": "47241041439-1"
   },
   "0001493152-26-053600": {
     "status": "deferred",
@@ -21567,5 +21766,81 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-02T21:41:50.046355+00:00"
+  },
+  "0001193125-26-485982": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001193125-26-485982",
+      "entity_id": "CIK:0000813298",
+      "source_role": "candidate",
+      "title": "DESTINATION XL GROUP, INC. (DXLG) (CIK 0000813298) EX-99.1 2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/dxlg-ex99_1.htm",
+      "published_at": "2026-12-03",
+      "raw_text": "DESTINATION XL GROUP, INC. (DXLG) (CIK 0000813298) EX-99.1 2026-12-03. Strategic Priorities Our “Fit for Growth” strategy has one overarching objective: driving traffic to our stores and digital channels by acquiring new customers, reactivating lapsed customers and retaining our best customers, positioning the Company for sustainable, profitable growth. The strategy brings together four interconnected priorities: supercharging our fit authority, fueling growth through our private brands and relevant national brands, building brand awareness and evolving our go-to-market strategy, and driving new customer acquisition. 2 Driving New Customer Acquisition Customer acquisition and reactivation are the intended outcomes of the other three priorities working together. Forward-Looking Statements Certain statements and information contained in this press release constitute forward-looking statements under the federal securities laws, including statements regarding our belief that our third quarter results reflected encouraging momentum in September and reflected improvements in conversion and higher dollars per transaction, and that traffic softened in October across both our stores and digital channels, driven by several macroeconomic factors beyond our control that created pressure on sales and brought our third quarter results in line with our trends from the first half of the year; our belief that our highest priority is reversing the decline in traffic; our intention to increase targeted marketing investments to attract new and returning customers while continuing to manage inventory, margins, expenses, and cash with discipline; our belief that we have a strong foundation built on our brand, a loyal customer base, and a clear understanding of our customers’ priorities; our belief that the steps DXL has taken to transform our operating model, drive operational efficiencies, strengthen our balance sheet, and invest in technology have the Company well positioned to advance"
+    },
+    "content_hash": "cade4a62449e0f87fbbf4589c31971c6c54579681295452151ea22184bcaf8da",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-04T01:12:01.128390+00:00"
+  },
+  "0001856437-26-000029": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001856437-26-000029",
+      "entity_id": "CIK:0001856437",
+      "source_role": "candidate",
+      "title": "Victoria's Secret & Co. (VSXY) (CIK 0001856437) EX-99.1 2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
+      "published_at": "2026-12-03",
+      "raw_text": "Victoria's Secret & Co. (VSXY) (CIK 0001856437) EX-99.1 2026-12-03. We continued to grow our customer file, with strong new customer acquisition and positive trends in retention and engagement. EX-99.1 2 ex991vsxyq32026earningsrel.htm PRESS RELEASE Document Exhibit 99.1 Victoria’s Secret & Co. Reports Third Quarter 2026 Results • Net Sales Increased 11% to $1.637 Billion, Exceeding Guidance • Operating Income Increased to $12 Million; Adjusted Operating Income of $18 Million Near High-End of Guidance • VS&Co Raises Full Year 2026 Net Sales Guidance Reynoldsburg, Ohio (December 3, 2026) — Victoria’s Secret & Co. (“VS&Co” or the “Company”) (NYSE: VSXY) today reported financial results for the third quarter ended October 31, 2026. Hillary Super, VS&Co Chief Executive Officer, said, “We delivered our sixth consecutive quarter of comparable sales growth, with broad-based strength across Victoria’s Secret, PINK and Beauty, and across channels, geographies and customer cohorts. We continued to grow our customer file, with strong new customer acquisition and positive trends in retention and engagement. These results reflect our progress against our Path to Potential strategy and our continued focus on compelling product, innovative fashion and emotionally impactful storytelling that resonates with our global customer base.” Ms. Super added, “The Victoria’s Secret Fashion Show once again put our brands at the center of the cultural conversation and translated into tangible business results. The outstanding global response demonstrated the enduring power of our brands to connect with customers across generations through a shared celebration of confidence and glamour. That momentum led to a strong Black Friday weekend across our stores and digital business. While the customer is being thoughtful about when and where they spend their time and money, they are decisively choosing our brands during the shopping moments that matter most. Looking ahead, we are raising our full year "
+    },
+    "content_hash": "46e6ab57da58d0079e496e53a61535397c3d4a5475b229b64c6145794668193f",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-04T01:12:01.128390+00:00"
+  },
+  "0001193125-26-485898": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001193125-26-485898",
+      "entity_id": "CIK:0000799288",
+      "source_role": "candidate",
+      "title": "LANDS' END, INC. (LE) (CIK 0000799288) EX-99.1 2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/le-ex99_1.htm",
+      "published_at": "2026-12-03",
+      "raw_text": "LANDS' END, INC. (LE) (CIK 0000799288) EX-99.1 2026-12-03. We delivered strong Black Friday and Cyber Monday performance with new customer acquisition increasing significantly year over year. EX-99.1 2 le-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 Lands’ End Announces Third Quarter Fiscal 2026 Results DODGEVILLE, Wis., December 3, 2026 (GLOBE NEWSWIRE) – Lands’ End, Inc. (NASDAQ: LE) today announced financial results for the third quarter ended October 30, 2026. Charlie Cole, Chief Executive Officer, stated, “With a challenging third quarter behind us, I’m pleased with the momentum we’re seeing as we enter the holiday season. We delivered strong Black Friday and Cyber Monday performance with new customer acquisition increasing significantly year over year. Our more personalized approach to customer engagement is also resonating strongly, giving us real confidence that the changes we’re making are driving meaningful progress across the business. We’re building a more modern, customer-focused Lands’ End by sharpening our marketing, improving how we operate, and investing in technology that makes us more effective. We have a strong foundation and significant opportunities ahead, and we are focused on building on this momentum to position Lands’ End for sustainable growth.” Third Quarter Financial Highlights • Net revenue was $298.8 million for the third quarter of 2026, a decrease of $18.7 million or 5.9% from $317.5 million during the third quarter of 2025. • U.S. Digital Segment Net revenue was $264.4 million for the third quarter of 2026, a decrease of $13.1 million or 4.7% from $277.5 million in the third quarter of 2025. • U.S. eCommerce Net revenue was $168.5 million for the third quarter of 2026, a decrease of $11.3 million or 6.3% from $179.8 million in the third quarter of 2025. The decrease was primarily driven by a slower start to the holiday selling season and warmer October weather, which delayed demand for seasonal cold-weather product. • Outfitters Net reve"
+    },
+    "content_hash": "2529fd49cc072f4fc65c7470ea4705cf8b3e09d3df9d046b7a4231a876115613",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-04T01:12:01.128390+00:00"
+  },
+  "0001104659-26-134303": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-134303",
+      "entity_id": "CIK:0000828146",
+      "source_role": "candidate",
+      "title": "INTERLINK ELECTRONICS INC (LINK) (CIK 0000828146) EX-2.1 2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/828146/000110465926134303/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/828146/000110465926134303/tm2631190d1_ex2-1.htm",
+      "published_at": "2026-12-03",
+      "raw_text": "INTERLINK ELECTRONICS INC (LINK) (CIK 0000828146) EX-2.1 2026-12-03. (c) There exists no present condition or state of facts or circumstances that, individually or in the aggregate, would constitute a Material Adverse Effect to the Company or prevent the Company from conducting its business after the consummation of the transactions contemplated by this Agreement and the Transaction Documents in substantially the same manner in which such business has heretofore been conducted other than cyclical changes in the industries the Company serves, the occurrence of a “Black Swan” event, availability of key base metals at reasonable prices and lead times used to manufacture the Company’s products, issues related to power, including quality, consistency, disturbances, or adverse power allocations, changes in government policy (including tariffs), shifts in consumer demand, shifts in customer preferences, labor shortages, closures or customer relocations to other countries, customers moving orders away from the Company to suppliers in lower cost manufacturing regions, or to otherwise introduce competition into the supply chain the effect of which would adversely impact Company’s sales and as set forth on Schedule 3.19(c) . The quantities of each item of inventory is determined primarily by the purchase orders that are on hand plus the forecasted demand, combined with long-lead time raw materials and are reasonable for the continued operation of the Company in the Ordinary Course of Business."
+    },
+    "content_hash": "c4d8493320f18dcb21f168d6c2d41dea58f8cc382b0b9b3660b68e2c23aa0efe",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-04T01:12:01.128390+00:00"
   }
 }

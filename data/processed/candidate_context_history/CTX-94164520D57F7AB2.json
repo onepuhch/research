@@ -1,0 +1,84 @@
+{
+  "context_id": "CTX-94164520D57F7AB2",
+  "candidate_id": "CAN-A7167939B6E22B83",
+  "ticker": "REPX",
+  "issuer_cik": "0001001614",
+  "document_ids": [
+    "DOC-AEFFB5573B9F07FA"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-AEFFB5573B9F07FA#p10",
+    "DOC-AEFFB5573B9F07FA#p17",
+    "DOC-AEFFB5573B9F07FA#p29",
+    "DOC-AEFFB5573B9F07FA#p35",
+    "DOC-AEFFB5573B9F07FA#p36",
+    "DOC-AEFFB5573B9F07FA#p45",
+    "DOC-AEFFB5573B9F07FA#p51",
+    "DOC-AEFFB5573B9F07FA#p62",
+    "DOC-AEFFB5573B9F07FA#p85",
+    "DOC-AEFFB5573B9F07FA#t7",
+    "DOC-AEFFB5573B9F07FA#t8",
+    "DOC-AEFFB5573B9F07FA#p99"
+  ],
+  "input_sha": "94164520d57f7ab25605ad544b6d454d51ce3e408c8fa230c8984ab923ce521d",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-04T01:27:19+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "부채를 줄였다",
+      "figures": [
+        "10%",
+        "-35%",
+        "$245 million"
+      ],
+      "quote": "•Reduced debt by 10% quarter-over-quarter (-35% year-over-year) to $245 million",
+      "where": "DOC-AEFFB5573B9F07FA#p10"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "총수익이 늘었다",
+      "figures": [
+        "$35 million",
+        "21%"
+      ],
+      "quote": "Total revenues increased $35 million or 21% quarter-over-quarter, as higher volumes and positive natural gas and NGL revenue more than offset a $10.65/Bbl decline in realized oil price before derivati",
+      "where": "DOC-AEFFB5573B9F07FA#p35"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "차입 기반이 늘었다",
+      "figures": [
+        "$425 million",
+        "$450 million"
+      ],
+      "quote": "On October 29, 2026, the Company entered into an amended and restated credit agreement to the Credit Facility, which among other things, increased the Company's borrowing base from $425 million to $45",
+      "where": "DOC-AEFFB5573B9F07FA#p51"
+    },
+    {
+      "what": "limitation",
+      "reason": "figure_not_verbatim",
+      "note_ko": "파생상품 관련 손실이 순이익에 부정적 영향을 미쳤다",
+      "figures": [
+        "$(2,400)",
+        "$16,340"
+      ],
+      "quote": "The Company reported a $28 million realized loss on derivative settlements, reflecting cash settlements on financial contracts linked to crude oil prices, and a $72 million non-cash loss due to the ch",
+      "where": "DOC-AEFFB5573B9F07FA#p36"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

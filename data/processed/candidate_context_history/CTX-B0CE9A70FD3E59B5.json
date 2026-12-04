@@ -1,0 +1,98 @@
+{
+  "context_id": "CTX-B0CE9A70FD3E59B5",
+  "candidate_id": "CAN-DF76D3AD7ADC73CF",
+  "ticker": "CBRL",
+  "issuer_cik": "0001067294",
+  "document_ids": [
+    "DOC-BF72C0CF755A9383",
+    "DOC-D70EE3410CF45533"
+  ],
+  "eps_target_period": "2028-07-31",
+  "source_blocks": [
+    "DOC-BF72C0CF755A9383#p12",
+    "DOC-BF72C0CF755A9383#t11",
+    "DOC-BF72C0CF755A9383#t12",
+    "DOC-BF72C0CF755A9383#p15",
+    "DOC-BF72C0CF755A9383#t16",
+    "DOC-BF72C0CF755A9383#t18",
+    "DOC-BF72C0CF755A9383#p46",
+    "DOC-BF72C0CF755A9383#t21",
+    "DOC-BF72C0CF755A9383#p53",
+    "DOC-D70EE3410CF45533#t2",
+    "DOC-D70EE3410CF45533#p15",
+    "DOC-D70EE3410CF45533#t23"
+  ],
+  "input_sha": "b0ce9a70fd3e59b557b63790499bf2c5920a15775f99faf0063860e462d0c89f",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-04T01:27:19+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "ambiguous_table_figures",
+      "note_ko": "향후 총매출액 전망치 범위이다.",
+      "figures": [
+        "$3.35 billion to $3.425 billion"
+      ],
+      "quote": "· ; Total revenue of $3.35 billion to $3.425 billion including comparable store restaurant sales growth of 4.0% to 5.5% and no new store openings (vs. previous outlook of $3.325 billion to $3.4 billio",
+      "where": "DOC-BF72C0CF755A9383#t11"
+    },
+    {
+      "what": "claim",
+      "reason": "figure_cut_from_source",
+      "note_ko": "조정 상각전 영업이익 전망치 범위이다.",
+      "figures": [
+        "$195 million to $210 million"
+      ],
+      "quote": "· ; Adjusted EBITDA1 of $195 million to $210 million2 (vs. previous outlook of $180 million to $200 million2)",
+      "where": "DOC-BF72C0CF755A9383#t12"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "해당 분기 총매출액이다.",
+      "figures": [
+        "$826,974"
+      ],
+      "quote": "Total revenue ; $826,974 ; $797,188 ; 4%",
+      "where": "DOC-BF72C0CF755A9383#t16"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "해당 분기 순이익이다.",
+      "figures": [
+        "$12,053"
+      ],
+      "quote": "Net income (loss) ; $12,053 ; $(24,622) ; 149",
+      "where": "DOC-BF72C0CF755A9383#t16"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "해당 분기 조정 순이익이다.",
+      "figures": [
+        "$13,779"
+      ],
+      "quote": "Adjusted Net Income (Loss) ; $13,779 ; 1.7% ; $(16,429) ; (2.1)%",
+      "where": "DOC-BF72C0CF755A9383#t21"
+    },
+    {
+      "what": "limitation",
+      "reason": "period_not_a_period",
+      "note_ko": "회사는 조정 상각전 영업이익 전망치를 가장 직접적으로 비교 가능한 일반인회계기준 순이익 전망치로 합리적인 노력으로 조율할 수 없다.",
+      "figures": [],
+      "quote": "The Company is not able to reconcile the forward-looking estimate of adjusted EBITDA1 set forth above to a forward-looking estimate of net income, the most directly comparable estimated measure calcul",
+      "where": "DOC-BF72C0CF755A9383#p15"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

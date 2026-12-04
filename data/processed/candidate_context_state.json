@@ -1255,27 +1255,37 @@
         "exchange": "Nasdaq",
         "name": "Cracker Barrel Old Country Store, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "76b92fbacfc1a5a8715a32bb5f923df4c79a8062b615735542081ddff6977b46",
-        "mapping_observed_at": "2026-10-29T05:59:43+00:00"
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
       },
-      "attempted_at": "2026-10-29T06:13:58+00:00",
-      "eps_key": "2028-07-31|2.19987",
+      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "eps_key": "2028-07-31|2.64513",
       "eps_target_period": "2028-07-31",
       "document_ids": [
+        "DOC-BF72C0CF755A9383",
         "DOC-D70EE3410CF45533"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
+        "DOC-BF72C0CF755A9383",
         "DOC-D70EE3410CF45533"
       ],
       "notes": [],
-      "next_eligible_at": "2026-11-05T06:13:58+00:00",
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
       "draft_status": "no_supported_claims",
       "draft_error": "TimeoutError",
       "draft_failure": "failed",
       "draft_http_status": null,
       "update_checks": [
+        {
+          "document_id": "DOC-BF72C0CF755A9383",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
         {
           "document_id": "DOC-D70EE3410CF45533",
           "eligible": false,
@@ -1285,8 +1295,8 @@
           "alert_reasons": []
         }
       ],
-      "context_id": "CTX-343D694E5B209EB7",
-      "context_input_sha": "343d694e5b209eb704cb0abfea0b29c45b8c6ae4405d2ceee81f4184e22647ad"
+      "context_id": "CTX-B0CE9A70FD3E59B5",
+      "context_input_sha": "b0ce9a70fd3e59b557b63790499bf2c5920a15775f99faf0063860e462d0c89f"
     },
     "CAN-C8B827862A3B86D5": {
       "status": "success",
@@ -3264,11 +3274,11 @@
         "exchange": "NYSE",
         "name": "Crescent Energy Company",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
-        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
       },
-      "attempted_at": "2026-12-02T21:56:36+00:00",
-      "eps_key": "2027-12-31|3.04364",
+      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "eps_key": "2027-12-31|3.04552",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-8248216B02ABA81A",
@@ -3326,7 +3336,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-09T21:56:36+00:00",
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-4A3E7BA54203EA7C",
       "context_input_sha": "4a3e7ba54203ea7cb0b1b89df787af1ef556d4cef309fb11a322348f66b86d8d"
@@ -3425,23 +3435,21 @@
         "exchange": "Nasdaq",
         "name": "Chord Energy Corporation",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
-        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
       },
-      "attempted_at": "2026-12-02T21:56:36+00:00",
-      "eps_key": "2027-12-31|21.82777",
+      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "eps_key": "2027-12-31|21.81483",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-404CEDBB488F070B",
-        "DOC-3CD440C398BEADA6"
+        "DOC-404CEDBB488F070B"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
         "DOC-404CEDBB488F070B",
         "DOC-33F9EF767A653C49",
-        "DOC-793D7389FF111A84",
-        "DOC-3CD440C398BEADA6"
+        "DOC-793D7389FF111A84"
       ],
       "notes": [],
       "update_checks": [
@@ -3470,20 +3478,12 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-3CD440C398BEADA6",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-09T21:56:36+00:00",
-      "draft_status": "draft_ready",
-      "context_id": "CTX-6536853ADCF9EE21",
-      "context_input_sha": "6536853adcf9ee2133893521bdddf960eaa38f382ab7b2f2b051b07c712e49f8"
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "draft_status": "no_supported_claims",
+      "context_id": "CTX-62E2124EC4D24DE2",
+      "context_input_sha": "62e2124ec4d24de27695b20c243a4bc206add3a373289906b57c9b92291dea97"
     },
     "CAN-2365AA0167A432A4": {
       "status": "success",
@@ -3992,15 +3992,14 @@
         "exchange": "NYSE",
         "name": "Glaukos Corporation",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
       },
-      "attempted_at": "2026-11-26T08:49:46+00:00",
+      "attempted_at": "2026-12-04T01:26:56+00:00",
       "eps_key": "2027-12-31|1.40619",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-F24541E925C9A104",
-        "DOC-22313405B95B0EE4"
+        "DOC-F24541E925C9A104"
       ],
       "quality": "complete",
       "failures": 0,
@@ -4008,8 +4007,7 @@
         "DOC-1C2605DFC6C49D03",
         "DOC-2EE23A041929E7EB",
         "DOC-633E30EDA46DA35E",
-        "DOC-F24541E925C9A104",
-        "DOC-22313405B95B0EE4"
+        "DOC-F24541E925C9A104"
       ],
       "notes": [],
       "update_checks": [
@@ -4046,22 +4044,12 @@
           "alert_reasons": [
             "guidance_prior_unverified"
           ]
-        },
-        {
-          "document_id": "DOC-22313405B95B0EE4",
-          "eligible": true,
-          "search_eligible": true,
-          "alert_eligible": false,
-          "reason": "update-check-v5:guidance:p19",
-          "alert_reasons": [
-            "guidance_prior_unverified"
-          ]
         }
       ],
-      "next_eligible_at": "2026-12-03T08:49:46+00:00",
-      "draft_status": "insufficient_earnings_context",
-      "context_id": "CTX-28F68EF8D3A0E449",
-      "context_input_sha": "28f68ef8d3a0e449cf8223613f6dbe47717d56601b796ac774e746d14a15abef"
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "draft_status": "no_supported_claims",
+      "context_id": "CTX-835362EEDB8D2239",
+      "context_input_sha": "835362eedb8d2239f229fa996404081a0c6baa2e4d300a87c91952589ad065cc"
     },
     "CAN-FE3575B3BB2443B0": {
       "status": "no_relevant_document",
@@ -4324,10 +4312,10 @@
         "exchange": "Nasdaq",
         "name": "SK hynix Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
       },
-      "attempted_at": "2026-11-26T08:49:46+00:00",
+      "attempted_at": "2026-12-04T01:26:56+00:00",
       "eps_key": "2027-12-31|40.44346",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4336,15 +4324,31 @@
       "quality": "complete",
       "failures": 0,
       "examined": [
+        "DOC-F9D96E941D5E59E8",
+        "DOC-9CBB965A17589C92",
         "DOC-610F2222A9345A6F",
         "DOC-1258482A5DDA874D",
         "DOC-6E5752F4643985F0",
-        "DOC-467F79D871FF38EF",
-        "DOC-08ABB0AF5FB2B6D4",
-        "DOC-0880937610D1D0F4"
+        "DOC-467F79D871FF38EF"
       ],
       "notes": [],
       "update_checks": [
+        {
+          "document_id": "DOC-F9D96E941D5E59E8",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-9CBB965A17589C92",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
         {
           "document_id": "DOC-610F2222A9345A6F",
           "eligible": false,
@@ -4378,25 +4382,9 @@
           "alert_reasons": [
             "event_date_unknown"
           ]
-        },
-        {
-          "document_id": "DOC-08ABB0AF5FB2B6D4",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-0880937610D1D0F4",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-03T08:49:46+00:00",
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-E1B5019F6B11C834",
       "context_input_sha": "e1b5019f6b11c83410e21eb505d628a883c9214fc0c3f51db7f9bf21b895a065"
@@ -4410,21 +4398,19 @@
         "exchange": "Nasdaq",
         "name": "Patterson-UTI Energy, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
       },
-      "attempted_at": "2026-11-26T08:49:46+00:00",
+      "attempted_at": "2026-12-04T01:26:56+00:00",
       "eps_key": "2027-12-31|0.47634",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-5218B406CD2FB9B3",
-        "DOC-9E65492E89F6BF65"
+        "DOC-5218B406CD2FB9B3"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
-        "DOC-5218B406CD2FB9B3",
-        "DOC-9E65492E89F6BF65"
+        "DOC-5218B406CD2FB9B3"
       ],
       "notes": [],
       "update_checks": [
@@ -4435,20 +4421,16 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-9E65492E89F6BF65",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-03T08:49:46+00:00",
-      "draft_status": "no_supported_claims",
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "draft_status": "failed",
       "context_id": "CTX-6F9E172EB85AB98A",
-      "context_input_sha": "6f9e172eb85ab98aa70200977223b369e0e53945762ce24485782cabf0a5b9bd"
+      "context_input_sha": "6f9e172eb85ab98aa70200977223b369e0e53945762ce24485782cabf0a5b9bd",
+      "draft_error": "TimeoutError",
+      "draft_failure": "failed",
+      "draft_http_status": null,
+      "draft_next_at": "2026-12-05T01:27:19+00:00"
     },
     "CAN-C4FE27DDC21163EF": {
       "status": "success",
@@ -4555,21 +4537,19 @@
         "exchange": "NYSE",
         "name": "Riley Exploration Permian, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
       },
-      "attempted_at": "2026-11-26T08:49:46+00:00",
+      "attempted_at": "2026-12-04T01:26:56+00:00",
       "eps_key": "2027-12-31|11.94",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-AEFFB5573B9F07FA",
-        "DOC-C32FAD6F68689C16"
+        "DOC-AEFFB5573B9F07FA"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
-        "DOC-AEFFB5573B9F07FA",
-        "DOC-C32FAD6F68689C16"
+        "DOC-AEFFB5573B9F07FA"
       ],
       "notes": [],
       "update_checks": [
@@ -4580,20 +4560,12 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-C32FAD6F68689C16",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-03T08:49:46+00:00",
-      "draft_status": "insufficient_earnings_context",
-      "context_id": "CTX-D3005DA6A4476854",
-      "context_input_sha": "d3005da6a447685405e45bda5c92e82ce0f7bf9e06571a14a74890b7b213124f"
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "draft_status": "no_supported_claims",
+      "context_id": "CTX-94164520D57F7AB2",
+      "context_input_sha": "94164520d57f7ab25605ad544b6d454d51ce3e408c8fa230c8984ab923ce521d"
     },
     "CAN-029DB18061B03227": {
       "status": "success",
@@ -4604,10 +4576,10 @@
         "exchange": "NYSE",
         "name": "Navios Maritime Partners L.P.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a4549a73d027584e90490c5b8ff207de3e6a607768c7de416144ef52e6474c84",
-        "mapping_observed_at": "2026-11-24T10:03:36+00:00"
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
       },
-      "attempted_at": "2026-11-26T08:49:46+00:00",
+      "attempted_at": "2026-12-04T01:26:56+00:00",
       "eps_key": "2027-12-31|21.48333",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4668,7 +4640,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-03T08:49:46+00:00",
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
       "draft_status": "insufficient_earnings_context",
       "context_id": "CTX-A64BE7BD142547E1",
       "context_input_sha": "a64be7bd142547e1ab9a89705325e2060d9c8ef11f534d575e64f622093be0e7"
@@ -5550,6 +5522,122 @@
       "draft_status": "no_supported_claims",
       "context_id": "CTX-B89303482EF4558E",
       "context_input_sha": "b89303482ef4558e57bc121500a67dbcf0e5b15a495eae42437f978a364f8dc1"
+    },
+    "CAN-C7441C81400C10F2": {
+      "status": "success",
+      "ticker": "FTW",
+      "issuer": {
+        "cik": "0002083125",
+        "ticker": "FTW",
+        "exchange": "NYSE",
+        "name": "Presidio Production Company",
+        "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
+      },
+      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "eps_key": "2027-12-31|0.53667",
+      "eps_target_period": "2027-12-31",
+      "document_ids": [
+        "DOC-E548CF65F768E43B",
+        "DOC-97B44E81BFD2A428",
+        "DOC-6AABD98A26409C68"
+      ],
+      "quality": "complete",
+      "failures": 0,
+      "examined": [
+        "DOC-E548CF65F768E43B",
+        "DOC-97B44E81BFD2A428",
+        "DOC-6AABD98A26409C68"
+      ],
+      "notes": [],
+      "update_checks": [
+        {
+          "document_id": "DOC-E548CF65F768E43B",
+          "eligible": true,
+          "search_eligible": true,
+          "alert_eligible": true,
+          "reason": "update-check-v5:acquisition:p3",
+          "alert_reasons": [
+            "event_date_unknown"
+          ]
+        },
+        {
+          "document_id": "DOC-97B44E81BFD2A428",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-6AABD98A26409C68",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        }
+      ],
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "draft_status": "failed",
+      "draft_error": "JSONDecodeError",
+      "draft_failure": "failed",
+      "draft_http_status": null,
+      "draft_next_at": "2026-12-05T01:27:19+00:00"
+    },
+    "CAN-28C87560B108D8FC": {
+      "status": "success",
+      "ticker": "AVT",
+      "issuer": {
+        "cik": "0000008858",
+        "ticker": "AVT",
+        "exchange": "Nasdaq",
+        "name": "Avnet, Inc.",
+        "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
+        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
+      },
+      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "eps_key": "2028-06-30|14.65",
+      "eps_target_period": "2028-06-30",
+      "document_ids": [
+        "DOC-2A79CF2348F6E176",
+        "DOC-D4C8CD0587D23BA8"
+      ],
+      "quality": "complete",
+      "failures": 0,
+      "examined": [
+        "DOC-2A79CF2348F6E176",
+        "DOC-D4C8CD0587D23BA8"
+      ],
+      "notes": [],
+      "update_checks": [
+        {
+          "document_id": "DOC-2A79CF2348F6E176",
+          "eligible": true,
+          "search_eligible": true,
+          "alert_eligible": false,
+          "reason": "update-check-v5:customer_contract:p37",
+          "alert_reasons": [
+            "event_date_unknown"
+          ]
+        },
+        {
+          "document_id": "DOC-D4C8CD0587D23BA8",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        }
+      ],
+      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "draft_status": "failed",
+      "draft_error": "JSONDecodeError",
+      "draft_failure": "failed",
+      "draft_http_status": null,
+      "draft_next_at": "2026-12-05T01:27:19+00:00"
     }
   },
   "days": {
@@ -5872,6 +5960,10 @@
       "companies": 10,
       "http_attempts": 45,
       "folded_companies": 1
+    },
+    "2026-12-04": {
+      "companies": 10,
+      "http_attempts": 43
     }
   },
   "documents_by_source": {
@@ -6265,6 +6357,14 @@
     "0001171843-26-007808|https://www.sec.gov/Archives/edgar/data/1140625/000117184326007808/f6k_120126.htm": "DOC-699229ACDD35C2B4",
     "0001171843-26-007808|https://www.sec.gov/Archives/edgar/data/1140625/000117184326007808/eqnr_attachment.pdf": "DOC-72A772886E4479D6",
     "0001171843-26-007710|https://www.sec.gov/Archives/edgar/data/1140625/000117184326007710/exh_991.htm": "DOC-FA38999E9334227E",
-    "0001171843-26-007710|https://www.sec.gov/Archives/edgar/data/1140625/000117184326007710/f6k_112526.htm": "DOC-0B5776306207E55D"
+    "0001171843-26-007710|https://www.sec.gov/Archives/edgar/data/1140625/000117184326007710/f6k_112526.htm": "DOC-0B5776306207E55D",
+    "0001213900-26-121969|https://www.sec.gov/Archives/edgar/data/2083125/000121390026121969/ea031282201ex99-1.htm": "DOC-E548CF65F768E43B",
+    "0001213900-26-119139|https://www.sec.gov/Archives/edgar/data/2083125/000121390026119139/ea031195401ex99-1.htm": "DOC-97B44E81BFD2A428",
+    "0001213900-26-089284|https://www.sec.gov/Archives/edgar/data/2083125/000121390026089284/ea030206301ex99-2.htm": "DOC-6AABD98A26409C68",
+    "0000008858-26-000128|https://www.sec.gov/Archives/edgar/data/8858/000000885826000128/avt-20261117x8k.htm": "DOC-2A79CF2348F6E176",
+    "0000008858-26-000120|https://www.sec.gov/Archives/edgar/data/8858/000000885826000120/avt-ex99d1.htm": "DOC-D4C8CD0587D23BA8",
+    "0001104659-26-133605|https://www.sec.gov/Archives/edgar/data/1067294/000110465926133605/tm2630883d1_ex99-1.htm": "DOC-BF72C0CF755A9383",
+    "0001193125-26-482781|https://www.sec.gov/Archives/edgar/data/2120882/000119312526482781/d150693d6k.htm": "DOC-F9D96E941D5E59E8",
+    "0001193125-26-479067|https://www.sec.gov/Archives/edgar/data/2120882/000119312526479067/d139543d6k.htm": "DOC-9CBB965A17589C92"
   }
 }

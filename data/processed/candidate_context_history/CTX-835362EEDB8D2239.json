@@ -1,0 +1,122 @@
+{
+  "context_id": "CTX-835362EEDB8D2239",
+  "candidate_id": "CAN-3968C0864F9CF991",
+  "ticker": "GKOS",
+  "issuer_cik": "0001192448",
+  "document_ids": [
+    "DOC-F24541E925C9A104"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-F24541E925C9A104#p9",
+    "DOC-F24541E925C9A104#p11",
+    "DOC-F24541E925C9A104#p13",
+    "DOC-F24541E925C9A104#p15",
+    "DOC-F24541E925C9A104#p17",
+    "DOC-F24541E925C9A104#p19",
+    "DOC-F24541E925C9A104#p21",
+    "DOC-F24541E925C9A104#p25",
+    "DOC-F24541E925C9A104#p27",
+    "DOC-F24541E925C9A104#p28",
+    "DOC-F24541E925C9A104#p30",
+    "DOC-F24541E925C9A104#p31",
+    "DOC-F24541E925C9A104#p36",
+    "DOC-F24541E925C9A104#p38",
+    "DOC-F24541E925C9A104#p39",
+    "DOC-F24541E925C9A104#p40",
+    "DOC-F24541E925C9A104#p41",
+    "DOC-F24541E925C9A104#p43",
+    "DOC-F24541E925C9A104#p45",
+    "DOC-F24541E925C9A104#p47",
+    "DOC-F24541E925C9A104#p54",
+    "DOC-F24541E925C9A104#p55",
+    "DOC-F24541E925C9A104#t2",
+    "DOC-F24541E925C9A104#t4",
+    "DOC-F24541E925C9A104#p72",
+    "DOC-F24541E925C9A104#p74",
+    "DOC-F24541E925C9A104#p77",
+    "DOC-F24541E925C9A104#p82",
+    "DOC-F24541E925C9A104#p98",
+    "DOC-F24541E925C9A104#p100",
+    "DOC-F24541E925C9A104#p103",
+    "DOC-F24541E925C9A104#p126"
+  ],
+  "input_sha": "835362eedb8d2239f229fa996404081a0c6baa2e4d300a87c91952589ad065cc",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-04T01:27:19+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "핵심 제품의 지속적인 성장 모멘텀이 유지되는지 확인한다"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "순매출을 기록했다",
+      "figures": [
+        "$211.0 million"
+      ],
+      "quote": "Record net sales of $211.0 million in Q3 2026 increased 58% year-over-year on a reported and constant currency basis.",
+      "where": "DOC-F24541E925C9A104#DOC-F24541E925C9A104#p11"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "희석 주당순이익이다",
+      "figures": [
+        "$0.03"
+      ],
+      "quote": "Diluted earnings per share (EPS) of $0.03 and non-GAAP diluted EPS of $0.47 in Q3 2026.",
+      "where": "DOC-F24541E925C9A104#DOC-F24541E925C9A104#p21"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "비 GAAP 희석 주당순이익이다",
+      "figures": [
+        "$0.47"
+      ],
+      "quote": "Diluted earnings per share (EPS) of $0.03 and non-GAAP diluted EPS of $0.47 in Q3 2026.",
+      "where": "DOC-F24541E925C9A104#DOC-F24541E925C9A104#p21"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "연간 순매출 전망치를 상향 조정했다",
+      "figures": [
+        "$775 million to $785 million"
+      ],
+      "quote": "Raised 2026 net sales guidance to $775 million to $785 million, compared to $680 million to $700 million previously.",
+      "where": "DOC-F24541E925C9A104#DOC-F24541E925C9A104#p25"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "예비 순매출 전망치를 제시했다",
+      "figures": [
+        "$1 billion"
+      ],
+      "quote": "Introduced preliminary 2027 net sales guidance of $1 billion.",
+      "where": "DOC-F24541E925C9A104#DOC-F24541E925C9A104#p27"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "일회성 비용 및 무형자산 상각 등으로 인해 GAAP 순이익과 비 GAAP 순이익 간에 차이가 발생한다",
+      "figures": [
+        "$2.0 million",
+        "$28.5 million"
+      ],
+      "quote": "Net income of $2.0 million and non-GAAP net income of $28.5 million in Q3 2026.",
+      "where": "DOC-F24541E925C9A104#DOC-F24541E925C9A104#p19"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

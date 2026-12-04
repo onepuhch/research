@@ -3504,6 +3504,127 @@
       "payload_text": "<b>🆕 새 발굴 후보 · CVE Cenovus Energy Inc.</b>\n<b>🟡 시스템 판단: 지켜보기</b>\n캐나다, 미국, 중국에서 원유와 천연가스, 정유 제품을 개발, 생산, 정제, 운송 및 판매한다.\n내년 이익 예상(EPS, 2027-12-31 회계연도 말) 90일 전 $2.51 → 지금 $3.54 (+41%) · 주가 같은 기간 -13.4%\n\n👍 최근 30일 분석가 5명 중 3명이 올림(내린 사람 없음)\n👍 주가는 같은 90일에 -13%로, 이익 예상 상향(+41%)보다 덜 움직임\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 20위로 들어옴\n❓ 11/4 회사 공식 발표(SEC 6-K) 무렵에 예상이 대부분 올라감 — 발표 내용이 원인일 가능성(내용은 아직 확인 전)\n→ 지금은 답장 안 하셔도 됩니다. 이익 예상이 알림 때보다 25% 이상 더 오르거나 새 공식 발표가 확인되면 &#x27;재검토&#x27; 알림으로 다시 알려 드립니다.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-0C65BA885B2610F1</code> · 추적 <code>/track CAN-0C65BA885B2610F1</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
       "payload_sha256": "218e4cffcc1c784637f1e04bc1f5ac2c70d4b29c618c1e2fafd70be372f17dde",
       "message_id": 279
+    },
+    "NYSE:NBR|eps-revision-review:v1|material_update|B:bootstrap:2026-09-25:48e01e7fb156>OB-0E5A4D4597AE8B23": {
+      "channel": "screen",
+      "event": "material_update",
+      "entity_id": "NYSE:NBR",
+      "thesis_key": "eps-revision-review:v1",
+      "candidate_id": "CAN-E460E34B1D8B66CE",
+      "candidate_version": "CV-4F21D8642B75FA33",
+      "observation_id": "OB-CF2166C3E07F9CE7",
+      "signal_id": null,
+      "material": {
+        "version": "material-update-v3",
+        "triggers": [
+          "B"
+        ],
+        "comparison_key": [
+          "eps_next_fy_per_share",
+          "2027-12-31",
+          "Yahoo Finance earningsTrend (+1y)",
+          "USD",
+          "provider-unspecified"
+        ],
+        "baseline": {
+          "source": "bootstrap",
+          "baseline_id": "bootstrap:2026-09-25:48e01e7fb156",
+          "observed_at": "2026-09-25T12:25:51+00:00",
+          "day": "2026-09-25",
+          "observation_id": null,
+          "snapshot_sha256": "48e01e7fb156929d922eef7345fb8b34a11c77fb627ebb341afd66b5dfcc822c",
+          "eps_now": 3.60994,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "first": {
+          "observation_id": "OB-0E5A4D4597AE8B23",
+          "baseline_id": "OB-0E5A4D4597AE8B23",
+          "observed_at": "2026-12-02T21:56:32+00:00",
+          "day": "2026-12-03",
+          "snapshot_sha256": "e4e58dd5c3af6362cbcc2450b7af33d5f574f4a5cc294054584aa2164dff568c",
+          "eps_now": 5.23994,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "current": {
+          "observation_id": "OB-CF2166C3E07F9CE7",
+          "baseline_id": "OB-CF2166C3E07F9CE7",
+          "observed_at": "2026-12-04T01:26:51+00:00",
+          "day": "2026-12-04",
+          "snapshot_sha256": "0eca1d532d0f9414e2f3c8d6787911f41a66488adbfcc6e54796f9f5481857b8",
+          "eps_now": 5.23994,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "pct": 45.15,
+        "thresholds": {
+          "min_growth_pct": 25.0,
+          "min_growth_base_eps": 0.25
+        },
+        "documents": [],
+        "parts": [
+          "B:bootstrap:2026-09-25:48e01e7fb156>OB-0E5A4D4597AE8B23"
+        ]
+      },
+      "day": "2026-12-04",
+      "status": "reserved",
+      "attempts": [],
+      "reserved_by": "47241041439-1",
+      "reserved_at": "2026-12-04T01:28:58+00:00",
+      "payload_text": "<b>🔁 기존 후보의 재검토 변화 · NBR Nabors Industries Ltd.</b>\n기준: 2026-09-25 첫 실행 기준 목록 관측\n내년 EPS 예상(2027-12-31 회계연도 말) 기준 $3.61 → 현재 $5.24 (+45%), 2026-12-03·2026-12-04 두 정상 일간 스크린에서 유지\n제공처 평균 추정치(회계기준 미표시)의 직접 보관값 비교이며 원문 GAAP 실적과 같은 기준이 아님\n사업 원인: 원문 미확인\n상세 <code>/candidate CAN-E460E34B1D8B66CE</code> · 추적 <code>/track CAN-E460E34B1D8B66CE</code>\n이미 본 후보의 새 변화를 다시 검토하라는 알림이며 투자 권유가 아닙니다.",
+      "payload_sha256": "fa59b68b54573a0219acbe02aa5fdc9186b12043ae93037c07967f5829ad2fd5"
+    },
+    "NYSE:FTW|eps-revision-review:v1|new_discovery": {
+      "channel": "screen",
+      "event": "new_discovery",
+      "entity_id": "NYSE:FTW",
+      "thesis_key": "eps-revision-review:v1",
+      "candidate_id": "CAN-C7441C81400C10F2",
+      "candidate_version": "CV-A9D6056A8ACC31FD",
+      "observation_id": "OB-0633F45FBCEFCAEF",
+      "signal_id": null,
+      "verdict": "watch",
+      "day": "2026-12-04",
+      "status": "reserved",
+      "attempts": [],
+      "reserved_by": "47241041439-1",
+      "reserved_at": "2026-12-04T01:28:58+00:00",
+      "payload_text": "<b>🆕 새 발굴 후보 · FTW Presidio Production Company</b>\n<b>🟡 시스템 판단: 지켜보기</b>\n석유와 천연가스를 탐사 및 생산하고 관련 현장 서비스를 제공한다.\n내년 이익 예상(EPS, 2027-12-31 회계연도 말) 90일 전 -$0.59 → 지금 $0.54 (적자→흑자) · 주가 같은 기간 -2.3%\n\n👍 최근 30일 분석가 3명 중 3명이 올림(내린 사람 없음)\n👎 이 회사를 보는 분석가가 3명뿐이라 예상치가 몇 명의 수정에 크게 흔들림\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 5위로 들어옴\n❓ 왜 올랐는지는 아직 모름(회사 발표 원문 미확인)\n→ 지금은 답장 안 하셔도 됩니다. 이익 예상이 알림 때보다 25% 이상 더 오르거나 새 공식 발표가 확인되면 &#x27;재검토&#x27; 알림으로 다시 알려 드립니다.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-C7441C81400C10F2</code> · 추적 <code>/track CAN-C7441C81400C10F2</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
+      "payload_sha256": "85b115ea99f134fec79bd7d557fec58361d0bd8d192ce242df0c939d633ef42a"
+    },
+    "NASDAQ:AVT|eps-revision-review:v1|new_discovery": {
+      "channel": "screen",
+      "event": "new_discovery",
+      "entity_id": "NASDAQ:AVT",
+      "thesis_key": "eps-revision-review:v1",
+      "candidate_id": "CAN-28C87560B108D8FC",
+      "candidate_version": "CV-4AD671CD79280AB6",
+      "observation_id": "OB-6A906272E4481301",
+      "signal_id": null,
+      "verdict": "watch",
+      "day": "2026-12-04",
+      "status": "reserved",
+      "attempts": [],
+      "reserved_by": "47241041439-1",
+      "reserved_at": "2026-12-04T01:28:58+00:00",
+      "payload_text": "<b>🆕 새 발굴 후보 · AVT Avnet, Inc.</b>\n<b>🟡 시스템 판단: 지켜보기</b>\n전자 부품을 유통하고 기술 설계 지원 서비스를 제공한다.\n내년 이익 예상(EPS, 2028-06-30 회계연도 말) 90일 전 $10.40 → 지금 $14.65 (+41%) · 주가 같은 기간 -15.2%\n\n👍 최근 30일 분석가 3명 중 3명이 올림(내린 사람 없음)\n👍 주가는 같은 90일에 -15%로, 이익 예상 상향(+41%)보다 덜 움직임\n👎 이 회사를 보는 분석가가 3명뿐이라 예상치가 몇 명의 수정에 크게 흔들림\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 15위로 들어옴\n❓ 왜 올랐는지는 아직 모름(회사 발표 원문 미확인)\n→ 지금은 답장 안 하셔도 됩니다. 이익 예상이 알림 때보다 25% 이상 더 오르거나 새 공식 발표가 확인되면 &#x27;재검토&#x27; 알림으로 다시 알려 드립니다.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-28C87560B108D8FC</code> · 추적 <code>/track CAN-28C87560B108D8FC</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
+      "payload_sha256": "8785bcbcfe1daee0a5391b3a8493286087f43caf4689487f9d094bb25e7a230c"
     }
   },
   "bootstrap": {
@@ -3549,24 +3670,6 @@
   "material": {
     "version": "material-update-v3",
     "pending": {
-      "NASDAQ:MSTR|eps-revision-review:v1": {
-        "baseline_id": "OB-95E707900782C956",
-        "first": {
-          "observation_id": "OB-0E6064C08F822A5D",
-          "baseline_id": "OB-0E6064C08F822A5D",
-          "observed_at": "2026-12-01T16:31:07+00:00",
-          "day": "2026-12-02",
-          "snapshot_sha256": "f4a887a5f98f0f3269fe930c79be079584e8e4cea3ac91852e13c75eee921d65",
-          "eps_now": 24.06866,
-          "comparison_key": [
-            "eps_next_fy_per_share",
-            "2027-12-31",
-            "Yahoo Finance earningsTrend (+1y)",
-            "USD",
-            "provider-unspecified"
-          ]
-        }
-      },
       "NYSE:NBR|eps-revision-review:v1": {
         "baseline_id": "bootstrap:2026-09-25:48e01e7fb156",
         "first": {
@@ -3579,6 +3682,24 @@
           "comparison_key": [
             "eps_next_fy_per_share",
             "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        }
+      },
+      "NASDAQ:CBRL|eps-revision-review:v1": {
+        "baseline_id": "bootstrap:2026-09-25:48e01e7fb156",
+        "first": {
+          "observation_id": "OB-7221E9D5483C2692",
+          "baseline_id": "OB-7221E9D5483C2692",
+          "observed_at": "2026-12-04T01:26:51+00:00",
+          "day": "2026-12-04",
+          "snapshot_sha256": "0eca1d532d0f9414e2f3c8d6787911f41a66488adbfcc6e54796f9f5481857b8",
+          "eps_now": 2.64513,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2028-07-31",
             "Yahoo Finance earningsTrend (+1y)",
             "USD",
             "provider-unspecified"
