@@ -253,7 +253,13 @@
     "MRVL",
     "AVT",
     "CHTR",
-    "FTW"
+    "FTW",
+    "ASTE",
+    "BHC",
+    "KSS",
+    "MMED",
+    "SBLK",
+    "UMC"
   ],
   "days": {
     "2026-10-06": {
@@ -491,13 +497,17 @@
     "2026-12-04": {
       "requests": 18,
       "retries": 0
+    },
+    "2026-12-05": {
+      "requests": 13,
+      "retries": 0
     }
   },
   "fixed_at": "2026-10-06T06:49:07+00:00",
   "tickers": {
     "SPY": {
-      "attempts": 57,
-      "last_attempt_at": "2026-12-04T01:29:11.804670+00:00",
+      "attempts": 58,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -552,8 +562,8 @@
       "reason": null
     },
     "CBRL": {
-      "attempts": 2,
-      "last_attempt_at": "2026-10-27T05:31:25.481545+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -680,8 +690,8 @@
       "reason": null
     },
     "NBR": {
-      "attempts": 3,
-      "last_attempt_at": "2026-12-04T01:29:11.804670+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -1856,8 +1866,8 @@
       "reason": null
     },
     "STNG": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-28T08:15:47.005658+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -2496,24 +2506,72 @@
       "reason": null
     },
     "AVT": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-04T01:29:11.804670+00:00",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "CHTR": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-04T01:29:11.804670+00:00",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "FTW": {
+      "attempts": 2,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "ASTE": {
       "attempts": 1,
-      "last_attempt_at": "2026-12-04T01:29:11.804670+00:00",
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "BHC": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "KSS": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "MMED": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "SBLK": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "UMC": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T02:37:47.913908+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
