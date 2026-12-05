@@ -1,0 +1,98 @@
+{
+  "context_id": "CTX-CB8A60A17F73F930",
+  "candidate_id": "CAN-A50AB5F42D3329E4",
+  "ticker": "PTEN",
+  "issuer_cik": "0000889900",
+  "document_ids": [
+    "DOC-5218B406CD2FB9B3"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-5218B406CD2FB9B3#p10",
+    "DOC-5218B406CD2FB9B3#p12",
+    "DOC-5218B406CD2FB9B3#p23",
+    "DOC-5218B406CD2FB9B3#p26",
+    "DOC-5218B406CD2FB9B3#p32",
+    "DOC-5218B406CD2FB9B3#p34",
+    "DOC-5218B406CD2FB9B3#t2",
+    "DOC-5218B406CD2FB9B3#t3",
+    "DOC-5218B406CD2FB9B3#t4",
+    "DOC-5218B406CD2FB9B3#p59",
+    "DOC-5218B406CD2FB9B3#t5",
+    "DOC-5218B406CD2FB9B3#p70",
+    "DOC-5218B406CD2FB9B3#p76"
+  ],
+  "input_sha": "cb8a60a17f73f930ec1bad0c3bf61511023c3bbbd118a3518523bd19aedabdc5",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-05T02:36:12+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "전년 같은 분기보다 늘었다",
+      "figures": [
+        "$1.3 billion"
+      ],
+      "quote": "•Third Quarter 2026 Total Revenue of $1.3 billion, a 9% sequential increase",
+      "where": "DOC-5218B406CD2FB9B3#DOC-5218B406CD2FB9B3#p10"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 상각전 영업이익을 기록했다",
+      "figures": [
+        "$264 million"
+      ],
+      "quote": "•Third Quarter 2026 Adjusted EBITDA(1) of $264 million",
+      "where": "DOC-5218B406CD2FB9B3#DOC-5218B406CD2FB9B3#p12"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 매출총이익이 줄어들 것으로 예상된다",
+      "figures": [
+        "5-10%"
+      ],
+      "quote": "In Drilling Products, we expect fourth quarter adjusted gross profit to decline 5-10%, sequentially, primarily reflecting the expectation for lower drilling activity in Saudi Arabia due to ongoing geo",
+      "where": "DOC-5218B406CD2FB9B3#DOC-5218B406CD2FB9B3#p32"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "일반관리비가 발생할 것으로 예상된다",
+      "figures": [
+        "$70 million"
+      ],
+      "quote": "For the fourth quarter, we expect general and administrative expense to be approximately $70 million and depreciation, depletion, amortization, and impairment expense to be approximately $220 million.",
+      "where": "DOC-5218B406CD2FB9B3#DOC-5218B406CD2FB9B3#p34"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "감가상각비 및 손상차손이 발생할 것으로 예상된다",
+      "figures": [
+        "$220 million"
+      ],
+      "quote": "For the fourth quarter, we expect general and administrative expense to be approximately $70 million and depreciation, depletion, amortization, and impairment expense to be approximately $220 million.",
+      "where": "DOC-5218B406CD2FB9B3#DOC-5218B406CD2FB9B3#p34"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "일시적인 제약으로 활동성이 줄어들었다",
+      "figures": [],
+      "quote": "Total completion activity declined modestly as several fleets experienced elevated non-productive time late in the quarter, primarily due to temporary sand availability constraints in South Texas and ",
+      "where": "DOC-5218B406CD2FB9B3#DOC-5218B406CD2FB9B3#p23"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

@@ -1,15 +1,15 @@
 # 이익 예상치 상향 스크리너
 
-최신 시도: 2026-12-04 10:12 KST · 상태 **정상** · 마지막 완전 정상 결과: 2026-12-04 10:12 KST
+최신 시도: 2026-12-05 11:21 KST · 상태 **정상** · 마지막 완전 정상 결과: 2026-12-05 11:21 KST
 
 |단계|요청|정상|자료 부족|실패|미시도|
 |---|---|---|---|---|---|
 |상장 목록(SEC)|1|1|0|0|0|
 |Yahoo 접속|1|1|0|0|0|
-|시세 일괄 조회|7593|7593|0|0|0|
-|EPS 예상치|3197|2401|796|0|0|
-|업종(후보)|106|106|0|0|0|
-|주가 비교(상위)|30|30|0|0|0|
+|시세 일괄 조회|7585|7585|0|0|0|
+|EPS 예상치|3189|2399|790|0|0|
+|업종(후보)|112|112|0|0|0|
+|주가 비교(상위)|31|31|0|0|0|
 
 증권사들이 **내년(다음 회계연도) EPS 예상치**를 최근 90일 동안 얼마나 올렸는지 본다. 내년에 흑자이고, 최근 30일에도 오르고, 올린 증권사가 내린 곳보다 많은 회사만 남긴다.
 
@@ -23,17 +23,17 @@
 
 같은 업종에서 3곳 이상이 동시에 후보에 오르면 업종 전체의 이익 환경이 바뀌는 중일 수 있다.
 
-- **Oil & Gas E&P** 12곳: COP, EOG, OXY, FANG, PR, OVV, APA, CHRD, CRGY, TALO, REPX, FTW
-- **Semiconductors** 8곳: NVDA, SKHY, MRVL, MPWR, CBRS, SWKS, LSCC, LASR
-- **Oil & Gas Midstream** 8곳: LNG, VG, CQP, FRO, INSW, CMBT, STNG, DHT
+- **Oil & Gas E&P** 11곳: COP, EOG, OXY, PR, OVV, APA, CHRD, CRGY, TALO, REPX, FTW
+- **Semiconductors** 9곳: NVDA, SKHY, MRVL, MPWR, UMC, CBRS, SWKS, SMTC, LASR
+- **Oil & Gas Midstream** 8곳: LNG, VG, CQP, FRO, CMBT, INSW, STNG, DHT
 - **Oil & Gas Integrated** 7곳: XOM, CVX, SHEL, TTE, BP, EQNR, CVE
+- **Software - Application** 5곳: MSTR, U, MNDY, SMWB, SPT
 - **Communication Equipment** 4곳: HPE, LITE, VIAV, HLIT
 - **Steel** 4곳: NUE, STLD, RS, CLF
-- **Software - Application** 4곳: MSTR, U, SMWB, SPT
+- **Electronic Components** 3곳: FLEX, CLS, SANM
 - **Electronics & Computer Distribution** 3곳: SNX, ARW, AVT
-- **Engineering & Construction** 3곳: LGN, ECG, AMRC
-- **Marine Shipping** 3곳: MATX, NMM, SB
 - **Oil & Gas Drilling** 3곳: PTEN, HP, NBR
+- **Marine Shipping** 3곳: SBLK, NMM, SB
 - **Specialty Chemicals** 3곳: CLMT, ASPN, GEVO
 - **Banks - Regional** 3곳: HBT, BSVN, BWFG
 
@@ -41,50 +41,50 @@
 
 |순위|종목|업종|시가총액|내년 EPS 예상 (90일 전 → 지금)|변화|이익수익률 변화|30일 상향/하향|주가 90일|PER 변화|꾸준히 상향|
 |---|---|---|---|---|---|---|---|---|---|---|
-|1|CVI|Oil & Gas Refining & Marketing|$3.5B|$2.19 → $8.02|+266%|+18.35%p|5/0|-28%|-80%|예|
-|2|MSTR|Software - Application|$30.2B|$13.83 → $24.07|+74%|+14.44%p|3/2|-41%|-66%|-|
-|3|DK|Oil & Gas Refining & Marketing|$3.4B|$4.49 → $11.54|+157%|+12.59%p|7/1|-22%|-70%|-|
-|4|CLF|Steel|$6.5B|$0.63 → $2.03|+222%|+12.20%p|5/0|-3%|-70%|예|
-|5|FTW|Oil & Gas E&P|$319M|$-0.59 → $0.54|적자→흑자|+11.11%p|3/0|-2%|미산출|-|
-|6|REPX|Oil & Gas E&P|$869M|$7.89 → $11.94|+51%|+10.30%p|4/0|+0%|-34%|예|
-|7|CRGY|Oil & Gas E&P|$5.3B|$2.18 → $3.05|+40%|+8.00%p|12/0|-18%|-42%|-|
-|8|AMC|Entertainment|$2.7B|$-0.12 → $0.09|적자→흑자|+7.03%p|1/0|+12%|미산출|예|
-|9|DHT|Oil & Gas Midstream|$3.5B|$1.88 → $3.35|+78%|+6.69%p|5/1|+8%|-39%|예|
-|10|SMCI|Computer Hardware|$17.1B|$5.33 → $6.95|+30%|+6.24%p|12/0|-35%|-50%|예|
-|11|FRO|Oil & Gas Midstream|$10.4B|$4.36 → $7.26|+66%|+6.18%p|2/1|+6%|-36%|예|
-|12|GPRE|Chemicals|$852M|$1.56 → $2.28|+46%|+5.93%p|2/1|-24%|-48%|-|
-|13|SATL|Aerospace & Defense|$419M|$-0.03 → $0.12|적자→흑자|+5.66%p|3/0|-41%|미산출|예|
-|14|VG|Oil & Gas Midstream|$31.7B|$1.00 → $1.69|+70%|+5.52%p|3/1|-10%|-47%|예|
-|15|AVT|Electronics & Computer Distribution|$6.5B|$10.40 → $14.65|+41%|+5.42%p|3/0|-15%|-40%|예|
-|16|NMM|Marine Shipping|$2.5B|$17.40 → $21.48|+24%|+4.77%p|1/0|-7%|-25%|예|
-|17|SKHY|Semiconductors|$990.2B|$33.80 → $40.44|+20%|+4.73%p|3/0|-26%|-38%|-|
-|18|BUR|Asset Management|$817M|$0.54 → $0.69|+28%|+4.07%p|1/0|-14%|-33%|-|
-|19|EQNR|Oil & Gas Integrated|$94.1B|$3.66 → $5.27|+44%|+4.03%p|5/1|-3%|-33%|예|
-|20|BXDC|REIT - Specialty|$1.6B|$0.49 → $1.11|+126%|+3.97%p|2/0|-23%|-66%|-|
+|1|CVI|Oil & Gas Refining & Marketing|$3.5B|$2.19 → $8.02|+266%|+18.47%p|4/0|-29%|-81%|예|
+|2|MSTR|Software - Application|$27.4B|$13.83 → $24.07|+74%|+15.91%p|3/2|-55%|-74%|-|
+|3|DK|Oil & Gas Refining & Marketing|$3.4B|$4.49 → $11.54|+157%|+12.51%p|6/3|-22%|-70%|-|
+|4|CLF|Steel|$6.8B|$0.63 → $2.03|+222%|+11.75%p|5/0|-5%|-70%|예|
+|5|FTW|Oil & Gas E&P|$323M|$-0.59 → $0.54|적자→흑자|+10.99%p|3/0|-2%|미산출|-|
+|6|REPX|Oil & Gas E&P|$870M|$7.89 → $11.94|+51%|+10.29%p|4/0|-6%|-38%|예|
+|7|CRGY|Oil & Gas E&P|$5.1B|$2.18 → $3.05|+40%|+8.23%p|6/3|-24%|-45%|-|
+|8|DHT|Oil & Gas Midstream|$3.5B|$1.88 → $3.35|+78%|+6.67%p|6/0|+5%|-41%|예|
+|9|SMCI|Computer Hardware|$16.2B|$5.33 → $6.95|+30%|+6.60%p|17/0|-38%|-52%|예|
+|10|AMC|Entertainment|$2.9B|$-0.12 → $0.09|적자→흑자|+6.54%p|1/0|+24%|미산출|예|
+|11|SATL|Aerospace & Defense|$374M|$-0.03 → $0.12|적자→흑자|+6.35%p|3/0|-48%|미산출|예|
+|12|FRO|Oil & Gas Midstream|$10.8B|$4.36 → $7.26|+66%|+6.00%p|2/1|+5%|-37%|예|
+|13|GPRE|Chemicals|$879M|$1.56 → $2.28|+46%|+5.75%p|2/1|-20%|-45%|-|
+|14|VG|Oil & Gas Midstream|$30.8B|$1.00 → $1.69|+70%|+5.68%p|4/0|-15%|-50%|예|
+|15|AVT|Electronics & Computer Distribution|$6.3B|$10.40 → $14.65|+41%|+5.52%p|3/0|-16%|-41%|예|
+|16|SKHY|Semiconductors|$933.1B|$33.80 → $40.44|+20%|+5.02%p|5/0|-25%|-38%|-|
+|17|NMM|Marine Shipping|$2.5B|$17.40 → $21.48|+24%|+4.69%p|1/0|-6%|-24%|예|
+|18|BUR|Asset Management|$808M|$0.54 → $0.69|+28%|+4.11%p|1/0|-15%|-34%|-|
+|19|EQNR|Oil & Gas Integrated|$93.8B|$3.66 → $5.27|+44%|+4.05%p|5/1|-6%|-34%|예|
+|20|BXDC|REIT - Specialty|$1.6B|$0.49 → $1.11|+126%|+3.98%p|2/0|-24%|-66%|-|
 
 ## B. 성장률 상향
 
 |순위|종목|업종|시가총액|내년 EPS 예상 (90일 전 → 지금)|변화|이익수익률 변화|30일 상향/하향|주가 90일|PER 변화|꾸준히 상향|
 |---|---|---|---|---|---|---|---|---|---|---|
-|1|CVI|Oil & Gas Refining & Marketing|$3.5B|$2.19 → $8.02|+266%|+18.35%p|5/0|-28%|-80%|예|
-|2|CLF|Steel|$6.5B|$0.63 → $2.03|+222%|+12.20%p|5/0|-3%|-70%|예|
-|3|GKOS|Medical Devices|$15.6B|$0.50 → $1.41|+179%|+0.34%p|10/0|+50%|-46%|예|
-|4|DK|Oil & Gas Refining & Marketing|$3.4B|$4.49 → $11.54|+157%|+12.59%p|7/1|-22%|-70%|-|
-|5|SPCX|Aerospace & Defense|$1884.2B|$1.78 → $4.23|+138%|+1.77%p|14/1|-6%|-60%|예|
-|6|BXDC|REIT - Specialty|$1.6B|$0.49 → $1.11|+126%|+3.97%p|2/0|-23%|-66%|-|
-|7|DHT|Oil & Gas Midstream|$3.5B|$1.88 → $3.35|+78%|+6.69%p|5/1|+8%|-39%|예|
-|8|MSTR|Software - Application|$30.2B|$13.83 → $24.07|+74%|+14.44%p|3/2|-41%|-66%|-|
-|9|VG|Oil & Gas Midstream|$31.7B|$1.00 → $1.69|+70%|+5.52%p|3/1|-10%|-47%|예|
-|10|FRO|Oil & Gas Midstream|$10.4B|$4.36 → $7.26|+66%|+6.18%p|2/1|+6%|-36%|예|
-|11|CODI|Conglomerates|$1.1B|$0.55 → $0.90|+62%|+2.41%p|4/1|+28%|-22%|-|
-|12|CBRL|Restaurants|$1.6B|$1.68 → $2.65|+58%|+1.34%p|3/0|+39%|-12%|예|
-|13|CHRD|Oil & Gas E&P|$6.9B|$14.15 → $21.81|+54%|+5.95%p|15/1|-11%|-42%|예|
-|14|U|Software - Application|$22.4B|$1.72 → $2.65|+54%|+1.83%p|9/0|+27%|-17%|예|
-|15|PTEN|Oil & Gas Drilling|$4.2B|$0.31 → $0.48|+52%|+1.49%p|7/0|-10%|-41%|-|
-|16|REPX|Oil & Gas E&P|$869M|$7.89 → $11.94|+51%|+10.30%p|4/0|+0%|-34%|예|
-|17|CLMT|Specialty Chemicals|$2.9B|$2.19 → $3.28|+50%|+3.33%p|2/1|-41%|-61%|-|
-|18|CBRS|Semiconductors|$31.1B|$1.27 → $1.86|+46%|+0.46%p|1/0|-42%|-60%|예|
-|19|GPRE|Chemicals|$852M|$1.56 → $2.28|+46%|+5.93%p|2/1|-24%|-48%|-|
-|20|NBR|Oil & Gas Drilling|$1.2B|$3.61 → $5.24|+45%|+2.05%p|2/0|-10%|-38%|예|
+|1|CVI|Oil & Gas Refining & Marketing|$3.5B|$2.19 → $8.02|+266%|+18.47%p|4/0|-29%|-81%|예|
+|2|CLF|Steel|$6.8B|$0.63 → $2.03|+222%|+11.75%p|5/0|-5%|-70%|예|
+|3|GKOS|Medical Devices|$15.8B|$0.50 → $1.41|+179%|+0.34%p|10/0|+50%|-46%|예|
+|4|DK|Oil & Gas Refining & Marketing|$3.4B|$4.49 → $11.54|+157%|+12.51%p|6/3|-22%|-70%|-|
+|5|SPCX|Aerospace & Defense|$1792.8B|$1.78 → $4.34|+144%|+1.94%p|20/1|-11%|-63%|예|
+|6|BXDC|REIT - Specialty|$1.6B|$0.49 → $1.11|+126%|+3.98%p|2/0|-24%|-66%|-|
+|7|SEI|Oil & Gas Equipment & Services|$7.3B|$1.86 → $4.07|+119%|+3.04%p|5/2|+32%|-40%|-|
+|8|DHT|Oil & Gas Midstream|$3.5B|$1.88 → $3.35|+78%|+6.67%p|6/0|+5%|-41%|예|
+|9|MSTR|Software - Application|$27.4B|$13.83 → $24.07|+74%|+15.91%p|3/2|-55%|-74%|-|
+|10|MMED|Medical Instruments & Supplies|$5.2B|$0.65 → $1.12|+72%|+2.52%p|1/0|-21%|-54%|-|
+|11|VG|Oil & Gas Midstream|$30.8B|$1.00 → $1.69|+70%|+5.68%p|4/0|-15%|-50%|예|
+|12|CBRL|Restaurants|$1.7B|$1.68 → $2.81|+68%|+1.51%p|1/0|+37%|-18%|예|
+|13|FRO|Oil & Gas Midstream|$10.8B|$4.36 → $7.26|+66%|+6.00%p|2/1|+5%|-37%|예|
+|14|CODI|Conglomerates|$1.1B|$0.55 → $0.90|+62%|+2.40%p|4/1|+23%|-24%|-|
+|15|CHRD|Oil & Gas E&P|$6.8B|$14.15 → $21.82|+54%|+6.01%p|14/2|-13%|-44%|예|
+|16|U|Software - Application|$22.2B|$1.72 → $2.65|+54%|+1.85%p|15/0|+20%|-22%|예|
+|17|PTEN|Oil & Gas Drilling|$4.2B|$0.31 → $0.48|+52%|+1.48%p|7/0|-10%|-41%|-|
+|18|REPX|Oil & Gas E&P|$870M|$7.89 → $11.94|+51%|+10.29%p|4/0|-6%|-38%|예|
+|19|CLMT|Specialty Chemicals|$2.8B|$2.19 → $3.28|+50%|+3.40%p|4/1|-39%|-60%|-|
+|20|CBRS|Semiconductors|$25.6B|$1.27 → $1.86|+46%|+0.55%p|9/0|-50%|-66%|예|
 
-전체 결과: `data/processed/revision_screen/20261204T011238Z_47241041439-1.json.gz`
+전체 결과: `data/processed/revision_screen/20261205T022132Z_47466889125-1.json.gz`

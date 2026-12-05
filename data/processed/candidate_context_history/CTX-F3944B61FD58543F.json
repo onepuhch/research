@@ -1,0 +1,112 @@
+{
+  "context_id": "CTX-F3944B61FD58543F",
+  "candidate_id": "CAN-B1B08FCA210F3004",
+  "ticker": "MMED",
+  "issuer_cik": "0002062583",
+  "document_ids": [
+    "DOC-6273F54DA08E6B03",
+    "DOC-95AE0CB37CB9AD83",
+    "DOC-A861548B93EB7E70"
+  ],
+  "eps_target_period": "2028-04-30",
+  "source_blocks": [
+    "DOC-6273F54DA08E6B03#p24",
+    "DOC-6273F54DA08E6B03#p25",
+    "DOC-6273F54DA08E6B03#p26",
+    "DOC-6273F54DA08E6B03#p28",
+    "DOC-95AE0CB37CB9AD83#p9",
+    "DOC-95AE0CB37CB9AD83#p10",
+    "DOC-95AE0CB37CB9AD83#p12",
+    "DOC-95AE0CB37CB9AD83#p14",
+    "DOC-95AE0CB37CB9AD83#p16",
+    "DOC-95AE0CB37CB9AD83#p30",
+    "DOC-95AE0CB37CB9AD83#p31",
+    "DOC-95AE0CB37CB9AD83#p32",
+    "DOC-95AE0CB37CB9AD83#p42",
+    "DOC-95AE0CB37CB9AD83#p62",
+    "DOC-95AE0CB37CB9AD83#p67",
+    "DOC-95AE0CB37CB9AD83#p69",
+    "DOC-95AE0CB37CB9AD83#p71",
+    "DOC-95AE0CB37CB9AD83#p73",
+    "DOC-95AE0CB37CB9AD83#p76",
+    "DOC-95AE0CB37CB9AD83#p77",
+    "DOC-95AE0CB37CB9AD83#p78",
+    "DOC-95AE0CB37CB9AD83#t7",
+    "DOC-A861548B93EB7E70#p10",
+    "DOC-A861548B93EB7E70#p14",
+    "DOC-A861548B93EB7E70#p15",
+    "DOC-A861548B93EB7E70#p16",
+    "DOC-A861548B93EB7E70#p17",
+    "DOC-A861548B93EB7E70#p34",
+    "DOC-A861548B93EB7E70#p35",
+    "DOC-A861548B93EB7E70#p45",
+    "DOC-A861548B93EB7E70#p65"
+  ],
+  "input_sha": "f3944b61fd58543f57c16dc3e6999c18b091d270fd54a9fd8955d4e1d8eee19e",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-05T02:36:12+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "일회성 비용 반영 외에 추가적인 마진 변동 요인이 존재하는가?",
+    "향후 제품 상용화 일정에 변동이 생길 가능성이 있는가?"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "period_not_in_source",
+      "note_ko": "세계 전역 순매출이 집계되었다.",
+      "figures": [
+        "$822 million"
+      ],
+      "quote": "Worldwide net sales of $822 million grew 9.4% as reported and 9.7% organic, including an approximately $(3) million impact from foreign currency translation",
+      "where": "DOC-95AE0CB37CB9AD83#p14"
+    },
+    {
+      "what": "claim",
+      "reason": "period_not_in_source",
+      "note_ko": "미국 내 순매출이 집계되었다.",
+      "figures": [
+        "$243 million"
+      ],
+      "quote": "U.S. net sales of $243 million grew 8.3% as reported and organic. NPS increased >30%, driven by the continued expansion of the MiniMed Flex™ launch",
+      "where": "DOC-95AE0CB37CB9AD83#p16"
+    },
+    {
+      "what": "claim",
+      "reason": "figure_from_another_period",
+      "note_ko": "조정 에비타 마진 전망이 조정되었다.",
+      "figures": [
+        "11.3%",
+        "16%"
+      ],
+      "quote": "Because the charge was not contemplated in MiniMed's previously issued fiscal year 2027 adjusted EBITDA margin guidance, MiniMed is updating its fiscal year 2027 adjusted EBITDA margin guidance to app",
+      "where": "DOC-6273F54DA08E6B03#p26"
+    },
+    {
+      "what": "claim",
+      "reason": "figure_not_verbatim",
+      "note_ko": "조정 에비타 실적이 집계되었다.",
+      "figures": [
+        "$140 million"
+      ],
+      "quote": "Adjusted EBITDA ; $140 ; $223",
+      "where": "DOC-95AE0CB37CB9AD83#t7"
+    },
+    {
+      "what": "limitation",
+      "reason": "metric_not_in_quote",
+      "note_ko": "조정 에비타 마진 변경은 일회성 비용 반영에 기인하며 기저 영업 성과는 변동이 없다.",
+      "figures": [],
+      "quote": "The updated guidance solely reflects the $162 million charge associated with MiniMed Fit™ and does not reflect any change in MiniMed’s underlying operating performance, operating outlook, or expectati",
+      "where": "DOC-6273F54DA08E6B03#p26"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

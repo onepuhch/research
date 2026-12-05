@@ -1,0 +1,104 @@
+{
+  "context_id": "CTX-855987581CBF25A5",
+  "candidate_id": "CAN-28C87560B108D8FC",
+  "ticker": "AVT",
+  "issuer_cik": "0000008858",
+  "document_ids": [
+    "DOC-2A79CF2348F6E176",
+    "DOC-D4C8CD0587D23BA8"
+  ],
+  "eps_target_period": "2028-06-30",
+  "source_blocks": [
+    "DOC-2A79CF2348F6E176#p35",
+    "DOC-2A79CF2348F6E176#t18",
+    "DOC-D4C8CD0587D23BA8#p7",
+    "DOC-D4C8CD0587D23BA8#p13",
+    "DOC-D4C8CD0587D23BA8#p29",
+    "DOC-D4C8CD0587D23BA8#p38",
+    "DOC-D4C8CD0587D23BA8#t25",
+    "DOC-D4C8CD0587D23BA8#t27",
+    "DOC-D4C8CD0587D23BA8#p83",
+    "DOC-D4C8CD0587D23BA8#p85",
+    "DOC-D4C8CD0587D23BA8#p90",
+    "DOC-D4C8CD0587D23BA8#t28",
+    "DOC-D4C8CD0587D23BA8#p134",
+    "DOC-D4C8CD0587D23BA8#t37"
+  ],
+  "input_sha": "855987581cbf25a58de5fda0af40a9631dd9d09f2e93ac9e1e3fd099058532df",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-05T02:36:12+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "핵심 전방 산업의 수요 증가세가 지속되는지 확인한다",
+    "공급망 및 운송 비용 관련 리스크가 실적에 미치는 영향을 확인한다"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "분기 기준 매출 기록을 세웠다",
+      "figures": [
+        "$10.7 billion"
+      ],
+      "quote": "Record quarterly sales of $10.7 billion and earnings per share of $3.28",
+      "where": "DOC-D4C8CD0587D23BA8#DOC-D4C8CD0587D23BA8#p7"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "주당 순이익을 달성했다",
+      "figures": [
+        "$3.28"
+      ],
+      "quote": "Record quarterly sales of $10.7 billion and earnings per share of $3.28",
+      "where": "DOC-D4C8CD0587D23BA8#DOC-D4C8CD0587D23BA8#p7"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "해당 분기 매출액이다",
+      "figures": [
+        "$10,717,980"
+      ],
+      "quote": "Sales ; ​ ; $10,717,980",
+      "where": "DOC-D4C8CD0587D23BA8#DOC-D4C8CD0587D23BA8#t25"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "해당 분기 순이익이다",
+      "figures": [
+        "$282,172"
+      ],
+      "quote": "Net income ; ​ ; $282,172",
+      "where": "DOC-D4C8CD0587D23BA8#DOC-D4C8CD0587D23BA8#t25"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "다음 분기 조정 주당 순이익 전망치 범위다",
+      "figures": [
+        "$3.90",
+        "$4.10"
+      ],
+      "quote": "Adjusted diluted earnings per share guidance ; ​ ; $3.90 ; ​ ; $4.10 ; ​",
+      "where": "DOC-D4C8CD0587D23BA8#DOC-D4C8CD0587D23BA8#t37"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "비경상적 비용과 비현금성 항목은 정상적인 영업 성과 범주 바깥에 있다",
+      "figures": [],
+      "quote": "management views the excluded items to be outside of Avnet’s normal operating results or non-cash in nature.",
+      "where": "DOC-D4C8CD0587D23BA8#DOC-D4C8CD0587D23BA8#p83"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

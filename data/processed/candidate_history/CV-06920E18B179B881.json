@@ -1,0 +1,176 @@
+{
+  "candidate_id": "CAN-C7441C81400C10F2",
+  "candidate_version": "CV-06920E18B179B881",
+  "identity": {
+    "entity_id": "NYSE:FTW",
+    "ticker": "FTW",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Presidio Production Company",
+  "industry": "Oil & Gas E&P",
+  "sector": "Energy",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "석유와 천연가스를 탐사 및 생산하고 관련 현장 서비스를 제공한다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Presidio Production Company, an independent energy company, engages in the acquisition, development, exploration, and production of oil and natural gas properties in the United States. The company holds operated and non-operated proved developed producing wells that produce oil, natural gas, and natural gas liquids located throughout Texas, Oklahoma, and Kansas. It also provides field services, including compression, FLIR surveys, emissions reduction equipment, tubing scanning, and line locating services, with compression and FLIR surveys. The company is headquartered in Fort Worth, Texas."
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "FTW analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FTW/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-05T02:34:46+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "FTW daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FTW/history",
+      "published_at": null,
+      "observed_at": "2026-12-05T02:34:46+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "FTW company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FTW/profile",
+      "published_at": null,
+      "observed_at": "2026-12-05T02:34:46+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-E548CF65F768E43B",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2083125/000121390026121969/ea031282201ex99-1.htm",
+      "title": "SEC 8-K EX-99.1 — PRESS RELEASE, DATED NOVEMBER 18, 2026",
+      "published_at": null,
+      "filed_at": "2026-11-19",
+      "observed_at": "2026-12-04T01:26:56+00:00",
+      "fields": "8-K EX-99.1"
+    },
+    {
+      "id": "DOC-97B44E81BFD2A428",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2083125/000121390026119139/ea031195401ex99-1.htm",
+      "title": "SEC 8-K EX-99.1 — PRESS RELEASE, DATED NOVEMBER 12, 2026",
+      "published_at": null,
+      "filed_at": "2026-11-13",
+      "observed_at": "2026-12-04T01:26:56+00:00",
+      "fields": "8-K EX-99.1"
+    },
+    {
+      "id": "DOC-6AABD98A26409C68",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/2083125/000121390026089284/ea030206301ex99-2.htm",
+      "title": "SEC 8-K EX-99.2 — 2Q 2026 EARNINGS CALL TRANSCRIPT, DATED AUGUST 12, 2026",
+      "published_at": null,
+      "filed_at": "2026-08-14",
+      "observed_at": "2026-12-04T01:26:56+00:00",
+      "fields": "8-K EX-99.2"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-005CC7510DBF0BC2",
+    "input_sha": "005cc7510dbf0bc27a44a988831b113162b8c89f4d78e5723ec3393088dfcdb4",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [],
+    "next_check": [
+      "인수 완료 후 생산량 증가 효과가 가이드라인에 부합하는지 확인한다.",
+      "배당금 상향 일정이 이사회 승인을 거쳐 진행되는지 확인한다."
+    ],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-E548CF65F768E43B",
+        "title": "PRESS RELEASE, DATED NOVEMBER 18, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2083125/000121390026121969/ea031282201ex99-1.htm",
+        "filed_at": "2026-11-19",
+        "observed_at": "2026-12-04T01:26:56+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      },
+      {
+        "document_id": "DOC-97B44E81BFD2A428",
+        "title": "PRESS RELEASE, DATED NOVEMBER 12, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2083125/000121390026119139/ea031195401ex99-1.htm",
+        "filed_at": "2026-11-13",
+        "observed_at": "2026-12-04T01:26:56+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      },
+      {
+        "document_id": "DOC-6AABD98A26409C68",
+        "title": "2Q 2026 EARNINGS CALL TRANSCRIPT, DATED AUGUST 12, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/2083125/000121390026089284/ea030206301ex99-2.htm",
+        "filed_at": "2026-08-14",
+        "observed_at": "2026-12-04T01:26:56+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.2"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-05T02:36:12+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 0.53667,
+    "eps_30d": -0.09333,
+    "eps_90d": -0.59,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 3,
+    "up30": 3,
+    "down30": 0,
+    "pct_90": null,
+    "steady": false,
+    "turnaround": true
+  }
+}

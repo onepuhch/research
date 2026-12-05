@@ -1,0 +1,77 @@
+{
+  "context_id": "CTX-08B0588058F8007E",
+  "candidate_id": "CAN-719D0BAE3BE38043",
+  "ticker": "BUR",
+  "issuer_cik": "0001714174",
+  "document_ids": [
+    "DOC-C25B0B0751065F4E",
+    "DOC-9DA07BF76CF7DA10"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-9DA07BF76CF7DA10#p135",
+    "DOC-9DA07BF76CF7DA10#p162",
+    "DOC-9DA07BF76CF7DA10#t12",
+    "DOC-9DA07BF76CF7DA10#t14",
+    "DOC-9DA07BF76CF7DA10#t15",
+    "DOC-9DA07BF76CF7DA10#t16",
+    "DOC-9DA07BF76CF7DA10#t17",
+    "DOC-9DA07BF76CF7DA10#p306",
+    "DOC-9DA07BF76CF7DA10#p307",
+    "DOC-9DA07BF76CF7DA10#p324",
+    "DOC-9DA07BF76CF7DA10#t28"
+  ],
+  "input_sha": "08b0588058f8007e5882346c54da21e84c225fed61351ccf341aac34cff4b0f5",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-05T02:36:12+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "해당 기간 동안 순손실을 기록했다",
+      "figures": [
+        "$(1,589,405)"
+      ],
+      "quote": "Net income/(loss) ; $(1,589,405) ; $121,793",
+      "where": "DOC-9DA07BF76CF7DA10#t12"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "영업활동으로 인한 현금흐름이 유출되었다",
+      "figures": [
+        "$(211,628)"
+      ],
+      "quote": "Net cash provided by/(used in) operating activities ; (211,628) ; 50,889",
+      "where": "DOC-9DA07BF76CF7DA10#t12"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "자산운용 수익을 거두었다",
+      "figures": [
+        "277"
+      ],
+      "quote": "Total asset management income(1) ; 277 ; 2,547 ; 850 ; 5,434",
+      "where": "DOC-9DA07BF76CF7DA10#t28"
+    },
+    {
+      "what": "limitation",
+      "reason": "metric_not_in_quote",
+      "note_ko": "공정가치 평가는 관측 불가능한 가정에 의존하므로 실제 실현 가치는 다를 수 있다",
+      "figures": [],
+      "quote": "Significant judgment and estimation go into the assumptions that underlie the analyses, and the actual values realized with respect to assets or liabilities, as applicable, could be materially differe",
+      "where": "DOC-9DA07BF76CF7DA10#p306"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

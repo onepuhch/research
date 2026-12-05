@@ -1,0 +1,117 @@
+{
+  "context_id": "CTX-154B449824EF2149",
+  "candidate_id": "CAN-5289D6512C83E305",
+  "ticker": "GPRE",
+  "issuer_cik": "0001309402",
+  "document_ids": [
+    "DOC-A37E8C02A43174C1",
+    "DOC-45C22F4E4BF965B1"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-A37E8C02A43174C1#p29",
+    "DOC-A37E8C02A43174C1#p30",
+    "DOC-A37E8C02A43174C1#p33",
+    "DOC-A37E8C02A43174C1#p35",
+    "DOC-A37E8C02A43174C1#t5",
+    "DOC-45C22F4E4BF965B1#p5",
+    "DOC-45C22F4E4BF965B1#p6",
+    "DOC-45C22F4E4BF965B1#p9",
+    "DOC-45C22F4E4BF965B1#p16",
+    "DOC-45C22F4E4BF965B1#p17",
+    "DOC-45C22F4E4BF965B1#p20",
+    "DOC-45C22F4E4BF965B1#t2",
+    "DOC-45C22F4E4BF965B1#p32",
+    "DOC-45C22F4E4BF965B1#p51",
+    "DOC-45C22F4E4BF965B1#t6",
+    "DOC-45C22F4E4BF965B1#t8"
+  ],
+  "input_sha": "154b449824ef2149a8bcdbea42a50048ae641356badb2d5e8e0b187152ee6480",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-05T02:36:12+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [
+    {
+      "text_ko": "순이익(Net income) · three months ended September 30, 2026 — 세제 혜택 및 일회성 비용 변동 등이 포함되어 있어 순수 영업 성장의 변동으로만 보기 어렵다.",
+      "note_ko": "세제 혜택 및 일회성 비용 변동 등이 포함되어 있어 순수 영업 성장의 변동으로만 보기 어렵다.",
+      "kind": "fact",
+      "quote": "Net income increased $74.6 million and adjusted EBITDA increased $65.4 million for the three months ended September 30, 2026 compared with the same period last year primarily due to an increase of $42.3 million in Section 45Z production tax credits recorded net of discounts, other costs and selling, general and administrative expenses, higher margins in our ethanol production segment and $2.7 million lower selling, general and administrative expenses during the three months ended September 30, 2026.",
+      "document_id": "DOC-45C22F4E4BF965B1",
+      "block_id": "p17",
+      "metric": "Net income",
+      "figures": [],
+      "period": "three months ended September 30, 2026",
+      "currency": null,
+      "gaap": "unknown",
+      "subject": "issuer",
+      "subject_name": null,
+      "core": true,
+      "figure_roles": [],
+      "figure_readings": [],
+      "drivers": [
+        "unknown"
+      ],
+      "direction": "unknown"
+    }
+  ],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "해당 기간 동안 지배지분 순이익을 기록했다.",
+      "figures": [
+        "$85.4 million"
+      ],
+      "quote": "•Net income attributable to Green Plains of $85.4 million, or EPS of $1.03 per diluted share",
+      "where": "DOC-45C22F4E4BF965B1#p5"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "해당 기간 조정 상각전 영업이익을 기록했다.",
+      "figures": [
+        "$118.0 million"
+      ],
+      "quote": "•Record adjusted EBITDA of $118.0 million, including $52.6 million from the base business and $65.4 million in 45Z production tax credit value net of discounts and other costs",
+      "where": "DOC-45C22F4E4BF965B1#p6"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "전년도 전체 기간 전망치를 수정했다.",
+      "figures": [
+        "$230 million to $250 million"
+      ],
+      "quote": "•Updated 2026 full-year guidance to $230 million to $250 million of adjusted EBITDA contribution from 45Z tax credit value net of discounts and other costs",
+      "where": "DOC-45C22F4E4BF965B1#p9"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "연결 기준 매출이 전년 동기 대비 감소했다.",
+      "figures": [
+        "$12.5 million"
+      ],
+      "quote": "Consolidated revenues decreased $12.5 million for the three months ended September 30, 2026, compared with the same period in 2025, primarily due to lower revenues within our ethanol production segmen",
+      "where": "DOC-45C22F4E4BF965B1#p16"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "순이익이 전년 동기 대비 증가했다.",
+      "figures": [
+        "$74.6 million"
+      ],
+      "quote": "Net income increased $74.6 million and adjusted EBITDA increased $65.4 million for the three months ended September 30, 2026 compared with the same period last year primarily due to an increase of $42",
+      "where": "DOC-45C22F4E4BF965B1#p17"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

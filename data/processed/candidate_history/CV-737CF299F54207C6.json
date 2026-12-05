@@ -1,0 +1,157 @@
+{
+  "candidate_id": "CAN-28C87560B108D8FC",
+  "candidate_version": "CV-737CF299F54207C6",
+  "identity": {
+    "entity_id": "NASDAQ:AVT",
+    "ticker": "AVT",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Avnet, Inc.",
+  "industry": "Electronics & Computer Distribution",
+  "sector": "Technology",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "전자 부품을 유통하고 기술 설계 지원 서비스를 제공한다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Avnet, Inc., engages in the distribution of electronic component technology in the Americas, Europe, the Middle East, Africa, and Asia/Pacific. The company operates through two segments, Electronic Components and Farnell. It markets, sells, and distributes semiconductors; interconnect, passive, and electromechanical components; and other integrated and embedded components from electronic component manufacturers. The company also offers design support that provides engineers with technical design solutions; engineering and technical resources to support product design, bill of materials develop"
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "AVT analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AVT/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-05T02:26:37+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "AVT daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AVT/history",
+      "published_at": null,
+      "observed_at": "2026-12-05T02:26:37+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "AVT company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AVT/profile",
+      "published_at": null,
+      "observed_at": "2026-12-05T02:26:37+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-2A79CF2348F6E176",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/8858/000000885826000128/avt-20261117x8k.htm",
+      "title": "SEC 8-K 8-K",
+      "published_at": null,
+      "filed_at": "2026-11-20",
+      "observed_at": "2026-12-04T01:26:56+00:00",
+      "fields": "8-K 8-K"
+    },
+    {
+      "id": "DOC-D4C8CD0587D23BA8",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/8858/000000885826000120/avt-ex99d1.htm",
+      "title": "SEC 8-K EX-99.1",
+      "published_at": null,
+      "filed_at": "2026-11-04",
+      "observed_at": "2026-12-04T01:26:56+00:00",
+      "fields": "8-K EX-99.1"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-855987581CBF25A5",
+    "input_sha": "855987581cbf25a58de5fda0af40a9631dd9d09f2e93ac9e1e3fd099058532df",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [],
+    "next_check": [
+      "핵심 전방 산업의 수요 증가세가 지속되는지 확인한다",
+      "공급망 및 운송 비용 관련 리스크가 실적에 미치는 영향을 확인한다"
+    ],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-2A79CF2348F6E176",
+        "title": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/8858/000000885826000128/avt-20261117x8k.htm",
+        "filed_at": "2026-11-20",
+        "observed_at": "2026-12-04T01:26:56+00:00",
+        "form": "8-K",
+        "document_type": "8-K"
+      },
+      {
+        "document_id": "DOC-D4C8CD0587D23BA8",
+        "title": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/8858/000000885826000120/avt-ex99d1.htm",
+        "filed_at": "2026-11-04",
+        "observed_at": "2026-12-04T01:26:56+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-05T02:36:12+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 14.65,
+    "eps_30d": 11.04667,
+    "eps_90d": 10.4,
+    "eps_target_period": "2028-06-30",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 3,
+    "up30": 3,
+    "down30": 0,
+    "pct_90": 40.9,
+    "steady": true,
+    "turnaround": false
+  }
+}

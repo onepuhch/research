@@ -1,0 +1,177 @@
+{
+  "candidate_id": "CAN-5289D6512C83E305",
+  "candidate_version": "CV-F04DD8BACD42EEE8",
+  "identity": {
+    "entity_id": "NASDAQ:GPRE",
+    "ticker": "GPRE",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Green Plains Inc.",
+  "industry": "Chemicals",
+  "sector": "Basic Materials",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "저탄소 연료인 에탄올과 증류 곡물, 옥수수유를 생산, 운송하고 곡물 및 다양한 상품을 매매하여 수익을 얻습니다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Green Plains Inc. produces low-carbon fuels in the United States and internationally. It operates in two segments, Ethanol Production, and Agribusiness and Energy Services. The company produces, stores, and transports ethanol, distiller grains, and ultra-high protein and renewable corn oil. It is also involved in the grain procurement and commodity marketing businesses; and marketing ethanol for a third-party producer, as well as buys and sells ethanol, distiller grains, renewable corn oil, grain, natural gas, and other commodities in various markets. In addition, the company provides grain dr"
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "GPRE analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GPRE/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-05T02:32:21+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "GPRE daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GPRE/history",
+      "published_at": null,
+      "observed_at": "2026-12-05T02:32:21+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "GPRE company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GPRE/profile",
+      "published_at": null,
+      "observed_at": "2026-12-05T02:32:21+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-A37E8C02A43174C1",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026068462/gpre-20261029.htm",
+      "title": "SEC 8-K 8-K",
+      "published_at": null,
+      "filed_at": "2026-10-30",
+      "observed_at": "2026-11-13T07:11:35+00:00",
+      "fields": "8-K 8-K"
+    },
+    {
+      "id": "DOC-45C22F4E4BF965B1",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026071049/gpreq32026earningsrelease.htm",
+      "title": "SEC 8-K EX-99.1",
+      "published_at": null,
+      "filed_at": "2026-11-05",
+      "observed_at": "2026-11-13T07:11:35+00:00",
+      "fields": "8-K EX-99.1"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-154B449824EF2149",
+    "input_sha": "154b449824ef2149a8bcdbea42a50048ae641356badb2d5e8e0b187152ee6480",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [
+      {
+        "text_ko": "순이익(Net income) · three months ended September 30, 2026 — 세제 혜택 및 일회성 비용 변동 등이 포함되어 있어 순수 영업 성장의 변동으로만 보기 어렵다.",
+        "note_ko": "세제 혜택 및 일회성 비용 변동 등이 포함되어 있어 순수 영업 성장의 변동으로만 보기 어렵다.",
+        "kind": "fact",
+        "quote": "Net income increased $74.6 million and adjusted EBITDA increased $65.4 million for the three months ended September 30, 2026 compared with the same period last year primarily due to an increase of $42.3 million in Section 45Z production tax credits recorded net of discounts, other costs and selling, general and administrative expenses, higher margins in our ethanol production segment and $2.7 million lower selling, general and administrative expenses during the three months ended September 30, 2026.",
+        "document_id": "DOC-45C22F4E4BF965B1",
+        "block_id": "p17",
+        "metric": "Net income",
+        "figures": [],
+        "period": "three months ended September 30, 2026",
+        "currency": null,
+        "gaap": "unknown",
+        "subject": "issuer",
+        "subject_name": null,
+        "core": true,
+        "figure_roles": [],
+        "figure_readings": [],
+        "drivers": [
+          "unknown"
+        ],
+        "direction": "unknown"
+      }
+    ],
+    "next_check": [],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-A37E8C02A43174C1",
+        "title": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026068462/gpre-20261029.htm",
+        "filed_at": "2026-10-30",
+        "observed_at": "2026-11-13T07:11:35+00:00",
+        "form": "8-K",
+        "document_type": "8-K"
+      },
+      {
+        "document_id": "DOC-45C22F4E4BF965B1",
+        "title": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026071049/gpreq32026earningsrelease.htm",
+        "filed_at": "2026-11-05",
+        "observed_at": "2026-11-13T07:11:35+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-05T02:36:12+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 2.278,
+    "eps_30d": 1.68604,
+    "eps_90d": 1.5625,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 5,
+    "up30": 2,
+    "down30": 1,
+    "pct_90": 45.8,
+    "steady": false,
+    "turnaround": false
+  }
+}
