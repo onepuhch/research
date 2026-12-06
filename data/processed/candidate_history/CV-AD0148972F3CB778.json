@@ -1,0 +1,154 @@
+{
+  "candidate_id": "CAN-A863BD6318B26C0F",
+  "candidate_version": "CV-AD0148972F3CB778",
+  "identity": {
+    "entity_id": "NASDAQ:SHIP",
+    "ticker": "SHIP",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Seanergy Maritime Holdings Corp",
+  "industry": "Marine Shipping",
+  "sector": "Industrials",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "전 세계를 상대로 대형 벌크선을 운용하여 철광석, 석탄 등의 건화물 해상 운송 사업을 한다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Seanergy Maritime Holdings Corp., a shipping company, engages in the seaborne transportation of dry bulk commodities worldwide. It operates 18 Capesize and two Newcastlemax dry bulk vessels with a cargo-carrying capacity of approximately 3,633,861 deadweight tons. The company was formerly known as Seanergy Merger Corp. and changed its name to Seanergy Maritime Holdings Corp. in July 2008. Seanergy Maritime Holdings Corp. was incorporated in 2008 and is based in Glyfada, Greece."
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "SHIP analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/SHIP/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-06T07:49:06+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "SHIP daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/SHIP/history",
+      "published_at": null,
+      "observed_at": "2026-12-06T07:49:06+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "SHIP company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/SHIP/profile",
+      "published_at": null,
+      "observed_at": "2026-12-06T07:49:06+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-62BBBFF25BEBBA3B",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1448397/000114036126044205/ef20085588_ex99-1.htm",
+      "title": "SEC 6-K EX-99.1 — EXHIBIT 99.1",
+      "published_at": null,
+      "filed_at": "2026-11-16",
+      "observed_at": "2026-12-06T07:50:18+00:00",
+      "fields": "6-K EX-99.1"
+    },
+    {
+      "id": "DOC-781BFB1DFA3F00D1",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1448397/000114036126038405/ef20083022_ex99-1.htm",
+      "title": "SEC 6-K EX-99.1 — EXHIBIT 99.1",
+      "published_at": null,
+      "filed_at": "2026-10-02",
+      "observed_at": "2026-12-06T07:50:18+00:00",
+      "fields": "6-K EX-99.1"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-8EDF66ED29EB78B3",
+    "input_sha": "8edf66ed29eb78b3a6eb1db4ce088004885beae57363ce49da2ce2167c144eeb",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [],
+    "next_check": [],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-62BBBFF25BEBBA3B",
+        "title": "EXHIBIT 99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1448397/000114036126044205/ef20085588_ex99-1.htm",
+        "filed_at": "2026-11-16",
+        "observed_at": "2026-12-06T07:50:18+00:00",
+        "form": "6-K",
+        "document_type": "EX-99.1"
+      },
+      {
+        "document_id": "DOC-781BFB1DFA3F00D1",
+        "title": "EXHIBIT 99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1448397/000114036126038405/ef20083022_ex99-1.htm",
+        "filed_at": "2026-10-02",
+        "observed_at": "2026-12-06T07:50:18+00:00",
+        "form": "6-K",
+        "document_type": "EX-99.1"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-06T07:50:34+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 3.36667,
+    "eps_30d": 2.54,
+    "eps_90d": 2.54,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 3,
+    "up30": 1,
+    "down30": 0,
+    "pct_90": 32.5,
+    "steady": false,
+    "turnaround": false
+  }
+}

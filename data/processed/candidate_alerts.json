@@ -3909,6 +3909,24 @@
       "payload_text": "<b>🆕 새 발굴 후보 · MMED MiniMed Group, Inc.</b>\n<b>⚪ 시스템 판단: 관심 낮음</b>\n당뇨병 관리를 위한 인슐린 주입 기기와 연속혈당측정기 등 의료기기와 관련 소프트웨어를 개발, 제조, 판매한다.\n내년 이익 예상(EPS, 2028-04-30 회계연도 말) 90일 전 $0.65 → 지금 $1.12 (+72%) · 주가 같은 기간 -20.7%\n\n👍 주가는 같은 90일에 -21%로, 이익 예상 상향(+72%)보다 덜 움직임\n👎 최근 30일 분석가 12명 중 1명만 올림 — 한 곳의 수정일 수 있음\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 10위로 들어옴\n❓ 11/24 회사 공식 발표(SEC 8-K) 무렵에 예상이 대부분 올라감 — 발표 내용이 원인일 가능성(내용은 아직 확인 전)\n→ 지금은 답장 안 하셔도 됩니다. 관심 있으면 &#x27;추적&#x27;으로 답장해 주세요.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-B1B08FCA210F3004</code> · 추적 <code>/track CAN-B1B08FCA210F3004</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
       "payload_sha256": "b0d30cd358750c22975f1f5a06406600d89d34ead22ff21af209f594c73d58b7",
       "message_id": 285
+    },
+    "NASDAQ:SHIP|eps-revision-review:v1|new_discovery": {
+      "channel": "screen",
+      "event": "new_discovery",
+      "entity_id": "NASDAQ:SHIP",
+      "thesis_key": "eps-revision-review:v1",
+      "candidate_id": "CAN-A863BD6318B26C0F",
+      "candidate_version": "CV-AD0148972F3CB778",
+      "observation_id": "OB-016BE0FA45D43AD6",
+      "signal_id": null,
+      "verdict": "low",
+      "day": "2026-12-06",
+      "status": "reserved",
+      "attempts": [],
+      "reserved_by": "47623573296-1",
+      "reserved_at": "2026-12-06T07:50:57+00:00",
+      "payload_text": "<b>🆕 새 발굴 후보 · SHIP Seanergy Maritime Holdings Corp</b>\n<b>⚪ 시스템 판단: 관심 낮음</b>\n전 세계를 상대로 대형 벌크선을 운용하여 철광석, 석탄 등의 건화물 해상 운송 사업을 한다.\n내년 이익 예상(EPS, 2027-12-31 회계연도 말) 90일 전 $2.54 → 지금 $3.37 (+32%) · 주가 같은 기간 -12.4%\n\n👍 주가는 같은 90일에 -12%로, 이익 예상 상향(+32%)보다 덜 움직임\n👎 최근 30일 분석가 3명 중 1명만 올림 — 한 곳의 수정일 수 있음\n👎 이 회사를 보는 분석가가 3명뿐이라 예상치가 몇 명의 수정에 크게 흔들림\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 17위로 들어옴\n❓ 11/16 회사 공식 발표(SEC 6-K) 무렵에 예상이 대부분 올라감 — 발표 내용이 원인일 가능성(내용은 아직 확인 전)\n→ 지금은 답장 안 하셔도 됩니다. 관심 있으면 &#x27;추적&#x27;으로 답장해 주세요.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-A863BD6318B26C0F</code> · 추적 <code>/track CAN-A863BD6318B26C0F</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
+      "payload_sha256": "88dd7c91e18bc9965604a36b7b6526c2b2672a518132431898deac51a4547477"
     }
   },
   "bootstrap": {
@@ -3954,18 +3972,18 @@
   "material": {
     "version": "material-update-v3",
     "pending": {
-      "NASDAQ:CBRL|eps-revision-review:v1": {
-        "baseline_id": "bootstrap:2026-09-25:48e01e7fb156",
+      "NYSE:CLF|eps-revision-review:v1": {
+        "baseline_id": "OB-D2B357B5AE4ED678",
         "first": {
-          "observation_id": "OB-7221E9D5483C2692",
-          "baseline_id": "OB-7221E9D5483C2692",
-          "observed_at": "2026-12-04T01:26:51+00:00",
-          "day": "2026-12-04",
-          "snapshot_sha256": "0eca1d532d0f9414e2f3c8d6787911f41a66488adbfcc6e54796f9f5481857b8",
-          "eps_now": 2.64513,
+          "observation_id": "OB-3CFCBFE21F1E5936",
+          "baseline_id": "OB-3CFCBFE21F1E5936",
+          "observed_at": "2026-12-06T07:50:12+00:00",
+          "day": "2026-12-06",
+          "snapshot_sha256": "e6b60c05617756e233d8bc07baead80dada5042f39a0fda65eca104d42d56a67",
+          "eps_now": 2.20588,
           "comparison_key": [
             "eps_next_fy_per_share",
-            "2028-07-31",
+            "2027-12-31",
             "Yahoo Finance earningsTrend (+1y)",
             "USD",
             "provider-unspecified"

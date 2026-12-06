@@ -1,0 +1,108 @@
+{
+  "context_id": "CTX-BA5EB6C44DBC6729",
+  "candidate_id": "CAN-04067A837420C872",
+  "ticker": "CLMT",
+  "issuer_cik": "0002013745",
+  "document_ids": [
+    "DOC-41B17B41C7E769AE"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-41B17B41C7E769AE#p6",
+    "DOC-41B17B41C7E769AE#p8",
+    "DOC-41B17B41C7E769AE#p14",
+    "DOC-41B17B41C7E769AE#p15",
+    "DOC-41B17B41C7E769AE#p16",
+    "DOC-41B17B41C7E769AE#p42",
+    "DOC-41B17B41C7E769AE#p45",
+    "DOC-41B17B41C7E769AE#p46",
+    "DOC-41B17B41C7E769AE#p47",
+    "DOC-41B17B41C7E769AE#p48",
+    "DOC-41B17B41C7E769AE#p57",
+    "DOC-41B17B41C7E769AE#t7",
+    "DOC-41B17B41C7E769AE#t8",
+    "DOC-41B17B41C7E769AE#p77",
+    "DOC-41B17B41C7E769AE#p86"
+  ],
+  "input_sha": "ba5eb6c44dbc67292f9b4361d25059ee5118be07c12de5599ce15d574699f325",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-06T07:50:34+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "특정 기간 조정 영업 이익 결과가 발표되었다",
+      "figures": [
+        "$347.2 million"
+      ],
+      "quote": "•Third Quarter 2026 Adjusted EBITDA with Tax Attributes of $347.2 million",
+      "where": "DOC-41B17B41C7E769AE#DOC-41B17B41C7E769AE#p6"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "부문별 조정 영업 이익이 시장 환경과 실행력에 영향을 받았다",
+      "figures": [
+        "$248.1 million"
+      ],
+      "quote": "•$248.1 million of Specialty Products & Solutions Adjusted EBITDA driven by strong market environment for integrated specialties platform, lasting industry supply chain disruptions, and commercial exe",
+      "where": "DOC-41B17B41C7E769AE#DOC-41B17B41C7E769AE#p8"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "특정 부문의 조정 영업 이익이 전년 동기 대비 변동하였다",
+      "figures": [
+        "$9.1 million"
+      ],
+      "quote": "Performance Brands (PB): The PB segment reported Adjusted EBITDA of $9.1 million during the third quarter 2026 versus Adjusted EBITDA of $13.2 million in the third quarter of 2025.",
+      "where": "DOC-41B17B41C7E769AE#DOC-41B17B41C7E769AE#p15"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "해당 부문 조정 영업 이익이 전년 같은 기간과 비교하여 증가했다",
+      "figures": [
+        "$110.6 million"
+      ],
+      "quote": "Montana/Renewables (MR): The MR segment reported $110.6 million of Adjusted EBITDA with Tax Attributes during the third quarter 2026 compared to Adjusted EBITDA with Tax Attributes of $17.1 million in",
+      "where": "DOC-41B17B41C7E769AE#DOC-41B17B41C7E769AE#p16"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "순이익이 집계되었다",
+      "figures": [
+        "$273.3 million"
+      ],
+      "quote": "Net income (loss) ; $273.3 ; $313.4 ; $(139.6) ; $3.5",
+      "where": "DOC-41B17B41C7E769AE#DOC-41B17B41C7E769AE#t8"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "비가프 지표는 법인세 비용이나 이자 비용 같은 의무를 반영하지 않는다",
+      "figures": [],
+      "quote": "EBITDA, Adjusted EBITDA, and Adjusted EBITDA with Tax Attributes do not reflect our liabilities for the payment of income taxes, interest expense or other obligations such as capital expenditures.",
+      "where": "DOC-41B17B41C7E769AE#DOC-41B17B41C7E769AE#p57"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "타사와 산정 방식이 다를 수 있어 비교 가능성에 제약이 있다",
+      "figures": [],
+      "quote": "Moreover, our EBITDA, Adjusted EBITDA, Adjusted EBITDA with Tax Attributes, and segment Adjusted gross profit (loss) may not be comparable to similarly titled measures of another company because all c",
+      "where": "DOC-41B17B41C7E769AE#DOC-41B17B41C7E769AE#p57"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

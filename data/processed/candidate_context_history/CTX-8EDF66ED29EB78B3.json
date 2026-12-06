@@ -1,0 +1,106 @@
+{
+  "context_id": "CTX-8EDF66ED29EB78B3",
+  "candidate_id": "CAN-A863BD6318B26C0F",
+  "ticker": "SHIP",
+  "issuer_cik": "0001448397",
+  "document_ids": [
+    "DOC-62BBBFF25BEBBA3B",
+    "DOC-781BFB1DFA3F00D1"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-62BBBFF25BEBBA3B#p4",
+    "DOC-62BBBFF25BEBBA3B#t4",
+    "DOC-62BBBFF25BEBBA3B#p9",
+    "DOC-62BBBFF25BEBBA3B#p20",
+    "DOC-62BBBFF25BEBBA3B#p25",
+    "DOC-62BBBFF25BEBBA3B#t24",
+    "DOC-62BBBFF25BEBBA3B#t25",
+    "DOC-62BBBFF25BEBBA3B#t26",
+    "DOC-62BBBFF25BEBBA3B#t30",
+    "DOC-62BBBFF25BEBBA3B#p36",
+    "DOC-62BBBFF25BEBBA3B#t31",
+    "DOC-62BBBFF25BEBBA3B#p41",
+    "DOC-62BBBFF25BEBBA3B#p42",
+    "DOC-62BBBFF25BEBBA3B#t34",
+    "DOC-62BBBFF25BEBBA3B#p51",
+    "DOC-62BBBFF25BEBBA3B#t38",
+    "DOC-781BFB1DFA3F00D1#p5",
+    "DOC-781BFB1DFA3F00D1#p6"
+  ],
+  "input_sha": "8edf66ed29eb78b3a6eb1db4ce088004885beae57363ce49da2ce2167c144eeb",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-06T07:50:34+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "순이익이 발생했다",
+      "figures": [
+        "61.9 million"
+      ],
+      "quote": "[DOC-62BBBFF25BEBBA3B#t4] ■ ; Delivered another highly profitable quarter, bringing nine-month Net Income to a record $61.9 million, Adjusted EBITDA to $110.5 million and Adjusted EPS to $3.21.",
+      "where": "DOC-62BBBFF25BEBBA3B#DOC-62BBBFF25BEBBA3B#t4"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 상각전영업이익이 발생했다",
+      "figures": [
+        "110.5 million"
+      ],
+      "quote": "[DOC-62BBBFF25BEBBA3B#t4] ■ ; Delivered another highly profitable quarter, bringing nine-month Net Income to a record $61.9 million, Adjusted EBITDA to $110.5 million and Adjusted EPS to $3.21.",
+      "where": "DOC-62BBBFF25BEBBA3B#DOC-62BBBFF25BEBBA3B#t4"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 주당순이익이 발생했다",
+      "figures": [
+        "3.21"
+      ],
+      "quote": "[DOC-62BBBFF25BEBBA3B#t4] ■ ; Delivered another highly profitable quarter, bringing nine-month Net Income to a record $61.9 million, Adjusted EBITDA to $110.5 million and Adjusted EPS to $3.21.",
+      "where": "DOC-62BBBFF25BEBBA3B#DOC-62BBBFF25BEBBA3B#t4"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "용선환산운임 전망치에 도달할 것으로 기대한다",
+      "figures": [
+        "33,284"
+      ],
+      "quote": "[DOC-62BBBFF25BEBBA3B#p25] With approximately 86% of fourth-quarter days already fixed, we expect Q4 TCE to reach approximately $33,284 per day, resulting in full-year 2026 TCE of approximately $31,00",
+      "where": "DOC-62BBBFF25BEBBA3B#DOC-62BBBFF25BEBBA3B#p25"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "연간 용선환산운임 전망치를 제시했다",
+      "figures": [
+        "31,000"
+      ],
+      "quote": "[DOC-62BBBFF25BEBBA3B#p25] With approximately 86% of fourth-quarter days already fixed, we expect Q4 TCE to reach approximately $33,284 per day, resulting in full-year 2026 TCE of approximately $31,00",
+      "where": "DOC-62BBBFF25BEBBA3B#DOC-62BBBFF25BEBBA3B#p25"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "운임 가이드라인은 특정 가정에 기반하며 실현되지 않을 수 있다",
+      "figures": [
+        "33,284"
+      ],
+      "quote": "[DOC-62BBBFF25BEBBA3B#p51] 3 This guidance is based on certain assumptions and the Company cannot provide assurance that these TCE rate estimates, or projected utilization rates will be realized.",
+      "where": "DOC-62BBBFF25BEBBA3B#DOC-62BBBFF25BEBBA3B#p51"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}
