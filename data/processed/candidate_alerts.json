@@ -3935,6 +3935,91 @@
       "payload_text": "<b>🆕 새 발굴 후보 · SHIP Seanergy Maritime Holdings Corp</b>\n<b>⚪ 시스템 판단: 관심 낮음</b>\n전 세계를 상대로 대형 벌크선을 운용하여 철광석, 석탄 등의 건화물 해상 운송 사업을 한다.\n내년 이익 예상(EPS, 2027-12-31 회계연도 말) 90일 전 $2.54 → 지금 $3.37 (+32%) · 주가 같은 기간 -12.4%\n\n👍 주가는 같은 90일에 -12%로, 이익 예상 상향(+32%)보다 덜 움직임\n👎 최근 30일 분석가 3명 중 1명만 올림 — 한 곳의 수정일 수 있음\n👎 이 회사를 보는 분석가가 3명뿐이라 예상치가 몇 명의 수정에 크게 흔들림\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 17위로 들어옴\n❓ 11/16 회사 공식 발표(SEC 6-K) 무렵에 예상이 대부분 올라감 — 발표 내용이 원인일 가능성(내용은 아직 확인 전)\n→ 지금은 답장 안 하셔도 됩니다. 관심 있으면 &#x27;추적&#x27;으로 답장해 주세요.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-A863BD6318B26C0F</code> · 추적 <code>/track CAN-A863BD6318B26C0F</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
       "payload_sha256": "88dd7c91e18bc9965604a36b7b6526c2b2672a518132431898deac51a4547477",
       "message_id": 286
+    },
+    "NYSE:CLF|eps-revision-review:v1|material_update|B:OB-D2B357B5AE4ED678>OB-3CFCBFE21F1E5936": {
+      "channel": "screen",
+      "event": "material_update",
+      "entity_id": "NYSE:CLF",
+      "thesis_key": "eps-revision-review:v1",
+      "candidate_id": "CAN-7F0690B785E31226",
+      "candidate_version": "CV-07DEDE86789A0EE3",
+      "observation_id": "OB-529751C39A30E5A0",
+      "signal_id": null,
+      "material": {
+        "version": "material-update-v3",
+        "triggers": [
+          "B"
+        ],
+        "comparison_key": [
+          "eps_next_fy_per_share",
+          "2027-12-31",
+          "Yahoo Finance earningsTrend (+1y)",
+          "USD",
+          "provider-unspecified"
+        ],
+        "baseline": {
+          "observation_id": "OB-D2B357B5AE4ED678",
+          "baseline_id": "OB-D2B357B5AE4ED678",
+          "observed_at": "2026-11-05T07:15:06+00:00",
+          "day": "2026-11-05",
+          "snapshot_sha256": "8b46467f9e6d9244f2d4249787d502eaa671105386c37ddfe1fd95148d9ebccd",
+          "eps_now": 1.70571,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ],
+          "source": "material_update"
+        },
+        "first": {
+          "observation_id": "OB-3CFCBFE21F1E5936",
+          "baseline_id": "OB-3CFCBFE21F1E5936",
+          "observed_at": "2026-12-06T07:50:12+00:00",
+          "day": "2026-12-06",
+          "snapshot_sha256": "e6b60c05617756e233d8bc07baead80dada5042f39a0fda65eca104d42d56a67",
+          "eps_now": 2.20588,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "current": {
+          "observation_id": "OB-529751C39A30E5A0",
+          "baseline_id": "OB-529751C39A30E5A0",
+          "observed_at": "2026-12-07T08:45:35+00:00",
+          "day": "2026-12-07",
+          "snapshot_sha256": "f2af54f1cf6ac7f3bf222433fe136f2371c179fec50b6eb53f1209a73bc7bad4",
+          "eps_now": 2.20588,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2027-12-31",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "pct": 29.32,
+        "thresholds": {
+          "min_growth_pct": 25.0,
+          "min_growth_base_eps": 0.25
+        },
+        "documents": [],
+        "parts": [
+          "B:OB-D2B357B5AE4ED678>OB-3CFCBFE21F1E5936"
+        ]
+      },
+      "day": "2026-12-07",
+      "status": "reserved",
+      "attempts": [],
+      "reserved_by": "47780968832-1",
+      "reserved_at": "2026-12-07T08:45:53+00:00",
+      "payload_text": "<b>🔁 기존 후보의 재검토 변화 · CLF Cleveland-Cliffs Inc.</b>\n기준: 2026-11-05 이전 재검토 알림 관측\n내년 EPS 예상(2027-12-31 회계연도 말) 기준 $1.71 → 현재 $2.21 (+29%), 2026-12-06·2026-12-07 두 정상 일간 스크린에서 유지\n제공처 평균 추정치(회계기준 미표시)의 직접 보관값 비교이며 원문 GAAP 실적과 같은 기준이 아님\n사업 원인: 원문 미확인\n최근 30일 상향 수정 1건(분석가 8명): 평균 변화가 한 곳의 수정에서 나왔을 수 있음 — 다른 분석가 추정이 따라오는지 확인\n상세 <code>/candidate CAN-7F0690B785E31226</code> · 추적 <code>/track CAN-7F0690B785E31226</code>\n이미 본 후보의 새 변화를 다시 검토하라는 알림이며 투자 권유가 아닙니다.",
+      "payload_sha256": "e5aac34af2ad3aefa482e42f29ac29a8d9ee5bdc19abe310546ec9bdf08d1118"
     }
   },
   "bootstrap": {
