@@ -1258,8 +1258,8 @@
         "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
         "mapping_observed_at": "2026-12-05T02:21:33+00:00"
       },
-      "attempted_at": "2026-12-06T07:50:18+00:00",
-      "eps_key": "2028-07-31|2.90638",
+      "attempted_at": "2026-12-08T11:14:45+00:00",
+      "eps_key": "2028-07-31|2.99388",
       "eps_target_period": "2028-07-31",
       "document_ids": [
         "DOC-BF72C0CF755A9383",
@@ -1272,7 +1272,7 @@
         "DOC-D70EE3410CF45533"
       ],
       "notes": [],
-      "next_eligible_at": "2026-12-13T07:50:18+00:00",
+      "next_eligible_at": "2026-12-15T11:14:45+00:00",
       "draft_status": "no_supported_claims",
       "draft_error": "TimeoutError",
       "draft_failure": "failed",
@@ -3425,8 +3425,8 @@
         "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
         "mapping_observed_at": "2026-12-05T02:21:33+00:00"
       },
-      "attempted_at": "2026-12-06T07:50:18+00:00",
-      "eps_key": "2027-12-31|21.68125",
+      "attempted_at": "2026-12-08T11:14:45+00:00",
+      "eps_key": "2027-12-31|21.77184",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-404CEDBB488F070B"
@@ -3467,7 +3467,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-13T07:50:18+00:00",
+      "next_eligible_at": "2026-12-15T11:14:45+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-62E2124EC4D24DE2",
       "context_input_sha": "62e2124ec4d24de27695b20c243a4bc206add3a373289906b57c9b92291dea97"
@@ -4634,8 +4634,8 @@
         "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
         "mapping_observed_at": "2026-12-05T02:21:33+00:00"
       },
-      "attempted_at": "2026-12-06T07:50:18+00:00",
-      "eps_key": "2027-12-31|2.61606",
+      "attempted_at": "2026-12-08T11:14:45+00:00",
+      "eps_key": "2027-12-31|2.60684",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-51719FA211BE6D1E"
@@ -4656,7 +4656,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-13T07:50:18+00:00",
+      "next_eligible_at": "2026-12-15T11:14:45+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-18CF3567C58FD20E",
       "context_input_sha": "18cf3567c58fd20e687aa129e722fe5e3ea89f04f819d49ff93c2d47e27dcddb"
@@ -6051,6 +6051,10 @@
     "2026-12-07": {
       "companies": 1,
       "http_attempts": 3
+    },
+    "2026-12-08": {
+      "companies": 3,
+      "http_attempts": 8
     }
   },
   "documents_by_source": {

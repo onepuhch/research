@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-21FEA441F1E99E1F",
+  "candidate_id": "CAN-2623D25A1D98BE0B",
+  "candidate_version": "CV-264A65B3AF52B8FC",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:U",
+    "ticker": "U",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-08T11:03:09+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261208T110032Z_48045254502-1.json.gz",
+    "sha256": "d0574909e3407e16618e417b8e8741754c74c61589597468af408370fc6e8b4d",
+    "run_id": "48045254502-1",
+    "finished_at": "2026-12-08T11:14:40+00:00"
+  },
+  "eps": {
+    "eps_now": 2.60684,
+    "eps_30d": 1.74235,
+    "eps_90d": 1.74095,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 18,
+    "up30": 15,
+    "down30": 0,
+    "pct_90": 49.7,
+    "steady": false,
+    "turnaround": false,
+    "yield_change_90_pp": 1.716,
+    "yield_change_30_pp": 1.714
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-09",
+    "price_start_date": "2026-09-09",
+    "price_end_expected": "2026-12-07",
+    "price_end_date": "2026-12-07",
+    "close_start": 42.540000915527344,
+    "close_end": 50.45000076293945,
+    "price_pct_90": 18.6,
+    "adj_return_pct_90": 18.6,
+    "pe_change_pct": -20.8
+  },
+  "display_rank": 29,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 19
+    }
+  ],
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 22391158784,
+  "context_id": "CTX-18CF3567C58FD20E",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-08T11:14:45+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:U",
+  "approval_version": null,
+  "rendered_at": "2026-12-08T11:14:49+00:00"
+}

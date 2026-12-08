@@ -1,48 +1,48 @@
 {
   "eps": {
-    "checked_at": "2026-12-07T08:31:28+00:00",
+    "checked_at": "2026-12-08T11:00:28+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:31:28+00:00",
+    "last_success_at": "2026-12-08T11:00:28+00:00",
     "targets": 3,
     "observations": 6,
     "failures": [],
     "provider": "yahoo"
   },
   "collect": {
-    "checked_at": "2026-12-07T08:30:59+00:00",
+    "checked_at": "2026-12-08T11:00:07+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:30:59+00:00",
-    "item_count": 19,
+    "last_success_at": "2026-12-08T11:00:07+00:00",
+    "item_count": 15,
     "errors": [],
-    "collected_at": "2026-12-07T08:30:59.991291+00:00"
+    "collected_at": "2026-12-08T11:00:07.433234+00:00"
   },
   "extract": {
-    "checked_at": "2026-12-07T08:31:27+00:00",
-    "status": "success",
+    "checked_at": "2026-12-08T11:00:24+00:00",
+    "status": "partial",
     "last_success_at": "2026-12-07T08:31:27+00:00",
-    "accepted": 2,
-    "deferred_budget": 0,
-    "rejected": 3,
+    "accepted": 0,
+    "deferred_budget": 1,
+    "rejected": 1,
     "validation_rejected": 0,
     "validation_rejected_total": 128,
-    "failed": 0,
-    "unserved_failed": 0,
-    "overload_deferred": 0,
+    "failed": 1,
+    "unserved_failed": 1,
+    "overload_deferred": 1,
     "expired": 0,
-    "processed_today": 5,
+    "processed_today": 1,
     "open_errors": 0,
-    "open_unserved": 0,
-    "pending": 14,
-    "outcome": "ok",
-    "day": "2026-12-07",
-    "run_id": "47780968832-1",
+    "open_unserved": 2,
+    "pending": 15,
+    "outcome": "partial",
+    "day": "2026-12-08",
+    "run_id": "48045254502-1",
     "model": "gemini-2.5-flash",
     "prompt_version": "research-v2-20260906"
   },
   "commands": {
-    "checked_at": "2026-12-08T02:19:10+00:00",
+    "checked_at": "2026-12-08T10:59:57+00:00",
     "status": "success",
-    "last_success_at": "2026-12-08T02:19:10+00:00",
+    "last_success_at": "2026-12-08T10:59:57+00:00",
     "processed": 0,
     "failed": 0
   },
@@ -58,39 +58,39 @@
     "last_success_at": "2026-12-07T08:46:26+00:00"
   },
   "notify": {
-    "checked_at": "2026-12-07T08:31:29+00:00",
+    "checked_at": "2026-12-08T11:00:28+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:31:29+00:00"
+    "last_success_at": "2026-12-08T11:00:28+00:00"
   },
   "prices": {
-    "checked_at": "2026-12-07T08:45:40+00:00",
+    "checked_at": "2026-12-08T11:14:45+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:45:40+00:00",
+    "last_success_at": "2026-12-08T11:14:45+00:00",
     "targets": 3,
     "observations": 3,
     "failures": []
   },
   "returns": {
-    "checked_at": "2026-12-07T08:46:01+00:00",
+    "checked_at": "2026-12-08T11:14:58+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:46:01+00:00",
+    "last_success_at": "2026-12-08T11:14:58+00:00",
     "targets": 4,
     "failures": []
   },
   "quarterly": {
-    "checked_at": "2026-12-07T08:31:31+00:00",
+    "checked_at": "2026-12-08T11:00:31+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:31:31+00:00",
+    "last_success_at": "2026-12-08T11:00:31+00:00",
     "targets": 3,
     "observations": 12,
     "failures": []
   },
   "revision_screen": {
-    "checked_at": "2026-12-07T08:45:39+00:00",
+    "checked_at": "2026-12-08T11:14:44+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:45:39+00:00",
-    "snapshot": "20261207T083131Z_47780968832-1.json.gz",
-    "candidates": 115,
+    "last_success_at": "2026-12-08T11:14:44+00:00",
+    "snapshot": "20261208T110032Z_48045254502-1.json.gz",
+    "candidates": 114,
     "alert": false,
     "stages": {
       "universe": {
@@ -106,24 +106,24 @@
         "success": 7585
       },
       "earnings": {
-        "requested": 3151,
-        "success": 2395,
-        "unavailable": 756
+        "requested": 3170,
+        "success": 2388,
+        "unavailable": 782
       },
       "profile": {
-        "requested": 115,
-        "success": 115
+        "requested": 114,
+        "success": 114
       },
       "price": {
-        "requested": 32,
-        "success": 32
+        "requested": 31,
+        "success": 31
       }
     }
   },
   "cards": {
-    "checked_at": "2026-12-07T08:45:47+00:00",
+    "checked_at": "2026-12-08T11:14:52+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:45:47+00:00",
+    "last_success_at": "2026-12-08T11:14:52+00:00",
     "translation": {
       "requested": 0,
       "translated": 0,
@@ -131,43 +131,41 @@
       "failed_calls": 0,
       "calls": 0
     },
-    "new_versions": 1,
-    "new_observations": 35,
+    "new_versions": 5,
+    "new_observations": 34,
     "migrated_legacy": 0,
-    "cards": 32,
+    "cards": 31,
     "unidentified": 0,
     "stale": []
   },
   "candidate_alerts": {
-    "checked_at": "2026-12-07T08:46:01+00:00",
+    "checked_at": "2026-12-08T11:14:57+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:46:01+00:00",
+    "last_success_at": "2026-12-08T11:14:57+00:00",
     "slots": 3,
     "bootstrap": false,
-    "material_eligible": 1,
+    "material_eligible": 0,
     "legacy_unknown_entity": 0,
     "retry_pending": 0,
     "quarantined": 0,
-    "sent": 1,
+    "sent": 0,
     "failed": 0,
     "uncertain": 0,
     "held_unconfirmed": [],
     "released_unconfirmed": [],
     "hold_not_compared": 0,
-    "reservation_persisted": true,
-    "receipts_persisted": true,
-    "selected": 1
+    "selected": 0
   },
   "candidate_context": {
-    "checked_at": "2026-12-07T08:45:42+00:00",
+    "checked_at": "2026-12-08T11:14:49+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:45:42+00:00",
+    "last_success_at": "2026-12-08T11:14:49+00:00",
     "held": [],
-    "researched": 1,
+    "researched": 3,
     "statuses": {
-      "success": 1
+      "success": 3
     },
-    "targets": 35,
+    "targets": 34,
     "current": {
       "CAN-F451582E2056444F": "2027-12-31",
       "CAN-53CAB32910212188": "2027-12-31",
@@ -178,27 +176,26 @@
       "CAN-5790099EDC6F3301": "2027-12-31",
       "CAN-A7167939B6E22B83": "2027-12-31",
       "CAN-D5381380E1067E0B": "2027-12-31",
-      "CAN-FC7BBBC12A5093CF": "2027-12-31",
-      "CAN-A00785AF9CF7E07A": "2027-12-31",
-      "CAN-FD88AA0D924CF1C8": "2027-12-31",
       "CAN-5FD7409FDFE8F5EA": "2028-06-30",
-      "CAN-C4FE27DDC21163EF": "2027-12-31",
-      "CAN-DF76D3AD7ADC73CF": "2028-07-31",
+      "CAN-A00785AF9CF7E07A": "2027-12-31",
       "CAN-1CA530B11452E8C2": "2027-12-31",
+      "CAN-DF76D3AD7ADC73CF": "2028-07-31",
+      "CAN-C4FE27DDC21163EF": "2027-12-31",
+      "CAN-FD88AA0D924CF1C8": "2027-12-31",
+      "CAN-B50C69675A4DBCEA": "2027-12-31",
       "CAN-B1B08FCA210F3004": "2028-04-30",
-      "CAN-7506B6BECE695B39": "2027-12-31",
       "CAN-CE287F3D97C627F9": "2027-12-31",
       "CAN-5289D6512C83E305": "2027-12-31",
+      "CAN-7506B6BECE695B39": "2027-12-31",
       "CAN-36582E27909720FE": "2027-12-31",
       "CAN-28C87560B108D8FC": "2028-06-30",
       "CAN-A50AB5F42D3329E4": "2027-12-31",
       "CAN-A56C76447137EBC2": "2027-12-31",
-      "CAN-B50C69675A4DBCEA": "2027-12-31",
       "CAN-A863BD6318B26C0F": "2027-12-31",
       "CAN-029DB18061B03227": "2027-12-31",
-      "CAN-2623D25A1D98BE0B": "2027-12-31",
-      "CAN-719D0BAE3BE38043": "2027-12-31",
       "CAN-04067A837420C872": "2027-12-31",
+      "CAN-719D0BAE3BE38043": "2027-12-31",
+      "CAN-2623D25A1D98BE0B": "2027-12-31",
       "CAN-FE3575B3BB2443B0": "2027-12-31",
       "CAN-B34795936AC4EF8E": "2027-12-31",
       "CAN-DEEE3039EE887F32": "2027-12-31",
@@ -211,9 +208,9 @@
       "CAN-DEEE3039EE887F32"
     ],
     "alert_first": [],
-    "http_attempts": 3,
+    "http_attempts": 8,
     "coverage": {
-      "success": 34,
+      "success": 33,
       "no_relevant_document": 1
     },
     "drafts": {
@@ -234,20 +231,20 @@
     "protected_state_unchanged": true
   },
   "candidate_prices": {
-    "checked_at": "2026-12-07T08:46:15+00:00",
+    "checked_at": "2026-12-08T11:15:16+00:00",
     "status": "success",
-    "last_success_at": "2026-12-07T08:46:15+00:00",
-    "due": 13,
-    "fresh": 11,
+    "last_success_at": "2026-12-08T11:15:16+00:00",
+    "due": 21,
+    "fresh": 19,
     "retry_waiting": 2,
     "retry_ready": 0,
     "retries": 0,
-    "requests": 12,
-    "collected": 11,
+    "requests": 20,
+    "collected": 19,
     "failures": 0,
     "stopped": null,
     "retry_share_left": 5,
-    "day_requests": 12,
+    "day_requests": 20,
     "day_retries": 0
   }
 }

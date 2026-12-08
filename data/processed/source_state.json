@@ -22163,7 +22163,7 @@
     "processed_run": "47780968832-1"
   },
   "0001628280-26-076329": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22174,15 +22174,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/vestis4q26earningsdeck.htm",
       "published_at": "2026-12-01",
-      "raw_text": "Vestis Corp (VSTS) (CIK 0001967649) EX-99.2 2026-12-01. Forward-looking statements are not guarantees of future performance and are subject to risks, uncertainties, and changes in circumstances that are difficult to predict including, but not limited to: unfavorable macroeconomic conditions and geopolitical instability, including as a result of the military conflict among the United States, Israel, and Iran, government shutdowns, inflationary pressures and higher interest rates; the failure to retain current customers, renew existing customer contracts and obtain new customer contracts; competition in our industry; our ability to comply with certain financial ratios, tests and covenants in our credit agreement, including the Net Leverage Ratio, and our significant indebtedness and ability to meet debt obligations and our reliance on an accounts receivable securitization facility; our ability to successfully execute or achieve the expected benefits of our business transformation and restructuring plan and other measures we may take in the future; increases in fuel and energy costs and other supply chain challenges and disruptions, including as a result of disruptions in international shipping through the Strait of Hormuz and the military conflicts in the Middle East and Ukraine; our ability to comply with certain financial ratios, tests and covenants in our credit agreement, including the net leverage ratio; our significant indebtedness and ability to meet debt obligations and our reliance on an accounts receivable securitization facility; implementation of new or increased tariffs and ongoing changes in U.S."
+      "raw_text": "Vestis Corp (VSTS) (CIK 0001967649) EX-99.2 2026-12-01. Forward-looking statements are not guarantees of future performance and are subject to risks, uncertainties, and changes in circumstances that are difficult to predict including, but not limited to: unfavorable macroeconomic conditions and geopolitical instability, including as a result of the military conflict among the United States, Israel, and Iran, government shutdowns, inflationary pressures and higher interest rates; the failure to retain current customers, renew existing customer contracts and obtain new customer contracts; competition in our industry; our ability to comply with certain financial ratios, tests and covenants in our credit agreement, including the Net Leverage Ratio, and our significant indebtedness and ability to meet debt obligations and our reliance on an accounts receivable securitization facility; our ability to successfully execute or achieve the expected benefits of our business transformation and restructuring plan and other measures we may take in the future; increases in fuel and energy costs and other supply chain challenges and disruptions, including as a result of disruptions in international shipping through the Strait of Hormuz and the military conflicts in the Middle East and Ukraine; our ability to comply with certain financial ratios, tests and covenants in our credit agreement, including the net leverage ratio; our significant indebtedness and ability to meet debt obligations and our reliance on an accounts receivable securitization facility; implementation of new or increased tariffs and ongoing changes in U.S.",
+      "_model_response": {
+        "evidence_quote": "Forward-looking statements are not guarantees of future performance and are subject to risks, uncertainties, and changes in circumstances that are difficult to predict including, but not limited to: unfavorable macroeconomic conditions and geopolitical instability",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "unknown",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "전형적인 면책 조항 및 미래예측 진술에 대한 리스크 고지 문구로, 구체적인 조기 투자 발굴 신호(가이던스 상향, 수주 변화 등)가 포함되어 있지 않음.",
+        "subject": "Vestis Corp",
+        "theme": "미분류",
+        "signal_type": "기타",
+        "what_happened": "베스티스 코퍼레이션이 실적 발표 자료에서 일반적인 거시경제 및 사업 리스크에 대한 면책 조항을 공시했습니다.",
+        "why_it_matters": "구체적인 실적이나 수주 지표가 아닌 표준적인 법적 고지 문구로, 투자 판단에 직접적인 영향을 주는 신호가 없습니다.",
+        "what_to_watch": [
+          "실제 분기 실적 및 가이던스 발표",
+          "신규 고객 계약 갱신 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "미래예측 진술: 기업이 향후 실적이나 사업 계획 등에 대해 밝히는 예상으로, 실제 결과와 다를 수 있음을 경고하는 법적 문구입니다."
+      },
+      "_reject_reason": "전형적인 면책 조항 및 미래예측 진술에 대한 리스크 고지 문구로, 구체적인 조기 투자 발굴 신호(가이던스 상향, 수주 변화 등)가 포함되어 있지 않음."
     },
     "content_hash": "c767e524d55141310b6ff660c6b79ff683eef01cdbd73013dc90b5536f92aa36",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-01T16:15:02.856571+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-08T11:00:09+00:00",
+    "reason": "전형적인 면책 조항 및 미래예측 진술에 대한 리스크 고지 문구로, 구체적인 조기 투자 발굴 신호(가이던스 상향, 수주 변화 등)가 포함되어 있지 않음.",
+    "processed_day": "2026-12-08",
+    "processed_run": "48045254502-1"
   },
   "0001193125-26-482059": {
-    "status": "deferred",
+    "status": "retry",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22197,8 +22238,14 @@
     },
     "content_hash": "b94aa489de645163af3315bddd82dadece06c1caa1b24ed44d2ba00e1e6bd81e",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-01T16:15:02.856571+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-08T11:00:20+00:00",
+    "reason": "provider_overloaded",
+    "http_status": 503,
+    "next_retry_at": "2026-12-08T11:30:27+00:00",
+    "failure_class": "unserved",
+    "failure_day": "2026-12-08",
+    "failure_run": "48045254502-1"
   },
   "0001193125-26-481017": {
     "status": "deferred",
@@ -22216,8 +22263,12 @@
     },
     "content_hash": "71f8daded8541a8bec3a8832f373b6f2df135f863fdac37ad27be8349b30844a",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-01T16:15:02.856571+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-08T11:00:24+00:00",
+    "reason": "provider_overloaded",
+    "failure_class": "unserved",
+    "failure_day": "2026-12-08",
+    "failure_run": "48045254502-1"
   },
   "0001193125-26-481020": {
     "status": "deferred",
@@ -22427,5 +22478,43 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-05T02:20:43.069161+00:00"
+  },
+  "0001628280-26-077542": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001628280-26-077542",
+      "entity_id": "CIK:0001065059",
+      "source_role": "candidate",
+      "title": "CENTRUS ENERGY CORP (LEU) (CIK 0001065059) EX-99.2 2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex992_12072026finalpress.htm",
+      "published_at": "2026-12-07",
+      "raw_text": "CENTRUS ENERGY CORP (LEU) (CIK 0001065059) EX-99.2 2026-12-07. During the event, management will discuss the significantly accelerated timeline for its planned uranium enrichment capacity expansion, targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates. \"Not only does it bring a key supplier in-house while de-risking and lowering our buildout project costs, it also diversifies our business model and generates strong cash flows going forward.\" Event Overview During today's event, Amir Vexler, President and Chief Executive Officer, Patrick Brown, Senior Vice President of Field Operations, Todd Tinelli, Senior Vice President, Chief Financial Officer and Treasurer, and John Donelson, Senior Vice President and Chief Marketing Officer, will discuss the Company's strategy, competitive positioning, accelerated uranium enrichment capacity expansion plans, and financial framework designed to support sustainable growth and long-term shareholder value creation. Accelerating uranium enrichment capacity expansion: Targeting deployment of 96 potential cascades by 2033, 13 years ahead of prior conceptual estimates -- driven by expanded centrifuge manufacturing capabilities, efficiency improvements in procurement, construction, and installation, a strengthened domestic supply chain, and meaningful customer commitments."
+    },
+    "content_hash": "21f3161cab631fae9e02bba31d58f2e748e9b4cad15ad97a12c431e12923e841",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-08T11:00:07.647238+00:00"
+  },
+  "0000822818-26-000050": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0000822818-26-000050",
+      "entity_id": "CIK:0000822818",
+      "source_role": "candidate",
+      "title": "CLEAN HARBORS INC (CLH) (CIK 0000822818) EX-99.1 2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000050/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000050/clh-pressreleasexnewboardm.htm",
+      "published_at": "2026-12-07",
+      "raw_text": "CLEAN HARBORS INC (CLH) (CIK 0000822818) EX-99.1 2026-12-07. Such statements may include, but are not limited to, statements about the Company’s future financial and operating results, plans, strategy, objectives and goals, strategic initiatives, cost management initiatives, pricing and productivity initiatives, contingent liabilities, interest expense, liquidity, business, economic and market conditions, trends, customer demand, expectations regarding new customer contracts, impacts of tariffs and new legislation, acquisitions, growth opportunities and investments, expectations, challenges and other statements that are not historical facts. EX-99.1 3 clh-pressreleasexnewboardm.htm EX-99.1 Document EXHIBIT 99.1 Press Release Clean Harbors Appoints Michael McMurray to Its Board of Directors Former CFO of LyondellBasell Brings Considerable Financial Expertise Along with Deep Industry Experience In Chemicals, Industrials and Refining NORWELL, Mass. – December 7, 2026 – Clean Harbors, Inc. (“Clean Harbors” or the “Company”) (NYSE: CLH), the leading provider of environmental and industrial services throughout North America, today announced the appointment of financial executive Michael McMurray to the Company’s Board of Directors. McMurray, age 61, is the former Executive Vice President and Chief Financial Officer of LyondellBasell Industries, N.V., a global plastics, chemicals and refining company. His appointment will become effective January 1, 2027. He will serve as a Class II director whose term will expire at the Company’s 2027 annual meeting of shareholders and as a member of the Audit Committee. “Michael is an accomplished senior executive whose expertise across multiple disciplines, including finance, M&A and corporate strategy, makes him a valuable addition to our Board,” said Rob Willett, Chairman of the Board. “Michael has an ideal combination of experience in industry verticals that are critical to Clean Harbors including chemicals, industrials, and refining"
+    },
+    "content_hash": "7e494375ce6e5ba803ec2b11d85bdf303fc315b7357684a437799c49d95c8b3a",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-08T11:00:07.647238+00:00"
   }
 }

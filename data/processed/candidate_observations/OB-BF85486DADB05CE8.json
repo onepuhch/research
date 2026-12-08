@@ -1,0 +1,85 @@
+{
+  "observation_id": "OB-BF85486DADB05CE8",
+  "candidate_id": "CAN-C4FE27DDC21163EF",
+  "candidate_version": "CV-50F9F66CA0C4AFAC",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:AMC",
+    "ticker": "AMC",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-08T11:08:09+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261208T110032Z_48045254502-1.json.gz",
+    "sha256": "d0574909e3407e16618e417b8e8741754c74c61589597468af408370fc6e8b4d",
+    "run_id": "48045254502-1",
+    "finished_at": "2026-12-08T11:14:40+00:00"
+  },
+  "eps": {
+    "eps_now": 0.09,
+    "eps_30d": 0.08,
+    "eps_90d": -0.125,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 3,
+    "up30": 1,
+    "down30": 0,
+    "pct_90": null,
+    "steady": true,
+    "turnaround": true,
+    "yield_change_90_pp": 6.595,
+    "yield_change_30_pp": 0.307
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-09",
+    "price_start_date": "2026-09-09",
+    "price_end_expected": "2026-12-07",
+    "price_end_date": "2026-12-07",
+    "close_start": 2.4600000381469727,
+    "close_end": 3.259999990463257,
+    "price_pct_90": 32.5,
+    "adj_return_pct_90": 32.5,
+    "pe_change_pct": null
+  },
+  "display_rank": 14,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 9
+    }
+  ],
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 2909891072,
+  "context_id": "CTX-6F8645A6872263A5",
+  "research_status": "draft_ready",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-06T07:50:18+00:00",
+  "source_status": "success",
+  "last_valid_context": {
+    "context_id": "CTX-6F8645A6872263A5",
+    "generated_at": "2026-11-21T07:38:32+00:00",
+    "eps_target_period": "2027-12-31"
+  },
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:AMC",
+  "approval_version": null,
+  "rendered_at": "2026-12-08T11:14:49+00:00"
+}
