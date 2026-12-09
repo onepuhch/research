@@ -1,0 +1,90 @@
+{
+  "context_id": "CTX-E8028915F7DF5FDF",
+  "candidate_id": "CAN-FD88AA0D924CF1C8",
+  "ticker": "DHT",
+  "issuer_cik": "0001331284",
+  "document_ids": [
+    "DOC-6025009415B50708"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-6025009415B50708#t3",
+    "DOC-6025009415B50708#p13",
+    "DOC-6025009415B50708#p15",
+    "DOC-6025009415B50708#p26",
+    "DOC-6025009415B50708#p31",
+    "DOC-6025009415B50708#p33",
+    "DOC-6025009415B50708#p34",
+    "DOC-6025009415B50708#p35",
+    "DOC-6025009415B50708#p45",
+    "DOC-6025009415B50708#p48",
+    "DOC-6025009415B50708#p50",
+    "DOC-6025009415B50708#p52",
+    "DOC-6025009415B50708#p53",
+    "DOC-6025009415B50708#p54",
+    "DOC-6025009415B50708#p55",
+    "DOC-6025009415B50708#p57",
+    "DOC-6025009415B50708#t24",
+    "DOC-6025009415B50708#p117",
+    "DOC-6025009415B50708#p119",
+    "DOC-6025009415B50708#p120",
+    "DOC-6025009415B50708#p143",
+    "DOC-6025009415B50708#p145"
+  ],
+  "input_sha": "e8028915f7df5fdf7f2dad90657022a89157205d44f0c6861bcc9bfe3b503cc7",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-09T11:55:21+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 에비타를 기록했다",
+      "figures": [
+        "$269.5 million"
+      ],
+      "quote": "• ; Adjusted EBITDA for the third quarter of 2026 was $269.5 million.",
+      "where": "DOC-6025009415B50708#DOC-6025009415B50708#t3"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "순이익을 기록했다",
+      "figures": [
+        "$270.9 million"
+      ],
+      "quote": "Net profit for the quarter was $270.9 million, equating to $1.68 per basic share.",
+      "where": "DOC-6025009415B50708#DOC-6025009415B50708#t3"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "영업활동으로 인한 현금 유입을 기록했다",
+      "figures": [
+        "$171.4 million"
+      ],
+      "quote": "Net cash provided by operating activities for the third quarter of 2026 was $171.4 million compared to $60.9 million for the third quarter of 2025.",
+      "where": "DOC-6025009415B50708#DOC-6025009415B50708#p35"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "순이익 변동에 자산 매각 이익 등 일회성 요인이 포함되어 있어 순수 영업 성장의 결과로만 보기 어렵다",
+      "figures": [
+        "$270.9 million",
+        "$44.8 million"
+      ],
+      "quote": "As a result of the foregoing, the Company had a net profit in the third quarter of 2026 of $270.9 million, or earnings of $1.68 per basic share and $1.68 per diluted share, compared to a net profit in",
+      "where": "DOC-6025009415B50708#DOC-6025009415B50708#p34"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

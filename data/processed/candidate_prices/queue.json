@@ -518,13 +518,17 @@
     "2026-12-08": {
       "requests": 20,
       "retries": 0
+    },
+    "2026-12-09": {
+      "requests": 4,
+      "retries": 2
     }
   },
   "fixed_at": "2026-10-06T06:49:07+00:00",
   "tickers": {
     "SPY": {
-      "attempts": 61,
-      "last_attempt_at": "2026-12-08T11:15:03.682226+00:00",
+      "attempts": 62,
+      "last_attempt_at": "2026-12-09T11:55:42.647910+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -675,11 +679,11 @@
       "reason": null
     },
     "INDV": {
-      "attempts": 8,
-      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
+      "attempts": 9,
+      "last_attempt_at": "2026-12-09T11:55:42.647910+00:00",
       "state": "failed",
-      "failures": 6,
-      "next_eligible_at": "2026-12-08T16:31:59.147942+00:00",
+      "failures": 7,
+      "next_eligible_at": "2026-12-16T11:55:42.647910+00:00",
       "reason": "ValueError"
     },
     "IPI": {
@@ -2499,12 +2503,12 @@
       "reason": null
     },
     "EMBJ": {
-      "attempts": 3,
-      "last_attempt_at": "2026-12-01T16:31:59.147942+00:00",
-      "failures": 3,
+      "attempts": 4,
+      "last_attempt_at": "2026-12-09T11:55:42.647910+00:00",
+      "failures": 4,
       "state": "failed",
       "reason": "ValueError",
-      "next_eligible_at": "2026-12-08T16:31:59.147942+00:00"
+      "next_eligible_at": "2026-12-16T11:55:42.647910+00:00"
     },
     "SBC": {
       "attempts": 3,
@@ -2627,8 +2631,8 @@
       "reason": null
     },
     "FCNCA": {
-      "attempts": 1,
-      "last_attempt_at": "2026-12-08T11:15:03.682226+00:00",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-09T11:55:42.647910+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,

@@ -806,28 +806,26 @@
         "exchange": "NYSE",
         "name": "Compass Diversified",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
-        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-01T16:31:12+00:00",
+      "attempted_at": "2026-12-09T11:55:11+00:00",
       "eps_key": "2027-12-31|0.9",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-8AC1F253238236F8",
-        "DOC-DCA2D5E4142540F1"
+        "DOC-8AC1F253238236F8"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
         "DOC-9A3002E042B57332",
-        "DOC-8AC1F253238236F8",
-        "DOC-DCA2D5E4142540F1"
+        "DOC-8AC1F253238236F8"
       ],
       "notes": [],
-      "next_eligible_at": "2026-12-08T16:31:12+00:00",
-      "draft_status": "draft_ready",
-      "context_id": "CTX-5A08910F090C303D",
-      "context_input_sha": "5a08910f090c303db03ad36cfb046274d88b0381811197d63adf5a43fa97f7d1",
+      "next_eligible_at": "2026-12-16T11:55:11+00:00",
+      "draft_status": "no_supported_claims",
+      "context_id": "CTX-35A0ED9AB4861310",
+      "context_input_sha": "35a0ed9ab4861310e5654d95c0d74ee0d10cd2423149917342432a11d96224cf",
       "update_checks": [
         {
           "document_id": "DOC-9A3002E042B57332",
@@ -839,14 +837,6 @@
         },
         {
           "document_id": "DOC-8AC1F253238236F8",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-DCA2D5E4142540F1",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -2463,26 +2453,42 @@
         "exchange": "NYSE",
         "name": "DHT Holdings, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
-        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-01T16:31:12+00:00",
+      "attempted_at": "2026-12-09T11:55:11+00:00",
       "eps_key": "2027-12-31|3.34816",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-6025009415B50708",
-        "DOC-3D866BF98EA62F30"
+        "DOC-6025009415B50708"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
+        "DOC-43F84A23302E2AC8",
+        "DOC-9D6D469D1520CA4F",
         "DOC-6025009415B50708",
         "DOC-E35916B55FD267A1",
-        "DOC-FE1C3680202F84E7",
-        "DOC-3D866BF98EA62F30"
+        "DOC-FE1C3680202F84E7"
       ],
       "notes": [],
       "update_checks": [
+        {
+          "document_id": "DOC-43F84A23302E2AC8",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-9D6D469D1520CA4F",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
         {
           "document_id": "DOC-6025009415B50708",
           "eligible": false,
@@ -2506,20 +2512,12 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-3D866BF98EA62F30",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-08T16:31:12+00:00",
-      "draft_status": "draft_ready",
-      "context_id": "CTX-3135E5FCE7CC6657",
-      "context_input_sha": "3135e5fce7cc6657073df35f860df1a0b17119fdfcf9b471f343c8d10115f1ea"
+      "next_eligible_at": "2026-12-16T11:55:11+00:00",
+      "draft_status": "no_supported_claims",
+      "context_id": "CTX-E8028915F7DF5FDF",
+      "context_input_sha": "e8028915f7df5fdf7f2dad90657022a89157205d44f0c6861bcc9bfe3b503cc7"
     },
     "CAN-7506B6BECE695B39": {
       "status": "success",
@@ -4631,11 +4629,11 @@
         "exchange": "NYSE",
         "name": "Unity Software Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
-        "mapping_observed_at": "2026-12-05T02:21:33+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-08T11:14:45+00:00",
-      "eps_key": "2027-12-31|2.60684",
+      "attempted_at": "2026-12-09T11:55:11+00:00",
+      "eps_key": "2027-12-31|2.62332",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-51719FA211BE6D1E"
@@ -4656,7 +4654,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-15T11:14:45+00:00",
+      "next_eligible_at": "2026-12-16T11:55:11+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-18CF3567C58FD20E",
       "context_input_sha": "18cf3567c58fd20e687aa129e722fe5e3ea89f04f819d49ff93c2d47e27dcddb"
@@ -4670,10 +4668,10 @@
         "exchange": "Nasdaq",
         "name": "Strategy Inc",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
-        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-01T16:31:12+00:00",
+      "attempted_at": "2026-12-09T11:55:11+00:00",
       "eps_key": "2027-12-31|24.06866",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4682,14 +4680,14 @@
       "quality": "complete",
       "failures": 0,
       "examined": [
+        "DOC-6B8348F8340DBFA3",
         "DOC-97069AE1CBC7B2D1",
-        "DOC-A1301DA315DC8060",
         "DOC-C5325D1208A3B12A"
       ],
       "notes": [],
       "update_checks": [
         {
-          "document_id": "DOC-97069AE1CBC7B2D1",
+          "document_id": "DOC-6B8348F8340DBFA3",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -4697,7 +4695,7 @@
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-A1301DA315DC8060",
+          "document_id": "DOC-97069AE1CBC7B2D1",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -4713,7 +4711,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-08T16:31:12+00:00",
+      "next_eligible_at": "2026-12-16T11:55:11+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-D47CBB44FD77441C",
       "context_input_sha": "d47cbb44fd77441c00f57eef2d3d982249e7baea11c47c2e9b7da8ab08fa90e6"
@@ -4807,10 +4805,10 @@
         "exchange": "NYSE",
         "name": "Venture Global, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
-        "mapping_observed_at": "2026-12-01T16:16:55+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-01T16:31:12+00:00",
+      "attempted_at": "2026-12-09T11:55:11+00:00",
       "eps_key": "2027-12-31|1.69292",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4856,7 +4854,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-08T16:31:12+00:00",
+      "next_eligible_at": "2026-12-16T11:55:11+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-91E85DFDE6953B70",
       "context_input_sha": "91e85dfde6953b70d3016bef5fa9a4f89d77d8383c0c26fb72dc3994c4ffa637"
@@ -6055,6 +6053,10 @@
     "2026-12-08": {
       "companies": 3,
       "http_attempts": 8
+    },
+    "2026-12-09": {
+      "companies": 5,
+      "http_attempts": 20
     }
   },
   "documents_by_source": {
@@ -6467,6 +6469,9 @@
     "0001140361-26-044205|https://www.sec.gov/Archives/edgar/data/1448397/000114036126044205/ef20085588_ex99-1.htm": "DOC-62BBBFF25BEBBA3B",
     "0001140361-26-042485|https://www.sec.gov/Archives/edgar/data/1448397/000114036126042485/ef20084999_6k.htm": "DOC-762CAF5B160E5BF2",
     "0001140361-26-038405|https://www.sec.gov/Archives/edgar/data/1448397/000114036126038405/ef20083022_ex99-1.htm": "DOC-781BFB1DFA3F00D1",
-    "0000919574-26-006836|https://www.sec.gov/Archives/edgar/data/1604481/000091957426006836/p15110415_6-k.htm": "DOC-B67A5351922D1E33"
+    "0000919574-26-006836|https://www.sec.gov/Archives/edgar/data/1604481/000091957426006836/p15110415_6-k.htm": "DOC-B67A5351922D1E33",
+    "0000950157-26-001330|https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/ex99-1.htm": "DOC-43F84A23302E2AC8",
+    "0000950157-26-001330|https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/form6k.htm": "DOC-9D6D469D1520CA4F",
+    "0001193125-26-488929|https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm": "DOC-6B8348F8340DBFA3"
   }
 }

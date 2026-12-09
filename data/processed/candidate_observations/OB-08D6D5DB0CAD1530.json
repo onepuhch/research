@@ -1,0 +1,95 @@
+{
+  "observation_id": "OB-08D6D5DB0CAD1530",
+  "candidate_id": "CAN-71C24817F9DA0FA8",
+  "candidate_version": "CV-8562D168FE97A961",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:INSW",
+    "ticker": "INSW",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-09T11:45:32+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261209T114004Z_48293434055-1.json.gz",
+    "sha256": "bd7d111e3e74672b1ebd8d82712f896835cee180bab314b73166cc5860fad7e6",
+    "run_id": "48293434055-1",
+    "finished_at": "2026-12-09T11:55:05+00:00"
+  },
+  "eps": {
+    "eps_now": 9.80778,
+    "eps_30d": 7.80209,
+    "eps_90d": 6.29967,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 4,
+    "up30": 2,
+    "down30": 1,
+    "pct_90": 55.7,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 3.191,
+    "yield_change_30_pp": 1.824
+  },
+  "price": {
+    "price_status": "failed",
+    "price_note": "price_not_retrieved",
+    "price_basis": null,
+    "price_start_target": null,
+    "price_start_date": null,
+    "price_end_expected": null,
+    "price_end_date": null,
+    "close_start": null,
+    "close_end": null,
+    "price_pct_90": null,
+    "adj_return_pct_90": null,
+    "pe_change_pct": null
+  },
+  "display_rank": null,
+  "memberships": [],
+  "lists": [],
+  "missing": [
+    {
+      "field": "price_comparison",
+      "reason": "price_not_retrieved"
+    }
+  ],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "needs_evidence",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 5624530432,
+  "context_id": "CTX-6F2D86A95C8B0880",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-02T21:56:36+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "industry_folded",
+  "industry_group": {
+    "industry": "Oil & Gas Midstream",
+    "count": 7,
+    "shown": [
+      "VG",
+      "FRO",
+      "CMBT",
+      "DHT"
+    ],
+    "folded": [
+      "INSW"
+    ],
+    "outside": [
+      "LNG",
+      "CQP"
+    ]
+  },
+  "entity_id": "NYSE:INSW",
+  "approval_version": null,
+  "rendered_at": "2026-12-09T11:55:27+00:00"
+}

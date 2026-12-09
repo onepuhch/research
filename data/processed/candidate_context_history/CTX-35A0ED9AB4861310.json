@@ -1,0 +1,111 @@
+{
+  "context_id": "CTX-35A0ED9AB4861310",
+  "candidate_id": "CAN-36582E27909720FE",
+  "ticker": "CODI",
+  "issuer_cik": "0001345126",
+  "document_ids": [
+    "DOC-8AC1F253238236F8"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-8AC1F253238236F8#p6",
+    "DOC-8AC1F253238236F8#p19",
+    "DOC-8AC1F253238236F8#p20",
+    "DOC-8AC1F253238236F8#p34",
+    "DOC-8AC1F253238236F8#p35",
+    "DOC-8AC1F253238236F8#p36",
+    "DOC-8AC1F253238236F8#p37",
+    "DOC-8AC1F253238236F8#t2",
+    "DOC-8AC1F253238236F8#p41",
+    "DOC-8AC1F253238236F8#p42",
+    "DOC-8AC1F253238236F8#p43",
+    "DOC-8AC1F253238236F8#p44",
+    "DOC-8AC1F253238236F8#p45",
+    "DOC-8AC1F253238236F8#p46",
+    "DOC-8AC1F253238236F8#p47",
+    "DOC-8AC1F253238236F8#t4",
+    "DOC-8AC1F253238236F8#t6",
+    "DOC-8AC1F253238236F8#p71",
+    "DOC-8AC1F253238236F8#p83",
+    "DOC-8AC1F253238236F8#p88",
+    "DOC-8AC1F253238236F8#p90",
+    "DOC-8AC1F253238236F8#p96",
+    "DOC-8AC1F253238236F8#p98"
+  ],
+  "input_sha": "35a0ed9ab4861310e5654d95c0d74ee0d10cd2423149917342432a11d96224cf",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-09T11:55:21+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "제외된 자산을 반영하지 않은 종속회사 조정 상각전 영업이익이 증가했다",
+      "figures": [
+        "$89.7 million"
+      ],
+      "quote": "•Subsidiary Adjusted EBITDA excluding divested assets was $89.7 million, up 12.9% year-over-year",
+      "where": "DOC-8AC1F253238236F8#DOC-8AC1F253238236F8#p6"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "회계연도 전체 종속회사 조정 상각전 영업이익 전망치 범위를 조정했다",
+      "figures": [
+        "$330 million to $355 million"
+      ],
+      "quote": "CODI is tightening its fiscal 2026 total Subsidiary Adjusted EBITDA outlook to a range of $330 million to $355 million.",
+      "where": "DOC-8AC1F253238236F8#DOC-8AC1F253238236F8#p35"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "브랜드 소비재 부문의 조정 상각전 영업이익 전망치 범위다",
+      "figures": [
+        "$250.0",
+        "$270.0"
+      ],
+      "quote": "Branded Consumer ; $250.0 ; $270.0",
+      "where": "DOC-8AC1F253238236F8#DOC-8AC1F253238236F8#t2"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "산업 부문의 조정 상각전 영업이익 전망치 범위다",
+      "figures": [
+        "$80.0",
+        "$85.0"
+      ],
+      "quote": "Industrial ; $80.0 ; $85.0",
+      "where": "DOC-8AC1F253238236F8#DOC-8AC1F253238236F8#t2"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "지정된 기간 동안의 순매출액이다",
+      "figures": [
+        "$422,930",
+        "$472,562"
+      ],
+      "quote": "Net sales ; $422,930 ; $472,562 ; $1,273,827 ; $1,405,027",
+      "where": "DOC-8AC1F253238236F8#DOC-8AC1F253238236F8#t4"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "지속영업손익의 일부 구성 요소를 합리적으로 예측할 수 없어 가이던스를 가장 직접적으로 비교 가능한 회계기준 지표로 조율하지 않았다",
+      "figures": [],
+      "quote": "In reliance on the unreasonable efforts exception provided under Item 10(e)(1)(i)(B) of Regulation S-K, we have not reconciled our 2026 Subsidiary Adjusted EBITDA guidance to the most directly compara",
+      "where": "DOC-8AC1F253238236F8#DOC-8AC1F253238236F8#p47"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

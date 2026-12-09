@@ -1,445 +1,6 @@
 {
   "schema_version": 2,
   "days": {
-    "2026-10-09": {
-      "runs": [
-        {
-          "run_id": "37892786686-1",
-          "mode": "auto",
-          "event": "schedule",
-          "planned": [
-            "collect",
-            "extract",
-            "eps",
-            "notify",
-            "quarterly",
-            "screen",
-            "prices",
-            "context",
-            "cards",
-            "alerts",
-            "baseline",
-            "returns",
-            "candidate_prices",
-            "views"
-          ],
-          "reasons": {
-            "collect": "not_run",
-            "extract": "not_run",
-            "eps": "not_run",
-            "notify": "not_run",
-            "quarterly": "not_run",
-            "screen": "not_run",
-            "prices": "not_run",
-            "context": "not_run",
-            "cards": "not_run",
-            "alerts": "not_run",
-            "baseline": "not_run",
-            "returns": "not_run",
-            "candidate_prices": "not_run",
-            "views": "not_run"
-          },
-          "started_at": "2026-10-09T06:18:15+00:00",
-          "finished_at": "2026-10-09T06:42:14+00:00",
-          "code_version": "190882070cea",
-          "policy_hash": "da908f5269ac"
-        }
-      ],
-      "steps": {
-        "collect": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:18:16+00:00",
-          "finished_at": "2026-10-09T06:18:32+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "revision": "37892786686-1@2026-10-09T06:18:32+00:00",
-          "last_success_at": "2026-10-09T06:18:32+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:18:16+00:00",
-              "finished_at": "2026-10-09T06:18:32+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:18:32+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "extract": {
-          "execution_status": "failed",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:18:32+00:00",
-          "finished_at": "2026-10-09T06:23:09+00:00",
-          "exit_code": 1,
-          "quality_status": "unknown",
-          "revision": "37892786686-1@2026-10-09T06:23:09+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "failed",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:18:32+00:00",
-              "finished_at": "2026-10-09T06:23:09+00:00",
-              "exit_code": 1,
-              "revision": "37892786686-1@2026-10-09T06:23:09+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "eps": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:23:09+00:00",
-          "finished_at": "2026-10-09T06:23:11+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "inputs": {
-            "@tracking": "c274958b3e3dea1d"
-          },
-          "revision": "37892786686-1@2026-10-09T06:23:11+00:00",
-          "last_success_at": "2026-10-09T06:23:11+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:23:09+00:00",
-              "finished_at": "2026-10-09T06:23:11+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:23:11+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "notify": {
-          "execution_status": "blocked",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": null,
-          "finished_at": "2026-10-09T06:23:11+00:00",
-          "exit_code": null,
-          "quality_status": "unknown",
-          "blocked_reason": "extract failed",
-          "dependency_run_id": "37892786686-1",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "blocked",
-              "quality_status": "unknown",
-              "started_at": null,
-              "finished_at": "2026-10-09T06:23:11+00:00",
-              "exit_code": null,
-              "revision": null,
-              "blocked_reason": "extract failed"
-            }
-          ]
-        },
-        "quarterly": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:23:11+00:00",
-          "finished_at": "2026-10-09T06:23:15+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "inputs": {
-            "@tracking": "c274958b3e3dea1d"
-          },
-          "revision": "37892786686-1@2026-10-09T06:23:15+00:00",
-          "last_success_at": "2026-10-09T06:23:15+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:23:11+00:00",
-              "finished_at": "2026-10-09T06:23:15+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:23:15+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "screen": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:23:16+00:00",
-          "finished_at": "2026-10-09T06:37:48+00:00",
-          "exit_code": 0,
-          "quality_status": "complete",
-          "revision": "37892786686-1@2026-10-09T06:37:48+00:00",
-          "last_success_at": "2026-10-09T06:37:48+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "complete",
-              "started_at": "2026-10-09T06:23:16+00:00",
-              "finished_at": "2026-10-09T06:37:48+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:37:48+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "prices": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:37:48+00:00",
-          "finished_at": "2026-10-09T06:37:49+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "inputs": {
-            "@tracking": "c274958b3e3dea1d"
-          },
-          "revision": "37892786686-1@2026-10-09T06:37:49+00:00",
-          "last_success_at": "2026-10-09T06:37:49+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:37:48+00:00",
-              "finished_at": "2026-10-09T06:37:49+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:37:49+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "context": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:37:49+00:00",
-          "finished_at": "2026-10-09T06:40:49+00:00",
-          "exit_code": 0,
-          "quality_status": "partial",
-          "inputs": {
-            "screen": "37892786686-1@2026-10-09T06:37:48+00:00"
-          },
-          "version": "context-v11",
-          "revision": "37892786686-1@2026-10-09T06:40:49+00:00",
-          "last_success_at": "2026-10-09T06:40:49+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "partial",
-              "started_at": "2026-10-09T06:37:49+00:00",
-              "finished_at": "2026-10-09T06:40:49+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:40:49+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "cards": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:40:49+00:00",
-          "finished_at": "2026-10-09T06:41:50+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "inputs": {
-            "screen": "37892786686-1@2026-10-09T06:37:48+00:00",
-            "context": "37892786686-1@2026-10-09T06:40:49+00:00",
-            "@tracking": "c274958b3e3dea1d",
-            "@evidence": "none",
-            "@quarantine": "17002bc3c00a3520"
-          },
-          "version": "cards-v10",
-          "revision": "37892786686-1@2026-10-09T06:41:50+00:00",
-          "last_success_at": "2026-10-09T06:41:50+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:40:49+00:00",
-              "finished_at": "2026-10-09T06:41:50+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:41:50+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "alerts": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:41:50+00:00",
-          "finished_at": "2026-10-09T06:41:57+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "inputs": {
-            "extract": "37892786686-1@2026-10-09T06:23:09+00:00"
-          },
-          "revision": "37892786686-1@2026-10-09T06:41:57+00:00",
-          "last_success_at": "2026-10-09T06:41:57+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:41:50+00:00",
-              "finished_at": "2026-10-09T06:41:57+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:41:57+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "baseline": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:41:57+00:00",
-          "finished_at": "2026-10-09T06:41:57+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "inputs": {
-            "@cases": "5c4fa9eb6cdfa324"
-          },
-          "revision": "37892786686-1@2026-10-09T06:41:57+00:00",
-          "last_success_at": "2026-10-09T06:41:57+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:41:57+00:00",
-              "finished_at": "2026-10-09T06:41:57+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:41:57+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "returns": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:41:57+00:00",
-          "finished_at": "2026-10-09T06:41:58+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "inputs": {
-            "baseline": "37892786686-1@2026-10-09T06:41:57+00:00"
-          },
-          "revision": "37892786686-1@2026-10-09T06:41:58+00:00",
-          "last_success_at": "2026-10-09T06:41:58+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:41:57+00:00",
-              "finished_at": "2026-10-09T06:41:58+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:41:58+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "candidate_prices": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:41:58+00:00",
-          "finished_at": "2026-10-09T06:42:12+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "revision": "37892786686-1@2026-10-09T06:42:12+00:00",
-          "last_success_at": "2026-10-09T06:42:12+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:41:58+00:00",
-              "finished_at": "2026-10-09T06:42:12+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:42:12+00:00",
-              "blocked_reason": null
-            }
-          ]
-        },
-        "views": {
-          "execution_status": "success",
-          "planned_by": "37892786686-1",
-          "planned_at": "2026-10-09T06:18:15+00:00",
-          "plan_reason": "not_run",
-          "run_id": "37892786686-1",
-          "started_at": "2026-10-09T06:42:12+00:00",
-          "finished_at": "2026-10-09T06:42:13+00:00",
-          "exit_code": 0,
-          "quality_status": "unknown",
-          "inputs": {
-            "extract": "37892786686-1@2026-10-09T06:23:09+00:00",
-            "eps": "37892786686-1@2026-10-09T06:23:11+00:00",
-            "quarterly": "37892786686-1@2026-10-09T06:23:15+00:00",
-            "screen": "37892786686-1@2026-10-09T06:37:48+00:00",
-            "prices": "37892786686-1@2026-10-09T06:37:49+00:00",
-            "cards": "37892786686-1@2026-10-09T06:41:50+00:00",
-            "alerts": "37892786686-1@2026-10-09T06:41:57+00:00",
-            "baseline": "37892786686-1@2026-10-09T06:41:57+00:00",
-            "returns": "37892786686-1@2026-10-09T06:41:58+00:00",
-            "candidate_prices": "37892786686-1@2026-10-09T06:42:12+00:00"
-          },
-          "version": "views-v4",
-          "revision": "37892786686-1@2026-10-09T06:42:13+00:00",
-          "last_success_at": "2026-10-09T06:42:13+00:00",
-          "attempts": [
-            {
-              "run_id": "37892786686-1",
-              "execution_status": "success",
-              "quality_status": "unknown",
-              "started_at": "2026-10-09T06:42:12+00:00",
-              "finished_at": "2026-10-09T06:42:13+00:00",
-              "exit_code": 0,
-              "revision": "37892786686-1@2026-10-09T06:42:13+00:00",
-              "blocked_reason": null
-            }
-          ]
-        }
-      }
-    },
     "2026-10-10": {
       "runs": [
         {
@@ -27442,6 +27003,446 @@
               "finished_at": "2026-12-08T11:15:23+00:00",
               "exit_code": 0,
               "revision": "48045254502-1@2026-12-08T11:15:23+00:00",
+              "blocked_reason": null
+            }
+          ]
+        }
+      }
+    },
+    "2026-12-09": {
+      "runs": [
+        {
+          "run_id": "48293434055-1",
+          "mode": "auto",
+          "event": "schedule",
+          "planned": [
+            "collect",
+            "extract",
+            "eps",
+            "notify",
+            "quarterly",
+            "screen",
+            "prices",
+            "context",
+            "cards",
+            "alerts",
+            "baseline",
+            "returns",
+            "candidate_prices",
+            "views"
+          ],
+          "reasons": {
+            "collect": "not_run",
+            "extract": "not_run",
+            "eps": "not_run",
+            "notify": "not_run",
+            "quarterly": "not_run",
+            "screen": "not_run",
+            "prices": "not_run",
+            "context": "not_run",
+            "cards": "not_run",
+            "alerts": "not_run",
+            "baseline": "not_run",
+            "returns": "not_run",
+            "candidate_prices": "not_run",
+            "views": "not_run"
+          },
+          "started_at": "2026-12-09T11:38:56+00:00",
+          "finished_at": "2026-12-09T11:55:53+00:00",
+          "code_version": "4b6bb9c87d5b",
+          "policy_hash": "171cefb46b8c"
+        }
+      ],
+      "steps": {
+        "collect": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:38:56+00:00",
+          "finished_at": "2026-12-09T11:39:06+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "revision": "48293434055-1@2026-12-09T11:39:06+00:00",
+          "last_success_at": "2026-12-09T11:39:06+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:38:56+00:00",
+              "finished_at": "2026-12-09T11:39:06+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:39:06+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "extract": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:39:06+00:00",
+          "finished_at": "2026-12-09T11:40:00+00:00",
+          "exit_code": 0,
+          "quality_status": "partial",
+          "revision": "48293434055-1@2026-12-09T11:40:00+00:00",
+          "last_success_at": "2026-12-09T11:40:00+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "partial",
+              "started_at": "2026-12-09T11:39:06+00:00",
+              "finished_at": "2026-12-09T11:40:00+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:40:00+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "eps": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:40:00+00:00",
+          "finished_at": "2026-12-09T11:40:01+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "@tracking": "a0de1eafa9d4994f"
+          },
+          "revision": "48293434055-1@2026-12-09T11:40:01+00:00",
+          "last_success_at": "2026-12-09T11:40:01+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:40:00+00:00",
+              "finished_at": "2026-12-09T11:40:01+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:40:01+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "notify": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:40:02+00:00",
+          "finished_at": "2026-12-09T11:40:02+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "revision": "48293434055-1@2026-12-09T11:40:02+00:00",
+          "last_success_at": "2026-12-09T11:40:02+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:40:02+00:00",
+              "finished_at": "2026-12-09T11:40:02+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:40:02+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "quarterly": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:40:02+00:00",
+          "finished_at": "2026-12-09T11:40:04+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "@tracking": "a0de1eafa9d4994f"
+          },
+          "revision": "48293434055-1@2026-12-09T11:40:04+00:00",
+          "last_success_at": "2026-12-09T11:40:04+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:40:02+00:00",
+              "finished_at": "2026-12-09T11:40:04+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:40:04+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "screen": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:40:04+00:00",
+          "finished_at": "2026-12-09T11:55:10+00:00",
+          "exit_code": 0,
+          "quality_status": "complete",
+          "revision": "48293434055-1@2026-12-09T11:55:10+00:00",
+          "last_success_at": "2026-12-09T11:55:10+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "complete",
+              "started_at": "2026-12-09T11:40:04+00:00",
+              "finished_at": "2026-12-09T11:55:10+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:55:10+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "prices": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:55:10+00:00",
+          "finished_at": "2026-12-09T11:55:11+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "@tracking": "a0de1eafa9d4994f"
+          },
+          "revision": "48293434055-1@2026-12-09T11:55:11+00:00",
+          "last_success_at": "2026-12-09T11:55:11+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:55:10+00:00",
+              "finished_at": "2026-12-09T11:55:11+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:55:11+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "context": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:55:11+00:00",
+          "finished_at": "2026-12-09T11:55:27+00:00",
+          "exit_code": 0,
+          "quality_status": "complete",
+          "inputs": {
+            "screen": "48293434055-1@2026-12-09T11:55:10+00:00"
+          },
+          "version": "context-v11",
+          "revision": "48293434055-1@2026-12-09T11:55:27+00:00",
+          "last_success_at": "2026-12-09T11:55:27+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "complete",
+              "started_at": "2026-12-09T11:55:11+00:00",
+              "finished_at": "2026-12-09T11:55:27+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:55:27+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "cards": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:55:27+00:00",
+          "finished_at": "2026-12-09T11:55:31+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "screen": "48293434055-1@2026-12-09T11:55:10+00:00",
+            "context": "48293434055-1@2026-12-09T11:55:27+00:00",
+            "@tracking": "a0de1eafa9d4994f",
+            "@evidence": "none",
+            "@quarantine": "17002bc3c00a3520"
+          },
+          "version": "cards-v10",
+          "revision": "48293434055-1@2026-12-09T11:55:31+00:00",
+          "last_success_at": "2026-12-09T11:55:31+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:55:27+00:00",
+              "finished_at": "2026-12-09T11:55:31+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:55:31+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "alerts": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:55:31+00:00",
+          "finished_at": "2026-12-09T11:55:36+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "extract": "48293434055-1@2026-12-09T11:40:00+00:00"
+          },
+          "revision": "48293434055-1@2026-12-09T11:55:36+00:00",
+          "last_success_at": "2026-12-09T11:55:36+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:55:31+00:00",
+              "finished_at": "2026-12-09T11:55:36+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:55:36+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "baseline": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:55:36+00:00",
+          "finished_at": "2026-12-09T11:55:36+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "@cases": "5c4fa9eb6cdfa324"
+          },
+          "revision": "48293434055-1@2026-12-09T11:55:36+00:00",
+          "last_success_at": "2026-12-09T11:55:36+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:55:36+00:00",
+              "finished_at": "2026-12-09T11:55:36+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:55:36+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "returns": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:55:36+00:00",
+          "finished_at": "2026-12-09T11:55:37+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "baseline": "48293434055-1@2026-12-09T11:55:36+00:00"
+          },
+          "revision": "48293434055-1@2026-12-09T11:55:37+00:00",
+          "last_success_at": "2026-12-09T11:55:37+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:55:36+00:00",
+              "finished_at": "2026-12-09T11:55:37+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:55:37+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "candidate_prices": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:55:37+00:00",
+          "finished_at": "2026-12-09T11:55:45+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "revision": "48293434055-1@2026-12-09T11:55:45+00:00",
+          "last_success_at": "2026-12-09T11:55:45+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:55:37+00:00",
+              "finished_at": "2026-12-09T11:55:45+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:55:45+00:00",
+              "blocked_reason": null
+            }
+          ]
+        },
+        "views": {
+          "execution_status": "success",
+          "planned_by": "48293434055-1",
+          "planned_at": "2026-12-09T11:38:56+00:00",
+          "plan_reason": "not_run",
+          "run_id": "48293434055-1",
+          "started_at": "2026-12-09T11:55:45+00:00",
+          "finished_at": "2026-12-09T11:55:52+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "extract": "48293434055-1@2026-12-09T11:40:00+00:00",
+            "eps": "48293434055-1@2026-12-09T11:40:01+00:00",
+            "quarterly": "48293434055-1@2026-12-09T11:40:04+00:00",
+            "screen": "48293434055-1@2026-12-09T11:55:10+00:00",
+            "prices": "48293434055-1@2026-12-09T11:55:11+00:00",
+            "cards": "48293434055-1@2026-12-09T11:55:31+00:00",
+            "alerts": "48293434055-1@2026-12-09T11:55:36+00:00",
+            "baseline": "48293434055-1@2026-12-09T11:55:36+00:00",
+            "returns": "48293434055-1@2026-12-09T11:55:37+00:00",
+            "candidate_prices": "48293434055-1@2026-12-09T11:55:45+00:00"
+          },
+          "version": "views-v4",
+          "revision": "48293434055-1@2026-12-09T11:55:52+00:00",
+          "last_success_at": "2026-12-09T11:55:52+00:00",
+          "attempts": [
+            {
+              "run_id": "48293434055-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-09T11:55:45+00:00",
+              "finished_at": "2026-12-09T11:55:52+00:00",
+              "exit_code": 0,
+              "revision": "48293434055-1@2026-12-09T11:55:52+00:00",
               "blocked_reason": null
             }
           ]

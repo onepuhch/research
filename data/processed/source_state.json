@@ -22223,7 +22223,7 @@
     "processed_run": "48045254502-1"
   },
   "0001193125-26-482059": {
-    "status": "retry",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22234,21 +22234,66 @@
       "url": "https://www.sec.gov/Archives/edgar/data/912595/000119312526482059/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/912595/000119312526482059/maa-ex99_1.htm",
       "published_at": "2026-11-30",
-      "raw_text": "MID AMERICA APARTMENT COMMUNITIES INC. (MAA) (CIK 0000912595), Mid-America Apartments, L.P. (CIK 0001581776) EX-99.1 2026-11-30. MAA does not guarantee that announced projects will proceed or achieve anticipated investment or employment levels Kansas KANSAS CITY Panasonic Energy EV/Data Center Battery Plant 4,000 Jobs | $4B Investment S Carolina CHARLESTON Boeing Aerospace Plant 1,000 Jobs | $1B Investment Investment Announcements in MAA Markets 1 CORPORATE EXPANSIONS 1 Morgan Stanley DALLAS/FW, TX 3,800 Positions by 2035 SMBC Group CHARLOTTE, NC 2,000 Jobs in 6 Years Starbucks NASHVILLE, TN 2,000 Jobs in 5 Years Goldman Sachs DALLAS/FW, TX 1,000 Additional Jobs Rivian ATLANTA, GA 300-500 Jobs SELECTED HEADQUARTERS RELOCATIONS 1 Glytec Boston MSA >>> ATLANTA, GA Yamaha Motor Corp Los Angeles MSA >>> ATLANTA, GA Caterpillar Chicago MSA >>> DALLAS/FW, TX Samsung Electronics New York MSA >>> DALLAS/FW, TX Boeing Chicago MSA >>> NORTHERN VIRGINIA RTX Corporation Boston MSA >>> NORTHERN VIRGINIA SECTION 2 SECTOR % SAME STORE Healthcare 14% Technology 9% Finance/ Banking/ Insurance 8% Education 6% City/County/ State/ Federal Government 5% Manufacturing 5% Food & Beverage 5% Retail 4% Professional Services 4% Self Employed 3% Strong Resident Profile Supports Pricing Power and Future Growth AVG NEW RESIDENT INCOME AVG NEW LEASE RENT/ INCOME RESIDENT MED AGE RESIDENT % SINGLE TOP 5 EMPLOYMENT SECTORS 1 2 3 4 5 Atlanta, GA $112,393 18% 34 82% Dallas, TX $116,197 17% 33 82% Orlando, FL $118,888 19% 38 68% Tampa, FL $127,712 19% 35 80% Charlotte, NC $106,528 17% 34 84% Austin, TX $98,250 17% 35 81% Raleigh/Durham, NC $99,776 17% 33 84% Nashville, TN $100,225 18% 35 80% Charleston, SC $120,959 19% 33 85% Houston, TX $92,531 18% 35 84% OIL/GAS Same Store $105,935 18% 35 81% Collections STRONG | 99.7% of all rents collected in 3Q 2026 LOW Rent to Income ratio compares to high of 23% in 2Q 2022 Primary Employment Sectors for Existing Residents Qtd At 9/30/2026 Same Store Resident P"
+      "raw_text": "MID AMERICA APARTMENT COMMUNITIES INC. (MAA) (CIK 0000912595), Mid-America Apartments, L.P. (CIK 0001581776) EX-99.1 2026-11-30. MAA does not guarantee that announced projects will proceed or achieve anticipated investment or employment levels Kansas KANSAS CITY Panasonic Energy EV/Data Center Battery Plant 4,000 Jobs | $4B Investment S Carolina CHARLESTON Boeing Aerospace Plant 1,000 Jobs | $1B Investment Investment Announcements in MAA Markets 1 CORPORATE EXPANSIONS 1 Morgan Stanley DALLAS/FW, TX 3,800 Positions by 2035 SMBC Group CHARLOTTE, NC 2,000 Jobs in 6 Years Starbucks NASHVILLE, TN 2,000 Jobs in 5 Years Goldman Sachs DALLAS/FW, TX 1,000 Additional Jobs Rivian ATLANTA, GA 300-500 Jobs SELECTED HEADQUARTERS RELOCATIONS 1 Glytec Boston MSA >>> ATLANTA, GA Yamaha Motor Corp Los Angeles MSA >>> ATLANTA, GA Caterpillar Chicago MSA >>> DALLAS/FW, TX Samsung Electronics New York MSA >>> DALLAS/FW, TX Boeing Chicago MSA >>> NORTHERN VIRGINIA RTX Corporation Boston MSA >>> NORTHERN VIRGINIA SECTION 2 SECTOR % SAME STORE Healthcare 14% Technology 9% Finance/ Banking/ Insurance 8% Education 6% City/County/ State/ Federal Government 5% Manufacturing 5% Food & Beverage 5% Retail 4% Professional Services 4% Self Employed 3% Strong Resident Profile Supports Pricing Power and Future Growth AVG NEW RESIDENT INCOME AVG NEW LEASE RENT/ INCOME RESIDENT MED AGE RESIDENT % SINGLE TOP 5 EMPLOYMENT SECTORS 1 2 3 4 5 Atlanta, GA $112,393 18% 34 82% Dallas, TX $116,197 17% 33 82% Orlando, FL $118,888 19% 38 68% Tampa, FL $127,712 19% 35 80% Charlotte, NC $106,528 17% 34 84% Austin, TX $98,250 17% 35 81% Raleigh/Durham, NC $99,776 17% 33 84% Nashville, TN $100,225 18% 35 80% Charleston, SC $120,959 19% 33 85% Houston, TX $92,531 18% 35 84% OIL/GAS Same Store $105,935 18% 35 81% Collections STRONG | 99.7% of all rents collected in 3Q 2026 LOW Rent to Income ratio compares to high of 23% in 2Q 2022 Primary Employment Sectors for Existing Residents Qtd At 9/30/2026 Same Store Resident P",
+      "_model_response": {
+        "evidence_quote": "MID AMERICA APARTMENT COMMUNITIES INC. (MAA) (CIK 0000912595), Mid-America Apartments, L.P. (CIK 0001581776) EX-99.1 2026-11-30. MAA does not guarantee that announced projects will proceed or achieve anticipated investment or employment levels Kansas KANSAS CITY Panasonic Energy EV/Data Center Battery Plant 4,000 Jobs | $4B Investment S Carolina CHARLESTON Boeing Aerospace Plant 1,000 Jobs | $1B Investment Investment Announcements in MAA Markets 1 CORPORATE EXPANSIONS 1 Morgan Stanley DALLAS/FW, TX 3,800 Positions by 2035 SMBC Group CHARLOTTE, NC 2,000 Jobs in 6 Years Starbucks NASHVILLE, TN 2,000 Jobs in 5 Years Goldman Sachs DALLAS/FW, TX 1,000 Additional Jobs Rivian ATLANTA, GA 300-500 Jobs",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "부동산 리츠(MAA)의 지역별 거주자 및 고용 시장 현황을 다룬 자료로, 개별 기업의 구체적인 가이던스 상향, 수주, 백로그, ASP 변화 등 조기 투자 발굴 신호가 없고 거시적 인구/고용 통계에 가깝습니다.",
+        "subject": "미분류",
+        "theme": "부동산/리츠",
+        "signal_type": "기타",
+        "what_happened": "미드 아메리카 아파트먼트 커뮤니티(MAA)의 지역별 신규 고용 및 거주자 소득 등 거시 경제 및 인구 통계 데이터가 공개되었습니다.",
+        "why_it_matters": "특정 기업의 실적이나 주가 상승을 직접적으로 견인할 구체적인 실적 호재나 밸류체인 상의 병목 신호로 보기 어렵습니다.",
+        "what_to_watch": [
+          "임대료 상승률",
+          "입주율"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "리츠(REITs): 다수의 투자자로부터 자금을 모아 부동산에 투자하고 임대 수익 등을 배당하는 부동산투자회사."
+      },
+      "_reject_reason": "부동산 리츠(MAA)의 지역별 거주자 및 고용 시장 현황을 다룬 자료로, 개별 기업의 구체적인 가이던스 상향, 수주, 백로그, ASP 변화 등 조기 투자 발굴 신호가 없고 거시적 인구/고용 통계에 가깝습니다."
     },
     "content_hash": "b94aa489de645163af3315bddd82dadece06c1caa1b24ed44d2ba00e1e6bd81e",
     "prompt_version": "research-v2-20260906",
-    "attempts": 1,
-    "updated_at": "2026-12-08T11:00:20+00:00",
-    "reason": "provider_overloaded",
+    "attempts": 2,
+    "updated_at": "2026-12-09T11:39:15+00:00",
+    "reason": "부동산 리츠(MAA)의 지역별 거주자 및 고용 시장 현황을 다룬 자료로, 개별 기업의 구체적인 가이던스 상향, 수주, 백로그, ASP 변화 등 조기 투자 발굴 신호가 없고 거시적 인구/고용 통계에 가깝습니다.",
     "http_status": 503,
     "next_retry_at": "2026-12-08T11:30:27+00:00",
-    "failure_class": "unserved",
-    "failure_day": "2026-12-08",
-    "failure_run": "48045254502-1"
+    "processed_day": "2026-12-09",
+    "processed_run": "48293434055-1",
+    "resolved": {
+      "failure_class": "unserved",
+      "failure_day": "2026-12-08",
+      "failure_run": "48045254502-1",
+      "day": "2026-12-09",
+      "run": "48293434055-1",
+      "by": "model answer"
+    }
   },
   "0001193125-26-481017": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22259,19 +22304,54 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526481017/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526481017/d77030dex21.htm",
       "published_at": "2026-11-30",
-      "raw_text": "Targa Resources Corp. (TRGP) (CIK 0001389170) EX-2.1 2026-11-30. “ Competing Proposal ” means any contract, proposal, offer or indication of interest relating to any transaction or series of related transactions (other than transactions only with Parent or any of its Subsidiaries) involving, directly or indirectly: (a) any acquisition (by asset purchase, stock purchase, merger, or otherwise) by any Person or group of any business or assets of the Company or any of its Subsidiaries (including capital stock of or ownership interest in any Subsidiary (including Opco) or any Material JV) that constitute 25% or more of the consolidated assets (by fair market value) of, or that generated 25% or more of the consolidated net revenue or earnings before interest, Taxes, depreciation and amortization for the preceding twelve (12) months of, the Company and its Subsidiaries, or any license, lease or long-term supply agreement having a similar economic effect, (b) any acquisition of beneficial ownership by any Person or group of 25% or more of the outstanding shares of Company Common Stock or any other securities entitled to vote on the election of directors, or any tender or exchange offer that if consummated would result in any Person or group beneficially owning 25% or more of the outstanding shares of Company Common Stock or any other securities entitled to vote on the election of directors or (c) any merger, consolidation, share exchange, business combination, recapitalization, liquidation, dissolution or similar transaction involving the Company or Opco which is structured to permit any Person or group to acquire beneficial ownership of at least 25% of the consolidated assets or equity interests of the Company and its Subsidiaries."
+      "raw_text": "Targa Resources Corp. (TRGP) (CIK 0001389170) EX-2.1 2026-11-30. “ Competing Proposal ” means any contract, proposal, offer or indication of interest relating to any transaction or series of related transactions (other than transactions only with Parent or any of its Subsidiaries) involving, directly or indirectly: (a) any acquisition (by asset purchase, stock purchase, merger, or otherwise) by any Person or group of any business or assets of the Company or any of its Subsidiaries (including capital stock of or ownership interest in any Subsidiary (including Opco) or any Material JV) that constitute 25% or more of the consolidated assets (by fair market value) of, or that generated 25% or more of the consolidated net revenue or earnings before interest, Taxes, depreciation and amortization for the preceding twelve (12) months of, the Company and its Subsidiaries, or any license, lease or long-term supply agreement having a similar economic effect, (b) any acquisition of beneficial ownership by any Person or group of 25% or more of the outstanding shares of Company Common Stock or any other securities entitled to vote on the election of directors, or any tender or exchange offer that if consummated would result in any Person or group beneficially owning 25% or more of the outstanding shares of Company Common Stock or any other securities entitled to vote on the election of directors or (c) any merger, consolidation, share exchange, business combination, recapitalization, liquidation, dissolution or similar transaction involving the Company or Opco which is structured to permit any Person or group to acquire beneficial ownership of at least 25% of the consolidated assets or equity interests of the Company and its Subsidiaries.",
+      "_model_response": {
+        "evidence_quote": "“ Competing Proposal ” means any contract, proposal, offer or indication of interest relating to any transaction or series of related transactions (other than transactions only with Parent or any of its Subsidiaries) involving, directly or indirectly: (a) any acquisition (by asset purchase, stock purchase, merger, or otherwise) by any Person or group of any business or assets of the Company or any of its Subsidiaries",
+        "axes_evidence": {},
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "SEC EDGAR 8-K 등의 계약서 내 경쟁 제안(Competing Proposal)에 대한 일반적이고 표준적인 정의(boilerplate legal definition)를 담은 문구로, 구체적인 수주, 가이던스 상향, 실적 성장 등의 조기 투자 발굴 신호가 아님.",
+        "subject": "Targa Resources Corp.",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "타가 리소시스의 SEC 제출 문서에 인수합병 등 경쟁 제안에 대한 표준 법률 용어 정의가 포함되었습니다.",
+        "why_it_matters": "계약서 상의 일반적인 법적 정의 조항이므로 회사의 펀더멘털이나 투자 관점에 직접적인 변화를 주지 않습니다.",
+        "what_to_watch": "후속 공식 실적 발표 및 실제 인수합병 진행 여부",
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "경쟁 제안(Competing Proposal): 기업 인수합병 과정에서 제3자가 더 유리한 조건을 제시하여 매수 경쟁을 벌이는 행위나 제안을 뜻하는 법률 용어입니다."
+      },
+      "_reject_reason": "SEC EDGAR 8-K 등의 계약서 내 경쟁 제안(Competing Proposal)에 대한 일반적이고 표준적인 정의(boilerplate legal definition)를 담은 문구로, 구체적인 수주, 가이던스 상향, 실적 성장 등의 조기 투자 발굴 신호가 아님."
     },
     "content_hash": "71f8daded8541a8bec3a8832f373b6f2df135f863fdac37ad27be8349b30844a",
     "prompt_version": "research-v2-20260906",
-    "attempts": 1,
-    "updated_at": "2026-12-08T11:00:24+00:00",
-    "reason": "provider_overloaded",
-    "failure_class": "unserved",
-    "failure_day": "2026-12-08",
-    "failure_run": "48045254502-1"
+    "attempts": 2,
+    "updated_at": "2026-12-09T11:39:27+00:00",
+    "reason": "SEC EDGAR 8-K 등의 계약서 내 경쟁 제안(Competing Proposal)에 대한 일반적이고 표준적인 정의(boilerplate legal definition)를 담은 문구로, 구체적인 수주, 가이던스 상향, 실적 성장 등의 조기 투자 발굴 신호가 아님.",
+    "processed_day": "2026-12-09",
+    "processed_run": "48293434055-1",
+    "resolved": {
+      "failure_class": "unserved",
+      "failure_day": "2026-12-08",
+      "failure_run": "48045254502-1",
+      "day": "2026-12-09",
+      "run": "48293434055-1",
+      "by": "model answer"
+    }
   },
   "0001193125-26-481020": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22282,15 +22362,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526481020/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526481020/d33771dex21.htm",
       "published_at": "2026-11-30",
-      "raw_text": "Kinetik Holdings Inc. (KNTK) (CIK 0001692787) EX-2.1 2026-11-30. “ Competing Proposal ” means any contract, proposal, offer or indication of interest relating to any transaction or series of related transactions (other than transactions only with Parent or any of its Subsidiaries) involving, directly or indirectly: (a) any acquisition (by asset purchase, stock purchase, merger, or otherwise) by any Person or group of any business or assets of the Company or any of its Subsidiaries (including capital stock of or ownership interest in any Subsidiary (including Opco) or any Material JV) that constitute 25% or more of the consolidated assets (by fair market value) of, or that generated 25% or more of the consolidated net revenue or earnings before interest, Taxes, depreciation and amortization for the preceding twelve (12) months of, the Company and its Subsidiaries, or any license, lease or long-term supply agreement having a similar economic effect, (b) any acquisition of beneficial ownership by any Person or group of 25% or more of the outstanding shares of Company Common Stock or any other securities entitled to vote on the election of directors, or any tender or exchange offer that if consummated would result in any Person or group beneficially owning 25% or more of the outstanding shares of Company Common Stock or any other securities entitled to vote on the election of directors or (c) any merger, consolidation, share exchange, business combination, recapitalization, liquidation, dissolution or similar transaction involving the Company or Opco which is structured to permit any Person or group to acquire beneficial ownership of at least 25% of the consolidated assets or equity interests of the Company and its Subsidiaries."
+      "raw_text": "Kinetik Holdings Inc. (KNTK) (CIK 0001692787) EX-2.1 2026-11-30. “ Competing Proposal ” means any contract, proposal, offer or indication of interest relating to any transaction or series of related transactions (other than transactions only with Parent or any of its Subsidiaries) involving, directly or indirectly: (a) any acquisition (by asset purchase, stock purchase, merger, or otherwise) by any Person or group of any business or assets of the Company or any of its Subsidiaries (including capital stock of or ownership interest in any Subsidiary (including Opco) or any Material JV) that constitute 25% or more of the consolidated assets (by fair market value) of, or that generated 25% or more of the consolidated net revenue or earnings before interest, Taxes, depreciation and amortization for the preceding twelve (12) months of, the Company and its Subsidiaries, or any license, lease or long-term supply agreement having a similar economic effect, (b) any acquisition of beneficial ownership by any Person or group of 25% or more of the outstanding shares of Company Common Stock or any other securities entitled to vote on the election of directors, or any tender or exchange offer that if consummated would result in any Person or group beneficially owning 25% or more of the outstanding shares of Company Common Stock or any other securities entitled to vote on the election of directors or (c) any merger, consolidation, share exchange, business combination, recapitalization, liquidation, dissolution or similar transaction involving the Company or Opco which is structured to permit any Person or group to acquire beneficial ownership of at least 25% of the consolidated assets or equity interests of the Company and its Subsidiaries.",
+      "_model_response": {
+        "evidence_quote": "Kinetik Holdings Inc. (KNTK) (CIK 0001692787) EX-2.1 2026-11-30. “ Competing Proposal ” means any contract, proposal, offer or indication of interest relating to any transaction or series of related transactions (other than transactions only with Parent or any of its Subsidiaries) involving, directly or indirectly: (a) any acquisition (by asset purchase, stock purchase, merger, or otherwise) by any Person or group of any business or assets of the Company or any of its Subsidiaries",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "루틴 법률 문서(M&A 계약서 내 정의 조항)에 해당하며, 구체적인 조기 투자 발굴 신호(실적, 수주, 가이던스 등)가 없음.",
+        "subject": "KNTK",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "Kinetik Holdings의 SEC 공시 문서에 인수합병(M&A) 관련 '경쟁 제안(Competing Proposal)'의 법적 정의가 기재되었습니다.",
+        "why_it_matters": "계약서상의 표준적인 법률 문구로, 기업의 구체적인 펀더멘털 변화나 실적 성장을 의미하지 않습니다.",
+        "what_to_watch": [
+          "실제 M&A 진행 여부",
+          "분기 실적 발표"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "EX-2.1: SEC 공시 양식 중 주요 계약서(Exhibit)를 첨부하는 문서입니다."
+      },
+      "_reject_reason": "루틴 법률 문서(M&A 계약서 내 정의 조항)에 해당하며, 구체적인 조기 투자 발굴 신호(실적, 수주, 가이던스 등)가 없음."
     },
     "content_hash": "746a8792f2eff7764cb0e76e37ef38c510d3db6ef445441e2f09d7e80b19aac1",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-01T16:15:02.856571+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-09T11:39:42+00:00",
+    "reason": "루틴 법률 문서(M&A 계약서 내 정의 조항)에 해당하며, 구체적인 조기 투자 발굴 신호(실적, 수주, 가이던스 등)가 없음.",
+    "processed_day": "2026-12-09",
+    "processed_run": "48293434055-1"
   },
   "0001835830-26-000049": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22301,12 +22422,51 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1835830/000183583026000049/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1835830/000183583026000049/bfcm2026reportpressrelease.htm",
       "published_at": "2026-12-01",
-      "raw_text": "Klaviyo, Inc. (KVYO) (CIK 0001835830) EX-99.1 2026-12-01. We believe KAV serves as a measure of the return-on-investment that we help generate for our customers and illustrates the value our platform can drive to our customers, which we believe enhances our ability to maintain existing customers and attract new customers. EX-99.1 2 bfcm2026reportpressrelease.htm EX-99.1 Document Consumer Brands Put AI Agents to Work over Black Friday Cyber Monday, and the Revenue Began to Show, Klaviyo Data Finds Brands on Klaviyo drove $4.5 billion in attributed revenue, 21,000 had their best day ever, and the platform peaked at 742,000 events a second. BOSTON, December 1, 2026— Klaviyo (NYSE: KVYO), the autonomous B2C CRM, today released its 2026 Black Friday Cyber Monday (BFCM) recap which covers the five days from Thanksgiving through Cyber Monday. Key findings ● Brands on Klaviyo generated $4.5B in Klaviyo Attributed Value (KAV)*, and 21,000 customers had their best sales day ever on Black Friday or Cyber Monday. ● In the US, more than one in every 16 dollars spent online (over 6%)** on Black Friday stemmed from a message or experience Klaviyo delivered. ● Brands on Klaviyo sent 26.5 billion messages across all channels over the five days, up 17% on last year. ● AI agents drove revenue. More than $50 million in attributed revenue came from Composer throughout the week and one in nine Customer Agent conversations led to an order within 24 hours. ● Consumers arrived through AI, visits from ChatGPT product links were up 3x on Black Friday. ● Klaviyo's Event Gateway peaked at 742,000 events a second on Black Friday and the platform processed 14.9 billion consumer events that day. \"Since day one, we've built Klaviyo for the week our customers depend on most,\" said Andrew Bialecki, co-founder and co-CEO of Klaviyo. \"Our infrastructure supported every event and transaction that flowed through Klaviyo. And this is the first year we've seen brands put agents on top of that data to help "
+      "raw_text": "Klaviyo, Inc. (KVYO) (CIK 0001835830) EX-99.1 2026-12-01. We believe KAV serves as a measure of the return-on-investment that we help generate for our customers and illustrates the value our platform can drive to our customers, which we believe enhances our ability to maintain existing customers and attract new customers. EX-99.1 2 bfcm2026reportpressrelease.htm EX-99.1 Document Consumer Brands Put AI Agents to Work over Black Friday Cyber Monday, and the Revenue Began to Show, Klaviyo Data Finds Brands on Klaviyo drove $4.5 billion in attributed revenue, 21,000 had their best day ever, and the platform peaked at 742,000 events a second. BOSTON, December 1, 2026— Klaviyo (NYSE: KVYO), the autonomous B2C CRM, today released its 2026 Black Friday Cyber Monday (BFCM) recap which covers the five days from Thanksgiving through Cyber Monday. Key findings ● Brands on Klaviyo generated $4.5B in Klaviyo Attributed Value (KAV)*, and 21,000 customers had their best sales day ever on Black Friday or Cyber Monday. ● In the US, more than one in every 16 dollars spent online (over 6%)** on Black Friday stemmed from a message or experience Klaviyo delivered. ● Brands on Klaviyo sent 26.5 billion messages across all channels over the five days, up 17% on last year. ● AI agents drove revenue. More than $50 million in attributed revenue came from Composer throughout the week and one in nine Customer Agent conversations led to an order within 24 hours. ● Consumers arrived through AI, visits from ChatGPT product links were up 3x on Black Friday. ● Klaviyo's Event Gateway peaked at 742,000 events a second on Black Friday and the platform processed 14.9 billion consumer events that day. \"Since day one, we've built Klaviyo for the week our customers depend on most,\" said Andrew Bialecki, co-founder and co-CEO of Klaviyo. \"Our infrastructure supported every event and transaction that flowed through Klaviyo. And this is the first year we've seen brands put agents on top of that data to help ",
+      "_model_response": {
+        "evidence_quote": "Brands on Klaviyo generated $4.5B in Klaviyo Attributed Value (KAV)*, and 21,000 customers had their best sales day ever on Black Friday or Cyber Monday. In the US, more than one in every 16 dollars spent online (over 6%)** on Black Friday stemmed from a message or experience Klaviyo delivered. Brands on Klaviyo sent 26.5 billion messages across all channels over the five days, up 17% on last year. AI agents drove revenue. More than $50 million in attributed revenue came from Composer throughout the week and one in nine Customer Agent conversations led to an order within 24 hours.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Klaviyo, Inc. (KVYO)",
+          "earnings_leverage": "Brands on Klaviyo generated $4.5B in Klaviyo Attributed Value (KAV)*, and 21,000 customers had their best sales day ever on Black Friday or Cyber Monday.",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "AI agents drove revenue. More than $50 million in attributed revenue came from Composer throughout the week and one in nine Customer Agent conversations led to an order within 24 hours.",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "B2C CRM SaaS",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "KVYO",
+        "theme": "B2C CRM 및 AI 에이전트",
+        "signal_type": "수주/백로그",
+        "what_happened": "클라비요(Klaviyo)는 블랙프라이데이·사이버먼데이(BFCM) 기간 동안 플랫폼을 통해 45억 달러 이상의 매출(KAV)을 창출하고 AI 에이전트 관련 매출이 5천만 달러를 돌파했다고 발표했다.",
+        "why_it_matters": "핵심 쇼핑 시즌에 플랫폼 거래액과 AI 에이전트 활용도가 급증하며 실적 성장 가능성을 입증했기 때문에 중요합니다.",
+        "what_to_watch": [
+          "분기별 매출 성장률",
+          "AI 에이전트(Composer 등) 채택 고객 수 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 1,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 4,
+        "tier": "B",
+        "stage": "관찰",
+        "glossary": "KAV(Klaviyo Attributed Value): 클라비요의 마케팅 메시지를 통해 발생한 고객사의 총 매출 기여액. AI 에이전트: 자율적으로 학습하고 판단하여 고객 응대 및 마케팅을 수행하는 소프트웨어 프로그램."
+      }
     },
     "content_hash": "1a62220e9a90645df094304b331190b1ce37146cdb257638c1d7c42ab089c77e",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-02T21:41:50.046355+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-09T11:39:59+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0001628280-26-076462": {
     "status": "deferred",
@@ -22516,5 +22676,198 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-08T11:00:07.647238+00:00"
+  },
+  "0001193125-26-490245": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001193125-26-490245",
+      "entity_id": "CIK:0000716314",
+      "source_role": "candidate",
+      "title": "GRAHAM CORP (GHM) (CIK 0000716314) EX-99.1 2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526490245/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526490245/d166725dex991.htm",
+      "published_at": "2026-12-08",
+      "raw_text": "GRAHAM CORP (GHM) (CIK 0000716314) EX-99.1 2026-12-08. EBITDA Margin(1) Expansion Credibility Through Action & Results Revenue $245M 15.2% 10.7% $561M Revenue $97.5M 02 | Growth Enablement Q2 FY27 Backlog IMPROVE STABILIZE GROWTH 02 | Growth Enablement Phased Approach to Sustainable, Long-Term Growth PROACTIVELY POSITIONING THE BUSINESS TO LONG-TERM GROWTH TRENDS LEVERAGING CORE COMPETENCY DEFENSE GRAHAM CORPORATE Naval Ship and Submarine Demand Accelerating Operational Excellence is at the Core IT Infrastructure 5-yr/$80M Credit Facility $150M Shelf Registration Corporate Playbooks Corporate Leadership Team Complete Batavia ERP Improve (0-2 years) Growth (1-5+ years) New Batavia, NY Navy Facility Automated Welding Navy Overhaul Facility X-Ray Facility Skilled Workforce Training New Arvada, CO Facility SPACE Expansion Driven by Geopolitics Cryogenic Test Facility Liquid Nitrogen Testing Expanded Space Cleanroom & Cleaning Capability CNC Machining Capacity Expansion R&D for New Product Introduction Existing Products on Scaling Platforms & Markets Feasibility & Validation Testing M&A Shared Services & Best Practices Arvada Land Acquisition ENERGY & PROCESS Rising Grid Demand From AI & Data Centers | Diversification into Nuclear & Renewables Assembly & Test Facility India Team & Capability NextGen™ Nozzle Automated Welding Small Modular Nuclear R&D R&D for New Product Introduction Existing Products in Emerging “New Energy” Markets Leverage $1B Installed-Base via Service & Aftermarket India for “Rest of World” Next Generation Platforms Modernizing Legacy Designs Expand Scope of Supply Supplier Development Funding PRODUCT & INVESTMENT VERSILITY TO ADAPT TO EVOLVING END MARKET DYNAMICS IMPROVE STABILIZE GROWTH 02 | Growth Enablement Completed Strategic Facility Investments New Navy Facility in Batavia, NY (Completed 2QFY26) Assembly & Test Facility in Arvada, CO (Completed 1QFY26) Liquid Nitrogen Testing in Arvada, CO (Completed 2QFY26) Cryogenic Test Facility in Jupiter,"
+    },
+    "content_hash": "ae8901a405685f763317dfc2bcd5c06d5c95b2dc44526cebfece303f777c7142",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+  },
+  "0000730263-26-000038": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0000730263-26-000038",
+      "entity_id": "CIK:0000730263",
+      "source_role": "candidate",
+      "title": "THOR INDUSTRIES INC (THO) (CIK 0000730263) EX-99.3 2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/thoq1fy27-qa.htm",
+      "published_at": "2026-12-08",
+      "raw_text": "THOR INDUSTRIES INC (THO) (CIK 0000730263) EX-99.3 2026-12-08. We have received extremely positive feedback and strong order intake for these refreshed units and expect incremental market share recovery as these units are fully absorbed into the market and strategic initiatives within Keystone progress. We continuously monitor dealer health as we assess dealer inventory levels, order intake and backlog. Independent dealers have behaved cautiously throughout the calendar year, with order intake and dealer inventory levels continuing that trend in the fall as we approach the seasonally slower winter months. EX-99.3 4 thoq1fy27-qa.htm EX-99.3 Document FIRST QUARTER FISCAL 2027 INVESTOR QUESTIONS & ANSWERS December 8, 2026 Forward-Looking Statements Reference is made to the forward-looking statements disclosure provided at the end of this document. Financial Highlights ($ in thousands, except for per share data) Three Months Ended October 31, Change 2026 2025 Net Sales $ 2,125,905 $ 2,389,123 (11.0) % Gross Profit $ 249,300 $ 320,974 (22.3) % Gross Profit Margin % 11.7% 13.4% (170) bps Net Income Attributable to THOR $ 1,440 $ 21,669 (93.4) % Diluted Earnings Per Share $ 0.03 $ 0.41 (92.7) % EBITDA (1) $ 86,739 $ 111,052 (21.9) % Adjusted EBITDA (1) $ 85,967 $ 134,517 (36.1) % (1) See reconciliation of non-GAAP measures to the most directly comparable GAAP financial measures included in this document Quick Reference to Contents Q&A Market Update & Outlook 2 Operations Update 5 Financial Update 6 Segment Data Summary of Key Quarterly Segment Data – North American Towable RVs 10 Summary of Key Quarterly Segment Data – North American Motorized RVs 11 Summary of Key Quarterly Segment Data – European RVs 12 Summary of Key Quarterly Segment Data – Supply 13 Non-GAAP Reconciliations 14 Forward-Looking Statements 15 Q&A MARKET UPDATE & OUTLOOK 1. THOR’s North American Towable retail market share continued to decline for the nine months ended September 30, 2026 while the North A"
+    },
+    "content_hash": "40de2ba0c42a2f0aaedd44992b045fe608ef4a6459a57fb5c117f2c8da8bb22c",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+  },
+  "0001193125-26-491035": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001193125-26-491035",
+      "entity_id": "CIK:0000883241",
+      "source_role": "candidate",
+      "title": "SYNOPSYS INC (SNPS) (CIK 0000883241) EX-99.1 2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
+      "published_at": "2026-12-08",
+      "raw_text": "SYNOPSYS INC (SNPS) (CIK 0000883241) EX-99.1 2026-12-08. • Exiting fiscal year 2026 with record backlog of approximately $14 billion up more than $3 billion quarter over quarter, reflecting portfolio strength and durable customer demand. “Record backlog of approximately $14 billion, up more than $3 billion sequentially, shows our momentum and reinforces our confidence in achieving our growth targets.” GAAP Results On a U.S. EX-99.1 2 d165275dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 PRESS RELEASE INVESTOR CONTACT : Tushar Jain Synopsys, Inc. 650-584-4289 Synopsys-ir@synopsys.com EDITORIAL CONTACT : Cara Walker Synopsys, Inc. 650-584-5000 corp-pr@synopsys.com Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026 Results Summary • Outstanding finish with record fourth-quarter revenue of $2.612 billion and record full-year 2026 revenue of $9.774 billion, exceeding high-end of guidance. • Exiting fiscal year 2026 with record backlog of approximately $14 billion up more than $3 billion quarter over quarter, reflecting portfolio strength and durable customer demand. • Expecting a strong first quarter with revenue of $2.850 billion at the midpoint, up approximately 18% year-over-year (YoY); expecting fiscal year 2027 revenue of $11.150 billion at the midpoint, consistent with guidance provided at Investor Day. SUNNYVALE, Calif. – December 08, 2026 – Synopsys, Inc . (Nasdaq: SNPS ) today reported results for its fourth quarter and fiscal year 2026. Revenue for the fourth quarter of fiscal year 2026 was $2.612 billion, compared to $2.255 billion for the fourth quarter of fiscal year 2025. Revenue for fiscal year 2026 was $9.774 billion, an increase of approximately 39% from $7.054 billion in fiscal year 2025. Ansys contributed $3.030 billion in revenue for fiscal year 2026. “We achieved a record year while positioning Synopsys to capitalize on the AI transformation of engineering. Fiscal 2026 marked the emergence of a new Synopsys, with a differentiated silic"
+    },
+    "content_hash": "758e9b67c0c4a2c8b5e0d7ae49117aab0272977dfc839c75c2d36ff10e75c035",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+  },
+  "0000918541-26-000124": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0000918541-26-000124",
+      "entity_id": "CIK:0000918541",
+      "source_role": "candidate",
+      "title": "NN INC (NNBR) (CIK 0000918541) EX-99.1 2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/918541/000091854126000124/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/918541/000091854126000124/nnincoppenheimerdecember.htm",
+      "published_at": "2026-12-08",
+      "raw_text": "NN INC (NNBR) (CIK 0000918541) EX-99.1 2026-12-08. Targeted end markets, new products, new customers, new capabilities, new certifications • Exit of low-value auto Eliminate by 2029 • Hold share in high-value auto Financially the same profile as other strategic markets • Bolt-on M&A in strategic areas Further increase business in targeted growth markets Dilutive Auto High Value Vehicle High Value Vehicle Strategic Growth Markets Strategic Growth Markets Today Long Term Goal 2026* 2029 Long Term Sales Mix Gameplan Strategic, Profitable Programs Eliminate 2x to 4x Market Growth Through New Wins Notes: * Midpoint of 2026 guidance with Q3 YTD 2026 approximate end-market ratios ** Total vehicle amounts confirmed; split estimated and pending final customer segmentation during 2027 Business Planning process 75% 25% Multi-Year Business Goals: (1) Above-Market Growth in Attractive End-Markets, (2) Higher Margins via Sales Mix and Cost-Out, (3) M&A at Right Time 8 01 Sales growing 02 Gross margins steadily increasing $424M Non-auto Auto $483M Non-auto Auto +26% Non-auto growth +2% Auto growth 2025 Q3 TTM Sales Accretive growth + steady cost-out program L T M A D J U S T E D G R O S S M A R G I N 14.9% 19.3% Q2’23 Q3’262026 Q3 TTM Sales Growing in the Right Areas, Winning New Business for 2027 and Beyond Gross margins on new business wins are approximately ~30% 9 Sales Program Launch Rates Increased Throughout 2026, Full Year Estimate at 175 programs → Worth $100+M of additional sales at full run-rate Tracking to ~$35 million of capex in 2026, with majority being new capacity for newly won sales growth programs in multiple targeted end-markets • Data Center • Electric Grid • Robotic Medical Equipment • Anti-Drone Munitions • Weapons Components • Humanoid Robots (new) * Full year estimate * 10 Keys to Continuing our Successful Transformation • Proactive, intelligent targeting and prospecting – Data Center & Defense especially • Strong core team and add people as we go along - D"
+    },
+    "content_hash": "b52390d06ec29c283a92b8a7d74b46494d171b0a416e40553b7a3354eca4cfc7",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+  },
+  "0001279569-26-001132": {
+    "status": "rejected",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001279569-26-001132",
+      "entity_id": "CIK:0001463000",
+      "source_role": "candidate",
+      "title": "Grown Rogue International Inc. (GRUSF) (CIK 0001463000) EX-99.1 2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1463000/000127956926001132/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1463000/000127956926001132/ex991.htm",
+      "published_at": "2026-12-08",
+      "raw_text": "Grown Rogue International Inc. (GRUSF) (CIK 0001463000) EX-99.1 2026-12-08. We're excited as we finish up this year of significant investment into new markets, adding both capacity and talent, to translate all this effort into products that meet our standards and introduce Grown Rogue to new customers. These statements include the anticipated use of loan proceeds, the planned refinancing of existing debt, the potential acceleration of capacity expansion in Minnesota, and planned investments in corporate infrastructure and other growth initiatives. EX-99.1 2 ex991.htm NEWS RELEASE DATED DECEMBER 7, 2026 Exhibit 99.1 Grown Rogue Announces Debt Refinancing and Upsize and Executive Appointment to Support Growth US$17 million term loan to refinance existing debt and provide additional capital for expansion MEDFORD, Ore., Dec. 7, 2026 /CNW/ -- Grown Rogue International Inc. (\" Grown Rogue \" or the \" Company \") (CSE: GRIN | OTC: GRUSF) announced that on December 4, 2026, its wholly-owned subsidiary, Grown Rogue Unlimited, LLC (\"GRU\"), entered into an agreement with FVCbank for a US$17 million term loan. GRU intends to use the proceeds to refinance existing debt, fund its growth initiatives, including the potential acceleration of capacity additions in Minnesota, and invest modestly in additional corporate infrastructure to support its meaningful geographic expansion in 2026. \"We've built this business by growing flower people come back for,\" said Obie Strickler, Chief Executive Officer of Grown Rogue. \"It takes time for an investment in cultivation to show up in what we can sell. We're excited as we finish up this year of significant investment into new markets, adding both capacity and talent, to translate all this effort into products that meet our standards and introduce Grown Rogue to new customers. We appreciate the supportive capital and terms from FVCbank as a key enabler for our ongoing growth plans.\" Term Loan Details The loan has a five-year term and bears intere",
+      "_model_response": {
+        "evidence_quote": "Grown Rogue International Inc. (\" Grown Rogue \" or the \" Company \") (CSE: GRIN | OTC: GRUSF) announced that on December 4, 2026, its wholly-owned subsidiary, Grown Rogue Unlimited, LLC (\"GRU\"), entered into an agreement with FVCbank for a US$17 million term loan. GRU intends to use the proceeds to refinance existing debt, fund its growth initiatives, including the potential acceleration of capacity additions in Minnesota, and invest modestly in additional corporate infrastructure to support its meaningful geographic expansion in 2026.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "planned",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "대출 조기상환, 부채 리프라이낸싱 및 자금 조달 계획은 룰틴 공시 및 자본 재조정 활동에 해당하며, 구체적인 수주, 가이던스 상향, 디자인윈 등 조기 투자 발굴을 위한 핵심 실적 신호가 아닙니다.",
+        "subject": "미분류",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "Grown Rogue의 자회사 GRU가 FVCbank로부터 1,700만 달러 규모의 텀 로인 계약을 체결하고 부채 리프라이낸싱 및 확장 자금을 확보했다.",
+        "why_it_matters": "대출 및 리프라이낸싱 계획은 기업의 일반적인 자본 구조 개선 및 자금 조달 활동으로, 직접적인 실적 성장이나 수주 증가를 증명하는 지표가 아닙니다.",
+        "what_to_watch": [
+          "생산능력 증설 실행 여부",
+          "신규 시장에서의 매출 실현 가시화"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "리프라이낸싱(Refinancing): 기존에 빌린 돈을 갚기 위해 새로운 대출을 다시 받는 금융 행위입니다."
+      },
+      "_reject_reason": "대출 조기상환, 부채 리프라이낸싱 및 자금 조달 계획은 룰틴 공시 및 자본 재조정 활동에 해당하며, 구체적인 수주, 가이던스 상향, 디자인윈 등 조기 투자 발굴을 위한 핵심 실적 신호가 아닙니다."
+    },
+    "content_hash": "06463fd4c10785cc35b0780281ac68a6f3e31c0e53e19b3127dcefb3df2a20f8",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2026-12-09T11:39:08+00:00",
+    "reason": "대출 조기상환, 부채 리프라이낸싱 및 자금 조달 계획은 룰틴 공시 및 자본 재조정 활동에 해당하며, 구체적인 수주, 가이던스 상향, 디자인윈 등 조기 투자 발굴을 위한 핵심 실적 신호가 아닙니다.",
+    "processed_day": "2026-12-09",
+    "processed_run": "48293434055-1"
+  },
+  "0001104659-26-135575": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-135575",
+      "entity_id": "CIK:0001368622",
+      "source_role": "candidate",
+      "title": "AeroVironment Inc (AVAV) (CIK 0001368622) EX-99.2 2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d2.htm",
+      "published_at": "2026-12-08",
+      "raw_text": "AeroVironment Inc (AVAV) (CIK 0001368622) EX-99.2 2026-12-08. $42 million for FY27 o Adj EBITDA Q3FY27 = 1/3; Q4FY27 = 2/3 Non-GAAP Earnings Per Share (diluted)2 $1.46 $3.50 to $3.82 o Includes increased depreciation resulting from planned facility and capacity expansion o Q3FY27 = 30%; Q4FY27 = 70% Capital Expenditures3 14% 12% to 13% o FY27 guidance remains elevated YoY reflecting planned manufacturing capability & facility expansion o Results include integration-related capital expenditures 1 1H FY27 GAAP NET INCOME WAS $7.8 MILLION. EX-99.2 3 avav-ex99d2.htm EX-99.2 Exhibit 99.2 SECOND QUARTER FISCAL YEAR 2027 Earnings Conference Call DECEMBER 8, 2026 [2] © 2026 AEROVIRONMENT, INC. Safe Harbor Statement This presentation contains \"forward-looking statements\" as that term is defined in the Private Securities Litigation Reform Act of 1995. Forward-looking statements include, without limitation, any statement that may predict, forecast, indicate or imply future results, performance or achievements, and may contain words such as “will,” “believe,” “anticipate,” “expect,” “estimate,” “intend,” “project,” “plan,” or words or phrases with similar meaning. Forward-looking statements are based on current expectations, forecasts and assumptions that involve risks and uncertainties, including, but not limited to, economic, competitive, governmental and technological factors outside of our control, that may cause our business, strategy or actual results to differ materially from the forward-looking statements. Factors that could cause actual results to differ materially from the forward-looking statements include, but are not limited to, the impact of our ability to successfully close and integrate acquisitions into our operations and avoid disruptions from acquisition transactions that will harm our business; the recording of goodwill and other intangible assets as part of acquisitions that are subject to potential impairments in the future and any realization of such impa"
+    },
+    "content_hash": "a946c033361758645806a9e0c9e97224697bb3bf673617cd07fc610b0dca66d3",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+  },
+  "0000746598-26-000060": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0000746598-26-000060",
+      "entity_id": "CIK:0000746598",
+      "source_role": "candidate",
+      "title": "BRADY CORP (BRC) (CIK 0000746598) EX-99.2 2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/f27q1conferencecallprese.htm",
+      "published_at": "2026-12-08",
+      "raw_text": "BRADY CORP (BRC) (CIK 0000746598) EX-99.2 2026-12-08. Extend the Platform Pursue strategic acquisitions that add complementary technologies, capabilities, and new customer access points. EX-99.2 3 f27q1conferencecallprese.htm FIRST QUARTER FISCAL 2027 INFORMATIONAL SLIDES f27q1conferencecallprese Q1 F’27 Financial Results DECEMBER 8, 2026 NYSE: BRC Forward-Looking Statements In this presentation, statements that are not reported financial results or other historic information are “forward-looking statements.” These forward-looking statements relate to, among other things, statements about the success of the acquisition, including anticipated benefits and synergies of the transaction, future opportunities for the combined company, and any other statements regarding the combined company’s future operations and future financial position, anticipated economic activity, business strategies, targets, future earnings, anticipated growth, market opportunities, debt levels and cash flows, competition and other expectations and estimates for future periods including plans and objectives of management for future operations. The use of words such as “may,” “will,” “expect,” “intend,” “estimate,” “anticipate,” “believe,” “should,” “project,” “plan” or similar terminology are generally intended to identify forward-looking statements. These forward-looking statements by their nature address matters that are, to different degrees, uncertain and are subject to risks, assumptions, and other factors, some of which are beyond the Company’s control, that could cause actual results to differ materially from those expressed or implied by such forward-looking statements. For the Company, uncertainties arise from: the ability of the Company and the IPS business to retain customers and retain and hire key personnel and maintain relationships with their suppliers and customers and on their operating results and businesses generally; potential difficulties integrating the IPS business, or the "
+    },
+    "content_hash": "9fe6b1a899281002612ed18d9cbbdd23be9da491b3f49f504f15d0bbe80abec1",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+  },
+  "0001628280-26-077810": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001628280-26-077810",
+      "entity_id": "CIK:0001614178",
+      "source_role": "candidate",
+      "title": "Yext, Inc. (YEXT) (CIK 0001614178) EX-99.2 2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/ex992q3fy27shareholderlett.htm",
+      "published_at": "2026-12-08",
+      "raw_text": "Yext, Inc. (YEXT) (CIK 0001614178) EX-99.2 2026-12-08. Combined with new customer additions, net ARR in the cohort grew $9.1 million over the past twelve months, compared with $6.6 million for the twelve months ended July 31. The following factors, among others, could cause or contribute to such differences: Yext's ability to renew and expand subscriptions with existing customers, especially enterprise customers, and attract new customers generally; Yext's ability to successfully expand and compete in new geographies and industry verticals; the quality of Yext's sales pipeline and ability to convert leads; Yext's ability to expand its service and application provider network; Yext's ability to develop or acquire new product and platform offerings to expand its market opportunity; Yext's approach to managing dilution, stock-based compensation, and free cash flow; Yext's ability to release new products and updates that are adopted by its customers; weakened or changing global economic conditions, downturns, or uncertainty, including higher inflation, higher interest rates, and fluctuations or volatility in capital markets or foreign currency exchange rates; and the accuracy of the assumptions and estimates underlying Yext's financial projections. ARR from customers paying us at least $50,000 annually was $410.2 million, up $4.3 million sequentially, as we continued to expand established relationships, add new customers and win back customers. We are expanding established relationships, adding new customers and winning back customers. bank expanded its relationship with us, selecting Listings, Reviews and Scout after a competitive RFP, a leading academic healthcare system in the New York metropolitan region became a new customer for those same products, and a regional restaurant chain with several hundred locations returned to Yext and selected Listings, Pages and Scout after leaving in 2023."
+    },
+    "content_hash": "549a6ce801a0651a2463ec0af12e56b9c3d0f829aaaf62984368d994cfc45fbb",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-09T11:39:06.574450+00:00"
   }
 }

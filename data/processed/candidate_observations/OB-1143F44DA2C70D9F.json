@@ -1,0 +1,86 @@
+{
+  "observation_id": "OB-1143F44DA2C70D9F",
+  "candidate_id": "CAN-A7167939B6E22B83",
+  "candidate_version": "CV-D2EC53BEBCD03C2A",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:REPX",
+    "ticker": "REPX",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-09T11:50:42+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261209T114004Z_48293434055-1.json.gz",
+    "sha256": "bd7d111e3e74672b1ebd8d82712f896835cee180bab314b73166cc5860fad7e6",
+    "run_id": "48293434055-1",
+    "finished_at": "2026-12-09T11:55:05+00:00"
+  },
+  "eps": {
+    "eps_now": 11.94,
+    "eps_30d": 8.142,
+    "eps_90d": 7.894,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 5,
+    "up30": 4,
+    "down30": 0,
+    "pct_90": 51.3,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 10.501,
+    "yield_change_30_pp": 9.857
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-10",
+    "price_start_date": "2026-09-10",
+    "price_end_expected": "2026-12-08",
+    "price_end_date": "2026-12-08",
+    "close_start": 43.20000076293945,
+    "close_end": 38.529998779296875,
+    "price_pct_90": -10.8,
+    "adj_return_pct_90": -10.1,
+    "pe_change_pct": -41.0
+  },
+  "display_rank": 8,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 6
+    },
+    {
+      "list": "B",
+      "rank": 17
+    }
+  ],
+  "lists": [
+    "A",
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 852341120,
+  "context_id": "CTX-94164520D57F7AB2",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-04T01:26:56+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:REPX",
+  "approval_version": null,
+  "rendered_at": "2026-12-09T11:55:27+00:00"
+}
