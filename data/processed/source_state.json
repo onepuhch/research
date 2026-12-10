@@ -22469,7 +22469,7 @@
     "validation_rejected": true
   },
   "0001628280-26-076462": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22480,15 +22480,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/q3managementcommentary-leg.htm",
       "published_at": "2026-12-01",
-      "raw_text": "MongoDB, Inc. (MDB) (CIK 0001441816) EX-99.2 2026-12-01. ● Customer Acquisition: We added 1,300 net new customers sequentially, bringing our total to 71,900. We are encouraged by continued momentum with large customers and are accelerating our investment to drive new customer additions. Furthermore, actual results may differ materially from those described in the forward-looking statements and are subject to a variety of assumptions, uncertainties, risks and factors that are beyond our control including, without limitation: our customers renewing their subscriptions with us and expanding their usage of software and related services; global political changes; the effects of the ongoing geopolitical instability resulting from the conflict in Iran, the unrest in Mexico, the conflicts between Russia and Ukraine, Israel and Hamas and recent events in Venezuela on our business and future operating results; economic downturns and/or the effects of rising interest rates, inflation and volatility in the global economy and financial markets on our business and future operating results; our ability to remain profitable and grow in a constantly changing market; our potential failure to meet publicly announced guidance or other expectations about our business and future operating results; reputational harm or other adverse consequences resulting from use of artificial intelligence (“AI”) and machine learning (“ML”) in our product offerings and internal operations if they don't produce the desired benefits; our limited operating history; our history of losses; our potential failure to repurchase shares of our common stock at favorable prices, if at all; failure of our platform to satisfy customer demands; the effects of increased competition; our investments in new products and our ability to introduce new features, services or enhancements, including AI and ML, for both traditional and emerging use cases; our ability to effectively expand our sales and marketing organization; ou"
+      "raw_text": "MongoDB, Inc. (MDB) (CIK 0001441816) EX-99.2 2026-12-01. ● Customer Acquisition: We added 1,300 net new customers sequentially, bringing our total to 71,900. We are encouraged by continued momentum with large customers and are accelerating our investment to drive new customer additions. Furthermore, actual results may differ materially from those described in the forward-looking statements and are subject to a variety of assumptions, uncertainties, risks and factors that are beyond our control including, without limitation: our customers renewing their subscriptions with us and expanding their usage of software and related services; global political changes; the effects of the ongoing geopolitical instability resulting from the conflict in Iran, the unrest in Mexico, the conflicts between Russia and Ukraine, Israel and Hamas and recent events in Venezuela on our business and future operating results; economic downturns and/or the effects of rising interest rates, inflation and volatility in the global economy and financial markets on our business and future operating results; our ability to remain profitable and grow in a constantly changing market; our potential failure to meet publicly announced guidance or other expectations about our business and future operating results; reputational harm or other adverse consequences resulting from use of artificial intelligence (“AI”) and machine learning (“ML”) in our product offerings and internal operations if they don't produce the desired benefits; our limited operating history; our history of losses; our potential failure to repurchase shares of our common stock at favorable prices, if at all; failure of our platform to satisfy customer demands; the effects of increased competition; our investments in new products and our ability to introduce new features, services or enhancements, including AI and ML, for both traditional and emerging use cases; our ability to effectively expand our sales and marketing organization; ou",
+      "_model_response": {
+        "evidence_quote": "Customer Acquisition: We added 1,300 net new customers sequentially, bringing our total to 71,900. We are encouraged by continued momentum with large customers and are accelerating our investment to drive new customer additions.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "MongoDB, Inc. (MDB)",
+          "earnings_leverage": "We added 1,300 net new customers sequentially, bringing our total to 71,900.",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "our investments in new products and our ability to introduce new features, services or enhancements, including AI and ML, for both traditional and emerging use cases;",
+          "revision_momentum": "",
+          "catalyst_visibility": "We are encouraged by continued momentum with large customers and are accelerating our investment to drive new customer additions."
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "Database Platform",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "MDB",
+        "theme": "클라우드 데이터베이스",
+        "signal_type": "수주/백로그",
+        "what_happened": "MongoDB가 분기 순증 1,300개의 신규 고객을 확보하며 총 고객 수 71,900명을 달성했다.",
+        "why_it_matters": "핵심 데이터베이스 플랫폼의 고객 기반이 지속 확대되면서 중장기 매출 성장의 가시성을 높여준다.",
+        "what_to_watch": [
+          "분기별 순증 고객 수 추이",
+          "대형 고객사향 매출 비중"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 1,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 4,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "순증 고객 수: 이탈한 고객을 제외하고 순수하게 늘어난 고객의 수."
+      }
     },
     "content_hash": "19e3a52834b8537c57c1a59e2606316b535cb21ff4006e1be9cb42f6c2cdc611",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-02T21:41:50.046355+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-10T14:34:19+00:00",
+    "signal_id": "SIG-0984",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-10",
+    "processed_run": "48569262916-1"
   },
   "0001902733-26-000126": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22499,15 +22540,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000126/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000126/thirdquarterfy27earningspr.htm",
       "published_at": "2026-12-01",
-      "raw_text": "nCino, Inc. (NCNO) (CIK 0001902733) EX-99.1 2026-12-01. Recent Business Highlights • Signed Rabobank Netherlands as a net new customer: nCino's embedded AI and robust governance capabilities were deciding factors in signing one of the top Dutch lenders. These forward-looking statements are subject to known and unknown risks and uncertainties that may cause actual results to differ materially including, but not limited to risks associated with (i) variations between our actual operating results compared to our prior guidance and the expectations of securities analysts, investors and the financial community; (ii) adverse changes in the financial services industry, including as a result of customer consolidation or bank failures; (iii) adverse changes in economic, regulatory, or market conditions, including as a direct or indirect consequence of higher interest rates; (iv) our ability to successfully develop, offer and drive customer acceptance of AI-driven solutions for the banking industry; (v) breaches in our security measures or unauthorized access to our customers’ or their clients' data; (vi) the accuracy of management’s assumptions and estimates; (vii) our ability to attract new customers and succeed in having current customers expand their use of our solution, including in connection with our migration to an asset-based pricing model; (viii) competitive factors, including pricing pressures and migration to asset-based pricing, consolidation among competitors, entry of new competitors, the launch of new products and marketing initiatives by our competitors, and difficulty securing rights to access or integrate with third party products or data used by our customers; (ix) the rate of adoption of our newer solutions and the results of our efforts to sustain or expand the use and adoption of our more established solutions; (x) fluctuation of our results of operations, which may make period-to-period comparisons less meaningful; (xi) our ability to manage our growth"
+      "raw_text": "nCino, Inc. (NCNO) (CIK 0001902733) EX-99.1 2026-12-01. Recent Business Highlights • Signed Rabobank Netherlands as a net new customer: nCino's embedded AI and robust governance capabilities were deciding factors in signing one of the top Dutch lenders. These forward-looking statements are subject to known and unknown risks and uncertainties that may cause actual results to differ materially including, but not limited to risks associated with (i) variations between our actual operating results compared to our prior guidance and the expectations of securities analysts, investors and the financial community; (ii) adverse changes in the financial services industry, including as a result of customer consolidation or bank failures; (iii) adverse changes in economic, regulatory, or market conditions, including as a direct or indirect consequence of higher interest rates; (iv) our ability to successfully develop, offer and drive customer acceptance of AI-driven solutions for the banking industry; (v) breaches in our security measures or unauthorized access to our customers’ or their clients' data; (vi) the accuracy of management’s assumptions and estimates; (vii) our ability to attract new customers and succeed in having current customers expand their use of our solution, including in connection with our migration to an asset-based pricing model; (viii) competitive factors, including pricing pressures and migration to asset-based pricing, consolidation among competitors, entry of new competitors, the launch of new products and marketing initiatives by our competitors, and difficulty securing rights to access or integrate with third party products or data used by our customers; (ix) the rate of adoption of our newer solutions and the results of our efforts to sustain or expand the use and adoption of our more established solutions; (x) fluctuation of our results of operations, which may make period-to-period comparisons less meaningful; (xi) our ability to manage our growth",
+      "_model_response": {
+        "evidence_quote": "Recent Business Highlights • Signed Rabobank Netherlands as a net new customer: nCino's embedded AI and robust governance capabilities were deciding factors in signing one of the top Dutch lenders.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "Signed Rabobank Netherlands as a net new customer: nCino's embedded AI and robust governance capabilities were deciding factors in signing one of the top Dutch lenders.",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "Enterprise SaaS",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "NCNO",
+        "theme": "금융 AI SaaS",
+        "signal_type": "신규고객",
+        "what_happened": "nCino가 네덜란드 대형 은행인 라보방크(Rabobank Netherlands)를 신규 고객으로 유치했습니다.",
+        "why_it_matters": "회사의 내장형 AI 및 거버넌스 솔루션 경쟁력이 대형 금융기관을 고객으로 확보하는 데 주효했음을 보여주어 실적 성장의 기반을 다졌습니다.",
+        "what_to_watch": [
+          "대형 금융사의 추가 AI 솔루션 도입 추이",
+          "에셋 기반 가격 모델 전환에 따른 매출 반영 속도"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 1,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 4,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "에셋 기반 가격 모델: 고객이 사용하는 자산 규모나 거래량 등에 연동하여 소프트웨어 이용 요금을 부과하는 과금 체계입니다."
+      }
     },
     "content_hash": "b0b654b5b9817ea22f0f4d772adbdbc394695d1732245dde30ed24f21382baff",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-02T21:41:50.046355+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-10T14:34:25+00:00",
+    "signal_id": "SIG-0985",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-10",
+    "processed_run": "48569262916-1"
   },
   "0001193125-26-483686": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22518,15 +22600,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
       "published_at": "2026-12-01",
-      "raw_text": "NetApp, Inc. (NTAP) (CIK 0001002047) EX-99.1 2026-12-01. Broad-based demand across industries and geographies drove accelerating revenue growth, highlighted by new customer wins, multi-year agreements, and expansion into new workloads,\" said George Kurian, Chief Executive Officer. EX-99.1 2 ntap-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 NetApp Reports Second Quarter of Fiscal Year 2027 Results Delivers record quarterly net revenues of $2.30 billion, an increase of 35% year-over-year; Raised fiscal year 2027 net revenues and earnings per share guidance News Summary • Record all-flash array net revenues of $1.48 billion for the second quarter of fiscal year 2027, an increase of 45% year-over-year • Public Cloud net revenue of $204 million for the second quarter of fiscal year 2027, an increase of 19% year-over-year • Record billings of $2.29 billion for the second quarter of fiscal year 2027, an increase of 39% year-over-year • Record GAAP operating income of $577 million for the second quarter; record non-GAAP operating income of $714 million • Second quarter GAAP operating margin of 25.1%; non-GAAP operating margin of 31.0% • Second quarter GAAP earnings per share of $2.27; record non-GAAP earnings per share of $2.84 • Announced NetApp Novus TM , designed for AI infrastructure providers operating large GPU environments SAN JOSE, Calif.—December 1, 2026— NetApp (NASDAQ: NTAP), the Intelligent Data Infrastructure company, today reported financial results for the second quarter of fiscal year 2027, which ended on October 30, 2026. \"Q2 was another record-setting quarter for NetApp, with all-time highs for revenue, gross profit 1 , operating income 1 , and EPS 1 . Broad-based demand across industries and geographies drove accelerating revenue growth, highlighted by new customer wins, multi-year agreements, and expansion into new workloads,\" said George Kurian, Chief Executive Officer. \"As customers re-platform for the AI era, they are turning to NetApp to modernize their i"
+      "raw_text": "NetApp, Inc. (NTAP) (CIK 0001002047) EX-99.1 2026-12-01. Broad-based demand across industries and geographies drove accelerating revenue growth, highlighted by new customer wins, multi-year agreements, and expansion into new workloads,\" said George Kurian, Chief Executive Officer. EX-99.1 2 ntap-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 NetApp Reports Second Quarter of Fiscal Year 2027 Results Delivers record quarterly net revenues of $2.30 billion, an increase of 35% year-over-year; Raised fiscal year 2027 net revenues and earnings per share guidance News Summary • Record all-flash array net revenues of $1.48 billion for the second quarter of fiscal year 2027, an increase of 45% year-over-year • Public Cloud net revenue of $204 million for the second quarter of fiscal year 2027, an increase of 19% year-over-year • Record billings of $2.29 billion for the second quarter of fiscal year 2027, an increase of 39% year-over-year • Record GAAP operating income of $577 million for the second quarter; record non-GAAP operating income of $714 million • Second quarter GAAP operating margin of 25.1%; non-GAAP operating margin of 31.0% • Second quarter GAAP earnings per share of $2.27; record non-GAAP earnings per share of $2.84 • Announced NetApp Novus TM , designed for AI infrastructure providers operating large GPU environments SAN JOSE, Calif.—December 1, 2026— NetApp (NASDAQ: NTAP), the Intelligent Data Infrastructure company, today reported financial results for the second quarter of fiscal year 2027, which ended on October 30, 2026. \"Q2 was another record-setting quarter for NetApp, with all-time highs for revenue, gross profit 1 , operating income 1 , and EPS 1 . Broad-based demand across industries and geographies drove accelerating revenue growth, highlighted by new customer wins, multi-year agreements, and expansion into new workloads,\" said George Kurian, Chief Executive Officer. \"As customers re-platform for the AI era, they are turning to NetApp to modernize their i",
+      "_model_response": {
+        "evidence_quote": "Delivers record quarterly net revenues of $2.30 billion, an increase of 35% year-over-year; Raised fiscal year 2027 net revenues and earnings per share guidance News Summary • Record all-flash array net revenues of $1.48 billion for the second quarter of fiscal year 2027, an increase of 45% year-over-year",
+        "axes_evidence": {
+          "underfollowed_pure_play": "NetApp provides data storage and management solutions, benefiting from enterprise data infrastructure demand.",
+          "earnings_leverage": "Delivers record quarterly net revenues of $2.30 billion, an increase of 35% year-over-year; record non-GAAP earnings per share of $2.84.",
+          "supply_demand_tightness": "Broad-based demand across industries and geographies drove accelerating revenue growth, highlighted by new customer wins, multi-year agreements.",
+          "structural_ai_demand": "Announced NetApp Novus TM , designed for AI infrastructure providers operating large GPU environments.",
+          "revision_momentum": "Raised fiscal year 2027 net revenues and earnings per share guidance",
+          "catalyst_visibility": "Reported financial results for the second quarter of fiscal year 2027 with raised fiscal year 2027 guidance."
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "Data Storage / AI Infrastructure",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "NTAP",
+        "theme": "AI Infrastructure / Data Storage",
+        "signal_type": "가이던스상향",
+        "what_happened": "넷앱은 2027 회계연도 2분기 매출이 전년 동기 대비 35% 증가한 23억 달러를 기록하며 호실적을 달성하고 연간 매출 및 EPS 가이던스를 상향 조정했다.",
+        "why_it_matters": "AI 인프라 및 전 산업군의 데이터 수요 급증으로 핵심 제품인 올플래시 스토리지 매출이 급증하고 가이던스가 상향되어 실적 성장 모멘텀이 확인되었기 때문이다.",
+        "what_to_watch": "1. 올플래시 배열 및 퍼블릭 클라우드 부문 매출 성장세\n2. AI 인프라 향 신제품(NetApp Novus) 채택 확대 여부",
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 2,
+          "catalyst_visibility": 2
+        },
+        "ups_score": 10,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "올플래시 배열(All-Flash Array): 하드디스크 대신 낸드 플래시 메모리를 사용하여 데이터 처리 속도를 극대화한 고성능 스토리지 시스템."
+      }
     },
     "content_hash": "6d7a24baed4546267991e9c10d3f21f58eb3f6d63cece0c0b819e26a38e359da",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-02T21:41:50.046355+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-10T14:34:31+00:00",
+    "signal_id": "SIG-0986",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-10",
+    "processed_run": "48569262916-1"
   },
   "0001193125-26-485982": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22537,12 +22657,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526485982/dxlg-ex99_1.htm",
       "published_at": "2026-12-03",
-      "raw_text": "DESTINATION XL GROUP, INC. (DXLG) (CIK 0000813298) EX-99.1 2026-12-03. Strategic Priorities Our “Fit for Growth” strategy has one overarching objective: driving traffic to our stores and digital channels by acquiring new customers, reactivating lapsed customers and retaining our best customers, positioning the Company for sustainable, profitable growth. The strategy brings together four interconnected priorities: supercharging our fit authority, fueling growth through our private brands and relevant national brands, building brand awareness and evolving our go-to-market strategy, and driving new customer acquisition. 2 Driving New Customer Acquisition Customer acquisition and reactivation are the intended outcomes of the other three priorities working together. Forward-Looking Statements Certain statements and information contained in this press release constitute forward-looking statements under the federal securities laws, including statements regarding our belief that our third quarter results reflected encouraging momentum in September and reflected improvements in conversion and higher dollars per transaction, and that traffic softened in October across both our stores and digital channels, driven by several macroeconomic factors beyond our control that created pressure on sales and brought our third quarter results in line with our trends from the first half of the year; our belief that our highest priority is reversing the decline in traffic; our intention to increase targeted marketing investments to attract new and returning customers while continuing to manage inventory, margins, expenses, and cash with discipline; our belief that we have a strong foundation built on our brand, a loyal customer base, and a clear understanding of our customers’ priorities; our belief that the steps DXL has taken to transform our operating model, drive operational efficiencies, strengthen our balance sheet, and invest in technology have the Company well positioned to advance"
+      "raw_text": "DESTINATION XL GROUP, INC. (DXLG) (CIK 0000813298) EX-99.1 2026-12-03. Strategic Priorities Our “Fit for Growth” strategy has one overarching objective: driving traffic to our stores and digital channels by acquiring new customers, reactivating lapsed customers and retaining our best customers, positioning the Company for sustainable, profitable growth. The strategy brings together four interconnected priorities: supercharging our fit authority, fueling growth through our private brands and relevant national brands, building brand awareness and evolving our go-to-market strategy, and driving new customer acquisition. 2 Driving New Customer Acquisition Customer acquisition and reactivation are the intended outcomes of the other three priorities working together. Forward-Looking Statements Certain statements and information contained in this press release constitute forward-looking statements under the federal securities laws, including statements regarding our belief that our third quarter results reflected encouraging momentum in September and reflected improvements in conversion and higher dollars per transaction, and that traffic softened in October across both our stores and digital channels, driven by several macroeconomic factors beyond our control that created pressure on sales and brought our third quarter results in line with our trends from the first half of the year; our belief that our highest priority is reversing the decline in traffic; our intention to increase targeted marketing investments to attract new and returning customers while continuing to manage inventory, margins, expenses, and cash with discipline; our belief that we have a strong foundation built on our brand, a loyal customer base, and a clear understanding of our customers’ priorities; our belief that the steps DXL has taken to transform our operating model, drive operational efficiencies, strengthen our balance sheet, and invest in technology have the Company well positioned to advance",
+      "_model_response": {
+        "evidence_quote": "DESTINATION XL GROUP, INC. (DXLG) (CIK 0000813298) EX-99.1 2026-12-03. Strategic Priorities Our “Fit for Growth” strategy has one overarching objective: driving traffic to our stores and digital channels by acquiring new customers, reactivating lapsed customers and retaining our best customers, positioning the Company for sustainable, profitable growth.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "planned",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "일반적인 경영 전략 및 마케팅 의지 표명이며, 구체적인 조기 발굴 신호(가이던스 상향, 수주 증가, 디자인윈 등)가 없음.",
+        "subject": "DXLG",
+        "theme": "미분류",
+        "signal_type": "기타",
+        "what_happened": "디스커버리 엑스엘 그룹(DXLG)이 매장과 디지털 채널의 트래픽을 늘리기 위한 'Fit for Growth' 전략을 발표했다.",
+        "why_it_matters": "일반적인 기업 전략과 마케팅 계획으로, 단기적인 실적 도약이나 밸류체인 내수요 급증을 확인할 수 있는 구체적인 지표가 없다.",
+        "what_to_watch": [
+          "분기별 매장 및 디지털 채널 트래픽 회복 여부",
+          "신규 고객 유치 비용 및 마케팅 효율성"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "Fit for Growth: 기업의 운영 효율성을 높이고 성장을 도모하기 위해 수립하는 경영 전략의 일종."
+      },
+      "_reject_reason": "일반적인 경영 전략 및 마케팅 의지 표명이며, 구체적인 조기 발굴 신호(가이던스 상향, 수주 증가, 디자인윈 등)가 없음."
     },
     "content_hash": "cade4a62449e0f87fbbf4589c31971c6c54579681295452151ea22184bcaf8da",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-04T01:12:01.128390+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-10T14:34:43+00:00",
+    "reason": "일반적인 경영 전략 및 마케팅 의지 표명이며, 구체적인 조기 발굴 신호(가이던스 상향, 수주 증가, 디자인윈 등)가 없음.",
+    "processed_day": "2026-12-10",
+    "processed_run": "48569262916-1"
   },
   "0001856437-26-000029": {
     "status": "deferred",
@@ -22560,8 +22721,9 @@
     },
     "content_hash": "46e6ab57da58d0079e496e53a61535397c3d4a5475b229b64c6145794668193f",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-04T01:12:01.128390+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-10T14:34:47+00:00",
+    "reason": "deferred_budget"
   },
   "0001193125-26-485898": {
     "status": "deferred",
@@ -22869,5 +23031,119 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-09T11:39:06.574450+00:00"
+  },
+  "0001730168-26-000089": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001730168-26-000089",
+      "entity_id": "CIK:0001730168",
+      "source_role": "demand_evidence",
+      "title": "Broadcom Inc. (AVGO) (CIK 0001730168) EX-99.1 2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "published_at": "2026-12-09",
+      "raw_text": "Broadcom Inc. (AVGO) (CIK 0001730168) EX-99.1 2026-12-09. Particular uncertainties that could materially affect future results include risks associated with: global economic conditions; government regulations, trade restrictions and trade tensions; global political and economic conditions relating to our international operations; the impact of AI on the semiconductor industry; a significant reduction in demand from or loss of our significant customers; a delay in or inadequate return on our research and development investments, or changes in our business strategy or models; our dependence on contract manufacturing and outsourced supply chain; our dependence on a limited number of suppliers; the semiconductor design win process; our ability to accurately estimate customers’ demand and adjust our manufacturing and supply chain accordingly; our dependence on senior management and our ability to attract and retain qualified personnel; our ability to maintain or improve gross margin; cybersecurity threats, security breaches or other cybersecurity incidents; a prolonged disruption of our, our customers’ or our suppliers’ significant operations; our ability to maintain appropriate manufacturing capacity and quality; our dependence on distributors and other channel partners; the failure of or defects in our products; demand for our software solutions, customer acceptance of our software business strategy and our software solutions’ reliance on interoperability with third-party platforms; use of open source software in our products; our sales to government customers; our ability to manage our software lifecycles; our competitive performance; quarterly and annual fluctuations in operating results; any acquisitions or dispositions we may make and our ability to achieve the benefits expected by such acquisitions; our involvement in legal proceedings; developing and protecting intellectual property utilized in our business; warranty claims, product recalls and product liability;"
+    },
+    "content_hash": "de30606a816a8224f047b455e2ae4c0121ee8dd594c336089c4896f4444dc095",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-10T14:34:16.415157+00:00"
+  },
+  "0001683168-26-009383": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001683168-26-009383",
+      "entity_id": "CIK:0001367083",
+      "source_role": "candidate",
+      "title": "Sonoma Pharmaceuticals, Inc. (SNOA) (CIK 0001367083) EX-10.1 2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1367083/000168316826009383/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1367083/000168316826009383/sonoma_ex1001.htm",
+      "published_at": "2026-12-09",
+      "raw_text": "Sonoma Pharmaceuticals, Inc. (SNOA) (CIK 0001367083) EX-10.1 2026-12-09. The minimum production lead time is [_______________] ([__]) calendar days from Sonoma/Oculus Mexico formal acceptance of the Order to the confirmed ready-for-pickup date. Sonoma/Oculus Mexico may require a longer lead time depending on operational feasibility. EX-10.1 2 sonoma_ex1001.htm AMENDMENT NO. 1 TO AMENDED AND RESTATED EXCLUSIVE SALES AND MARKETING AGREEMENT Exhibit 10.1 Amendment No. 1 to Amended and Restated Exclusive Sales and Marketing Agreement This Amendment No. 1 to Amended and Restated Exclusive Sales and Marketing Agreement (this “ Amendment ”) is entered into as of December 2, 2026 (the “ Amendment Effective Date ”) by and among Sonoma Pharmaceuticals, Inc., a Delaware corporation having a place of business at 5445 Conestoga Court, Unit 150, Boulder, Colorado 80301 (“ Sonoma ”), Oculus Technologies of Mexico, S.A. de C.V. (“Oculus Mexico”), and Genetix Biotech Asia Ltd (Previously known as “Genetix Biotech Asia Private Limited), a company incorporated in India under the Companies Act 1956 having a place of business at 71/1 First Floor, Shivaji Marg, New Delhi, India (“ Genetix ”). Whereas , Sonoma, Oculus Mexico and Genetix have entered into that certain Amended and Restated Exclusive Sales and Marketing Agreement, effective June 01, 2017 (the “ Agreement ”), whereby Supplier (Sonoma/Oculus Mexico) granted Distributor (Genetix) certain rights to distribute the Products in the territories and channels and subject to the terms and conditions set forth in the Agreement dated June 01, 2017; and WHEREAS the Parties now wish to amend some clauses of Amended and Restated Exclusive Sales and Marketing Agreement, Dated June 01, 2017, the Agreement as set forth herein. Now, Therefore, in consideration of the foregoing premises and the mutual promises and covenants set forth below, the parties mutually agree as follows: 1. The definition of “Territory” is hereby amended to mean India, S"
+    },
+    "content_hash": "2be77a4437b6c3f8d60574a21cbf3c32dbf9ed81250db96aa925aa78c721233e",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-10T14:34:16.415157+00:00"
+  },
+  "0001193125-26-492181": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001193125-26-492181",
+      "entity_id": "CIK:0000090498",
+      "source_role": "candidate",
+      "title": "SIMMONS FIRST NATIONAL CORP (SFNC) (CIK 0000090498) EX-99.1 2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/90498/000119312526492181/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/90498/000119312526492181/d134956dex991.htm",
+      "published_at": "2026-12-09",
+      "raw_text": "SIMMONS FIRST NATIONAL CORP (SFNC) (CIK 0000090498) EX-99.1 2026-12-09. These forward-looking statements include, without limitation, statements relating to the Company’s future growth (including, among other things, the Company’s 2027 outlook, estimates for the fourth quarter of 2026 and medium-term financial targets, including with respect to net interest margin, efficiency ratio, net charge-offs, return on average assets, return on average tangible common equity, provision expense, operating leverage, and loan and customer deposit growth); business strategies (including, among others, the Company’s Summit transformation strategy and initiatives; balance sheet repositioning and deleveraging; branch network optimization; changes to the Company’s operating and client coverage model; and investments in talent, technology, data and artificial intelligence, digital capabilities and marketing) and the expected benefits thereof; product development; revenue; expenses (including interest expense and non-interest expenses, cost savings and the internal operational investments); assets; loan demand (including loan growth, loan capacity, and other lending activity); deposit levels; dividends; asset quality; profitability; earnings; critical accounting policies; net interest margin; noninterest income; the Company’s common stock repurchase program and capital allocation priorities; capital levels and targeted capital ranges (including the Company’s targeted common equity tier 1 (“CET1”) capital ratio range); adequacy of the allowance for credit losses; income tax deductions; credit quality; level of credit losses from lending commitments; interest rate sensitivity (including, among other things, the potential impact of rising or falling rates); loan loss experience; liquidity; capital resources; future economic conditions and market risk; interest rates; the Company’s securities portfolio; legal and regulatory limitations and compliance and competition; anticipated loan princ"
+    },
+    "content_hash": "7493d04ccb0c6ecd730ba3668f48407ff81545b75596c633c769168c939552b7",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-10T14:34:16.415157+00:00"
+  },
+  "0001402829-26-000063": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001402829-26-000063",
+      "entity_id": "CIK:0001402829",
+      "source_role": "candidate",
+      "title": "Orion Group Holdings Inc (ORN) (CIK 0001402829) EX-99.1 2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1402829/000140282926000063/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1402829/000140282926000063/orn-ex99d1.htm",
+      "published_at": "2026-12-09",
+      "raw_text": "Orion Group Holdings Inc (ORN) (CIK 0001402829) EX-99.1 2026-12-09. PRE-2022 2022-2026 2026+ LEGACY BUSINESS MODEL BUSINESS TRANSFORMATION SCALING FOR PROFITABLE GROWTH • Broader project pursuit strategy • Opportunity to strengthen operating discipline • More concentrated on smaller-scale projects • Instituted disciplined bidding and risk management • Improved project execution and profitability • Expanded capabilities and addressable markets • Positioned Orion to pursue larger, more complex $200M+ opportunities • Enhanced financial flexibility through a new long-term credit facility • Positioned in attractive infrastructure end markets • Complement organic growth through M&A • Modernized ERP and project management systems to enhance operating execution • Significant operating leverage as revenue scales • Focus on converting growth into higher EBITDA and cash flow • Targeting mid-teen adjusted EBITDA margin by 2030 • Growing demand across defense, ports and coastal resilience supports better project selection and pricing power • Continued application of disciplined bidding and risk management practices installed since 2022 • Scale from larger, more complex awards creates operating leverage as volume grows #3 ENR RANKING IN MARINE AND PORTS Source: ENR Magazine, September 2026 Design, salvage, demolition, towing and diving Underwater inspection, excavation, repair, and engineering • Targeting high-single digit adjusted EBITDA margin by 2030 • Growing AI and cloud investment fueling demand for data center infrastructure • Applying Marine’s disciplined bidding and risk management playbook • Shifting mix toward higher-margin data center and structural work • Targeting high-single digit adjusted EBITDA margin by 2030 • Growing AI and cloud investment fueling demand for data center infrastructure • Applying Marine’s disciplined bidding and risk management playbook • Shifting mix toward higher-margin data center and structural work #12 ENR RANKING IN SPECIALTY CONCRETE Sou"
+    },
+    "content_hash": "b1b4804d8469fd33a5c8170b6e682586209474fcea9d577186bf76f4cd51e806",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-10T14:34:16.415157+00:00"
+  },
+  "0001193125-26-492581": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001193125-26-492581",
+      "entity_id": "CIK:0001649744",
+      "source_role": "candidate",
+      "title": "DULUTH HOLDINGS INC. (DLTH) (CIK 0001649744) EX-99.2 2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1649744/000119312526492581/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1649744/000119312526492581/dlth-ex99_2.htm",
+      "published_at": "2026-12-10",
+      "raw_text": "DULUTH HOLDINGS INC. (DLTH) (CIK 0001649744) EX-99.2 2026-12-10. laws affecting the importation and taxation of goods, including imposition of unilateral tariffs on imported goods; our ability to secure the personal and/or financial information of our customers and employees; disruptions to our distribution network, supply chains and operations; failure to effectively manage inventory levels; our ability to maintain and enhance a strong brand and sub-brand image; adapting to declines in consumer confidence, inflation and decreases in consumer spending; disruptions to our e-commerce platform; our ability to meet customer delivery time expectations; our ability to properly allocate inventory throughout our distribution network to fulfill customer demand; our failure to meet our debt covenant ratios; natural disasters, unusually adverse weather conditions, boycotts, prolonged public health crises, epidemics or pandemics and unanticipated events; generating adequate cash from our existing stores and direct sales to support our growth; the impact of changes in corporate tax regulations and sales tax; identifying and responding to new and changing customer preferences; the success of the locations in which our stores are located; effectively relying on sources for merchandise located in foreign markets; transportation delays and interruptions, including port congestion; our inability to timely and effectively obtain shipments of products from our suppliers and deliver merchandise to our customers; the inability to maintain the performance of our maturing store portfolio; our inability to deploy marketing tactics and commit adequate resources to support marketing in order to retain and attract new customers; our ability to successfully open new stores; effectively adapting to new challenges associated with our expansion into new geographic markets; competing effectively in an environment of intense competition or elevated promotions; our ability to adapt to significant cha"
+    },
+    "content_hash": "94aa77ebf12cefb69c7ebd2c474081d92f06705c34d3e570b901dff057077405",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-10T14:34:16.415157+00:00"
+  },
+  "0001193125-26-491533": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001193125-26-491533",
+      "entity_id": "CIK:0001687932",
+      "source_role": "candidate",
+      "title": "J.Jill, Inc. (JILL) (CIK 0001687932) EX-99.1 2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/jill-ex99_1.htm",
+      "published_at": "2026-12-09",
+      "raw_text": "J.Jill, Inc. (JILL) (CIK 0001687932) EX-99.1 2026-12-09. Important factors that could cause actual results to differ materially from those in any forward-looking statements include regional, national or global political, economic, business, competitive, market and regulatory conditions, including risks regarding: (1) our sensitivity to changes in economic conditions and discretionary consumer spending; (2) the material adverse impact of pandemics, other health crises or natural disasters on our operations, business and financial results; (3) our ability to anticipate and respond to changing customer preferences, shifts in fashion and industry trends in a timely manner; (4) our ability to maintain our brand image, engage new and existing customers and gain market share; (5) the impact of operating in a highly competitive industry with increased competition; (6) our ability to successfully optimize our omnichannel operations, including our ability to enhance our marketing efforts and successfully realize the benefits from our investments in new technology, for example our new predictive AI-powered inventory forecasting model and other AI tools, our upgraded point-of-sale system and recently implemented order management system; (7) our ability to use effective marketing strategies and increase existing and new customer traffic; (8) any interruptions in our foreign sourcing operations and the relationships with our suppliers and agents; (9) any increases in the demand for, or the price of, raw materials used to manufacture our merchandise and other fluctuations in sourcing and distribution costs; (10) any material damage or interruptions to our information systems; (11) our ability to protect our trademarks and other intellectual property rights; (12) our indebtedness restricting our operational and financial flexibility; (13) our ability to manage our inventory levels, size assortments and merchandise mix; (14) the fact that we are no longer a controlled company; (15) "
+    },
+    "content_hash": "b166343b1e3d4a9a340cba183d4c0f37b3196db16499c1b34e947db9c50f03ec",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-10T14:34:16.415157+00:00"
   }
 }

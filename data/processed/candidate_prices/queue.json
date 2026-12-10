@@ -264,7 +264,9 @@
     "CRNC",
     "FWRD",
     "SHIP",
-    "FCNCA"
+    "FCNCA",
+    "DAKT",
+    "NNBR"
   ],
   "days": {
     "2026-10-06": {
@@ -522,13 +524,17 @@
     "2026-12-09": {
       "requests": 4,
       "retries": 2
+    },
+    "2026-12-10": {
+      "requests": 20,
+      "retries": 0
     }
   },
   "fixed_at": "2026-10-06T06:49:07+00:00",
   "tickers": {
     "SPY": {
-      "attempts": 62,
-      "last_attempt_at": "2026-12-09T11:55:42.647910+00:00",
+      "attempts": 63,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -655,8 +661,8 @@
       "reason": null
     },
     "DK": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -1223,8 +1229,8 @@
       "reason": null
     },
     "NMM": {
-      "attempts": 5,
-      "last_attempt_at": "2026-11-11T06:58:25.718649+00:00",
+      "attempts": 6,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -1543,8 +1549,8 @@
       "reason": null
     },
     "PTEN": {
-      "attempts": 5,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 6,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -2055,128 +2061,128 @@
       "reason": null
     },
     "BKV": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "PBR": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "SKHY": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "XOM": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "ZYME": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "AMC": {
-      "attempts": 3,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "BUR": {
-      "attempts": 8,
-      "last_attempt_at": "2026-11-21T07:39:08.005180+00:00",
+      "attempts": 9,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "COHR": {
-      "attempts": 3,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "COHU": {
-      "attempts": 3,
-      "last_attempt_at": "2026-11-10T07:46:20.750782+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "CQP": {
-      "attempts": 3,
-      "last_attempt_at": "2026-11-11T06:58:25.718649+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "GEO": {
-      "attempts": 3,
-      "last_attempt_at": "2026-11-11T06:58:25.718649+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "KNSA": {
-      "attempts": 3,
-      "last_attempt_at": "2026-11-11T06:58:25.718649+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "LASR": {
-      "attempts": 3,
-      "last_attempt_at": "2026-11-11T06:58:25.718649+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "ECG": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-11T06:58:25.718649+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "OPRT": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-11T06:58:25.718649+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "PTLO": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-11T06:58:25.718649+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,

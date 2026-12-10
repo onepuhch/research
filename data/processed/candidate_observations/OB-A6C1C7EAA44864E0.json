@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-A6C1C7EAA44864E0",
+  "candidate_id": "CAN-A50AB5F42D3329E4",
+  "candidate_version": "CV-F086530CB0330CE1",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NASDAQ:PTEN",
+    "ticker": "PTEN",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-10T14:41:10+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261210T143452Z_48569262916-1.json.gz",
+    "sha256": "6b2af7aa308efcb42d87f9f643e0cbafa3aa59da9e633b0dacd47133be02b8bc",
+    "run_id": "48569262916-1",
+    "finished_at": "2026-12-10T14:48:46+00:00"
+  },
+  "eps": {
+    "eps_now": 0.4723,
+    "eps_30d": 0.47134,
+    "eps_90d": 0.29301,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 9,
+    "up30": 7,
+    "down30": 0,
+    "pct_90": 61.2,
+    "steady": false,
+    "turnaround": false,
+    "yield_change_90_pp": 1.666,
+    "yield_change_30_pp": 0.009
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-11",
+    "price_start_date": "2026-09-11",
+    "price_end_expected": "2026-12-09",
+    "price_end_date": "2026-12-09",
+    "close_start": 12.850000381469727,
+    "close_end": 10.90999984741211,
+    "price_pct_90": -15.1,
+    "adj_return_pct_90": -14.3,
+    "pe_change_pct": -47.3
+  },
+  "display_rank": 23,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 14
+    }
+  ],
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 4120487936,
+  "context_id": "CTX-CB8A60A17F73F930",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-06T07:50:18+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NASDAQ:PTEN",
+  "approval_version": null,
+  "rendered_at": "2026-12-10T14:49:13+00:00"
+}

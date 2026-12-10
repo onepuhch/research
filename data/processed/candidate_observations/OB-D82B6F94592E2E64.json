@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-D82B6F94592E2E64",
+  "candidate_id": "CAN-1CA530B11452E8C2",
+  "candidate_version": "CV-D534DB8F7A3436C2",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NASDAQ:SATL",
+    "ticker": "SATL",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-10T14:47:45+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261210T143452Z_48569262916-1.json.gz",
+    "sha256": "6b2af7aa308efcb42d87f9f643e0cbafa3aa59da9e633b0dacd47133be02b8bc",
+    "run_id": "48569262916-1",
+    "finished_at": "2026-12-10T14:48:46+00:00"
+  },
+  "eps": {
+    "eps_now": 0.124,
+    "eps_30d": -0.03,
+    "eps_90d": -0.03,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 5,
+    "up30": 3,
+    "down30": 0,
+    "pct_90": null,
+    "steady": true,
+    "turnaround": true,
+    "yield_change_90_pp": 6.027,
+    "yield_change_30_pp": 6.027
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-11",
+    "price_start_date": "2026-09-11",
+    "price_end_expected": "2026-12-09",
+    "price_end_date": "2026-12-09",
+    "close_start": 4.789999961853027,
+    "close_end": 2.430000066757202,
+    "price_pct_90": -49.3,
+    "adj_return_pct_90": -49.3,
+    "pe_change_pct": null
+  },
+  "display_rank": 13,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 8
+    }
+  ],
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 380763232,
+  "context_id": "CTX-C7F680D4542EFBEC",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-05T02:35:50+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NASDAQ:SATL",
+  "approval_version": null,
+  "rendered_at": "2026-12-10T14:49:13+00:00"
+}
