@@ -1,6 +1,6 @@
 # 데이터 누적 현황 — 2026-12-12
 
-숫자 관측 1886건 / 비교 가능한 정의 45개
+숫자 관측 1907건 / 비교 가능한 정의 45개
 연간 EPS 6개 시계열 · 변동 없는 날도 보존
 이력: /history CRDO · 전체 저장 현황: /data
 명령은 약 6시간 간격 예약 처리이며 지연될 수 있습니다.
@@ -11,50 +11,50 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 
 |기업|지표|대상 기간|출처 / 기준|관측 건 / 일|최초 → 최근|최초값 → 최근값|값 변동 일수|최근 관측 경과일|
 |---|---|---|---|---|---|---|---|---|
-|ALAB|EPS consensus|2026-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|93 / 93|2026-09-09 → 2026-12-11|4.0322 → 4.3822|9|1|
-|ALAB|EPS consensus|2027-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|93 / 93|2026-09-09 → 2026-12-11|6.39348 → 7.23386|11|1|
+|ALAB|EPS consensus|2026-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|94 / 94|2026-09-09 → 2026-12-12|4.0322 → 4.3822|9|0|
+|ALAB|EPS consensus|2027-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|94 / 94|2026-09-09 → 2026-12-12|6.39348 → 7.23386|11|0|
 |ALAB|Gross margin|2026-06-30|ALAB IR / non-GAAP / not-applicable percent|1 / 1|2026-09-09 → 2026-09-09|73.7 → 73.7|0|94|
 |ALAB|Quarterly EPS consensus|2026-09-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|49 / 42|2026-09-24 → 2026-11-04|1.19161 → 1.19211|1|38|
-|ALAB|Quarterly EPS consensus|2026-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|84 / 77|2026-09-25 → 2026-12-11|1.41847 → 1.64611|8|1|
-|ALAB|Quarterly EPS consensus|2027-03-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|36 / 36|2026-11-05 → 2026-12-11|1.51886 → 1.67033|4|1|
+|ALAB|Quarterly EPS consensus|2026-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|85 / 78|2026-09-25 → 2026-12-12|1.41847 → 1.64611|8|0|
+|ALAB|Quarterly EPS consensus|2027-03-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|37 / 37|2026-11-05 → 2026-12-12|1.51886 → 1.67033|4|0|
 |ALAB|Quarterly revenue consensus|2026-09-30|Yahoo Finance non-GAAP / not-applicable / USD million|49 / 42|2026-09-24 → 2026-11-04|550.63635 → 550.80302|1|38|
-|ALAB|Quarterly revenue consensus|2026-12-31|Yahoo Finance non-GAAP / not-applicable / USD million|84 / 77|2026-09-25 → 2026-12-11|655.30752 → 742.25464|8|1|
-|ALAB|Quarterly revenue consensus|2027-03-31|Yahoo Finance non-GAAP / not-applicable / USD million|36 / 36|2026-11-05 → 2026-12-11|707.75305 → 775.94427|5|1|
-|ALAB|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|98 / 88|2026-09-14 → 2026-12-12|268.205 → 178.92|62|0|
+|ALAB|Quarterly revenue consensus|2026-12-31|Yahoo Finance non-GAAP / not-applicable / USD million|85 / 78|2026-09-25 → 2026-12-12|655.30752 → 742.25464|8|0|
+|ALAB|Quarterly revenue consensus|2027-03-31|Yahoo Finance non-GAAP / not-applicable / USD million|37 / 37|2026-11-05 → 2026-12-12|707.75305 → 775.94427|5|0|
+|ALAB|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|99 / 88|2026-09-14 → 2026-12-12|268.205 → 182.805|62|0|
 |ALAB|Revenue|2026-06-30|ALAB IR / GAAP / USD million|1 / 1|2026-09-09 → 2026-09-09|392.4 → 392.4|0|94|
 |CRDO|Diluted EPS|2026-05-02|Credo IR / GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|0.88 → 0.88|0|97|
 |CRDO|Diluted EPS|2026-05-02|Credo IR / non-GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|1.16 → 1.16|0|97|
 |CRDO|Diluted EPS|2026-08-01|Credo IR / GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|0.67 → 0.67|0|97|
 |CRDO|Diluted EPS|2026-08-01|Credo IR / non-GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|1.2 → 1.2|0|97|
-|CRDO|EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|94 / 94|2026-09-07 → 2026-12-11|6.2736 → 6.33003|8|1|
-|CRDO|EPS consensus|2028-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|94 / 94|2026-09-07 → 2026-12-11|9.62603 → 9.91912|9|1|
+|CRDO|EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|95 / 95|2026-09-07 → 2026-12-12|6.2736 → 6.33003|8|0|
+|CRDO|EPS consensus|2028-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|95 / 95|2026-09-07 → 2026-12-12|9.62603 → 9.91912|9|0|
 |CRDO|Gross margin|2026-05-02|Credo IR / GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|68.2 → 68.2|0|97|
 |CRDO|Gross margin|2026-05-02|Credo IR / non-GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|68.3 → 68.3|0|97|
 |CRDO|Gross margin|2026-08-01|Credo IR / GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|64.5 → 64.5|0|97|
 |CRDO|Gross margin|2026-08-01|Credo IR / non-GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|68.0 → 68.0|0|97|
-|CRDO|Quarterly EPS consensus|2026-10-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|84 / 77|2026-09-24 → 2026-12-11|1.28252 → 1.2835|2|1|
+|CRDO|Quarterly EPS consensus|2026-10-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|85 / 78|2026-09-24 → 2026-12-12|1.28252 → 1.2835|2|0|
 |CRDO|Quarterly EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|76 / 69|2026-09-25 → 2026-12-03|1.59273 → 1.61242|3|9|
-|CRDO|Quarterly EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|9 / 9|2026-12-03 → 2026-12-11|2.1613 → 2.1613|0|1|
-|CRDO|Quarterly revenue consensus|2026-10-31|Yahoo Finance non-GAAP / not-applicable / USD million|84 / 77|2026-09-24 → 2026-12-11|531.75574 → 531.94658|2|1|
+|CRDO|Quarterly EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|10 / 10|2026-12-03 → 2026-12-12|2.1613 → 2.1613|0|0|
+|CRDO|Quarterly revenue consensus|2026-10-31|Yahoo Finance non-GAAP / not-applicable / USD million|85 / 78|2026-09-24 → 2026-12-12|531.75574 → 531.94658|2|0|
 |CRDO|Quarterly revenue consensus|2027-01-31|Yahoo Finance non-GAAP / not-applicable / USD million|76 / 69|2026-09-25 → 2026-12-03|638.75488 → 650.1179|3|9|
-|CRDO|Quarterly revenue consensus|2027-04-30|Yahoo Finance non-GAAP / not-applicable / USD million|9 / 9|2026-12-03 → 2026-12-11|840.8122 → 848.15792|1|1|
-|CRDO|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|98 / 88|2026-09-14 → 2026-12-12|152.16 → 88.225|62|0|
+|CRDO|Quarterly revenue consensus|2027-04-30|Yahoo Finance non-GAAP / not-applicable / USD million|10 / 10|2026-12-03 → 2026-12-12|840.8122 → 848.15792|1|0|
+|CRDO|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|99 / 88|2026-09-14 → 2026-12-12|152.16 → 90.495|62|0|
 |CRDO|Revenue|2026-05-02|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|437.0 → 437.0|0|97|
 |CRDO|Revenue|2026-08-01|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|479.0 → 479.0|0|97|
 |CRDO|Revenue guidance high|2026-08-01|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|475 → 475|0|97|
 |CRDO|Revenue guidance high|2026-10-31|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|535 → 535|0|97|
 |CRDO|Revenue guidance low|2026-08-01|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|465 → 465|0|97|
 |CRDO|Revenue guidance low|2026-10-31|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|525 → 525|0|97|
-|MRVL|EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|93 / 93|2026-09-09 → 2026-12-11|4.20105 → 4.34378|18|1|
-|MRVL|EPS consensus|2028-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|93 / 93|2026-09-09 → 2026-12-11|6.72085 → 8.66345|25|1|
+|MRVL|EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|94 / 94|2026-09-09 → 2026-12-12|4.20105 → 4.34378|18|0|
+|MRVL|EPS consensus|2028-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|94 / 94|2026-09-09 → 2026-12-12|6.72085 → 8.66345|25|0|
 |MRVL|Gross margin|2026-08-01|MRVL IR / non-GAAP / not-applicable percent|1 / 1|2026-09-09 → 2026-09-09|58.9 → 58.9|0|94|
-|MRVL|Quarterly EPS consensus|2026-10-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|84 / 77|2026-09-24 → 2026-12-11|1.09978 → 1.10098|7|1|
-|MRVL|Quarterly EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|84 / 77|2026-09-25 → 2026-12-11|1.35573 → 1.70148|7|1|
+|MRVL|Quarterly EPS consensus|2026-10-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|85 / 78|2026-09-24 → 2026-12-12|1.09978 → 1.10098|7|0|
+|MRVL|Quarterly EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|85 / 78|2026-09-25 → 2026-12-12|1.35573 → 1.70148|7|0|
 |MRVL|Quarterly EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|1 / 1|2026-12-03 → 2026-12-03|1.70148 → 1.70148|0|9|
-|MRVL|Quarterly revenue consensus|2026-10-31|Yahoo Finance non-GAAP / not-applicable / USD million|84 / 77|2026-09-24 → 2026-12-11|3149.22325 → 3152.21494|8|1|
-|MRVL|Quarterly revenue consensus|2027-01-31|Yahoo Finance non-GAAP / not-applicable / USD million|84 / 77|2026-09-25 → 2026-12-11|3720.50093 → 4447.47949|10|1|
+|MRVL|Quarterly revenue consensus|2026-10-31|Yahoo Finance non-GAAP / not-applicable / USD million|85 / 78|2026-09-24 → 2026-12-12|3149.22325 → 3152.21494|8|0|
+|MRVL|Quarterly revenue consensus|2027-01-31|Yahoo Finance non-GAAP / not-applicable / USD million|85 / 78|2026-09-25 → 2026-12-12|3720.50093 → 4447.47949|10|0|
 |MRVL|Quarterly revenue consensus|2027-04-30|Yahoo Finance non-GAAP / not-applicable / USD million|1 / 1|2026-12-03 → 2026-12-03|4447.47949 → 4447.47949|0|9|
-|MRVL|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|98 / 88|2026-09-14 → 2026-12-12|220.84 → 144.5|62|0|
+|MRVL|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|99 / 88|2026-09-14 → 2026-12-12|220.84 → 146.81|62|0|
 |MRVL|Revenue|2026-08-01|MRVL IR / GAAP / USD million|1 / 1|2026-09-09 → 2026-09-09|2739 → 2739|0|94|
 
 ## 원장과 보존 위치
@@ -167,6 +167,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09|4.381||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-10|4.3822||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-11|4.3822||https://finance.yahoo.com/quote/ALAB/analysis/|
+|2026-12-12|4.3822||https://finance.yahoo.com/quote/ALAB/analysis/|
 
 ### ALAB / EPS consensus / 2027-12-31 / 77e71b60885f
 
@@ -267,6 +268,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09|7.23736||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-10|7.23386||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-11|7.23386||https://finance.yahoo.com/quote/ALAB/analysis/|
+|2026-12-12|7.23386||https://finance.yahoo.com/quote/ALAB/analysis/|
 
 ### ALAB / Quarterly EPS consensus / 2026-09-30 / f28036339044
 
@@ -400,6 +402,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:03+09:00|1.64548||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-10T23:34:51+09:00|1.64611||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-11T23:50:18+09:00|1.64611||https://finance.yahoo.com/quote/ALAB/analysis/|
+|2026-12-12T00:21:09+09:00|1.64611||https://finance.yahoo.com/quote/ALAB/analysis/|
 
 ### ALAB / Quarterly EPS consensus / 2027-03-31 / 6072368f4018
 
@@ -443,6 +446,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:03+09:00|1.66885||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-10T23:34:51+09:00|1.67033||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-11T23:50:18+09:00|1.67033||https://finance.yahoo.com/quote/ALAB/analysis/|
+|2026-12-12T00:21:09+09:00|1.67033||https://finance.yahoo.com/quote/ALAB/analysis/|
 
 ### ALAB / Quarterly revenue consensus / 2026-09-30 / dac019820f5c
 
@@ -576,6 +580,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:03+09:00|741.86738||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-10T23:34:51+09:00|742.25464||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-11T23:50:18+09:00|742.25464||https://finance.yahoo.com/quote/ALAB/analysis/|
+|2026-12-12T00:21:09+09:00|742.25464||https://finance.yahoo.com/quote/ALAB/analysis/|
 
 ### ALAB / Quarterly revenue consensus / 2027-03-31 / a0a04070b26b
 
@@ -619,6 +624,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:03+09:00|775.72829||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-10T23:34:51+09:00|775.94427||https://finance.yahoo.com/quote/ALAB/analysis/|
 |2026-12-11T23:50:18+09:00|775.94427||https://finance.yahoo.com/quote/ALAB/analysis/|
+|2026-12-12T00:21:09+09:00|775.94427||https://finance.yahoo.com/quote/ALAB/analysis/|
 
 ### ALAB / Regular session price / 시세 / a2e137bf7308
 
@@ -713,7 +719,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-08T20:14:44.856718+09:00|186.61|{"market_time_utc": "2026-12-07T21:00:01+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/ALAB?range=5d&interval=1d|
 |2026-12-09T20:55:10.769023+09:00|181.2|{"market_time_utc": "2026-12-08T21:00:01+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/ALAB?range=5d&interval=1d|
 |2026-12-10T23:48:51.827193+09:00|192.945|{"market_time_utc": "2026-12-10T14:48:49+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/ALAB?range=5d&interval=1d|
-|2026-12-12T00:04:18.262756+09:00|178.92|{"market_time_utc": "2026-12-11T15:04:16+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/ALAB?range=5d&interval=1d|
+|2026-12-12T00:35:07.345891+09:00|182.805|{"market_time_utc": "2026-12-11T15:35:06+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/ALAB?range=5d&interval=1d|
 
 ### CRDO / EPS consensus / 2027-04-30 / 70d0ff67ced2
 
@@ -815,6 +821,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09|6.3298||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-10|6.33003||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-11|6.33003||https://finance.yahoo.com/quote/CRDO/analysis/|
+|2026-12-12|6.33003||https://finance.yahoo.com/quote/CRDO/analysis/|
 
 ### CRDO / EPS consensus / 2028-04-30 / e282aa73747a
 
@@ -916,6 +923,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09|9.91901||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-10|9.91912||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-11|9.91912||https://finance.yahoo.com/quote/CRDO/analysis/|
+|2026-12-12|9.91912||https://finance.yahoo.com/quote/CRDO/analysis/|
 
 ### CRDO / Quarterly EPS consensus / 2026-10-31 / 45f9fe016bd0
 
@@ -1000,6 +1008,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:02+09:00|1.2835||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-10T23:34:50+09:00|1.2835||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-11T23:50:17+09:00|1.2835||https://finance.yahoo.com/quote/CRDO/analysis/|
+|2026-12-12T00:21:08+09:00|1.2835||https://finance.yahoo.com/quote/CRDO/analysis/|
 
 ### CRDO / Quarterly EPS consensus / 2027-01-31 / b376e712c6ac
 
@@ -1092,6 +1101,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:02+09:00|2.1613||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-10T23:34:50+09:00|2.1613||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-11T23:50:17+09:00|2.1613||https://finance.yahoo.com/quote/CRDO/analysis/|
+|2026-12-12T00:21:08+09:00|2.1613||https://finance.yahoo.com/quote/CRDO/analysis/|
 
 ### CRDO / Quarterly revenue consensus / 2026-10-31 / 0257fa566d50
 
@@ -1176,6 +1186,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:02+09:00|531.94658||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-10T23:34:50+09:00|531.94658||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-11T23:50:17+09:00|531.94658||https://finance.yahoo.com/quote/CRDO/analysis/|
+|2026-12-12T00:21:08+09:00|531.94658||https://finance.yahoo.com/quote/CRDO/analysis/|
 
 ### CRDO / Quarterly revenue consensus / 2027-01-31 / c75d30cb6c8a
 
@@ -1268,6 +1279,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:02+09:00|840.8122||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-10T23:34:50+09:00|848.15792||https://finance.yahoo.com/quote/CRDO/analysis/|
 |2026-12-11T23:50:17+09:00|848.15792||https://finance.yahoo.com/quote/CRDO/analysis/|
+|2026-12-12T00:21:08+09:00|848.15792||https://finance.yahoo.com/quote/CRDO/analysis/|
 
 ### CRDO / Regular session price / 시세 / 27d50c0de9ac
 
@@ -1362,7 +1374,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-08T20:14:44.670571+09:00|94.99|{"market_time_utc": "2026-12-07T21:00:01+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/CRDO?range=5d&interval=1d|
 |2026-12-09T20:55:10.571720+09:00|90.85|{"market_time_utc": "2026-12-08T21:00:01+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/CRDO?range=5d&interval=1d|
 |2026-12-10T23:48:51.695513+09:00|94.231|{"market_time_utc": "2026-12-10T14:48:49+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/CRDO?range=5d&interval=1d|
-|2026-12-12T00:04:18.127207+09:00|88.225|{"market_time_utc": "2026-12-11T15:04:17+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/CRDO?range=5d&interval=1d|
+|2026-12-12T00:35:07.151322+09:00|90.495|{"market_time_utc": "2026-12-11T15:35:05+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/CRDO?range=5d&interval=1d|
 
 ### MRVL / EPS consensus / 2027-01-31 / ceb276548e47
 
@@ -1463,6 +1475,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09|4.34365||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-10|4.34378||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-11|4.34378||https://finance.yahoo.com/quote/MRVL/analysis/|
+|2026-12-12|4.34378||https://finance.yahoo.com/quote/MRVL/analysis/|
 
 ### MRVL / EPS consensus / 2028-01-31 / d1d968f9d67e
 
@@ -1563,6 +1576,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09|8.66352||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-10|8.66345||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-11|8.66345||https://finance.yahoo.com/quote/MRVL/analysis/|
+|2026-12-12|8.66345||https://finance.yahoo.com/quote/MRVL/analysis/|
 
 ### MRVL / Quarterly EPS consensus / 2026-10-31 / 9e9519f3ee1a
 
@@ -1647,6 +1661,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:04+09:00|1.10098||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-10T23:34:52+09:00|1.10098||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-11T23:50:19+09:00|1.10098||https://finance.yahoo.com/quote/MRVL/analysis/|
+|2026-12-12T00:21:10+09:00|1.10098||https://finance.yahoo.com/quote/MRVL/analysis/|
 
 ### MRVL / Quarterly EPS consensus / 2027-01-31 / be98ef821a0d
 
@@ -1731,6 +1746,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:04+09:00|1.70148||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-10T23:34:52+09:00|1.70148||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-11T23:50:19+09:00|1.70148||https://finance.yahoo.com/quote/MRVL/analysis/|
+|2026-12-12T00:21:10+09:00|1.70148||https://finance.yahoo.com/quote/MRVL/analysis/|
 
 ### MRVL / Quarterly EPS consensus / 2027-04-30 / c36572537532
 
@@ -1823,6 +1839,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:04+09:00|3152.21494||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-10T23:34:52+09:00|3152.21494||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-11T23:50:19+09:00|3152.21494||https://finance.yahoo.com/quote/MRVL/analysis/|
+|2026-12-12T00:21:10+09:00|3152.21494||https://finance.yahoo.com/quote/MRVL/analysis/|
 
 ### MRVL / Quarterly revenue consensus / 2027-01-31 / ea71544f6edd
 
@@ -1907,6 +1924,7 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-09T20:40:04+09:00|4447.47949||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-10T23:34:52+09:00|4447.47949||https://finance.yahoo.com/quote/MRVL/analysis/|
 |2026-12-11T23:50:19+09:00|4447.47949||https://finance.yahoo.com/quote/MRVL/analysis/|
+|2026-12-12T00:21:10+09:00|4447.47949||https://finance.yahoo.com/quote/MRVL/analysis/|
 
 ### MRVL / Quarterly revenue consensus / 2027-04-30 / 824a84da873e
 
@@ -2009,5 +2027,5 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 |2026-12-08T20:14:45.051616+09:00|146.71|{"market_time_utc": "2026-12-07T21:00:01+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/MRVL?range=5d&interval=1d|
 |2026-12-09T20:55:10.997629+09:00|146.79|{"market_time_utc": "2026-12-08T21:00:01+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/MRVL?range=5d&interval=1d|
 |2026-12-10T23:48:51.968842+09:00|155.21|{"market_time_utc": "2026-12-10T14:48:50+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/MRVL?range=5d&interval=1d|
-|2026-12-12T00:04:18.398877+09:00|144.5|{"market_time_utc": "2026-12-11T15:04:17+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/MRVL?range=5d&interval=1d|
+|2026-12-12T00:35:07.503004+09:00|146.81|{"market_time_utc": "2026-12-11T15:35:06+00:00", "session": "regular", "limitation": "Latest regular-session quote, not necessarily a closing auction price. Retrieval date is not trading date."}|https://query1.finance.yahoo.com/v8/finance/chart/MRVL?range=5d&interval=1d|
 

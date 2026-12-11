@@ -1,0 +1,86 @@
+{
+  "observation_id": "OB-3C66A851E6D332B3",
+  "candidate_id": "CAN-04067A837420C872",
+  "candidate_version": "CV-5D4E2D13939A75B1",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NASDAQ:CLMT",
+    "ticker": "CLMT",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-11T15:28:41+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261211T152110Z_48812391754-1.json.gz",
+    "sha256": "2afd0c7391212df2e7513c3f1cb877ffa2ecab7b1e71a3639fbe297e6597e91d",
+    "run_id": "48812391754-1",
+    "finished_at": "2026-12-11T15:35:03+00:00"
+  },
+  "eps": {
+    "eps_now": 3.2837,
+    "eps_30d": 2.90703,
+    "eps_90d": 2.1887,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 6,
+    "up30": 4,
+    "down30": 1,
+    "pct_90": 50.0,
+    "steady": false,
+    "turnaround": false,
+    "yield_change_90_pp": 4.067,
+    "yield_change_30_pp": 1.399
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-12",
+    "price_start_date": "2026-09-11",
+    "price_end_expected": "2026-12-10",
+    "price_end_date": "2026-12-10",
+    "close_start": 56.79999923706055,
+    "close_end": 28.610000610351562,
+    "price_pct_90": -49.6,
+    "adj_return_pct_90": -49.6,
+    "pe_change_pct": -66.4
+  },
+  "display_rank": 29,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 18
+    },
+    {
+      "list": "A",
+      "rank": 20
+    }
+  ],
+  "lists": [
+    "A",
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 2385983744,
+  "context_id": "CTX-BA5EB6C44DBC6729",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-06T07:50:18+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NASDAQ:CLMT",
+  "approval_version": null,
+  "rendered_at": "2026-12-11T15:35:08+00:00"
+}
