@@ -22706,7 +22706,7 @@
     "processed_run": "48569262916-1"
   },
   "0001856437-26-000029": {
-    "status": "deferred",
+    "status": "retry",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22721,9 +22721,14 @@
     },
     "content_hash": "46e6ab57da58d0079e496e53a61535397c3d4a5475b229b64c6145794668193f",
     "prompt_version": "research-v2-20260906",
-    "attempts": 1,
-    "updated_at": "2026-12-10T14:34:47+00:00",
-    "reason": "deferred_budget"
+    "attempts": 2,
+    "updated_at": "2026-12-11T14:50:10+00:00",
+    "reason": "provider_overloaded",
+    "http_status": 503,
+    "next_retry_at": "2026-12-11T15:50:35+00:00",
+    "failure_class": "unserved",
+    "failure_day": "2026-12-11",
+    "failure_run": "48806496541-1"
   },
   "0001193125-26-485898": {
     "status": "deferred",
@@ -22741,8 +22746,12 @@
     },
     "content_hash": "2529fd49cc072f4fc65c7470ea4705cf8b3e09d3df9d046b7a4231a876115613",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-04T01:12:01.128390+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-11T14:50:14+00:00",
+    "reason": "provider_overloaded",
+    "failure_class": "unserved",
+    "failure_day": "2026-12-11",
+    "failure_run": "48806496541-1"
   },
   "0001104659-26-134303": {
     "status": "deferred",
@@ -23145,5 +23154,100 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-10T14:34:16.415157+00:00"
+  },
+  "0001628280-26-078520": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001628280-26-078520",
+      "entity_id": "CIK:0001533615",
+      "source_role": "candidate",
+      "title": "Chiron Real Estate Inc. (XRN, XRN-PA, XRN-PB) (CIK 0001533615) EX-99.2 2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026078520/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026078520/exhibit992.htm",
+      "published_at": "2026-12-11",
+      "raw_text": "Chiron Real Estate Inc. (XRN, XRN-PA, XRN-PB) (CIK 0001533615) EX-99.2 2026-12-11. February 2026 Announced Strategic Pivot Outpatient Medical SHOP December 2025 Portfolio (% Gross RE Assets) 100% Stable Contractual Cash Flows Net Lease Orientation Dividend Emphasis Transition Complete Senior Housing Platform Outpatient Medical SHOP Pro Forma Portfolio1 (% Gross RE Assets) 97% Operator Aligned Platform Significant Investment Capacity Total Return Orientation Outpatient Medical SHOP September 2026 Portfolio (% Gross RE Assets) 84% 16% September 2026 Transitioning Portfolio Initial SHOP Platform Established Added Senior Housing Leadership Portfolio Monetization Underway Disciplined Investment Criteria Focused on Durable Relevance Chiron is targeting senior housing opportunities where attractive markets, enduring real estate, aligned operators, and multiple value-creation pathways support superior risk-adjusted returns Company Update | December 2026 8 Target Investment Profile: Above-Average, Newer-Vintage, Private-Pay Senior Housing 1 Enduring Real Estate • Private-pay communities offering a continuum of care, including IL / AL / MC • Institutional scale, generally 100+ units and $50 million+ investment size • Relevant physical plant, appropriate unit size and care mix, and appropriate common areas 2 Attractive Markets / Submarkets • Nationwide opportunity set with initial concentration in top metro markets • Locations capable of sustaining pricing power, occupancy, and relevance over time • Favorable age and income demographics among target residents and adult children 3 Aligned Operating Partners • Significant concentration and success in Chiron’s target markets • Strong industry reputation and a resident- and culture-driven operating model • Demonstrated ability to attract and retain employees while delivering high-quality care Note: IL / AL / MC refer to Independent Living, Assisted Living, and Memory Care, respectively Constructing a Premier Senior Housing Portfol"
+    },
+    "content_hash": "21ecfb3097275442ea3e3b53fa953b654c6fb508e91d9016062b247df21799ed",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-11T14:50:08.559656+00:00"
+  },
+  "0000015847-26-000056": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0000015847-26-000056",
+      "entity_id": "CIK:0000015847",
+      "source_role": "candidate",
+      "title": "BUTLER NATIONAL CORP (BUKS) (CIK 0000015847) EX-99 2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/a103126pressrelease-filing.htm",
+      "published_at": "2026-12-11",
+      "raw_text": "BUTLER NATIONAL CORP (BUKS) (CIK 0000015847) EX-99 2026-12-11. Backlog levels fluctuate based on the timing of new customer orders and revenue recognition on existing contracts. EX-99 2 a103126pressrelease-filing.htm EX-99 Document Exhibit 99 PRESS RELEASE FOR IMMEDIATE RELEASE December 11, 2026 BUTLER NATIONAL CORPORATION ANNOUNCES SECOND QUARTER FISCAL 2027 FINANCIAL RESULTS - Revenue increased 48% to $34.3 million - Operating income increased 84% to $13.0 million - Net income increased 56% to $9.4 million - Diluted Earnings per share increased to $0.15 from $0.09 NEW CENTURY, KANSAS, December 11, 2026 - Butler National Corporation (OTCQX: BUKS), a leader in the growing global market for aircraft modification, maintenance, repair and overhaul (MRO) and a recognized provider of gaming management services, announces its financial results for the second quarter of fiscal 2027. The Company will host a conference call on Friday, December 11, 2026 at 10:00 AM Central Time to review these results. Historical selected financial data related to all operations: (In thousands, except shares and per share data) Quarter Ended October 31 Six Months Ended October 31 2026 2025 2026 2025 Revenue $ 34,317 $ 23,251 $ 65,098 $ 43,376 Operating Income $ 12,999 $ 7,077 $ 20,423 $ 11,744 Net Income $ 9,357 $ 5,994 $ 14,622 $ 9,679 Weighted Average Shares – Diluted 63,621,012 64,568,585 63,787,678 65,759,497 Diluted Earnings Per Share $ 0.15 $ 0.09 $ 0.23 $ 0.15 Selected Balance Sheet data (In thousands) As of October 31, 2026 As of April 30, 2026 Cash and Cash Equivalents $ 28,099 $ 35,124 Total Assets $ 142,093 $ 141,842 Current Liabilities $ 23,024 $ 31,419 Long-term liabilities $ 26,470 $ 28,445 Stockholders' Equity $ 92,599 $ 81,978 Management Comments Adam Sefchick, Interim Chief Executive Officer and Chief Financial Officer of Butler National Corporation, commented on the results stating, “Butler National delivered strong second-quarter financial results, with revenue increasing 4"
+    },
+    "content_hash": "a1a86ee836915fbd1cb93aa0395ffcf8709405028957effe08ad88b4a56f95f7",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-11T14:50:08.559656+00:00"
+  },
+  "0001104659-26-136370": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-136370",
+      "entity_id": "CIK:0001528849",
+      "source_role": "candidate",
+      "title": "RH (RH) (CIK 0001528849) EX-99.2 2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-ex99d2.htm",
+      "published_at": "2026-12-11",
+      "raw_text": "RH (RH) (CIK 0001528849) EX-99.2 2026-12-11. ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ 5 THIRD QUARTER 2026 FINANCIAL RESULTS AND SHAREHOLDER LETTER ​ ​ ​ FORWARD-LOOKING STATEMENTS ​ This release contains forward-looking statements within the meaning of the federal securities laws, including without limitation, our expectations regarding our financial outlook, including with respect to revenues, adjusted EBITDA margin, free cash flow, adjusted free cash flow, asset sales, distribution of equity method investments, the timing of closing of asset sales under contract, adjusted capital expenditures, Gallery opening costs, as well as our financial outlook for the fourth quarter and full year of fiscal 2026 and any statements regarding longer-term financial outlook; statements regarding our demand or customer demand for our products; statements regarding our order backlog, backorder balances and special order balances, including the size, composition, timing, fulfillment, reduction and conversion of backlog into future revenues; statements regarding inventory availability and the timing of shipments and deliveries necessary to convert new customer demand or orders or prior orders from backlog into revenue; statements regarding anticipated financial performance during the fourth quarter and full year of fiscal 2026 and any bridge, reconciliation or comparison between the first three quarters and the fourth quarter of fiscal 2026; statements regarding the anticipated drivers of revenue growth in the fourth quarter of fiscal 2026, including expected contributions from backlog conversion, revenue associated with our Estates product line, anticipated orders and revenue related to new Gallery openings and other sources of revenue; statements regarding the percentage, relative contribution or anticipated impact of any such factors on future revenues or financial performance; statements regarding progress on our goal of reducing excess inventory; our beliefs regarding the impact of the current high-"
+    },
+    "content_hash": "2513d661204cf3aa517b2c709079989461a3cc2423bc860c56e42397a4837e08",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-11T14:50:08.559656+00:00"
+  },
+  "0001104659-26-136259": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-136259",
+      "entity_id": "CIK:0001528849",
+      "source_role": "candidate",
+      "title": "RH (RH) (CIK 0001528849) EX-99.2 2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-ex99d2.htm",
+      "published_at": "2026-12-10",
+      "raw_text": "RH (RH) (CIK 0001528849) EX-99.2 2026-12-10. ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ 5 THIRD QUARTER 2026 FINANCIAL RESULTS AND SHAREHOLDER LETTER ​ ​ ​ FORWARD-LOOKING STATEMENTS ​ This release contains forward-looking statements within the meaning of the federal securities laws, including without limitation, our expectations regarding our financial outlook, including with respect to revenues, adjusted EBITDA margin, free cash flow, adjusted free cash flow, asset sales, distribution of equity method investments, the timing of closing of asset sales under contract, adjusted capital expenditures, Gallery opening costs, as well as our financial outlook for the fourth quarter and full year of fiscal 2026 and any statements regarding longer-term financial outlook; statements regarding our demand or customer demand for our products; statements regarding our order backlog, backorder balances and special order balances, including the size, composition, timing, fulfillment, reduction and conversion of backlog into future revenues; statements regarding inventory availability and the timing of shipments and deliveries necessary to convert new customer demand or orders or prior orders from backlog into revenue; statements regarding anticipated financial performance during the fourth quarter and full year of fiscal 2026 and any bridge, reconciliation or comparison between the first three quarters and the fourth quarter of fiscal 2026; statements regarding the anticipated drivers of revenue growth in the fourth quarter of fiscal 2026, including expected contributions from backlog conversion, revenue associated with our Estates product line, anticipated orders and revenue related to new Gallery openings and other sources of revenue; statements regarding the percentage, relative contribution or anticipated impact of any such factors on future revenues or financial performance; statements regarding progress on our goal of reducing excess inventory; our beliefs regarding the impact of the current high-"
+    },
+    "content_hash": "95b9fe32c2b5d7d83636c6619726259ff68f7a0446aceefc8fdb50ee2538c895",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-11T14:50:08.559656+00:00"
+  },
+  "0001193125-26-493171": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001193125-26-493171",
+      "entity_id": "CIK:0001836833",
+      "source_role": "candidate",
+      "title": "Planet Labs PBC (PL) (CIK 0001836833) EX-99.1 2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+      "published_at": "2026-12-10",
+      "raw_text": "Planet Labs PBC (PL) (CIK 0001836833) EX-99.1 2026-12-10. The reactivation period must be within 24 months from the last active contract with the customer; otherwise, the customer is counted as a new customer and therefore excluded from the retention rate metrics. EX-99.1 2 pl-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 Delivered Third Quarter Revenue of $107 Million, up 32% YoY Successfully Launched Suncatcher, Tanager, Pelican, and SuperDove Satellites End of Period Cash, Cash Equivalents, and Short-Term Investments Increased 16% YoY to $785 Million San Francisco, CA – December 10, 2026 – Planet Labs PBC (NYSE: PL) (“Planet” or the “Company”), a leading provider of daily data and insights about change on Earth, today announced financial results for the period ended October 31, 2026. “Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet’s history, a €450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,” said Will Marshall, Planet’s Co-Founder, Chief Executive Officer and Chairperson. “We also launched 20 satellites of 4 different kinds across 2 launches, announced 2 launch partnerships, and opened our Planet AI app up to the world. ” Ashley Johnson, Planet’s President and Chief Financial Officer, added, “Our robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth.” Ms. Johnson continued, “The exceptional execution of our teams combined with our strong balance sheet allow us the visibility and strategic flexibility to confidently invest behind o"
+    },
+    "content_hash": "120bbede76f07f4ff3d0e0e170f52e17b7562512d44557885fd31d35ee409d0f",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-11T14:50:08.559656+00:00"
   }
 }

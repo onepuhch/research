@@ -1824,11 +1824,11 @@
         "exchange": "NYSE",
         "name": "Cleveland-Cliffs Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
-        "mapping_observed_at": "2026-12-05T02:21:33+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-06T07:50:18+00:00",
-      "eps_key": "2027-12-31|2.20588",
+      "attempted_at": "2026-12-11T15:04:18+00:00",
+      "eps_key": "2027-12-31|2.20338",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-FB738D337778C4F4"
@@ -1839,7 +1839,7 @@
         "DOC-FB738D337778C4F4"
       ],
       "notes": [],
-      "next_eligible_at": "2026-12-13T07:50:18+00:00",
+      "next_eligible_at": "2026-12-18T15:04:18+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-A4CFBAA9A2E0C494",
       "context_input_sha": "a4cfbaa9a2e0c49459e62880864ffdf303a982d4148b05e15a815b4d5033fe6f",
@@ -2280,8 +2280,8 @@
         "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
         "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-10T14:48:52+00:00",
-      "eps_key": "2027-12-31|4.32091",
+      "attempted_at": "2026-12-11T15:04:18+00:00",
+      "eps_key": "2027-12-31|4.32953",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-BFAB16DB26870547"
@@ -2290,21 +2290,12 @@
       "failures": 0,
       "examined": [
         "DOC-CB579D0DDC4FACD6",
-        "DOC-9FA66051B434DEDE",
         "DOC-BFAB16DB26870547"
       ],
       "notes": [],
       "update_checks": [
         {
           "document_id": "DOC-CB579D0DDC4FACD6",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-9FA66051B434DEDE",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -2320,7 +2311,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-17T14:48:52+00:00",
+      "next_eligible_at": "2026-12-18T15:04:18+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-3FAB95DCD0644814",
       "context_input_sha": "3fab95dcd0644814caef0cd764feb56369d5913858283a03ca8caf37e1a5923f"
@@ -3971,10 +3962,10 @@
         "exchange": "NYSE",
         "name": "Glaukos Corporation",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
-        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "attempted_at": "2026-12-11T15:04:18+00:00",
       "eps_key": "2027-12-31|1.40619",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -3983,6 +3974,7 @@
       "quality": "complete",
       "failures": 0,
       "examined": [
+        "DOC-10FFFA630EDF2595",
         "DOC-1C2605DFC6C49D03",
         "DOC-2EE23A041929E7EB",
         "DOC-633E30EDA46DA35E",
@@ -3990,6 +3982,14 @@
       ],
       "notes": [],
       "update_checks": [
+        {
+          "document_id": "DOC-10FFFA630EDF2595",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
         {
           "document_id": "DOC-1C2605DFC6C49D03",
           "eligible": false,
@@ -4025,7 +4025,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "next_eligible_at": "2026-12-18T15:04:18+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-835362EEDB8D2239",
       "context_input_sha": "835362eedb8d2239f229fa996404081a0c6baa2e4d300a87c91952589ad065cc"
@@ -4515,10 +4515,10 @@
         "exchange": "NYSE",
         "name": "Riley Exploration Permian, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
-        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "attempted_at": "2026-12-11T15:04:18+00:00",
       "eps_key": "2027-12-31|11.94",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4540,7 +4540,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "next_eligible_at": "2026-12-18T15:04:18+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-94164520D57F7AB2",
       "context_input_sha": "94164520d57f7ab25605ad544b6d454d51ce3e408c8fa230c8984ab923ce521d"
@@ -4554,10 +4554,10 @@
         "exchange": "NYSE",
         "name": "Navios Maritime Partners L.P.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
-        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "attempted_at": "2026-12-11T15:04:18+00:00",
       "eps_key": "2027-12-31|21.48333",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4618,7 +4618,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "next_eligible_at": "2026-12-18T15:04:18+00:00",
       "draft_status": "insufficient_earnings_context",
       "context_id": "CTX-A64BE7BD142547E1",
       "context_input_sha": "a64be7bd142547e1ab9a89705325e2060d9c8ef11f534d575e64f622093be0e7"
@@ -5229,13 +5229,13 @@
         }
       ],
       "next_eligible_at": "2026-12-17T14:48:52+00:00",
-      "draft_status": "failed",
+      "draft_status": "provider_overloaded",
       "context_id": "CTX-08B86681FF5461A0",
       "context_input_sha": "08b86681ff5461a091c19fc00cca53f5472b96ddd567c5b9d0737af426ebc2fb",
       "draft_error": "HTTPError",
       "draft_http_status": 503,
       "draft_failure": "provider_overloaded",
-      "draft_next_at": "2026-12-10T15:19:09+00:00"
+      "draft_next_at": "2026-12-11T15:50:35+00:00"
     },
     "CAN-361AFF9E8FAA657E": {
       "status": "success",
@@ -5488,10 +5488,10 @@
         "exchange": "NYSE",
         "name": "Presidio Production Company",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
-        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "attempted_at": "2026-12-11T15:04:18+00:00",
       "eps_key": "2027-12-31|0.53667",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -5535,7 +5535,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "next_eligible_at": "2026-12-18T15:04:18+00:00",
       "draft_status": "no_supported_claims",
       "draft_error": "JSONDecodeError",
       "draft_failure": "failed",
@@ -5552,10 +5552,10 @@
         "exchange": "Nasdaq",
         "name": "Avnet, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
-        "mapping_observed_at": "2026-12-04T01:12:39+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-04T01:26:56+00:00",
+      "attempted_at": "2026-12-11T15:04:18+00:00",
       "eps_key": "2028-06-30|14.65",
       "eps_target_period": "2028-06-30",
       "document_ids": [
@@ -5589,7 +5589,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-11T01:26:56+00:00",
+      "next_eligible_at": "2026-12-18T15:04:18+00:00",
       "draft_status": "no_supported_claims",
       "draft_error": "JSONDecodeError",
       "draft_failure": "failed",
@@ -6075,6 +6075,10 @@
       "companies": 9,
       "http_attempts": 35,
       "folded_companies": 1
+    },
+    "2026-12-12": {
+      "companies": 7,
+      "http_attempts": 24
     }
   },
   "documents_by_source": {
@@ -6494,6 +6498,7 @@
     "0001104659-26-135321|https://www.sec.gov/Archives/edgar/data/1163739/000110465926135321/tm2631395d1_8k.htm": "DOC-A1F9F9D75C49B9E3",
     "0001628280-26-077534|https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm": "DOC-CB579D0DDC4FACD6",
     "0001193125-26-492144|https://www.sec.gov/Archives/edgar/data/1145986/000119312526492144/d152334dex991.htm": "DOC-C6014D4158F7E379",
-    "0001193125-26-492144|https://www.sec.gov/Archives/edgar/data/1145986/000119312526492144/d152334d8k.htm": "DOC-84916D6874B64E20"
+    "0001193125-26-492144|https://www.sec.gov/Archives/edgar/data/1145986/000119312526492144/d152334d8k.htm": "DOC-84916D6874B64E20",
+    "0001193125-26-492970|https://www.sec.gov/Archives/edgar/data/1192448/000119312526492970/gkos-20261210.htm": "DOC-10FFFA630EDF2595"
   }
 }
