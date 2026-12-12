@@ -1,0 +1,126 @@
+{
+  "context_id": "CTX-6139A8D10236CDFA",
+  "candidate_id": "CAN-6791FD80ACF947E8",
+  "ticker": "ASPN",
+  "issuer_cik": "0001145986",
+  "document_ids": [
+    "DOC-507EAB470B4EE55E"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-507EAB470B4EE55E#p5",
+    "DOC-507EAB470B4EE55E#p6",
+    "DOC-507EAB470B4EE55E#p8",
+    "DOC-507EAB470B4EE55E#p11",
+    "DOC-507EAB470B4EE55E#p12",
+    "DOC-507EAB470B4EE55E#p13",
+    "DOC-507EAB470B4EE55E#p14",
+    "DOC-507EAB470B4EE55E#p17",
+    "DOC-507EAB470B4EE55E#p18",
+    "DOC-507EAB470B4EE55E#p19",
+    "DOC-507EAB470B4EE55E#p20",
+    "DOC-507EAB470B4EE55E#p21",
+    "DOC-507EAB470B4EE55E#p23",
+    "DOC-507EAB470B4EE55E#p26",
+    "DOC-507EAB470B4EE55E#p27",
+    "DOC-507EAB470B4EE55E#p28",
+    "DOC-507EAB470B4EE55E#p29",
+    "DOC-507EAB470B4EE55E#p30",
+    "DOC-507EAB470B4EE55E#p31",
+    "DOC-507EAB470B4EE55E#p32",
+    "DOC-507EAB470B4EE55E#p33",
+    "DOC-507EAB470B4EE55E#p34",
+    "DOC-507EAB470B4EE55E#p35",
+    "DOC-507EAB470B4EE55E#p36",
+    "DOC-507EAB470B4EE55E#p37",
+    "DOC-507EAB470B4EE55E#p38",
+    "DOC-507EAB470B4EE55E#p39",
+    "DOC-507EAB470B4EE55E#p42",
+    "DOC-507EAB470B4EE55E#p46",
+    "DOC-507EAB470B4EE55E#p47",
+    "DOC-507EAB470B4EE55E#t2",
+    "DOC-507EAB470B4EE55E#p65",
+    "DOC-507EAB470B4EE55E#t5",
+    "DOC-507EAB470B4EE55E#t6",
+    "DOC-507EAB470B4EE55E#t7"
+  ],
+  "input_sha": "6139a8d10236cdfad118714317d8526de71892b2a3e9f973900920abcfded701",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-12T14:54:38+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "공장 복구 및 보험금 청구 진행 상황은 어떻게 되는가?",
+    "신규 데이터 센터 및 에너지 인프라 프로젝트의 매출 반영 시기는 언제인가?"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "전년 같은 기간보다 증가했다",
+      "figures": [
+        "$85,178"
+      ],
+      "quote": "Revenue ; $85,178 ; $73,017 ; $172,911 ; $229,764",
+      "where": "DOC-507EAB470B4EE55E#DOC-507EAB470B4EE55E#t2"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "전년 같은 기간보다 손실이 늘었다",
+      "figures": [
+        "$(10,419)"
+      ],
+      "quote": "Net loss ; $(10,419) ; $(6,334) ; $(57,374) ; $(316,639)",
+      "where": "DOC-507EAB470B4EE55E#DOC-507EAB470B4EE55E#t2"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "전년 같은 기간보다 증가했다",
+      "figures": [
+        "$19,818"
+      ],
+      "quote": "Adjusted EBITDA ; $19,818 ; $6,255 ; $529 ; $20,927",
+      "where": "DOC-507EAB470B4EE55E#DOC-507EAB470B4EE55E#t5"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "향후 예상 범위를 제시했다",
+      "figures": [
+        "$60 million and $75 million"
+      ],
+      "quote": "Q4 2026 Revenue is expected to range between $60 million and $75 million",
+      "where": "DOC-507EAB470B4EE55E#DOC-507EAB470B4EE55E#p32"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "향후 예상 범위를 제시했다",
+      "figures": [
+        "$5 million and $13 million"
+      ],
+      "quote": "Q4 2026 Adjusted EBITDA is expected to range between $5 million and $13 million, which excludes an estimated $5 million to $10 million of East Providence incident-related costs, including expedited fr",
+      "where": "DOC-507EAB470B4EE55E#DOC-507EAB470B4EE55E#p35"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "일회성 비용과 자산 처분 손실이 포함되어 조정되었다",
+      "figures": [
+        "$15,149",
+        "$4,612"
+      ],
+      "quote": "Adjusted EBITDA for the third quarter of 2026 excludes the $15.1 million of incident-related costs and the $4.6 million loss on disposal of property, plant and equipment described above, which the Com",
+      "where": "DOC-507EAB470B4EE55E#DOC-507EAB470B4EE55E#p14"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

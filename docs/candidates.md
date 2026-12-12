@@ -1346,9 +1346,8 @@ CAN-6791FD80ACF947E8 · Specialty Chemicals · 미추적
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-11 이후) 몫 88%. 근거 문장 원문 최신 제출 2026-11-05(최근 30일 시작 이전) — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음
-- [회사 전망] 조정 EBITDA(Adjusted EBITDA) · Q4 2026: $5 million and $13 million — 회사의 예상 조정 이자, 세금, 감가상각비 차감 전 이익 범위이다 — “Q4 2026 Adjusted EBITDA is expected to range between $5 million and $13 million, which excludes an estimated $5 million to $10 million of East Providence incident-related costs, including expedited freight and expedited repair costs, professional fees, and the incremental cost of temporarily sourcing certain products from the Company's external manufacturing facility until the East Providence facility returns to full production capacity; the Company is engaged in the claims process under its insurance policies with respect to these costs” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1145986/000117184326007142/exh_991.htm), 제출 2026-11-05, 기간 Q4 2026)
-- [회사 전망] 매출(Revenue) · Q4 2026: $60 million and $75 million — 회사의 예상 매출 범위이다 — “Q4 2026 Revenue is expected to range between $60 million and $75 million” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1145986/000117184326007142/exh_991.htm), 제출 2026-11-05, 기간 Q4 2026)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-11 이후) 몫 88%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-05(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
 
@@ -1359,13 +1358,11 @@ CAN-6791FD80ACF947E8 · Specialty Chemicals · 미추적
 - 최근 30일 상향 수정 1건(분석가 4명): 평균 변화가 한 곳의 수정에서 나왔을 수 있음 — 다른 분석가 추정이 따라오는지 확인
 - 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
 - 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- 구체적인 일회성·반대 근거는 아직 확보하지 못했습니다.
-- [일반 면책(보조)] 조정 EBITDA(Adjusted EBITDA) · Q4 2026: $5 million to $10 million — 이스트 프로비던스 사고 관련 비용이 제외되어 있다 — “The Adjusted EBITDA range excludes an estimated $5 million to $10 million of East Providence incident-related costs, as described above.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1145986/000117184326007142/exh_991.htm), 제출 2026-11-05, 기간 Q4 2026)
 - EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
 
 **다음 확인**
 
-- 이스트 프로비던스 사고 관련 비용에 대한 보험 청구 진행 상황은 어떠한가? (자동 제안)
+- 공장 복구 및 보험금 청구 진행 상황은 어떻게 되는가? (자동 제안)
 
 **출처**
 
@@ -1373,7 +1370,6 @@ CAN-6791FD80ACF947E8 · Specialty Chemicals · 미추적
 - [ASPN daily closes](https://finance.yahoo.com/quote/ASPN/history) (관측 2026-12-11)
 - [ASPN company profile](https://finance.yahoo.com/quote/ASPN/profile) (관측 2026-12-11)
 - [SEC 8-K EX-99.1 — PRESS RELEASE](https://www.sec.gov/Archives/edgar/data/1145986/000117184326007142/exh_991.htm) (제출 2026-11-05)
-- [SEC 8-K EX-99.1 — PRESS RELEASE](https://www.sec.gov/Archives/edgar/data/1145986/000117184326005289/exh_991.htm) (제출 2026-08-06)
 
 텔레그램: `/track CAN-6791FD80ACF947E8`
 

@@ -1,0 +1,138 @@
+{
+  "candidate_id": "CAN-6791FD80ACF947E8",
+  "candidate_version": "CV-8CF75B9452F56DAF",
+  "identity": {
+    "entity_id": "NYSE:ASPN",
+    "ticker": "ASPN",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Aspen Aerogels, Inc.",
+  "industry": "Specialty Chemicals",
+  "sector": "Basic Materials",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "에너지 산업, 전기차 등에 사용되는 에어로젤 소재 및 열 차단재를 설계, 제조, 판매하여 수익을 창출합니다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Aspen Aerogels, Inc., an aerogel technology company, designs, develops, manufactures, and sells aerogel materials primarily for use in the energy industrial, sustainable insulation materials, and electric vehicle (EV) markets in the United States, Canada, Asia, Europe, and Latin America. It operates through two segments: Thermal Barrier and Energy Industrial. The company offers PyroThin aerogel thermal barriers for use in battery packs in EVs; Pyrogel XTE for refineries and petrochemical facilities; Pyrogel HPS for high temperatures and in demanding thermal applications in refining and chemica"
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "ASPN analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ASPN/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-11T15:33:37+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "ASPN daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ASPN/history",
+      "published_at": null,
+      "observed_at": "2026-12-11T15:33:37+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "ASPN company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ASPN/profile",
+      "published_at": null,
+      "observed_at": "2026-12-11T15:33:37+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-507EAB470B4EE55E",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1145986/000117184326007142/exh_991.htm",
+      "title": "SEC 8-K EX-99.1 — PRESS RELEASE",
+      "published_at": null,
+      "filed_at": "2026-11-05",
+      "observed_at": "2026-11-25T09:03:25+00:00",
+      "fields": "8-K EX-99.1"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-6139A8D10236CDFA",
+    "input_sha": "6139a8d10236cdfad118714317d8526de71892b2a3e9f973900920abcfded701",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [],
+    "next_check": [
+      "공장 복구 및 보험금 청구 진행 상황은 어떻게 되는가?",
+      "신규 데이터 센터 및 에너지 인프라 프로젝트의 매출 반영 시기는 언제인가?"
+    ],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-507EAB470B4EE55E",
+        "title": "PRESS RELEASE",
+        "url": "https://www.sec.gov/Archives/edgar/data/1145986/000117184326007142/exh_991.htm",
+        "filed_at": "2026-11-05",
+        "observed_at": "2026-11-25T09:03:25+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-12T14:54:38+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 0.016,
+    "eps_30d": -0.155,
+    "eps_90d": -0.17767,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 4,
+    "up30": 1,
+    "down30": 0,
+    "pct_90": null,
+    "steady": true,
+    "turnaround": true
+  }
+}
