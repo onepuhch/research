@@ -438,7 +438,8 @@ CAN-5FD7409FDFE8F5EA · Computer Hardware · 미추적
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
 - 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-13 이후) 몫 84%. 근거 문장 원문 최신 제출 2026-11-03(최근 30일 시작 이전) — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음
-- [회사 전망] 매출(net sales) · fiscal year 2027: $72.0 billion to $82.0 billion — 회사는 회계연도 순매출을 예상한다 — “For fiscal year 2027, the Company expects net sales in the range of $72.0 billion to $82.0 billion.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm), 제출 2026-11-03, 기간 fiscal year 2027)
+- [회사 전망] 매출(net sales) · second quarter of fiscal year 2027: $19.5 billion and $21.5 billion — 다음 분기 순매출 전망치를 제시했다. — “The Company expects net sales in the range of $19.5 billion and $21.5 billion for the second quarter of fiscal year 2027 ending December 31, 2026, GAAP net income per diluted share of $1.59 to $1.83 and non-GAAP net income per diluted share of $1.66 to $1.90.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm), 제출 2026-11-03, 기간 second quarter of fiscal year 2027)
+- [회사 전망] 매출(net sales) · fiscal year 2027: $72.0 billion to $82.0 billion — 회계연도 전체 순매출 전망치를 제시했다. — “For fiscal year 2027, the Company expects net sales in the range of $72.0 billion to $82.0 billion.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm), 제출 2026-11-03, 기간 fiscal year 2027)
 
 **사람이 확인한 사업 근거**
 
@@ -448,11 +449,12 @@ CAN-5FD7409FDFE8F5EA · Computer Hardware · 미추적
 
 - 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
 - 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- [반대 근거·한계] financial results · quarter ended September 30, 2026 — 재무 마감 절차가 완료되지 않아 발표된 실적은 예비 추정치이며 실제 결과와 다를 수 있다. — “The financial results presented reflect the Company's preliminary estimated unaudited financial results, based upon information available to the Company as of the date of this press release.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm), 제출 2026-11-03, 기간 quarter ended September 30, 2026)
 - EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
 
 **다음 확인**
 
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+- 회사의 재무 마감 절차와 독립 회계법인의 검토가 완료된 후 최종 확정된 실적은 어떻게 되는가? (자동 제안)
 
 **출처**
 
@@ -461,7 +463,6 @@ CAN-5FD7409FDFE8F5EA · Computer Hardware · 미추적
 - [SMCI company profile](https://finance.yahoo.com/quote/SMCI/profile) (관측 2026-12-13)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm) (제출 2026-11-03)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smcifirstquarterfy2027busi.htm) (제출 2026-10-20)
-- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/exhibit991_20260630.htm) (제출 2026-08-11)
 
 텔레그램: `/track CAN-5FD7409FDFE8F5EA`
 
@@ -946,7 +947,7 @@ CAN-A863BD6318B26C0F · Marine Shipping · 미추적
 
 **무엇으로 돈을 버나**
 
-회사 설명 확인 중 (SHIP)
+대형 화물선을 운영하여 전 세계에 건화물을 바다로 운송하는 사업을 한다.
 <small>원문(영문): Seanergy Maritime Holdings Corp. operates as a Capesize shipping company and engages in the seaborne transportation of dry bulk commodities worldwide. The company operates nineteen vessels, including seventeen Capesize and two Newcastlemax dry bulk vessels, with an aggregate cargo-carrying capacity of approximately 3,463,843 deadweight tons. The company was formerly known as Seanergy Merger Corp. and changed its name to Seanergy Maritime Holdings Corp. in July 2008. Seanergy Maritime Holdings Corp. was incorporated in 2008 and is based in Glyfada, Greece.</small>
 
 **후보가 된 이유**

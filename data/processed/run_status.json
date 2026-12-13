@@ -40,9 +40,9 @@
     "prompt_version": "research-v2-20260906"
   },
   "commands": {
-    "checked_at": "2026-12-13T12:23:27+00:00",
+    "checked_at": "2026-12-13T13:34:46+00:00",
     "status": "success",
-    "last_success_at": "2026-12-13T12:23:27+00:00",
+    "last_success_at": "2026-12-13T13:34:46+00:00",
     "processed": 0,
     "failed": 0
   },
@@ -121,28 +121,27 @@
     }
   },
   "cards": {
-    "checked_at": "2026-12-13T09:45:44+00:00",
+    "checked_at": "2026-12-13T13:34:55+00:00",
     "status": "success",
-    "last_success_at": "2026-12-13T09:45:44+00:00",
+    "last_success_at": "2026-12-13T13:34:55+00:00",
     "translation": {
       "requested": 1,
-      "translated": 0,
+      "translated": 1,
       "rejected": 0,
       "failed_calls": 0,
-      "calls": 1,
-      "budget_exhausted": true
+      "calls": 1
     },
-    "new_versions": 0,
-    "new_observations": 0,
+    "new_versions": 2,
+    "new_observations": 2,
     "migrated_legacy": 0,
     "cards": 30,
     "unidentified": 0,
     "stale": []
   },
   "candidate_alerts": {
-    "checked_at": "2026-12-13T09:45:47+00:00",
+    "checked_at": "2026-12-13T13:34:59+00:00",
     "status": "success",
-    "last_success_at": "2026-12-13T09:45:47+00:00",
+    "last_success_at": "2026-12-13T13:34:59+00:00",
     "slots": 2,
     "bootstrap": false,
     "material_eligible": 0,
@@ -158,9 +157,9 @@
     "selected": 0
   },
   "candidate_context": {
-    "checked_at": "2026-12-13T09:45:42+00:00",
-    "status": "degraded",
-    "last_success_at": "2026-12-12T14:54:41+00:00",
+    "checked_at": "2026-12-13T13:34:50+00:00",
+    "status": "success",
+    "last_success_at": "2026-12-13T13:34:50+00:00",
     "held": [],
     "researched": 0,
     "statuses": {},
@@ -202,11 +201,11 @@
     "alert_first": [],
     "drafts": {
       "requests": 1,
-      "drafted": 0,
+      "drafted": 1,
       "insufficient_earnings_context": 0,
       "no_supported_claims": 0,
       "deferred": 0,
-      "failed": 1
+      "failed": 0
     }
   },
   "context_verification": {

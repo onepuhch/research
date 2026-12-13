@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:45:42+00:00",
+  "generated_at": "2026-12-13T13:34:51+00:00",
   "generator_version": "cards-v10",
   "thesis_key": "eps-revision-review:v1",
   "stale": [],
@@ -1867,13 +1867,45 @@
       },
       "thesis_key": "eps-revision-review:v1",
       "context": {
-        "context_id": "CTX-A795D516015B3CF7",
-        "input_sha": "a795d516015b3cf72668d0ed08e08d1a002eb43c02170b5c6f69df4cbb1ca528",
+        "context_id": "CTX-C5486213E97D104D",
+        "input_sha": "c5486213e97d104dcfa75d96c2794609c6344c186c2c8caec21ecdf49e38e6ba",
         "context_status": "draft_ready",
         "claims": [
           {
-            "text_ko": "매출(net sales) · fiscal year 2027: $72.0 billion to $82.0 billion — 회사는 회계연도 순매출을 예상한다",
-            "note_ko": "회사는 회계연도 순매출을 예상한다",
+            "text_ko": "매출(net sales) · second quarter of fiscal year 2027: $19.5 billion and $21.5 billion — 다음 분기 순매출 전망치를 제시했다.",
+            "note_ko": "다음 분기 순매출 전망치를 제시했다.",
+            "kind": "guidance",
+            "quote": "The Company expects net sales in the range of $19.5 billion and $21.5 billion for the second quarter of fiscal year 2027 ending December 31, 2026, GAAP net income per diluted share of $1.59 to $1.83 and non-GAAP net income per diluted share of $1.66 to $1.90.",
+            "document_id": "DOC-02C797FFF9CA747D",
+            "block_id": "p18",
+            "metric": "net sales",
+            "figures": [
+              "$19.5 billion and $21.5 billion"
+            ],
+            "period": "second quarter of fiscal year 2027",
+            "currency": "USD",
+            "gaap": "unknown",
+            "subject": "issuer",
+            "subject_name": null,
+            "core": true,
+            "figure_roles": [
+              "level"
+            ],
+            "figure_readings": [
+              {
+                "role": "level",
+                "unit": "amount",
+                "direction": null
+              }
+            ],
+            "drivers": [
+              "unknown"
+            ],
+            "direction": "unknown"
+          },
+          {
+            "text_ko": "매출(net sales) · fiscal year 2027: $72.0 billion to $82.0 billion — 회계연도 전체 순매출 전망치를 제시했다.",
+            "note_ko": "회계연도 전체 순매출 전망치를 제시했다.",
             "kind": "guidance",
             "quote": "For fiscal year 2027, the Company expects net sales in the range of $72.0 billion to $82.0 billion.",
             "document_id": "DOC-02C797FFF9CA747D",
@@ -1904,8 +1936,34 @@
             "direction": "unknown"
           }
         ],
-        "limitations": [],
-        "next_check": [],
+        "limitations": [
+          {
+            "text_ko": "financial results · quarter ended September 30, 2026 — 재무 마감 절차가 완료되지 않아 발표된 실적은 예비 추정치이며 실제 결과와 다를 수 있다.",
+            "note_ko": "재무 마감 절차가 완료되지 않아 발표된 실적은 예비 추정치이며 실제 결과와 다를 수 있다.",
+            "kind": "fact",
+            "quote": "The financial results presented reflect the Company's preliminary estimated unaudited financial results, based upon information available to the Company as of the date of this press release.",
+            "document_id": "DOC-02C797FFF9CA747D",
+            "block_id": "p27",
+            "metric": "financial results",
+            "figures": [],
+            "period": "quarter ended September 30, 2026",
+            "currency": null,
+            "gaap": "unknown",
+            "subject": "issuer",
+            "subject_name": null,
+            "core": true,
+            "figure_roles": [],
+            "figure_readings": [],
+            "drivers": [
+              "unknown"
+            ],
+            "direction": "unknown"
+          }
+        ],
+        "next_check": [
+          "회사의 재무 마감 절차와 독립 회계법인의 검토가 완료된 후 최종 확정된 실적은 어떻게 되는가?",
+          "향후 분기별 매출 전망 달성에 영향을 미칠 주요 인공지능 플랫폼 수요 변동 요인은 무엇인가?"
+        ],
         "link": "unconfirmed",
         "link_note": null,
         "source_coverage": "partial",
@@ -1927,21 +1985,12 @@
             "observed_at": "2026-10-22T05:15:00+00:00",
             "form": "8-K",
             "document_type": "EX-99.1"
-          },
-          {
-            "document_id": "DOC-CB4C6F73439A9792",
-            "title": "EX-99.1",
-            "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/exhibit991_20260630.htm",
-            "filed_at": "2026-08-11",
-            "observed_at": "2026-10-22T05:15:00+00:00",
-            "form": "8-K",
-            "document_type": "EX-99.1"
           }
         ],
         "source_parser_version": "context-check-v11",
         "display_validator_version": "context-check-v11",
         "validation_scope": "as_generated",
-        "generated_at": "2026-11-20T07:42:59+00:00"
+        "generated_at": "2026-12-13T13:34:47+00:00"
       },
       "context_hold": null,
       "name": "Super Micro Computer, Inc.",
@@ -2049,22 +2098,12 @@
           "filed_at": "2026-10-20",
           "observed_at": "2026-10-22T05:15:00+00:00",
           "fields": "8-K EX-99.1"
-        },
-        {
-          "id": "DOC-CB4C6F73439A9792",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/exhibit991_20260630.htm",
-          "title": "SEC 8-K EX-99.1",
-          "published_at": null,
-          "filed_at": "2026-08-11",
-          "observed_at": "2026-10-22T05:15:00+00:00",
-          "fields": "8-K EX-99.1"
         }
       ],
       "generator_version": "cards-v10",
-      "candidate_version": "CV-2DD9F84AF3381B8F",
+      "candidate_version": "CV-87153A98D48BF4FB",
       "classification": "found",
-      "observation_id": "OB-4CE0BF5B8436AFC3",
+      "observation_id": "OB-4463CAC18EA58C65",
       "approval": null,
       "review_note": null,
       "evidence_problems": [
@@ -2108,12 +2147,12 @@
       "source_attempt_at": "2026-12-13T05:12:06+00:00",
       "source_status": "success",
       "last_valid_context": {
-        "context_id": "CTX-A795D516015B3CF7",
-        "generated_at": "2026-11-20T07:42:59+00:00",
+        "context_id": "CTX-C5486213E97D104D",
+        "generated_at": "2026-12-13T13:34:47+00:00",
         "eps_target_period": "2028-06-30"
       },
       "research_note": null,
-      "context_id": "CTX-A795D516015B3CF7",
+      "context_id": "CTX-C5486213E97D104D",
       "source_snapshot": {
         "path": "data/processed/revision_screen/20261213T045758Z_49069124051-1.json.gz",
         "sha256": "2265d343082df38246afe52dda35676a821dbc1c12a03c804eb9084a7596d29e",
@@ -4383,12 +4422,13 @@
       "base_classification": "found",
       "explanations": {
         "company_description_ko": {
-          "text": null,
+          "text": "대형 화물선을 운영하여 전 세계에 건화물을 바다로 운송하는 사업을 한다.",
           "kind": "fact",
           "source_ids": [
             "yahoo-profile"
           ],
-          "status": "pending",
+          "status": "translated",
+          "model": "gemini-2.5-flash",
           "source_text": "Seanergy Maritime Holdings Corp. operates as a Capesize shipping company and engages in the seaborne transportation of dry bulk commodities worldwide. The company operates nineteen vessels, including seventeen Capesize and two Newcastlemax dry bulk vessels, with an aggregate cargo-carrying capacity of approximately 3,463,843 deadweight tons. The company was formerly known as Seanergy Merger Corp. and changed its name to Seanergy Maritime Holdings Corp. in July 2008. Seanergy Maritime Holdings Corp. was incorporated in 2008 and is based in Glyfada, Greece."
         },
         "earnings_path": {
@@ -4462,9 +4502,9 @@
         }
       ],
       "generator_version": "cards-v10",
-      "candidate_version": "CV-3B23D8F4841EA885",
+      "candidate_version": "CV-E02F665AF897A9AC",
       "classification": "found",
-      "observation_id": "OB-1A10AAF17490517D",
+      "observation_id": "OB-A8E28F8B5CCFDA10",
       "approval": null,
       "review_note": null,
       "evidence_problems": [
@@ -8229,8 +8269,8 @@
       "ticker": "SMCI",
       "first_seen_at": "2026-10-22T05:03:24+00:00",
       "last_seen_at": "2026-12-13T05:01:11+00:00",
-      "latest_observation": "OB-4CE0BF5B8436AFC3",
-      "latest_version": "CV-2DD9F84AF3381B8F",
+      "latest_observation": "OB-4463CAC18EA58C65",
+      "latest_version": "CV-87153A98D48BF4FB",
       "timeline": [
         {
           "version": "CV-6F23BA86D9D70E72",
@@ -8305,6 +8345,11 @@
         {
           "version": "CV-2DD9F84AF3381B8F",
           "from": "2026-12-05T02:24:36+00:00",
+          "to": "2026-12-13T05:01:11+00:00"
+        },
+        {
+          "version": "CV-87153A98D48BF4FB",
+          "from": "2026-12-13T05:01:11+00:00",
           "to": "2026-12-13T05:01:11+00:00"
         }
       ]
@@ -12779,8 +12824,8 @@
       "ticker": "SHIP",
       "first_seen_at": "2026-12-06T07:49:06+00:00",
       "last_seen_at": "2026-12-13T05:10:50+00:00",
-      "latest_observation": "OB-1A10AAF17490517D",
-      "latest_version": "CV-3B23D8F4841EA885",
+      "latest_observation": "OB-A8E28F8B5CCFDA10",
+      "latest_version": "CV-E02F665AF897A9AC",
       "timeline": [
         {
           "version": "CV-AD0148972F3CB778",
@@ -12789,6 +12834,11 @@
         },
         {
           "version": "CV-3B23D8F4841EA885",
+          "from": "2026-12-13T05:10:50+00:00",
+          "to": "2026-12-13T05:10:50+00:00"
+        },
+        {
+          "version": "CV-E02F665AF897A9AC",
           "from": "2026-12-13T05:10:50+00:00",
           "to": "2026-12-13T05:10:50+00:00"
         }
