@@ -2529,7 +2529,7 @@
       "context_input_sha": "e8028915f7df5fdf7f2dad90657022a89157205d44f0c6861bcc9bfe3b503cc7"
     },
     "CAN-7506B6BECE695B39": {
-      "status": "success",
+      "status": "no_relevant_document",
       "ticker": "FRO",
       "issuer": {
         "cik": "0000913290",
@@ -2537,43 +2537,53 @@
         "exchange": "NYSE",
         "name": "Frontline plc",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
-        "mapping_observed_at": "2026-12-05T02:21:33+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-05T02:35:50+00:00",
+      "attempted_at": "2026-12-13T05:12:06+00:00",
       "eps_key": "2027-12-31|7.25715",
       "eps_target_period": "2027-12-31",
-      "document_ids": [
-        "DOC-5BC482F136ACE91C",
-        "DOC-9257C52A1302173B"
-      ],
-      "quality": "complete",
+      "document_ids": [],
+      "quality": "unknown",
       "failures": 0,
       "examined": [
-        "DOC-5BC482F136ACE91C",
-        "DOC-9257C52A1302173B",
-        "DOC-E3806234A273B4D0"
+        "DOC-3BF706E054D18283",
+        "DOC-F2504B6835FEE8A6",
+        "DOC-36703E479FF791ED",
+        "DOC-89709108A0931E87"
       ],
-      "notes": [],
+      "notes": [
+        "document budget reached before every results filing was read"
+      ],
       "update_checks": [
         {
-          "document_id": "DOC-5BC482F136ACE91C",
-          "eligible": true,
-          "search_eligible": true,
-          "alert_eligible": true,
-          "reason": "update-check-v5:acquisition:p25",
+          "document_id": "DOC-3BF706E054D18283",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-9257C52A1302173B",
+          "document_id": "DOC-F2504B6835FEE8A6",
           "eligible": true,
           "search_eligible": true,
-          "alert_eligible": true,
-          "reason": "update-check-v5:acquisition:p103",
+          "alert_eligible": false,
+          "reason": "update-check-v5:customer_contract:p122",
+          "alert_reasons": [
+            "event_date_unknown"
+          ]
+        },
+        {
+          "document_id": "DOC-36703E479FF791ED",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-E3806234A273B4D0",
+          "document_id": "DOC-89709108A0931E87",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -2581,7 +2591,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-12T02:35:50+00:00",
+      "next_eligible_at": "2026-12-20T05:12:06+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-389A35DB71F19684",
       "context_input_sha": "389a35db71f196845238fd8141da38905faf0b9d1b5f19656e3dbcfbe6526f97"
@@ -3417,8 +3427,8 @@
         "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
         "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-10T14:48:52+00:00",
-      "eps_key": "2027-12-31|21.58118",
+      "attempted_at": "2026-12-13T05:12:06+00:00",
+      "eps_key": "2027-12-31|21.34772",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-404CEDBB488F070B"
@@ -3459,7 +3469,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-17T14:48:52+00:00",
+      "next_eligible_at": "2026-12-20T05:12:06+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-62E2124EC4D24DE2",
       "context_input_sha": "62e2124ec4d24de27695b20c243a4bc206add3a373289906b57c9b92291dea97"
@@ -3629,23 +3639,21 @@
         "exchange": "Nasdaq",
         "name": "Super Micro Computer, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
-        "mapping_observed_at": "2026-12-05T02:21:33+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-05T02:35:50+00:00",
+      "attempted_at": "2026-12-13T05:12:06+00:00",
       "eps_key": "2028-06-30|6.94506",
       "eps_target_period": "2028-06-30",
       "document_ids": [
         "DOC-02C797FFF9CA747D",
-        "DOC-1A7AC5499B6FC87E",
-        "DOC-CB4C6F73439A9792"
+        "DOC-1A7AC5499B6FC87E"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
         "DOC-02C797FFF9CA747D",
-        "DOC-1A7AC5499B6FC87E",
-        "DOC-CB4C6F73439A9792"
+        "DOC-1A7AC5499B6FC87E"
       ],
       "notes": [],
       "update_checks": [
@@ -3664,22 +3672,16 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-CB4C6F73439A9792",
-          "eligible": true,
-          "search_eligible": true,
-          "alert_eligible": false,
-          "reason": "update-check-v5:customer_contract:p14",
-          "alert_reasons": [
-            "event_date_unknown"
-          ]
         }
       ],
-      "next_eligible_at": "2026-12-12T02:35:50+00:00",
-      "draft_status": "draft_ready",
+      "next_eligible_at": "2026-12-20T05:12:06+00:00",
+      "draft_status": "failed",
       "context_id": "CTX-A795D516015B3CF7",
-      "context_input_sha": "a795d516015b3cf72668d0ed08e08d1a002eb43c02170b5c6f69df4cbb1ca528"
+      "context_input_sha": "a795d516015b3cf72668d0ed08e08d1a002eb43c02170b5c6f69df4cbb1ca528",
+      "draft_error": "HTTPError",
+      "draft_http_status": 503,
+      "draft_failure": "provider_overloaded",
+      "draft_next_at": "2026-12-13T05:42:41+00:00"
     },
     "CAN-A00785AF9CF7E07A": {
       "status": "success",
@@ -3690,10 +3692,10 @@
         "exchange": "NYSE",
         "name": "Solaris Energy Infrastructure, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
-        "mapping_observed_at": "2026-12-05T02:21:33+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-05T02:35:50+00:00",
+      "attempted_at": "2026-12-13T05:12:06+00:00",
       "eps_key": "2027-12-31|4.07098",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -3726,7 +3728,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-12T02:35:50+00:00",
+      "next_eligible_at": "2026-12-20T05:12:06+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-648023E0B4A4B138",
       "context_input_sha": "648023e0b4a4b138c4a397fa45899828b146a53348873c3bd8797aaf1b0a7a2f"
@@ -4871,10 +4873,10 @@
         "exchange": "Nasdaq",
         "name": "Satellogic Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
-        "mapping_observed_at": "2026-12-05T02:21:33+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-05T02:35:50+00:00",
+      "attempted_at": "2026-12-13T05:12:06+00:00",
       "eps_key": "2027-12-31|0.124",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4898,7 +4900,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-12T02:35:50+00:00",
+      "next_eligible_at": "2026-12-20T05:12:06+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-C7F680D4542EFBEC",
       "context_input_sha": "c7f680d4542efbec29fee06c7a9fc5db39e5f2aac4a9e13db9d76e2bd9fbe32d"
@@ -4912,10 +4914,10 @@
         "exchange": "NYSE",
         "name": "Burford Capital Limited",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
-        "mapping_observed_at": "2026-12-05T02:21:33+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-05T02:35:50+00:00",
+      "attempted_at": "2026-12-13T05:12:06+00:00",
       "eps_key": "2027-12-31|0.69003",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4965,7 +4967,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-12T02:35:50+00:00",
+      "next_eligible_at": "2026-12-20T05:12:06+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-08B0588058F8007E",
       "context_input_sha": "08b0588058f8007e5882346c54da21e84c225fed61351ccf341aac34cff4b0f5"
@@ -5021,11 +5023,11 @@
         "exchange": "NYSE",
         "name": "Blackstone Digital Infrastructure Trust Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
-        "mapping_observed_at": "2026-12-05T02:21:33+00:00"
+        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
+        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
       },
-      "attempted_at": "2026-12-06T07:50:18+00:00",
-      "eps_key": "2027-12-31|1.10836",
+      "attempted_at": "2026-12-13T05:12:06+00:00",
+      "eps_key": "2027-12-31|1.01697",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-68BDAEB740996C62",
@@ -5058,7 +5060,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-13T07:50:18+00:00",
+      "next_eligible_at": "2026-12-20T05:12:06+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-F29F245C088E9D3F",
       "context_input_sha": "f29f245c088e9d3fcf27c6af1a5bbc8c8ef8a29bb70ffe505529110e727225c5"
@@ -6078,6 +6080,10 @@
     "2026-12-12": {
       "companies": 7,
       "http_attempts": 24
+    },
+    "2026-12-13": {
+      "companies": 7,
+      "http_attempts": 24
     }
   },
   "documents_by_source": {
@@ -6498,6 +6504,10 @@
     "0001628280-26-077534|https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm": "DOC-CB579D0DDC4FACD6",
     "0001193125-26-492144|https://www.sec.gov/Archives/edgar/data/1145986/000119312526492144/d152334dex991.htm": "DOC-C6014D4158F7E379",
     "0001193125-26-492144|https://www.sec.gov/Archives/edgar/data/1145986/000119312526492144/d152334d8k.htm": "DOC-84916D6874B64E20",
-    "0001193125-26-492970|https://www.sec.gov/Archives/edgar/data/1192448/000119312526492970/gkos-20261210.htm": "DOC-10FFFA630EDF2595"
+    "0001193125-26-492970|https://www.sec.gov/Archives/edgar/data/1192448/000119312526492970/gkos-20261210.htm": "DOC-10FFFA630EDF2595",
+    "0000919574-26-008405|https://www.sec.gov/Archives/edgar/data/913290/000091957426008405/p15180599_ex-1.htm": "DOC-3BF706E054D18283",
+    "0000919574-26-008405|https://www.sec.gov/Archives/edgar/data/913290/000091957426008405/p15180599_ex-2.htm": "DOC-F2504B6835FEE8A6",
+    "0000919574-26-008405|https://www.sec.gov/Archives/edgar/data/913290/000091957426008405/p15180599_ex-3.htm": "DOC-36703E479FF791ED",
+    "0000919574-26-008405|https://www.sec.gov/Archives/edgar/data/913290/000091957426008405/p15180599_6-k.htm": "DOC-89709108A0931E87"
   }
 }

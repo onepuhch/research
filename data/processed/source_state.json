@@ -22955,7 +22955,7 @@
     "processed_run": "48988096692-1"
   },
   "0000783325-26-000117": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22966,15 +22966,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000117/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000117/a122026decemberupdatedfi.htm",
       "published_at": "2026-12-04",
-      "raw_text": "WEC ENERGY GROUP, INC. (WEC) (CIK 0000783325) EX-99.1 2026-12-04. 2031E Asset Base $72.8 billion2025A Asset Base $34.2 billion 13.4% CAGR 66% 18% 2% 3% 11% 49% 30% 2% 9% 10% 46% non-VLC/ bespoke 29% VLC/bespoke 8% 3% 3% 11% 75% Total WI Electric generation and distribution Natural gas distribution LNG (distribution and generation) WECI Electric transmission* 18 2027-2031 Capital Plan Investing $10.1B in Our Thermal Generation Fleet and LNG Capacity Rendering of Oak Creek Combustion Turbines and LNG Storage Facility Combined Cycle (CCGT) 750 MW $2.8 billion CTs and RICE Generation 3,540 MW $5.7 billion CCGT Summer Upgrades 200 MW $325 million Coal to Gas Conversions and Fuel Oil Backup $555 million Dollars exclude capital spend prior to 2027 and long-lead time equipment $9.4B in our thermal generation fleet Modern, efficient natural gas generation serves as a critical resource in our energy transformation."
+      "raw_text": "WEC ENERGY GROUP, INC. (WEC) (CIK 0000783325) EX-99.1 2026-12-04. 2031E Asset Base $72.8 billion2025A Asset Base $34.2 billion 13.4% CAGR 66% 18% 2% 3% 11% 49% 30% 2% 9% 10% 46% non-VLC/ bespoke 29% VLC/bespoke 8% 3% 3% 11% 75% Total WI Electric generation and distribution Natural gas distribution LNG (distribution and generation) WECI Electric transmission* 18 2027-2031 Capital Plan Investing $10.1B in Our Thermal Generation Fleet and LNG Capacity Rendering of Oak Creek Combustion Turbines and LNG Storage Facility Combined Cycle (CCGT) 750 MW $2.8 billion CTs and RICE Generation 3,540 MW $5.7 billion CCGT Summer Upgrades 200 MW $325 million Coal to Gas Conversions and Fuel Oil Backup $555 million Dollars exclude capital spend prior to 2027 and long-lead time equipment $9.4B in our thermal generation fleet Modern, efficient natural gas generation serves as a critical resource in our energy transformation.",
+      "_model_response": {
+        "evidence_quote": "2027-2031 Capital Plan Investing $10.1B in Our Thermal Generation Fleet and LNG Capacity Rendering of Oak Creek Combustion Turbines and LNG Storage Facility Combined Cycle (CCGT) 750 MW $2.8 billion CTs and RICE Generation 3,540 MW $5.7 billion CCGT Summer Upgrades 200 MW $325 million Coal to Gas Conversions and Fuel Oil Backup $555 million",
+        "axes_evidence": {
+          "underfollowed_pure_play": "WEC ENERGY GROUP, INC. (WEC)",
+          "earnings_leverage": "2031E Asset Base $72.8 billion compared to 2025A Asset Base $34.2 billion with 13.4% CAGR",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "2027-2031 Capital Plan Investing $10.1B in Our Thermal Generation Fleet and LNG Capacity"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "전력 인프라 및 발전 설비",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "WEC",
+        "theme": "전력 인프라 및 발전",
+        "signal_type": "CAPEX",
+        "what_happened": "WEC Energy Group이 2027~2031년 기간 동안 열병합 발전 및 LNG 설비에 101억 달러를 투자하는 대규모 자본 지출(CAPEX) 계획을 발표했다.",
+        "why_it_matters": "대규모 설비 투자는 전력 수요 급증에 따른 인프라 확장을 의미하며, 향후 자산 기반 성장과 안정적인 현금흐름 창출로 이어질 수 있어 중요하다.",
+        "what_to_watch": [
+          "연간 자본 지출(CAPEX) 집행 실적",
+          "자산 기반(Asset Base) 성장률 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 1,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 7,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "CAGR(연평균 복합 성장률)은 특정 기간 동안의 연평균 성장률을 뜻합니다. CCGT(복합화력발전)는 가스 턴빈과 증기 터빈을 동시에 사용하여 발전 효율을 높인 방식입니다."
+      }
     },
     "content_hash": "0056919e53a37ca5781e3e15b7c36c938ff5f8d210ec1a60361bd4bbe61b1335",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-05T02:20:43.069161+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-13T04:57:25+00:00",
+    "signal_id": "SIG-0989",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-13",
+    "processed_run": "49069124051-1"
   },
   "0001628280-26-077542": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -22985,15 +23026,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex992_12072026finalpress.htm",
       "published_at": "2026-12-07",
-      "raw_text": "CENTRUS ENERGY CORP (LEU) (CIK 0001065059) EX-99.2 2026-12-07. During the event, management will discuss the significantly accelerated timeline for its planned uranium enrichment capacity expansion, targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates. \"Not only does it bring a key supplier in-house while de-risking and lowering our buildout project costs, it also diversifies our business model and generates strong cash flows going forward.\" Event Overview During today's event, Amir Vexler, President and Chief Executive Officer, Patrick Brown, Senior Vice President of Field Operations, Todd Tinelli, Senior Vice President, Chief Financial Officer and Treasurer, and John Donelson, Senior Vice President and Chief Marketing Officer, will discuss the Company's strategy, competitive positioning, accelerated uranium enrichment capacity expansion plans, and financial framework designed to support sustainable growth and long-term shareholder value creation. Accelerating uranium enrichment capacity expansion: Targeting deployment of 96 potential cascades by 2033, 13 years ahead of prior conceptual estimates -- driven by expanded centrifuge manufacturing capabilities, efficiency improvements in procurement, construction, and installation, a strengthened domestic supply chain, and meaningful customer commitments."
+      "raw_text": "CENTRUS ENERGY CORP (LEU) (CIK 0001065059) EX-99.2 2026-12-07. During the event, management will discuss the significantly accelerated timeline for its planned uranium enrichment capacity expansion, targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates. \"Not only does it bring a key supplier in-house while de-risking and lowering our buildout project costs, it also diversifies our business model and generates strong cash flows going forward.\" Event Overview During today's event, Amir Vexler, President and Chief Executive Officer, Patrick Brown, Senior Vice President of Field Operations, Todd Tinelli, Senior Vice President, Chief Financial Officer and Treasurer, and John Donelson, Senior Vice President and Chief Marketing Officer, will discuss the Company's strategy, competitive positioning, accelerated uranium enrichment capacity expansion plans, and financial framework designed to support sustainable growth and long-term shareholder value creation. Accelerating uranium enrichment capacity expansion: Targeting deployment of 96 potential cascades by 2033, 13 years ahead of prior conceptual estimates -- driven by expanded centrifuge manufacturing capabilities, efficiency improvements in procurement, construction, and installation, a strengthened domestic supply chain, and meaningful customer commitments.",
+      "_model_response": {
+        "evidence_quote": "During the event, management will discuss the significantly accelerated timeline for its planned uranium enrichment capacity expansion, targeting a deployment of its potential 96 cascades by 2033, 13 years ahead of prior conceptual estimates. \"Not only does it bring a key supplier in-house while de-risking and lowering our buildout project costs, it also diversifies our business model and generates strong cash flows going forward.\"",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Accelerating uranium enrichment capacity expansion: Targeting deployment of 96 potential cascades by 2033, 13 years ahead of prior conceptual estimates -- driven by expanded centrifuge manufacturing capabilities",
+          "earnings_leverage": "diversifies our business model and generates strong cash flows going forward",
+          "supply_demand_tightness": "a strengthened domestic supply chain, and meaningful customer commitments",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "During the event, management will discuss the significantly accelerated timeline for its planned uranium enrichment capacity expansion"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "우라늄 농축",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "LEU",
+        "theme": "원자력",
+        "signal_type": "CAPEX",
+        "what_happened": "센트러스 에너지가 우라늄 농축 생산능력 확충 일정을 이전 추정보다 13년 앞당긴 2033년까지로 대폭 가속화한다고 발표했다.",
+        "why_it_matters": "핵심 공급망 내재화와 건설 비용 절감을 통해 향후 강력한 현금 흐름 창출과 사업 다각화가 기대된다.",
+        "what_to_watch": [
+          "96개 캐스케이드 배치 진행 상황",
+          "고객사 계약(Commitments) 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 2,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 8,
+        "tier": "A",
+        "stage": "초기",
+        "glossary": "캐스케이드: 우라늄 농축을 위해 원심분리기를 직렬 및 병렬로 연결한 단위 설비."
+      }
     },
     "content_hash": "21f3161cab631fae9e02bba31d58f2e748e9b4cad15ad97a12c431e12923e841",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-08T11:00:07.647238+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-13T04:57:32+00:00",
+    "signal_id": "SIG-0990",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-13",
+    "processed_run": "49069124051-1"
   },
   "0000822818-26-000050": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23004,15 +23086,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000050/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000050/clh-pressreleasexnewboardm.htm",
       "published_at": "2026-12-07",
-      "raw_text": "CLEAN HARBORS INC (CLH) (CIK 0000822818) EX-99.1 2026-12-07. Such statements may include, but are not limited to, statements about the Company’s future financial and operating results, plans, strategy, objectives and goals, strategic initiatives, cost management initiatives, pricing and productivity initiatives, contingent liabilities, interest expense, liquidity, business, economic and market conditions, trends, customer demand, expectations regarding new customer contracts, impacts of tariffs and new legislation, acquisitions, growth opportunities and investments, expectations, challenges and other statements that are not historical facts. EX-99.1 3 clh-pressreleasexnewboardm.htm EX-99.1 Document EXHIBIT 99.1 Press Release Clean Harbors Appoints Michael McMurray to Its Board of Directors Former CFO of LyondellBasell Brings Considerable Financial Expertise Along with Deep Industry Experience In Chemicals, Industrials and Refining NORWELL, Mass. – December 7, 2026 – Clean Harbors, Inc. (“Clean Harbors” or the “Company”) (NYSE: CLH), the leading provider of environmental and industrial services throughout North America, today announced the appointment of financial executive Michael McMurray to the Company’s Board of Directors. McMurray, age 61, is the former Executive Vice President and Chief Financial Officer of LyondellBasell Industries, N.V., a global plastics, chemicals and refining company. His appointment will become effective January 1, 2027. He will serve as a Class II director whose term will expire at the Company’s 2027 annual meeting of shareholders and as a member of the Audit Committee. “Michael is an accomplished senior executive whose expertise across multiple disciplines, including finance, M&A and corporate strategy, makes him a valuable addition to our Board,” said Rob Willett, Chairman of the Board. “Michael has an ideal combination of experience in industry verticals that are critical to Clean Harbors including chemicals, industrials, and refining"
+      "raw_text": "CLEAN HARBORS INC (CLH) (CIK 0000822818) EX-99.1 2026-12-07. Such statements may include, but are not limited to, statements about the Company’s future financial and operating results, plans, strategy, objectives and goals, strategic initiatives, cost management initiatives, pricing and productivity initiatives, contingent liabilities, interest expense, liquidity, business, economic and market conditions, trends, customer demand, expectations regarding new customer contracts, impacts of tariffs and new legislation, acquisitions, growth opportunities and investments, expectations, challenges and other statements that are not historical facts. EX-99.1 3 clh-pressreleasexnewboardm.htm EX-99.1 Document EXHIBIT 99.1 Press Release Clean Harbors Appoints Michael McMurray to Its Board of Directors Former CFO of LyondellBasell Brings Considerable Financial Expertise Along with Deep Industry Experience In Chemicals, Industrials and Refining NORWELL, Mass. – December 7, 2026 – Clean Harbors, Inc. (“Clean Harbors” or the “Company”) (NYSE: CLH), the leading provider of environmental and industrial services throughout North America, today announced the appointment of financial executive Michael McMurray to the Company’s Board of Directors. McMurray, age 61, is the former Executive Vice President and Chief Financial Officer of LyondellBasell Industries, N.V., a global plastics, chemicals and refining company. His appointment will become effective January 1, 2027. He will serve as a Class II director whose term will expire at the Company’s 2027 annual meeting of shareholders and as a member of the Audit Committee. “Michael is an accomplished senior executive whose expertise across multiple disciplines, including finance, M&A and corporate strategy, makes him a valuable addition to our Board,” said Rob Willett, Chairman of the Board. “Michael has an ideal combination of experience in industry verticals that are critical to Clean Harbors including chemicals, industrials, and refining",
+      "_model_response": {
+        "evidence_quote": "Clean Harbors, Inc. (“Clean Harbors” or the “Company”) (NYSE: CLH), the leading provider of environmental and industrial services throughout North America, today announced the appointment of financial executive Michael McMurray to the Company’s Board of Directors.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "realized",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "임원(사외이사) 선임 공시로 가이던스 상향, 수주, 실적 등 구체적인 조기 투자 발굴 신호에 해당하지 않음.",
+        "subject": "CLH",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "클린 허버스가 전 라이온델바젤 CFO인 마이클 맥머레이를 사외이사로 선임했다고 발표했다.",
+        "why_it_matters": "단순한 임원진 변경 공시이며 실적이나 수주에 직접적인 영향을 주는 지표가 아니므로 투자 관점의 중요 신호로 보기 어렵다.",
+        "what_to_watch": [
+          "향후 실적 발표",
+          "신규 수주 공시"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "사외이사: 회사 경영진과 독립된 지위에서 기업의 의사결정을 감독하고 견제하는 이사."
+      },
+      "_reject_reason": "임원(사외이사) 선임 공시로 가이던스 상향, 수주, 실적 등 구체적인 조기 투자 발굴 신호에 해당하지 않음."
     },
     "content_hash": "7e494375ce6e5ba803ec2b11d85bdf303fc315b7357684a437799c49d95c8b3a",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-08T11:00:07.647238+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-13T04:57:38+00:00",
+    "reason": "임원(사외이사) 선임 공시로 가이던스 상향, 수주, 실적 등 구체적인 조기 투자 발굴 신호에 해당하지 않음.",
+    "processed_day": "2026-12-13",
+    "processed_run": "49069124051-1"
   },
   "0001193125-26-490245": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23023,12 +23146,50 @@
       "url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526490245/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/716314/000119312526490245/d166725dex991.htm",
       "published_at": "2026-12-08",
-      "raw_text": "GRAHAM CORP (GHM) (CIK 0000716314) EX-99.1 2026-12-08. EBITDA Margin(1) Expansion Credibility Through Action & Results Revenue $245M 15.2% 10.7% $561M Revenue $97.5M 02 | Growth Enablement Q2 FY27 Backlog IMPROVE STABILIZE GROWTH 02 | Growth Enablement Phased Approach to Sustainable, Long-Term Growth PROACTIVELY POSITIONING THE BUSINESS TO LONG-TERM GROWTH TRENDS LEVERAGING CORE COMPETENCY DEFENSE GRAHAM CORPORATE Naval Ship and Submarine Demand Accelerating Operational Excellence is at the Core IT Infrastructure 5-yr/$80M Credit Facility $150M Shelf Registration Corporate Playbooks Corporate Leadership Team Complete Batavia ERP Improve (0-2 years) Growth (1-5+ years) New Batavia, NY Navy Facility Automated Welding Navy Overhaul Facility X-Ray Facility Skilled Workforce Training New Arvada, CO Facility SPACE Expansion Driven by Geopolitics Cryogenic Test Facility Liquid Nitrogen Testing Expanded Space Cleanroom & Cleaning Capability CNC Machining Capacity Expansion R&D for New Product Introduction Existing Products on Scaling Platforms & Markets Feasibility & Validation Testing M&A Shared Services & Best Practices Arvada Land Acquisition ENERGY & PROCESS Rising Grid Demand From AI & Data Centers | Diversification into Nuclear & Renewables Assembly & Test Facility India Team & Capability NextGen™ Nozzle Automated Welding Small Modular Nuclear R&D R&D for New Product Introduction Existing Products in Emerging “New Energy” Markets Leverage $1B Installed-Base via Service & Aftermarket India for “Rest of World” Next Generation Platforms Modernizing Legacy Designs Expand Scope of Supply Supplier Development Funding PRODUCT & INVESTMENT VERSILITY TO ADAPT TO EVOLVING END MARKET DYNAMICS IMPROVE STABILIZE GROWTH 02 | Growth Enablement Completed Strategic Facility Investments New Navy Facility in Batavia, NY (Completed 2QFY26) Assembly & Test Facility in Arvada, CO (Completed 1QFY26) Liquid Nitrogen Testing in Arvada, CO (Completed 2QFY26) Cryogenic Test Facility in Jupiter,"
+      "raw_text": "GRAHAM CORP (GHM) (CIK 0000716314) EX-99.1 2026-12-08. EBITDA Margin(1) Expansion Credibility Through Action & Results Revenue $245M 15.2% 10.7% $561M Revenue $97.5M 02 | Growth Enablement Q2 FY27 Backlog IMPROVE STABILIZE GROWTH 02 | Growth Enablement Phased Approach to Sustainable, Long-Term Growth PROACTIVELY POSITIONING THE BUSINESS TO LONG-TERM GROWTH TRENDS LEVERAGING CORE COMPETENCY DEFENSE GRAHAM CORPORATE Naval Ship and Submarine Demand Accelerating Operational Excellence is at the Core IT Infrastructure 5-yr/$80M Credit Facility $150M Shelf Registration Corporate Playbooks Corporate Leadership Team Complete Batavia ERP Improve (0-2 years) Growth (1-5+ years) New Batavia, NY Navy Facility Automated Welding Navy Overhaul Facility X-Ray Facility Skilled Workforce Training New Arvada, CO Facility SPACE Expansion Driven by Geopolitics Cryogenic Test Facility Liquid Nitrogen Testing Expanded Space Cleanroom & Cleaning Capability CNC Machining Capacity Expansion R&D for New Product Introduction Existing Products on Scaling Platforms & Markets Feasibility & Validation Testing M&A Shared Services & Best Practices Arvada Land Acquisition ENERGY & PROCESS Rising Grid Demand From AI & Data Centers | Diversification into Nuclear & Renewables Assembly & Test Facility India Team & Capability NextGen™ Nozzle Automated Welding Small Modular Nuclear R&D R&D for New Product Introduction Existing Products in Emerging “New Energy” Markets Leverage $1B Installed-Base via Service & Aftermarket India for “Rest of World” Next Generation Platforms Modernizing Legacy Designs Expand Scope of Supply Supplier Development Funding PRODUCT & INVESTMENT VERSILITY TO ADAPT TO EVOLVING END MARKET DYNAMICS IMPROVE STABILIZE GROWTH 02 | Growth Enablement Completed Strategic Facility Investments New Navy Facility in Batavia, NY (Completed 2QFY26) Assembly & Test Facility in Arvada, CO (Completed 1QFY26) Liquid Nitrogen Testing in Arvada, CO (Completed 2QFY26) Cryogenic Test Facility in Jupiter,",
+      "_model_response": {
+        "evidence_quote": "GRAHAM CORP (GHM) (CIK 0000716314) EX-99.1 2026-12-08. EBITDA Margin(1) Expansion Credibility Through Action & Results Revenue $245M 15.2% 10.7% $561M Revenue $97.5M 02 | Growth Enablement Q2 FY27 Backlog IMPROVE STABILIZE GROWTH 02 | Growth Enablement Phased Approach to Sustainable, Long-Term Growth PROACTIVELY POSITIONING THE BUSINESS TO LONG-TERM GROWTH TRENDS LEVERAGING CORE COMPETENCY DEFENSE GRAHAM CORPORATE Naval Ship and Submarine Demand Accelerating",
+        "axes_evidence": {
+          "underfollowed_pure_play": "GRAHAM CORP (GHM) (CIK 0000716314)",
+          "earnings_leverage": "EBITDA Margin(1) Expansion Credibility Through Action & Results Revenue $245M 15.2% 10.7% $561M Revenue $97.5M",
+          "supply_demand_tightness": "Naval Ship and Submarine Demand Accelerating",
+          "structural_ai_demand": "Rising Grid Demand From AI & Data Centers | Diversification into Nuclear & Renewables",
+          "revision_momentum": "",
+          "catalyst_visibility": "Q2 FY27 Backlog"
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "Defense & Energy Equipment Manufacturing",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "GHM",
+        "theme": "방산 및 에너지 인프라",
+        "signal_type": "수주/백로그",
+        "what_happened": "그래함 코퍼레이션은 Q2 FY27 백로그 증가와 함께 해군 함정 및 잠수함 수요 가속화, AI 및 데이터센터로 인한 전력망 수요 증가 수혜를 발표했습니다.",
+        "why_it_matters": "방산 및 AI 데이터센터 인프라 관련 핵심 장비 수요가 증가하면서 실적 성장과 마진 개선으로 이어질 수 있습니다.",
+        "what_to_watch": "백로그(수주잔고) 추이 및 EBITDA 마진 개선 속도",
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 8,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "백로그(Backlog): 수주받았으나 아직 매출로 인식되지 않은 주문 잔고입니다. EBITDA 마진: 이자, 세금, 감가상각비 차감 전 영업이익률로 기업의 본업 수익성을 보여줍니다."
+      }
     },
     "content_hash": "ae8901a405685f763317dfc2bcd5c06d5c95b2dc44526cebfece303f777c7142",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-13T04:57:44+00:00",
+    "signal_id": "SIG-0991",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-13",
+    "processed_run": "49069124051-1"
   },
   "0000730263-26-000038": {
     "status": "deferred",
@@ -23046,8 +23207,9 @@
     },
     "content_hash": "40de2ba0c42a2f0aaedd44992b045fe608ef4a6459a57fb5c117f2c8da8bb22c",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-13T04:57:54+00:00",
+    "reason": "deferred_budget"
   },
   "0001193125-26-491035": {
     "status": "deferred",
@@ -23412,5 +23574,24 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-11T14:50:08.559656+00:00"
+  },
+  "0001104659-26-136599": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-136599",
+      "entity_id": "CIK:0002063863",
+      "source_role": "candidate",
+      "title": "Elauwit Connection, Inc. (ELWT) (CIK 0002063863) EX-99.1 2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/2063863/000110465926136599/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/2063863/000110465926136599/tm2631784d1_ex99-1.htm",
+      "published_at": "2026-12-11",
+      "raw_text": "Elauwit Connection, Inc. (ELWT) (CIK 0002063863) EX-99.1 2026-12-11. Management is therefore evaluating alternative capital and financing arrangements that will reduce debt and intended to better align the funding requirements of new customer growth with the long-term economic value generated by established, revenue-producing networks. EX-99.1 2 tm2631784d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 FOR IMMEDIATE RELEASE Elauwit Connection Announces Leadership Transition and Market Update COLUMBIA, SC, December 11, 2026 – Elauwit Connection, Inc. (Nasdaq: ELWT) (“Elauwit” or the “Company”), a national provider of managed broadband and property-wide connectivity solutions serving multifamily residential communities, today provided an outline of strategic initiatives designed to enhance shareholder value, including a leadership transition. Demonstrated Strong Organic Growth Despite Capital Inefficiencies in 2026 During 2026, Elauwit demonstrated its ability to secure contracts representing substantially more than 10,000 new residential units, an important validation of the Company’s commercial capabilities and the market demand for its services. Management believes that establishing this level of organic growth capability represents an important milestone in the development of the business. This growth required substantial investment in customer acquisition and infrastructure deployment. The capital requirements and current structure associated with rapid infrastructure deployment are not optimally aligned with the economics of its recurring revenue business or the objectives of its public market shareholders. Management is therefore evaluating alternative capital and financing arrangements that will reduce debt and intended to better align the funding requirements of new customer growth with the long-term economic value generated by established, revenue-producing networks. As part of this strategic initiative, Barry Rubens, co-founder and Chief Executive Officer of Elauwit"
+    },
+    "content_hash": "d797e7be8937c88af456091683f99c5ab4546f44ee065f32bfebdb7177d44e78",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-13T04:57:23.648249+00:00"
   }
 }
