@@ -54,7 +54,7 @@
     },
     "2026-12-13": {
       "extract": 5,
-      "candidate_context": 1
+      "candidate_context": 2
     }
   },
   "counting_since": "2026-09-25, first counted call by the cards step of run 36133507734 (about 12:25 UTC); extract calls earlier that day were not counted",
@@ -75,12 +75,12 @@
   },
   "overload": {
     "gemini-2.5-flash": {
-      "consecutive_503": 2,
-      "stage": 1,
-      "until": "2026-12-13T05:42:41+00:00",
-      "jitter_s": 21.0,
+      "consecutive_503": 3,
+      "stage": 2,
+      "until": "2026-12-13T10:46:01+00:00",
+      "jitter_s": 18.8,
       "last_result": "503",
-      "last_at": "2026-12-13T05:12:20+00:00"
+      "last_at": "2026-12-13T09:45:42+00:00"
     }
   }
 }
