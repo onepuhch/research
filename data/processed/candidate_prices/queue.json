@@ -266,7 +266,9 @@
     "SHIP",
     "FCNCA",
     "DAKT",
-    "NNBR"
+    "NNBR",
+    "GMRS",
+    "VTRS"
   ],
   "days": {
     "2026-10-06": {
@@ -532,13 +534,17 @@
     "2026-12-12": {
       "requests": 7,
       "retries": 0
+    },
+    "2026-12-13": {
+      "requests": 6,
+      "retries": 0
     }
   },
   "fixed_at": "2026-10-06T06:49:07+00:00",
   "tickers": {
     "SPY": {
-      "attempts": 64,
-      "last_attempt_at": "2026-12-11T15:04:44.078245+00:00",
+      "attempts": 65,
+      "last_attempt_at": "2026-12-13T05:12:43.061001+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -2217,24 +2223,24 @@
       "reason": null
     },
     "ITRG": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-12T07:39:58.986931+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-13T05:12:43.061001+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "SANM": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-12T07:39:58.986931+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-13T05:12:43.061001+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "VIAV": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-12T07:39:58.986931+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-13T05:12:43.061001+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -2659,6 +2665,22 @@
     "NNBR": {
       "attempts": 1,
       "last_attempt_at": "2026-12-11T15:04:44.078245+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "GMRS": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-13T05:12:43.061001+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "VTRS": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-13T05:12:43.061001+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
