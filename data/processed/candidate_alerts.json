@@ -4039,12 +4039,20 @@
       "observation_id": null,
       "signal_id": "SIG-0991",
       "day": "2026-12-13",
-      "status": "reserved",
-      "attempts": [],
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "2026-12-13T05:12:33+00:00",
+          "status": "sent",
+          "message_id": 291,
+          "error": null
+        }
+      ],
       "reserved_by": "49069124051-1",
       "reserved_at": "2026-12-13T05:12:28+00:00",
       "payload_text": "📡 새 발굴 신호 · 2026-12-13\n\n<b>🅱️ GHM · 6/12점</b>\nSIG-0991 · 검토 우선순위 B · 방산 및 에너지 인프라\n근거: realized · 변화 방향: positive\n\n· 무슨 일: 그래함 코퍼레이션은 Q2 FY27 백로그 증가와 함께 해군 함정 및 잠수함 수요 가속화, AI 및 데이터센터로 인한 전력망 수요 증가 수혜를 발표했습니다.\n· 왜 중요: 방산 및 AI 데이터센터 인프라 관련 핵심 장비 수요가 증가하면서 실적 성장과 마진 개선으로 이어질 수 있습니다.\n· 볼 것: 백로그(수주잔고) 추이 및 EBITDA 마진 개선 속도\n· 용어: 백로그(Backlog): 수주받았으나 아직 매출로 인식되지 않은 주문 잔고입니다. EBITDA 마진: 이자, 세금, 감가상각비 차감 전 영업이익률로 기업의 본업 수익성을 보여줍니다.\n출처: <a href=\"https://www.sec.gov/Archives/edgar/data/716314/000119312526490245/d166725dex991.htm\">SEC EDGAR</a> (2026-12-08)\n\n추적 <code>/track SIG-0991</code>",
-      "payload_sha256": "5032a9d97e0945c31121f9ae7f8f23ab471d84545b95f6c5b1a124f1ce47dfea"
+      "payload_sha256": "5032a9d97e0945c31121f9ae7f8f23ab471d84545b95f6c5b1a124f1ce47dfea",
+      "message_id": 291
     }
   },
   "bootstrap": {
