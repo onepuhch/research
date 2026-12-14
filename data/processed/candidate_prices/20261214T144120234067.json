@@ -1,0 +1,495 @@
+{
+  "retrieved_at": "2026-12-14T14:41:20.234067+00:00",
+  "kind": "candidate",
+  "series": {
+    "SPY": {
+      "2026-12-07": {
+        "adjusted_close": 721.1400146484375,
+        "closed_at": "2026-12-07T21:00:00+00:00"
+      },
+      "2026-12-08": {
+        "adjusted_close": 724.3599853515625,
+        "closed_at": "2026-12-08T21:00:00+00:00"
+      },
+      "2026-12-09": {
+        "adjusted_close": 724.75,
+        "closed_at": "2026-12-09T21:00:00+00:00"
+      },
+      "2026-12-10": {
+        "adjusted_close": 703.5,
+        "closed_at": "2026-12-10T21:00:00+00:00"
+      },
+      "2026-12-11": {
+        "adjusted_close": 705.2899780273438,
+        "closed_at": "2026-12-11T21:00:00+00:00"
+      }
+    },
+    "GMRS": {
+      "2026-12-07": {
+        "adjusted_close": 11.420000076293945,
+        "closed_at": "2026-12-07T21:00:00+00:00"
+      },
+      "2026-12-08": {
+        "adjusted_close": 11.199999809265137,
+        "closed_at": "2026-12-08T21:00:00+00:00"
+      },
+      "2026-12-09": {
+        "adjusted_close": 11.300000190734863,
+        "closed_at": "2026-12-09T21:00:00+00:00"
+      },
+      "2026-12-10": {
+        "adjusted_close": 11.039999961853027,
+        "closed_at": "2026-12-10T21:00:00+00:00"
+      },
+      "2026-12-11": {
+        "adjusted_close": 10.8100004196167,
+        "closed_at": "2026-12-11T21:00:00+00:00"
+      }
+    },
+    "VTRS": {
+      "2026-12-07": {
+        "adjusted_close": 20.5,
+        "closed_at": "2026-12-07T21:00:00+00:00"
+      },
+      "2026-12-08": {
+        "adjusted_close": 20.209999084472656,
+        "closed_at": "2026-12-08T21:00:00+00:00"
+      },
+      "2026-12-09": {
+        "adjusted_close": 20.190000534057617,
+        "closed_at": "2026-12-09T21:00:00+00:00"
+      },
+      "2026-12-10": {
+        "adjusted_close": 19.309999465942383,
+        "closed_at": "2026-12-10T21:00:00+00:00"
+      },
+      "2026-12-11": {
+        "adjusted_close": 19.200000762939453,
+        "closed_at": "2026-12-11T21:00:00+00:00"
+      }
+    }
+  },
+  "sources": {
+    "SPY": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1796533920&period2=1797259280&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "payload": {
+        "chart": {
+          "result": [
+            {
+              "meta": {
+                "currency": "USD",
+                "symbol": "SPY",
+                "exchangeName": "PCX",
+                "isCMEFuture": false,
+                "fullExchangeName": "NYSEArca",
+                "instrumentType": "ETF",
+                "firstTradeDate": 728317800,
+                "regularMarketTime": 1797259277,
+                "hasPrePostMarketData": true,
+                "gmtoffset": -18000,
+                "timezone": "EST",
+                "exchangeTimezoneName": "America/New_York",
+                "regularMarketPrice": 710.06,
+                "regularMarketChangePercent": 0.666,
+                "fulldayPrice": 710.06,
+                "fulldayChange": 4.7,
+                "fulldayChangePercent": 0.666,
+                "fiftyTwoWeekHigh": 781.62,
+                "fiftyTwoWeekLow": 629.28,
+                "regularMarketDayHigh": 710.93,
+                "regularMarketDayLow": 706.74,
+                "regularMarketVolume": 3053169,
+                "longName": "State Street SPDR S&P 500 ETF Trust",
+                "shortName": "State Street SPDR S&P 500 ETF T",
+                "chartPreviousClose": 728.08,
+                "priceHint": 2,
+                "currentTradingPeriod": {
+                  "pre": {
+                    "timezone": "EST",
+                    "start": 1797238800,
+                    "end": 1797258600,
+                    "gmtoffset": -18000
+                  },
+                  "regular": {
+                    "timezone": "EST",
+                    "start": 1797258600,
+                    "end": 1797282000,
+                    "gmtoffset": -18000
+                  },
+                  "post": {
+                    "timezone": "EST",
+                    "start": 1797282000,
+                    "end": 1797296400,
+                    "gmtoffset": -18000
+                  }
+                },
+                "dataGranularity": "1d",
+                "range": "",
+                "validRanges": [
+                  "1d",
+                  "5d",
+                  "1mo",
+                  "3mo",
+                  "6mo",
+                  "1y",
+                  "2y",
+                  "5y",
+                  "10y",
+                  "ytd",
+                  "max"
+                ]
+              },
+              "timestamp": [
+                1796653800,
+                1796740200,
+                1796826600,
+                1796913000,
+                1796999400,
+                1797258600
+              ],
+              "indicators": {
+                "quote": [
+                  {
+                    "close": [
+                      721.1400146484375,
+                      724.3599853515625,
+                      724.75,
+                      703.5,
+                      705.2899780273438,
+                      710.0599975585938
+                    ],
+                    "volume": [
+                      40041200,
+                      33818600,
+                      46578800,
+                      69841500,
+                      61104900,
+                      3053169
+                    ],
+                    "open": [
+                      724.8599853515625,
+                      722.7899780273438,
+                      722.219970703125,
+                      717.9600219726562,
+                      702.8400268554688,
+                      702.8400268554688
+                    ],
+                    "high": [
+                      725.6400146484375,
+                      725.8200073242188,
+                      727.6400146484375,
+                      725.5800170898438,
+                      711.4299926757812,
+                      710.9299926757812
+                    ],
+                    "low": [
+                      718.9199829101562,
+                      719.3599853515625,
+                      714.5499877929688,
+                      702.75,
+                      701.7899780273438,
+                      706.739990234375
+                    ]
+                  }
+                ],
+                "adjclose": [
+                  {
+                    "adjclose": [
+                      721.1400146484375,
+                      724.3599853515625,
+                      724.75,
+                      703.5,
+                      705.2899780273438,
+                      710.0599975585938
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "error": null
+        }
+      }
+    },
+    "GMRS": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GMRS?period1=1796533920&period2=1797259280&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "payload": {
+        "chart": {
+          "result": [
+            {
+              "meta": {
+                "currency": "USD",
+                "symbol": "GMRS",
+                "exchangeName": "NYQ",
+                "isCMEFuture": false,
+                "fullExchangeName": "NYSE",
+                "instrumentType": "EQUITY",
+                "firstTradeDate": 1778679000,
+                "regularMarketTime": 1797259260,
+                "hasPrePostMarketData": true,
+                "gmtoffset": -18000,
+                "timezone": "EST",
+                "exchangeTimezoneName": "America/New_York",
+                "regularMarketPrice": 10.93,
+                "regularMarketChangePercent": 1.017,
+                "fulldayPrice": 10.93,
+                "fulldayChange": 0.11,
+                "fulldayChangePercent": 1.017,
+                "fiftyTwoWeekHigh": 15.98,
+                "fiftyTwoWeekLow": 9.0,
+                "regularMarketDayHigh": 10.93,
+                "regularMarketDayLow": 10.92,
+                "regularMarketVolume": 8420,
+                "longName": "GMR Solutions Inc.",
+                "shortName": "GMR Solutions Inc.",
+                "chartPreviousClose": 11.94,
+                "priceHint": 2,
+                "currentTradingPeriod": {
+                  "pre": {
+                    "timezone": "EST",
+                    "start": 1797238800,
+                    "end": 1797258600,
+                    "gmtoffset": -18000
+                  },
+                  "regular": {
+                    "timezone": "EST",
+                    "start": 1797258600,
+                    "end": 1797282000,
+                    "gmtoffset": -18000
+                  },
+                  "post": {
+                    "timezone": "EST",
+                    "start": 1797282000,
+                    "end": 1797296400,
+                    "gmtoffset": -18000
+                  }
+                },
+                "dataGranularity": "1d",
+                "range": "",
+                "validRanges": [
+                  "1d",
+                  "5d",
+                  "1mo",
+                  "3mo",
+                  "6mo",
+                  "1y",
+                  "ytd",
+                  "max"
+                ]
+              },
+              "timestamp": [
+                1796653800,
+                1796740200,
+                1796826600,
+                1796913000,
+                1796999400,
+                1797258600
+              ],
+              "indicators": {
+                "quote": [
+                  {
+                    "open": [
+                      12.010000228881836,
+                      11.529999732971191,
+                      11.180000305175781,
+                      11.199999809265137,
+                      11.140000343322754,
+                      11.140000343322754
+                    ],
+                    "low": [
+                      11.350000381469727,
+                      11.109999656677246,
+                      11.020000457763672,
+                      10.989999771118164,
+                      10.8100004196167,
+                      10.920000076293945
+                    ],
+                    "volume": [
+                      665200,
+                      473600,
+                      730200,
+                      430000,
+                      1222500,
+                      8420
+                    ],
+                    "high": [
+                      12.149999618530273,
+                      11.760000228881836,
+                      11.489999771118164,
+                      11.329999923706055,
+                      11.289999961853027,
+                      10.930000305175781
+                    ],
+                    "close": [
+                      11.420000076293945,
+                      11.199999809265137,
+                      11.300000190734863,
+                      11.039999961853027,
+                      10.8100004196167,
+                      10.930000305175781
+                    ]
+                  }
+                ],
+                "adjclose": [
+                  {
+                    "adjclose": [
+                      11.420000076293945,
+                      11.199999809265137,
+                      11.300000190734863,
+                      11.039999961853027,
+                      10.8100004196167,
+                      10.930000305175781
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "error": null
+        }
+      }
+    },
+    "VTRS": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VTRS?period1=1796533920&period2=1797259280&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+      "payload": {
+        "chart": {
+          "result": [
+            {
+              "meta": {
+                "currency": "USD",
+                "symbol": "VTRS",
+                "exchangeName": "NMS",
+                "isCMEFuture": false,
+                "fullExchangeName": "NasdaqGS",
+                "instrumentType": "EQUITY",
+                "firstTradeDate": 322151400,
+                "regularMarketTime": 1797259271,
+                "hasPrePostMarketData": true,
+                "gmtoffset": -18000,
+                "timezone": "EST",
+                "exchangeTimezoneName": "America/New_York",
+                "regularMarketPrice": 19.24,
+                "regularMarketChangePercent": 0.208,
+                "fulldayPrice": 19.24,
+                "fulldayChange": 0.04,
+                "fulldayChangePercent": 0.208,
+                "fiftyTwoWeekHigh": 21.2,
+                "fiftyTwoWeekLow": 11.42,
+                "regularMarketDayHigh": 19.35,
+                "regularMarketDayLow": 19.13,
+                "regularMarketVolume": 259570,
+                "longName": "Viatris Inc.",
+                "shortName": "Viatris Inc.",
+                "chartPreviousClose": 20.46,
+                "priceHint": 2,
+                "currentTradingPeriod": {
+                  "pre": {
+                    "timezone": "EST",
+                    "end": 1797258600,
+                    "start": 1797238800,
+                    "gmtoffset": -18000
+                  },
+                  "regular": {
+                    "timezone": "EST",
+                    "end": 1797282000,
+                    "start": 1797258600,
+                    "gmtoffset": -18000
+                  },
+                  "post": {
+                    "timezone": "EST",
+                    "end": 1797296400,
+                    "start": 1797282000,
+                    "gmtoffset": -18000
+                  }
+                },
+                "dataGranularity": "1d",
+                "range": "",
+                "validRanges": [
+                  "1d",
+                  "5d",
+                  "1mo",
+                  "3mo",
+                  "6mo",
+                  "1y",
+                  "2y",
+                  "5y",
+                  "10y",
+                  "ytd",
+                  "max"
+                ]
+              },
+              "timestamp": [
+                1796653800,
+                1796740200,
+                1796826600,
+                1796913000,
+                1796999400,
+                1797258600
+              ],
+              "indicators": {
+                "quote": [
+                  {
+                    "open": [
+                      20.469999313354492,
+                      20.5,
+                      20.09000015258789,
+                      20.06999969482422,
+                      19.420000076293945,
+                      19.325000762939453
+                    ],
+                    "high": [
+                      20.56999969482422,
+                      20.670000076293945,
+                      20.34000015258789,
+                      20.18000030517578,
+                      19.639999389648438,
+                      19.350000381469727
+                    ],
+                    "close": [
+                      20.5,
+                      20.209999084472656,
+                      20.190000534057617,
+                      19.309999465942383,
+                      19.200000762939453,
+                      19.239999771118164
+                    ],
+                    "low": [
+                      20.209999084472656,
+                      20.200000762939453,
+                      19.989999771118164,
+                      19.280000686645508,
+                      19.170000076293945,
+                      19.1299991607666
+                    ],
+                    "volume": [
+                      5776500,
+                      7715800,
+                      5735700,
+                      8429400,
+                      14360600,
+                      259570
+                    ]
+                  }
+                ],
+                "adjclose": [
+                  {
+                    "adjclose": [
+                      20.5,
+                      20.209999084472656,
+                      20.190000534057617,
+                      19.309999465942383,
+                      19.200000762939453,
+                      19.239999771118164
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "error": null
+        }
+      }
+    }
+  },
+  "failures": []
+}

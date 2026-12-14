@@ -23192,7 +23192,7 @@
     "processed_run": "49069124051-1"
   },
   "0000730263-26-000038": {
-    "status": "deferred",
+    "status": "retry",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23207,9 +23207,14 @@
     },
     "content_hash": "40de2ba0c42a2f0aaedd44992b045fe608ef4a6459a57fb5c117f2c8da8bb22c",
     "prompt_version": "research-v2-20260906",
-    "attempts": 1,
-    "updated_at": "2026-12-13T04:57:54+00:00",
-    "reason": "deferred_budget"
+    "attempts": 2,
+    "updated_at": "2026-12-14T14:26:46+00:00",
+    "reason": "provider_overloaded",
+    "http_status": 503,
+    "next_retry_at": "2026-12-14T14:56:51+00:00",
+    "failure_class": "unserved",
+    "failure_day": "2026-12-14",
+    "failure_run": "49308703869-1"
   },
   "0001193125-26-491035": {
     "status": "deferred",
@@ -23227,8 +23232,12 @@
     },
     "content_hash": "758e9b67c0c4a2c8b5e0d7ae49117aab0272977dfc839c75c2d36ff10e75c035",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-14T14:26:50+00:00",
+    "reason": "provider_overloaded",
+    "failure_class": "unserved",
+    "failure_day": "2026-12-14",
+    "failure_run": "49308703869-1"
   },
   "0000918541-26-000124": {
     "status": "deferred",
@@ -23593,5 +23602,43 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-13T04:57:23.648249+00:00"
+  },
+  "0001104659-26-136769": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-136769",
+      "entity_id": "CIK:0001574085",
+      "source_role": "candidate",
+      "title": "Braemar Hotels & Resorts Inc. (BHR, BHR-PB, BHR-PD) (CIK 0001574085) EX-99.2 2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926136769/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926136769/tm2631833d1_ex99-2.htm",
+      "published_at": "2026-12-14",
+      "raw_text": "Braemar Hotels & Resorts Inc. (BHR, BHR-PB, BHR-PD) (CIK 0001574085) EX-99.2 2026-12-14. RevPAR by Chain Scale — Indexed to 100 (Jan 1988) 1 Investor Presentation | December 2026 19 Braemar’s markets expect virtually no supply growth over the next three years — well below the 0.7% 1 market - wide forecast for 2027 - 2028 and the 1.6% 2 long - term average Limited new supply, coupled with luxury guests’ lower price sensitivity, supports pricing power and reduces reliance on promotional discounting, contributing to our 10.7% YoY RevPAR growth through September 2026 YTD for our go - forward portfolio Supply - Constrained Markets Protect Braemar’s Pricing Power (1) Forecasted U.S. EX-99.2 3 tm2631833d1_ex99-2.htm EXHIBIT 99.2 Exhibit 99.2 The Next Chapter of Braemar Starts Now Investor Presentation – December 2026 The Ritz - Carlton, Lake Tahoe Investor Presentation | December 2026 2 Forward - Looking Statements Forward - Looking Statements Certain statements in this communication contain or are based upon “forward - looking” information and are made pursuant to the sa fe harbor provisions of the Private Securities Litigation Reform Act of 1995. Forward - looking statements include, among others, statements about the Company’s strategy, outlook and futur e plans. When we use words such as “will likely result,” “may,” “anticipate,” “estimate,” “should,” “expect,” “believe,” “intend,” or similar expressions, we intend to identify forwa rd - looking statements. These statements are subject to known and unknown risks and uncertainties, many of which are outside Braemar’s control, which could cause actual results to differ mate ria lly from those anticipated, including, without limitation: the transition to self - management and related transition arrangements; the outcome of any pending or future litigation or other lega l proceedings; the election of our directors; potential risks related to actions or proposals from stockholders; our ability to repay, refinance or restruc"
+    },
+    "content_hash": "e481b2c16390f554ae73e61dcaf84665386c41e1d19d58c3d7c173d1921f90be",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-14T14:26:35.023345+00:00"
+  },
+  "0001213900-26-129094": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001213900-26-129094",
+      "entity_id": "CIK:0001667313",
+      "source_role": "candidate",
+      "title": "Zedge, Inc. (ZDGE) (CIK 0001667313) EX-99.1 2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026129094/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026129094/ea031500801ex99-1.htm",
+      "published_at": "2026-12-14",
+      "raw_text": "Zedge, Inc. (ZDGE) (CIK 0001667313) EX-99.1 2026-12-14. Subsequent to quarter-end, we secured our largest order to date - from a new customer in Europe, which we are currently fulfilling. EX-99.1 2 ea031500801ex99-1.htm EARNINGS RELEASE, DATED DECEMBER 14, 2026, REPORTING THE RESULTS OF OPERATIONS FOR ZEDGE, INC.'S FISCAL QUARTER ENDED OCTOBER 31, 2026 Exhibit 99.1 Zedge Reports First Quarter Fiscal 2027 Results Emerging DataSeeds.AI business revenue increased 934% to $331K; Subscription revenue increased 16%; active subscriptions 1 grew 31% and ARPMAU 1 increased 22% Ended the quarter with $28.3 million in cash and cash equivalents, with no debt New York, NY – Dec. 14, 2026: Zedge, Inc. (NYSE AMERICAN: ZDGE) , $ZDGE, a company that builds and operates creator communities serving 18 million monthly active users, today announced its financial results for the first quarter of fiscal 2027, ended October 31, 2026. Morris Berger, Chief Executive Officer, commented: “DataSeeds continued building on the commercial progress we made in fiscal 2026. We are seeing repeat orders from existing customers and a developing pipeline in both U.S. and international markets. Subsequent to quarter-end, we secured our largest order to date - from a new customer in Europe, which we are currently fulfilling. We are also investing in sales, marketing, product development, engineering and operations to scale the business. While DataSeeds revenue is likely to remain uneven from quarter to quarter until we achieve greater scale, we are encouraged by growing customer interest and the opportunities we are seeing. “We are also expanding the types of data and services we offer customers. We launched a platform that enables subject matter experts to evaluate imagery and video, with Bria.AI, an advanced generative AI model developer, as our launch customer for imagery evaluations. In robotics, we developed our own application to capture first- and third-person video for training purposes and are alr"
+    },
+    "content_hash": "3158ee1789ccda6b4bee9be92921e0febb99c93fb7a7fddcc144846f504ca5c0",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-14T14:26:35.023345+00:00"
   }
 }
