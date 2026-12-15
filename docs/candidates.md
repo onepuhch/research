@@ -1,38 +1,38 @@
-# EPS 상향 발굴 후보 카드 (2026-12-15)
+# EPS 상향 발굴 후보 카드 (2026-12-16)
 
 매일 전 종목 스크린에서 내년 EPS 예상이 꾸준히 오른 회사를 골라 카드로 정리합니다. '발굴 후보'는 숫자 조건만 통과한 상태이고, '추적 추천'은 사람이 원문 근거를 확인·승인한 경우에만 붙습니다. 매수 추천·목표가·상승 확률이 아닙니다.
 
-관측 2026-12-15T11:24:16+00:00 · 조회 2,372/3,104종목 · 스크린 통과 102개 · 카드 30개 · 원자료 `data/processed/revision_screen/20261215T111028Z_49526186634-1.json.gz`
+관측 2026-12-15T19:53:02+00:00 · 조회 2,374/3,103종목 · 스크린 통과 102개 · 카드 30개 · 원자료 `data/processed/revision_screen/20261215T193914Z_49629526214-1.json.gz`
 
 |순서|종목|분류|업종|내년 EPS 예상 90일|주가 90일|추적|후보 ID|
 |---|---|---|---|---|---|---|---|
 |1|CVI|발굴 후보|Oil & Gas Refining & Marketing|+179%|-51%|미추적|`CAN-F451582E2056444F`|
 |2|CLF|발굴 후보|Steel|+198%|-16%|미추적|`CAN-7F0690B785E31226`|
 |3|MSTR|발굴 후보|Software - Application|+83%|-53%|미추적|`CAN-53CAB32910212188`|
-|4|GKOS|발굴 후보|Medical Devices|+178%|+60%|미추적|`CAN-3968C0864F9CF991`|
+|4|GKOS|발굴 후보|Medical Devices|+179%|+60%|미추적|`CAN-3968C0864F9CF991`|
 |5|REPX|발굴 후보|Oil & Gas E&P|+51%|-19%|미추적|`CAN-A7167939B6E22B83`|
-|6|SPCX|발굴 후보|Aerospace & Defense|+133%|-3%|미추적|`CAN-5790099EDC6F3301`|
+|6|BXDC|발굴 후보|REIT - Specialty|+131%|-24%|미추적|`CAN-D5381380E1067E0B`|
 |7|FTW|발굴 후보|Oil & Gas E&P|적자→흑자|+1%|미추적|`CAN-C7441C81400C10F2`|
-|8|BXDC|발굴 후보|REIT - Specialty|+131%|-24%|미추적|`CAN-D5381380E1067E0B`|
+|8|SPCX|발굴 후보|Aerospace & Defense|+128%|-3%|미추적|`CAN-5790099EDC6F3301`|
 |9|SMCI|발굴 후보|Computer Hardware|+30%|-42%|미추적|`CAN-5FD7409FDFE8F5EA`|
 |10|SEI|발굴 후보|Oil & Gas Equipment & Services|+119%|-7%|미추적|`CAN-A00785AF9CF7E07A`|
-|11|FRO|발굴 후보|Oil & Gas Midstream|+66%|-23%|미추적|`CAN-7506B6BECE695B39`|
-|12|SATL|발굴 후보|Aerospace & Defense|적자→흑자|-55%|미추적|`CAN-1CA530B11452E8C2`|
+|11|SATL|발굴 후보|Aerospace & Defense|적자→흑자|-55%|미추적|`CAN-1CA530B11452E8C2`|
+|12|FRO|발굴 후보|Oil & Gas Midstream|+66%|-23%|미추적|`CAN-7506B6BECE695B39`|
 |13|CBRL|발굴 후보|Restaurants|+78%|+54%|미추적|`CAN-DF76D3AD7ADC73CF`|
 |14|VG|발굴 후보|Oil & Gas Midstream|+70%|-28%|미추적|`CAN-CE287F3D97C627F9`|
 |15|MMED|발굴 후보|Medical Instruments & Supplies|+70%|-10%|미추적|`CAN-B1B08FCA210F3004`|
 |16|AVT|발굴 후보|Electronics & Computer Distribution|+41%|-22%|미추적|`CAN-28C87560B108D8FC`|
-|17|AMC|발굴 후보|Entertainment|적자→흑자|+41%|미추적|`CAN-C4FE27DDC21163EF`|
-|18|CHRD|발굴 후보|Oil & Gas E&P|+45%|-21%|미추적|`CAN-B50C69675A4DBCEA`|
+|17|CHRD|발굴 후보|Oil & Gas E&P|+45%|-21%|미추적|`CAN-B50C69675A4DBCEA`|
+|18|DHT|발굴 후보|Oil & Gas Midstream|+50%|-13%|미추적|`CAN-FD88AA0D924CF1C8`|
 |19|CODI|발굴 후보|Conglomerates|+62%|+22%|미추적|`CAN-36582E27909720FE`|
-|20|DHT|발굴 후보|Oil & Gas Midstream|+50%|-13%|미추적|`CAN-FD88AA0D924CF1C8`|
+|20|SHIP|발굴 후보|Marine Shipping|+32%|-18%|미추적|`CAN-A863BD6318B26C0F`|
 |21|CMBT|발굴 후보|Oil & Gas Midstream|+62%|-11%|미추적|`CAN-DEEE3039EE887F32`|
-|22|SHIP|발굴 후보|Marine Shipping|+32%|-18%|미추적|`CAN-A863BD6318B26C0F`|
+|22|AMC|발굴 후보|Entertainment|적자→흑자|+41%|미추적|`CAN-C4FE27DDC21163EF`|
 |23|GPRE|발굴 후보|Chemicals|+37%|-18%|미추적|`CAN-5289D6512C83E305`|
 |24|U|발굴 후보|Software - Application|+51%|+18%|미추적|`CAN-2623D25A1D98BE0B`|
-|25|NMM|발굴 후보|Marine Shipping|+24%|-11%|미추적|`CAN-029DB18061B03227`|
+|25|BUR|발굴 후보|Asset Management|+28%|-16%|미추적|`CAN-719D0BAE3BE38043`|
 |26|CLMT|발굴 후보|Specialty Chemicals|+50%|-55%|미추적|`CAN-04067A837420C872`|
-|27|BUR|발굴 후보|Asset Management|+28%|-16%|미추적|`CAN-719D0BAE3BE38043`|
+|27|NMM|발굴 후보|Marine Shipping|+24%|-11%|미추적|`CAN-029DB18061B03227`|
 |28|CBRS|발굴 후보|Semiconductors|+47%|-46%|미추적|`CAN-B34795936AC4EF8E`|
 |29|ASPN|발굴 후보|Specialty Chemicals|적자→흑자|-13%|미추적|`CAN-6791FD80ACF947E8`|
 |30|NBR|발굴 후보|Oil & Gas Drilling|+45%|-18%|미추적|`CAN-E460E34B1D8B66CE`|
@@ -47,11 +47,11 @@ CAN-F451582E2056444F · Oil & Gas Refining & Marketing · 미추적
 
 **후보가 된 이유**
 
-- A 1위: 이익수익률 변화 +19.71%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
-- B 2위: 내년 EPS 예상 90일 변화 +179% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
+- A 1위: 이익수익률 변화 +20.89%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- B 3위: 내년 EPS 예상 90일 변화 +179% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 4 / 하향 0, 분석가 4명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:17 UTC)**
+**숫자 (관측 2026-12-15 19:46 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $2.87 → 30일 전 $4.17 → 현재 $8.02 (+179%)
 - 주가 2026-09-16 → 2026-12-14: -50.7% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -82% (저평가 입증 아님)
@@ -95,10 +95,10 @@ CAN-7F0690B785E31226 · Steel · 미추적
 **후보가 된 이유**
 
 - B 1위: 내년 EPS 예상 90일 변화 +198% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
-- A 3위: 이익수익률 변화 +14.45%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 3위: 이익수익률 변화 +14.41%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 2 / 하향 0, 분석가 8명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:15 UTC)**
+**숫자 (관측 2026-12-15 19:44 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.74 → 30일 전 $1.85 → 현재 $2.20 (+198%)
 - 주가 2026-09-16 → 2026-12-14: -16.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -72% (저평가 입증 아님)
@@ -144,11 +144,11 @@ CAN-53CAB32910212188 · Software - Application · 미추적
 
 **후보가 된 이유**
 
-- A 2위: 이익수익률 변화 +18.51%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 2위: 이익수익률 변화 +19.00%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - B 7위: 내년 EPS 예상 90일 변화 +83% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 3 / 하향 2, 분석가 8명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:12 UTC)**
+**숫자 (관측 2026-12-15 19:41 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $13.14 → 30일 전 $21.35 → 현재 $24.07 (+83%)
 - 주가 2026-09-16 → 2026-12-14: -53.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -74% (저평가 입증 아님)
@@ -192,17 +192,17 @@ CAN-3968C0864F9CF991 · Medical Devices · 미추적
 
 **후보가 된 이유**
 
-- B 3위: 내년 EPS 예상 90일 변화 +178% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
-- 최근 30일 추정 상향 13 / 하향 0, 분석가 13명
+- B 2위: 내년 EPS 예상 90일 변화 +179% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
+- 최근 30일 추정 상향 13 / 하향 0, 분석가 13명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:13 UTC)**
+**숫자 (관측 2026-12-15 19:42 UTC)**
 
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.50 → 30일 전 $1.40 → 현재 $1.40 (+178%)
-- 주가 2026-09-16 → 2026-12-14: +59.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -42% (저평가 입증 아님)
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.50 → 30일 전 $1.40 → 현재 $1.41 (+179%)
+- 주가 2026-09-16 → 2026-12-14: +59.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -43% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 0%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-10-28(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 1%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-10-28(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -238,11 +238,11 @@ CAN-A7167939B6E22B83 · Oil & Gas E&P · 미추적
 
 **후보가 된 이유**
 
-- A 4위: 이익수익률 변화 +11.56%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 4위: 이익수익률 변화 +11.67%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - B 14위: 내년 EPS 예상 90일 변화 +51% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 4 / 하향 0, 분석가 5명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:21 UTC)**
+**숫자 (관측 2026-12-15 19:50 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $7.89 → 30일 전 $8.14 → 현재 $11.94 (+51%)
 - 주가 2026-09-16 → 2026-12-14: -18.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -46% (저평가 입증 아님)
@@ -275,100 +275,6 @@ CAN-A7167939B6E22B83 · Oil & Gas E&P · 미추적
 
 텔레그램: `/track CAN-A7167939B6E22B83`
 
-### 발굴 후보 · SPCX Space Exploration Technologies Corp.
-CAN-5790099EDC6F3301 · Aerospace & Defense · 미추적
-
-**무엇으로 돈을 버나**
-
-위성 기반 광대역 서비스와 재사용 로켓 설계, 제조, 발사 및 우주 발사 서비스를 제공합니다.
-<small>원문(영문): Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch and development for the development of spacecraft and the provision of launch and mission services</small>
-
-**후보가 된 이유**
-
-- B 4위: 내년 EPS 예상 90일 변화 +133% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
-- 최근 30일 추정 상향 6 / 하향 0, 분석가 36명
-
-**숫자 (관측 2026-12-15 11:23 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.86 → 30일 전 $4.10 → 현재 $4.33 (+133%)
-- 주가 2026-09-16 → 2026-12-14: -2.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -58% (저평가 입증 아님)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 9%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-10-20(채택 근거 없음)
-원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
-
-**다음 확인**
-
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
-
-**출처**
-
-- [SPCX analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SPCX/analysis) (관측 2026-12-15)
-- [SPCX daily closes](https://finance.yahoo.com/quote/SPCX/history) (관측 2026-12-15)
-- [SPCX company profile](https://finance.yahoo.com/quote/SPCX/profile) (관측 2026-12-15)
-- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) (제출 2026-10-20)
-
-텔레그램: `/track CAN-5790099EDC6F3301`
-
-### 발굴 후보 · FTW Presidio Production Company
-CAN-C7441C81400C10F2 · Oil & Gas E&P · 미추적
-
-**무엇으로 돈을 버나**
-
-석유와 천연가스를 탐사 및 생산하고 관련 현장 서비스를 제공한다.
-<small>원문(영문): Presidio Production Company, an independent energy company, engages in the acquisition, development, exploration, and production of oil and natural gas properties in the United States. The company holds operated and non-operated proved developed producing wells that produce oil, natural gas, and natural gas liquids located throughout Texas, Oklahoma, and Kansas. It also provides field services, including compression, FLIR surveys, emissions reduction equipment, tubing scanning, and line locating services, with compression and FLIR surveys. The company is headquartered in Fort Worth, Texas.</small>
-
-**후보가 된 이유**
-
-- A 5위: 이익수익률 변화 +11.14%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
-- 최근 30일 추정 상향 2 / 하향 1, 분석가 3명
-
-**숫자 (관측 2026-12-15 11:23 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 -$0.59 → 30일 전 -$0.09 → 현재 $0.54 (적자→흑자)
-- 주가 2026-09-16 → 2026-12-14: +0.9% (분할 조정 종가, 배당 미조정)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 56%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-19(채택 근거 없음)
-원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
-
-**다음 확인**
-
-- 인수 완료 후 생산량 증가 효과가 가이드라인에 부합하는지 확인한다. (자동 제안)
-
-**출처**
-
-- [FTW analyst estimates (EPS trend)](https://finance.yahoo.com/quote/FTW/analysis) (관측 2026-12-15)
-- [FTW daily closes](https://finance.yahoo.com/quote/FTW/history) (관측 2026-12-15)
-- [FTW company profile](https://finance.yahoo.com/quote/FTW/profile) (관측 2026-12-15)
-- [SEC 8-K EX-99.1 — PRESS RELEASE, DATED NOVEMBER 18, 2026](https://www.sec.gov/Archives/edgar/data/2083125/000121390026121969/ea031282201ex99-1.htm) (제출 2026-11-19)
-- [SEC 8-K EX-99.1 — PRESS RELEASE, DATED NOVEMBER 12, 2026](https://www.sec.gov/Archives/edgar/data/2083125/000121390026119139/ea031195401ex99-1.htm) (제출 2026-11-13)
-- [SEC 8-K EX-99.2 — 2Q 2026 EARNINGS CALL TRANSCRIPT, DATED AUGUST 12, 2026](https://www.sec.gov/Archives/edgar/data/2083125/000121390026089284/ea030206301ex99-2.htm) (제출 2026-08-14)
-
-텔레그램: `/track CAN-C7441C81400C10F2`
-
 ### 발굴 후보 · BXDC Blackstone Digital Infrastructure Trust Inc.
 CAN-D5381380E1067E0B · REIT - Specialty · 미추적
 
@@ -379,11 +285,11 @@ CAN-D5381380E1067E0B · REIT - Specialty · 미추적
 
 **후보가 된 이유**
 
-- B 5위: 내년 EPS 예상 90일 변화 +131% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
-- A 19위: 이익수익률 변화 +4.25%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- B 4위: 내년 EPS 예상 90일 변화 +131% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
+- A 20위: 이익수익률 변화 +4.22%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 2 / 하향 0, 분석가 5명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:19 UTC)**
+**숫자 (관측 2026-12-15 19:48 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.48 → 30일 전 $0.48 → 현재 $1.11 (+131%)
 - 주가 2026-09-16 → 2026-12-14: -24.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -67% (저평가 입증 아님)
@@ -418,6 +324,100 @@ CAN-D5381380E1067E0B · REIT - Specialty · 미추적
 
 텔레그램: `/track CAN-D5381380E1067E0B`
 
+### 발굴 후보 · FTW Presidio Production Company
+CAN-C7441C81400C10F2 · Oil & Gas E&P · 미추적
+
+**무엇으로 돈을 버나**
+
+석유와 천연가스를 탐사 및 생산하고 관련 현장 서비스를 제공한다.
+<small>원문(영문): Presidio Production Company, an independent energy company, engages in the acquisition, development, exploration, and production of oil and natural gas properties in the United States. The company holds operated and non-operated proved developed producing wells that produce oil, natural gas, and natural gas liquids located throughout Texas, Oklahoma, and Kansas. It also provides field services, including compression, FLIR surveys, emissions reduction equipment, tubing scanning, and line locating services, with compression and FLIR surveys. The company is headquartered in Fort Worth, Texas.</small>
+
+**후보가 된 이유**
+
+- A 5위: 이익수익률 변화 +11.07%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- 최근 30일 추정 상향 2 / 하향 1, 분석가 3명
+
+**숫자 (관측 2026-12-15 19:52 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 -$0.59 → 30일 전 -$0.09 → 현재 $0.54 (적자→흑자)
+- 주가 2026-09-16 → 2026-12-14: +0.9% (분할 조정 종가, 배당 미조정)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 56%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-19(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
+
+**다음 확인**
+
+- 인수 완료 후 생산량 증가 효과가 가이드라인에 부합하는지 확인한다. (자동 제안)
+
+**출처**
+
+- [FTW analyst estimates (EPS trend)](https://finance.yahoo.com/quote/FTW/analysis) (관측 2026-12-15)
+- [FTW daily closes](https://finance.yahoo.com/quote/FTW/history) (관측 2026-12-15)
+- [FTW company profile](https://finance.yahoo.com/quote/FTW/profile) (관측 2026-12-15)
+- [SEC 8-K EX-99.1 — PRESS RELEASE, DATED NOVEMBER 18, 2026](https://www.sec.gov/Archives/edgar/data/2083125/000121390026121969/ea031282201ex99-1.htm) (제출 2026-11-19)
+- [SEC 8-K EX-99.1 — PRESS RELEASE, DATED NOVEMBER 12, 2026](https://www.sec.gov/Archives/edgar/data/2083125/000121390026119139/ea031195401ex99-1.htm) (제출 2026-11-13)
+- [SEC 8-K EX-99.2 — 2Q 2026 EARNINGS CALL TRANSCRIPT, DATED AUGUST 12, 2026](https://www.sec.gov/Archives/edgar/data/2083125/000121390026089284/ea030206301ex99-2.htm) (제출 2026-08-14)
+
+텔레그램: `/track CAN-C7441C81400C10F2`
+
+### 발굴 후보 · SPCX Space Exploration Technologies Corp.
+CAN-5790099EDC6F3301 · Aerospace & Defense · 미추적
+
+**무엇으로 돈을 버나**
+
+위성 기반 광대역 서비스와 재사용 로켓 설계, 제조, 발사 및 우주 발사 서비스를 제공합니다.
+<small>원문(영문): Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch and development for the development of spacecraft and the provision of launch and mission services</small>
+
+**후보가 된 이유**
+
+- B 5위: 내년 EPS 예상 90일 변화 +128% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
+- 최근 30일 추정 상향 6 / 하향 0, 분석가 36명
+
+**숫자 (관측 2026-12-15 19:52 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.86 → 30일 전 $4.10 → 현재 $4.25 (+128%)
+- 주가 2026-09-16 → 2026-12-14: -2.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -57% (저평가 입증 아님)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 6%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-10-20(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
+
+**다음 확인**
+
+- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+
+**출처**
+
+- [SPCX analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SPCX/analysis) (관측 2026-12-15)
+- [SPCX daily closes](https://finance.yahoo.com/quote/SPCX/history) (관측 2026-12-15)
+- [SPCX company profile](https://finance.yahoo.com/quote/SPCX/profile) (관측 2026-12-15)
+- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) (제출 2026-10-20)
+
+텔레그램: `/track CAN-5790099EDC6F3301`
+
 ### 발굴 후보 · SMCI Super Micro Computer, Inc.
 CAN-5FD7409FDFE8F5EA · Computer Hardware · 미추적
 
@@ -428,10 +428,10 @@ CAN-5FD7409FDFE8F5EA · Computer Hardware · 미추적
 
 **후보가 된 이유**
 
-- A 6위: 이익수익률 변화 +7.64%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 6위: 이익수익률 변화 +7.63%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 17 / 하향 0, 분석가 18명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:13 UTC)**
+**숫자 (관측 2026-12-15 19:42 UTC)**
 
 - 내년 EPS 예상 (2028-06-30 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $5.33 → 30일 전 $5.59 → 현재 $6.95 (+30%)
 - 주가 2026-09-16 → 2026-12-14: -42.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -56% (저평가 입증 아님)
@@ -480,7 +480,7 @@ CAN-A00785AF9CF7E07A · Oil & Gas Equipment & Services · 미추적
 - B 6위: 내년 EPS 예상 90일 변화 +119% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 5 / 하향 2, 분석가 11명
 
-**숫자 (관측 2026-12-15 11:15 UTC)**
+**숫자 (관측 2026-12-15 19:44 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.86 → 30일 전 $3.72 → 현재 $4.07 (+119%)
 - 주가 2026-09-16 → 2026-12-14: -7.4% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -58% (저평가 입증 아님)
@@ -513,51 +513,6 @@ CAN-A00785AF9CF7E07A · Oil & Gas Equipment & Services · 미추적
 
 텔레그램: `/track CAN-A00785AF9CF7E07A`
 
-### 발굴 후보 · FRO Frontline plc
-CAN-7506B6BECE695B39 · Oil & Gas Midstream · 미추적
-
-**무엇으로 돈을 버나**
-
-유조선과 석유제품 운반선을 소유, 운영하며 용선, 매매를 통해 돈을 번다.
-<small>원문(영문): Frontline plc, a shipping company, engages in the ownership and operation of oil and product tankers worldwide. The company owns and operates oil and product tankers, such as very large crude carriers (VLCCs), Suezmax tankers, and LR2/Aframax tankers. As of December 31, 2025, it operated a fleet of 80 vessels, including 41 VLCCs, 21 Suezmax tankers, and 18 LR2/Aframax tankers. The company is also involved in the charter, purchase, and sale of vessels. Frontline plc was founded in 1985 and is based in Limassol, Cyprus.</small>
-
-**후보가 된 이유**
-
-- A 7위: 이익수익률 변화 +6.98%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
-- B 11위: 내년 EPS 예상 90일 변화 +66% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
-- 최근 30일 추정 상향 2 / 하향 1, 분석가 5명, 30일·90일 모두 상향
-
-**숫자 (관측 2026-12-15 11:14 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $4.36 → 30일 전 $6.24 → 현재 $7.26 (+66%)
-- 주가 2026-09-16 → 2026-12-14: -22.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -54% (저평가 입증 아님)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 35%. 채택된 근거 문장의 원문 없음
-최근 120일 공식 발표에서 관련 원문을 확인하지 못했습니다(원문에서 확인 못 함).
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-
-**다음 확인**
-
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
-
-**출처**
-
-- [FRO analyst estimates (EPS trend)](https://finance.yahoo.com/quote/FRO/analysis) (관측 2026-12-15)
-- [FRO daily closes](https://finance.yahoo.com/quote/FRO/history) (관측 2026-12-15)
-- [FRO company profile](https://finance.yahoo.com/quote/FRO/profile) (관측 2026-12-15)
-
-텔레그램: `/track CAN-7506B6BECE695B39`
-
 ### 발굴 후보 · SATL Satellogic Inc.
 CAN-1CA530B11452E8C2 · Aerospace & Defense · 미추적
 
@@ -568,10 +523,10 @@ CAN-1CA530B11452E8C2 · Aerospace & Defense · 미추적
 
 **후보가 된 이유**
 
-- A 8위: 이익수익률 변화 +6.86%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 7위: 이익수익률 변화 +7.21%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 3 / 하향 0, 분석가 5명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:23 UTC)**
+**숫자 (관측 2026-12-15 19:51 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 -$0.03 → 30일 전 $0.11 → 현재 $0.12 (적자→흑자)
 - 주가 2026-09-16 → 2026-12-14: -54.6% (분할 조정 종가, 배당 미조정)
@@ -604,6 +559,51 @@ CAN-1CA530B11452E8C2 · Aerospace & Defense · 미추적
 
 텔레그램: `/track CAN-1CA530B11452E8C2`
 
+### 발굴 후보 · FRO Frontline plc
+CAN-7506B6BECE695B39 · Oil & Gas Midstream · 미추적
+
+**무엇으로 돈을 버나**
+
+유조선과 석유제품 운반선을 소유, 운영하며 용선, 매매를 통해 돈을 번다.
+<small>원문(영문): Frontline plc, a shipping company, engages in the ownership and operation of oil and product tankers worldwide. The company owns and operates oil and product tankers, such as very large crude carriers (VLCCs), Suezmax tankers, and LR2/Aframax tankers. As of December 31, 2025, it operated a fleet of 80 vessels, including 41 VLCCs, 21 Suezmax tankers, and 18 LR2/Aframax tankers. The company is also involved in the charter, purchase, and sale of vessels. Frontline plc was founded in 1985 and is based in Limassol, Cyprus.</small>
+
+**후보가 된 이유**
+
+- A 8위: 이익수익률 변화 +7.02%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- B 11위: 내년 EPS 예상 90일 변화 +66% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
+- 최근 30일 추정 상향 2 / 하향 1, 분석가 5명, 30일·90일 모두 상향
+
+**숫자 (관측 2026-12-15 19:43 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $4.36 → 30일 전 $6.24 → 현재 $7.26 (+66%)
+- 주가 2026-09-16 → 2026-12-14: -22.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -54% (저평가 입증 아님)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 35%. 채택된 근거 문장의 원문 없음
+최근 120일 공식 발표에서 관련 원문을 확인하지 못했습니다(원문에서 확인 못 함).
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+
+**다음 확인**
+
+- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+
+**출처**
+
+- [FRO analyst estimates (EPS trend)](https://finance.yahoo.com/quote/FRO/analysis) (관측 2026-12-15)
+- [FRO daily closes](https://finance.yahoo.com/quote/FRO/history) (관측 2026-12-15)
+- [FRO company profile](https://finance.yahoo.com/quote/FRO/profile) (관측 2026-12-15)
+
+텔레그램: `/track CAN-7506B6BECE695B39`
+
 ### 발굴 후보 · CBRL Cracker Barrel Old Country Store, Inc.
 CAN-DF76D3AD7ADC73CF · Restaurants · 미추적
 
@@ -617,7 +617,7 @@ CAN-DF76D3AD7ADC73CF · Restaurants · 미추적
 - B 8위: 내년 EPS 예상 90일 변화 +78% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 6 / 하향 0, 분석가 8명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:19 UTC)**
+**숫자 (관측 2026-12-15 19:48 UTC)**
 
 - 내년 EPS 예상 (2028-07-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.68 → 30일 전 $2.20 → 현재 $2.99 (+78%)
 - 주가 2026-09-16 → 2026-12-14: +53.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -14% (저평가 입증 아님)
@@ -661,11 +661,11 @@ CAN-CE287F3D97C627F9 · Oil & Gas Midstream · 미추적
 
 **후보가 된 이유**
 
-- A 9위: 이익수익률 변화 +6.61%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 9위: 이익수익률 변화 +6.89%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - B 10위: 내년 EPS 예상 90일 변화 +70% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 7 / 하향 0, 분석가 10명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:12 UTC)**
+**숫자 (관측 2026-12-15 19:41 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.00 → 30일 전 $1.59 → 현재 $1.69 (+70%)
 - 주가 2026-09-16 → 2026-12-14: -28.1% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -58% (저평가 입증 아님)
@@ -715,7 +715,7 @@ CAN-B1B08FCA210F3004 · Medical Instruments & Supplies · 미추적
 - B 9위: 내년 EPS 예상 90일 변화 +70% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 8 / 하향 0, 분석가 12명
 
-**숫자 (관측 2026-12-15 11:15 UTC)**
+**숫자 (관측 2026-12-15 19:44 UTC)**
 
 - 내년 EPS 예상 (2028-04-30 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.65 → 30일 전 $0.69 → 현재 $1.10 (+70%)
 - 주가 2026-09-16 → 2026-12-14: -10.4% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -47% (저평가 입증 아님)
@@ -760,11 +760,11 @@ CAN-28C87560B108D8FC · Electronics & Computer Distribution · 미추적
 
 **후보가 된 이유**
 
-- A 10위: 이익수익률 변화 +5.86%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 10위: 이익수익률 변화 +5.85%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - B 20위: 내년 EPS 예상 90일 변화 +41% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 3 / 하향 0, 분석가 3명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:15 UTC)**
+**숫자 (관측 2026-12-15 19:44 UTC)**
 
 - 내년 EPS 예상 (2028-06-30 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $10.40 → 30일 전 $11.05 → 현재 $14.65 (+41%)
 - 주가 2026-09-16 → 2026-12-14: -21.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -44% (저평가 입증 아님)
@@ -798,6 +798,241 @@ CAN-28C87560B108D8FC · Electronics & Computer Distribution · 미추적
 
 텔레그램: `/track CAN-28C87560B108D8FC`
 
+### 발굴 후보 · CHRD Chord Energy Corporation
+CAN-B50C69675A4DBCEA · Oil & Gas E&P · 미추적
+
+**무엇으로 돈을 버나**
+
+원유, 천연가스, 천연가스액을 탐사, 개발, 생산하여 판매합니다.
+<small>원문(영문): Chord Energy Corporation operates as an independent exploration and production company in the United States. The company engages in the acquisition, exploration, development and production of crude oil, natural gas, and natural gas liquids in the Williston Basin. It sells its products to refiners, marketers, and other purchasers that have access to pipeline and rail facilities. The company was formerly known as Oasis Petroleum Inc. and changed its name to Chord Energy Corporation in July 2022. Chord Energy Corporation was founded in 2007 and is headquartered in Houston, Texas.</small>
+
+**후보가 된 이유**
+
+- A 11위: 이익수익률 변화 +5.81%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- B 19위: 내년 EPS 예상 90일 변화 +45% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
+- 최근 30일 추정 상향 15 / 하향 1, 분석가 18명
+
+**숫자 (관측 2026-12-15 19:44 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $14.75 → 30일 전 $21.25 → 현재 $21.34 (+45%)
+- 주가 2026-09-16 → 2026-12-14: -20.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -45% (저평가 입증 아님)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 1%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
+
+**다음 확인**
+
+- 마르셀루스 자산 양수도가 실제로 계획된 시점에 완료되는지 확인할 것 (자동 제안)
+
+**출처**
+
+- [CHRD analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CHRD/analysis) (관측 2026-12-15)
+- [CHRD daily closes](https://finance.yahoo.com/quote/CHRD/history) (관측 2026-12-15)
+- [CHRD company profile](https://finance.yahoo.com/quote/CHRD/profile) (관측 2026-12-15)
+- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1486159/000148615926000046/chrd-q32026earningsrelease.htm) (제출 2026-11-04)
+
+텔레그램: `/track CAN-B50C69675A4DBCEA`
+
+### 발굴 후보 · DHT DHT Holdings, Inc.
+CAN-FD88AA0D924CF1C8 · Oil & Gas Midstream · 미추적
+
+**무엇으로 돈을 버나**
+
+원유 운반선을 소유, 운영하고 기술 관리 서비스를 제공하여 수익을 창출한다.
+<small>원문(영문): DHT Holdings, Inc., through its subsidiaries, owns and operates crude oil tankers primarily in Monaco, Singapore, Norway, and India. The company also offers technical management services. As of December 15, 2025, it had a fleet of 22 very large crude carriers. The company was incorporated in 2005 and is headquartered in Hamilton, Bermuda.</small>
+
+**후보가 된 이유**
+
+- A 12위: 이익수익률 변화 +5.69%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- 최근 30일 추정 상향 6 / 하향 0, 분석가 6명, 30일·90일 모두 상향
+
+**숫자 (관측 2026-12-15 19:45 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $2.23 → 30일 전 $3.23 → 현재 $3.35 (+50%)
+- 주가 2026-09-16 → 2026-12-14: -13.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -42% (저평가 입증 아님)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 10%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-09(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
+
+**다음 확인**
+
+- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+
+**출처**
+
+- [DHT analyst estimates (EPS trend)](https://finance.yahoo.com/quote/DHT/analysis) (관측 2026-12-15)
+- [DHT daily closes](https://finance.yahoo.com/quote/DHT/history) (관측 2026-12-15)
+- [DHT company profile](https://finance.yahoo.com/quote/DHT/profile) (관측 2026-12-15)
+- [SEC 6-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm) (제출 2026-11-09)
+
+텔레그램: `/track CAN-FD88AA0D924CF1C8`
+
+### 발굴 후보 · CODI Compass Diversified
+CAN-36582E27909720FE · Conglomerates · 미추적
+
+**무엇으로 돈을 버나**
+
+산업 및 브랜드 소비재 기업에 투자하고 인수합병, 기업 재편 등을 통해 수익을 얻는 사모펀드입니다.
+<small>원문(영문): Compass Diversified is a private equity firm specializing in add on acquisitions, buyouts, industry consolidation, recapitalization, late stage, and middle market investments. It seeks to invest in leading industrial or branded consumer companies, textiles, Apparel and Luxury goods, trading companies and distributors, manufacturing, distribution, consumer discretionary, commercial services and supplies, consumer products, capital good, Leisure Product, consumer service, consumer staples, household durables, business services sector, infrastructure healthcare, safety & security, electronic comp</small>
+
+**후보가 된 이유**
+
+- B 12위: 내년 EPS 예상 90일 변화 +62% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
+- 최근 30일 추정 상향 3 / 하향 0, 분석가 4명
+
+**숫자 (관측 2026-12-15 19:49 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.55 → 30일 전 $0.67 → 현재 $0.90 (+62%)
+- 주가 2026-09-16 → 2026-12-14: +22.3% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -25% (저평가 입증 아님)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 66%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
+
+**다음 확인**
+
+- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+
+**출처**
+
+- [CODI analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CODI/analysis) (관측 2026-12-15)
+- [CODI daily closes](https://finance.yahoo.com/quote/CODI/history) (관측 2026-12-15)
+- [CODI company profile](https://finance.yahoo.com/quote/CODI/profile) (관측 2026-12-15)
+- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1345122/000134512626000072/exhibit991earningsreleaseq.htm) (제출 2026-11-04)
+
+텔레그램: `/track CAN-36582E27909720FE`
+
+### 발굴 후보 · SHIP Seanergy Maritime Holdings Corp
+CAN-A863BD6318B26C0F · Marine Shipping · 미추적
+
+**무엇으로 돈을 버나**
+
+대형 화물선을 운영하여 전 세계에 건화물을 바다로 운송하는 사업을 한다.
+<small>원문(영문): Seanergy Maritime Holdings Corp. operates as a Capesize shipping company and engages in the seaborne transportation of dry bulk commodities worldwide. The company operates nineteen vessels, including seventeen Capesize and two Newcastlemax dry bulk vessels, with an aggregate cargo-carrying capacity of approximately 3,463,843 deadweight tons. The company was formerly known as Seanergy Merger Corp. and changed its name to Seanergy Maritime Holdings Corp. in July 2008. Seanergy Maritime Holdings Corp. was incorporated in 2008 and is based in Glyfada, Greece.</small>
+
+**후보가 된 이유**
+
+- A 13위: 이익수익률 변화 +5.60%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- 최근 30일 추정 상향 1 / 하향 0, 분석가 3명
+
+**숫자 (관측 2026-12-15 19:52 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $2.54 → 30일 전 $2.54 → 현재 $3.37 (+32%)
+- 주가 2026-09-16 → 2026-12-14: -18.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -38% (저평가 입증 아님)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 100%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-16(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 최근 30일 상향 수정 1건(분석가 3명): 평균 변화가 한 곳의 수정에서 나왔을 수 있음 — 다른 분석가 추정이 따라오는지 확인
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
+
+**다음 확인**
+
+- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+
+**출처**
+
+- [SHIP analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SHIP/analysis) (관측 2026-12-15)
+- [SHIP daily closes](https://finance.yahoo.com/quote/SHIP/history) (관측 2026-12-15)
+- [SHIP company profile](https://finance.yahoo.com/quote/SHIP/profile) (관측 2026-12-15)
+- [SEC 6-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1448397/000114036126044205/ef20085588_ex99-1.htm) (제출 2026-11-16)
+- [SEC 6-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1448397/000114036126038405/ef20083022_ex99-1.htm) (제출 2026-10-02)
+
+텔레그램: `/track CAN-A863BD6318B26C0F`
+
+### 발굴 후보 · CMBT Cmb.Tech NV
+CAN-DEEE3039EE887F32 · Oil & Gas Midstream · 미추적
+
+**무엇으로 돈을 버나**
+
+저탄소 선박을 설계, 건조, 운영하고 친환경 수소 및 암모니아를 생산, 유통하여 해상 운송 사업을 합니다.
+<small>원문(영문): Cmb.Tech NV engages in marine transportation business in Belgium. It operates through three divisions: Marine, H2 Infra, and H2 Industry. The Marine division designs, builds, owns, and operates various low and zero carbon ships and vessels, such as crew transfer vessels, ferries, commissioning service operations vessels, tugboats, ammonia-powered large bulk carriers, container ships, and chemical and crude oil tankers. The H2 Infra division develops and secures green molecule supplies; and produces and distributes green hydrogen and ammonia. The H2 Industry division provides scalable dual-fuel</small>
+
+**후보가 된 이유**
+
+- B 13위: 내년 EPS 예상 90일 변화 +62% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
+- 최근 30일 추정 상향 2 / 하향 0, 분석가 4명, 30일·90일 모두 상향
+
+**숫자 (관측 2026-12-15 19:44 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.34 → 30일 전 $1.54 → 현재 $2.16 (+62%)
+- 주가 2026-09-16 → 2026-12-14: -10.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -45% (저평가 입증 아님)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 75%. 근거 문장 원문 최신 제출 2026-11-24(최근 30일 시작 이후)
+- [실적] net profit · third quarter of 2026: USD 373.9 million — 회사는 해당 기간에 순이익을 실현했다 — “For the third quarter of 2026, the company realised a net profit of USD 373.9 million or USD 1.29 per share (third quarter 2025: a net profit of 17.3 USD million or USD 0.08 per share attributable to the owners of the company).” ([SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm), 제출 2026-11-24, 기간 third quarter of 2026)
+- [실적 · 기간 미확인] contract backlog: USD 3.1 billion — 회사의 계약 잔고는 안정적이다 — “CMB.TECH’s contract backlog stable at USD 3.1 billion.” ([SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm), 제출 2026-11-24, 기간 unknown)
+- [실적] net profit · third quarter 2025: 17.3 USD million — 회사는 해당 기간에 순이익을 실현했다 — “For the third quarter of 2026, the company realised a net profit of USD 373.9 million or USD 1.29 per share (third quarter 2025: a net profit of 17.3 USD million or USD 0.08 per share attributable to the owners of the company).” ([SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm), 제출 2026-11-24, 기간 third quarter 2025)
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
+
+**다음 확인**
+
+- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+
+**출처**
+
+- [CMBT analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CMBT/analysis) (관측 2026-12-15)
+- [CMBT daily closes](https://finance.yahoo.com/quote/CMBT/history) (관측 2026-12-15)
+- [CMBT company profile](https://finance.yahoo.com/quote/CMBT/profile) (관측 2026-12-15)
+- [SEC 6-K EX-99.1 — p15165084_exh99-1.htm](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm) (제출 2026-11-24)
+
+텔레그램: `/track CAN-DEEE3039EE887F32`
+
 ### 발굴 후보 · AMC AMC Entertainment Holdings, Inc.
 CAN-C4FE27DDC21163EF · Entertainment · 미추적
 
@@ -808,10 +1043,10 @@ CAN-C4FE27DDC21163EF · Entertainment · 미추적
 
 **후보가 된 이유**
 
-- A 11위: 이익수익률 변화 +5.75%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 14위: 이익수익률 변화 +5.60%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 1 / 하향 0, 분석가 3명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:17 UTC)**
+**숫자 (관측 2026-12-15 19:46 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 -$0.12 → 30일 전 $0.08 → 현재 $0.09 (적자→흑자)
 - 주가 2026-09-16 → 2026-12-14: +40.6% (분할 조정 종가, 배당 미조정)
@@ -848,241 +1083,6 @@ CAN-C4FE27DDC21163EF · Entertainment · 미추적
 
 텔레그램: `/track CAN-C4FE27DDC21163EF`
 
-### 발굴 후보 · CHRD Chord Energy Corporation
-CAN-B50C69675A4DBCEA · Oil & Gas E&P · 미추적
-
-**무엇으로 돈을 버나**
-
-원유, 천연가스, 천연가스액을 탐사, 개발, 생산하여 판매합니다.
-<small>원문(영문): Chord Energy Corporation operates as an independent exploration and production company in the United States. The company engages in the acquisition, exploration, development and production of crude oil, natural gas, and natural gas liquids in the Williston Basin. It sells its products to refiners, marketers, and other purchasers that have access to pipeline and rail facilities. The company was formerly known as Oasis Petroleum Inc. and changed its name to Chord Energy Corporation in July 2022. Chord Energy Corporation was founded in 2007 and is headquartered in Houston, Texas.</small>
-
-**후보가 된 이유**
-
-- A 12위: 이익수익률 변화 +5.64%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
-- B 19위: 내년 EPS 예상 90일 변화 +45% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
-- 최근 30일 추정 상향 15 / 하향 1, 분석가 18명
-
-**숫자 (관측 2026-12-15 11:15 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $14.77 → 30일 전 $21.00 → 현재 $21.35 (+45%)
-- 주가 2026-09-16 → 2026-12-14: -20.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -45% (저평가 입증 아님)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 5%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
-원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
-
-**다음 확인**
-
-- 마르셀루스 자산 양수도가 실제로 계획된 시점에 완료되는지 확인할 것 (자동 제안)
-
-**출처**
-
-- [CHRD analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CHRD/analysis) (관측 2026-12-15)
-- [CHRD daily closes](https://finance.yahoo.com/quote/CHRD/history) (관측 2026-12-15)
-- [CHRD company profile](https://finance.yahoo.com/quote/CHRD/profile) (관측 2026-12-15)
-- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1486159/000148615926000046/chrd-q32026earningsrelease.htm) (제출 2026-11-04)
-
-텔레그램: `/track CAN-B50C69675A4DBCEA`
-
-### 발굴 후보 · CODI Compass Diversified
-CAN-36582E27909720FE · Conglomerates · 미추적
-
-**무엇으로 돈을 버나**
-
-산업 및 브랜드 소비재 기업에 투자하고 인수합병, 기업 재편 등을 통해 수익을 얻는 사모펀드입니다.
-<small>원문(영문): Compass Diversified is a private equity firm specializing in add on acquisitions, buyouts, industry consolidation, recapitalization, late stage, and middle market investments. It seeks to invest in leading industrial or branded consumer companies, textiles, Apparel and Luxury goods, trading companies and distributors, manufacturing, distribution, consumer discretionary, commercial services and supplies, consumer products, capital good, Leisure Product, consumer service, consumer staples, household durables, business services sector, infrastructure healthcare, safety & security, electronic comp</small>
-
-**후보가 된 이유**
-
-- B 12위: 내년 EPS 예상 90일 변화 +62% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
-- 최근 30일 추정 상향 3 / 하향 0, 분석가 4명
-
-**숫자 (관측 2026-12-15 11:20 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.55 → 30일 전 $0.67 → 현재 $0.90 (+62%)
-- 주가 2026-09-16 → 2026-12-14: +22.3% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -25% (저평가 입증 아님)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 66%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
-원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
-
-**다음 확인**
-
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
-
-**출처**
-
-- [CODI analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CODI/analysis) (관측 2026-12-15)
-- [CODI daily closes](https://finance.yahoo.com/quote/CODI/history) (관측 2026-12-15)
-- [CODI company profile](https://finance.yahoo.com/quote/CODI/profile) (관측 2026-12-15)
-- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1345122/000134512626000072/exhibit991earningsreleaseq.htm) (제출 2026-11-04)
-
-텔레그램: `/track CAN-36582E27909720FE`
-
-### 발굴 후보 · DHT DHT Holdings, Inc.
-CAN-FD88AA0D924CF1C8 · Oil & Gas Midstream · 미추적
-
-**무엇으로 돈을 버나**
-
-원유 운반선을 소유, 운영하고 기술 관리 서비스를 제공하여 수익을 창출한다.
-<small>원문(영문): DHT Holdings, Inc., through its subsidiaries, owns and operates crude oil tankers primarily in Monaco, Singapore, Norway, and India. The company also offers technical management services. As of December 15, 2025, it had a fleet of 22 very large crude carriers. The company was incorporated in 2005 and is headquartered in Hamilton, Bermuda.</small>
-
-**후보가 된 이유**
-
-- A 13위: 이익수익률 변화 +5.59%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
-- 최근 30일 추정 상향 6 / 하향 0, 분석가 6명, 30일·90일 모두 상향
-
-**숫자 (관측 2026-12-15 11:16 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $2.23 → 30일 전 $3.23 → 현재 $3.35 (+50%)
-- 주가 2026-09-16 → 2026-12-14: -13.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -42% (저평가 입증 아님)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 10%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-09(채택 근거 없음)
-원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
-
-**다음 확인**
-
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
-
-**출처**
-
-- [DHT analyst estimates (EPS trend)](https://finance.yahoo.com/quote/DHT/analysis) (관측 2026-12-15)
-- [DHT daily closes](https://finance.yahoo.com/quote/DHT/history) (관측 2026-12-15)
-- [DHT company profile](https://finance.yahoo.com/quote/DHT/profile) (관측 2026-12-15)
-- [SEC 6-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm) (제출 2026-11-09)
-
-텔레그램: `/track CAN-FD88AA0D924CF1C8`
-
-### 발굴 후보 · CMBT Cmb.Tech NV
-CAN-DEEE3039EE887F32 · Oil & Gas Midstream · 미추적
-
-**무엇으로 돈을 버나**
-
-저탄소 선박을 설계, 건조, 운영하고 친환경 수소 및 암모니아를 생산, 유통하여 해상 운송 사업을 합니다.
-<small>원문(영문): Cmb.Tech NV engages in marine transportation business in Belgium. It operates through three divisions: Marine, H2 Infra, and H2 Industry. The Marine division designs, builds, owns, and operates various low and zero carbon ships and vessels, such as crew transfer vessels, ferries, commissioning service operations vessels, tugboats, ammonia-powered large bulk carriers, container ships, and chemical and crude oil tankers. The H2 Infra division develops and secures green molecule supplies; and produces and distributes green hydrogen and ammonia. The H2 Industry division provides scalable dual-fuel</small>
-
-**후보가 된 이유**
-
-- B 13위: 내년 EPS 예상 90일 변화 +62% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
-- 최근 30일 추정 상향 2 / 하향 0, 분석가 4명, 30일·90일 모두 상향
-
-**숫자 (관측 2026-12-15 11:15 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.34 → 30일 전 $1.54 → 현재 $2.16 (+62%)
-- 주가 2026-09-16 → 2026-12-14: -10.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -45% (저평가 입증 아님)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 75%. 근거 문장 원문 최신 제출 2026-11-24(최근 30일 시작 이후)
-- [실적] net profit · third quarter of 2026: USD 373.9 million — 회사는 해당 기간에 순이익을 실현했다 — “For the third quarter of 2026, the company realised a net profit of USD 373.9 million or USD 1.29 per share (third quarter 2025: a net profit of 17.3 USD million or USD 0.08 per share attributable to the owners of the company).” ([SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm), 제출 2026-11-24, 기간 third quarter of 2026)
-- [실적 · 기간 미확인] contract backlog: USD 3.1 billion — 회사의 계약 잔고는 안정적이다 — “CMB.TECH’s contract backlog stable at USD 3.1 billion.” ([SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm), 제출 2026-11-24, 기간 unknown)
-- [실적] net profit · third quarter 2025: 17.3 USD million — 회사는 해당 기간에 순이익을 실현했다 — “For the third quarter of 2026, the company realised a net profit of USD 373.9 million or USD 1.29 per share (third quarter 2025: a net profit of 17.3 USD million or USD 0.08 per share attributable to the owners of the company).” ([SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm), 제출 2026-11-24, 기간 third quarter 2025)
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
-
-**다음 확인**
-
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
-
-**출처**
-
-- [CMBT analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CMBT/analysis) (관측 2026-12-15)
-- [CMBT daily closes](https://finance.yahoo.com/quote/CMBT/history) (관측 2026-12-15)
-- [CMBT company profile](https://finance.yahoo.com/quote/CMBT/profile) (관측 2026-12-15)
-- [SEC 6-K EX-99.1 — p15165084_exh99-1.htm](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm) (제출 2026-11-24)
-
-텔레그램: `/track CAN-DEEE3039EE887F32`
-
-### 발굴 후보 · SHIP Seanergy Maritime Holdings Corp
-CAN-A863BD6318B26C0F · Marine Shipping · 미추적
-
-**무엇으로 돈을 버나**
-
-대형 화물선을 운영하여 전 세계에 건화물을 바다로 운송하는 사업을 한다.
-<small>원문(영문): Seanergy Maritime Holdings Corp. operates as a Capesize shipping company and engages in the seaborne transportation of dry bulk commodities worldwide. The company operates nineteen vessels, including seventeen Capesize and two Newcastlemax dry bulk vessels, with an aggregate cargo-carrying capacity of approximately 3,463,843 deadweight tons. The company was formerly known as Seanergy Merger Corp. and changed its name to Seanergy Maritime Holdings Corp. in July 2008. Seanergy Maritime Holdings Corp. was incorporated in 2008 and is based in Glyfada, Greece.</small>
-
-**후보가 된 이유**
-
-- A 14위: 이익수익률 변화 +5.53%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
-- 최근 30일 추정 상향 1 / 하향 0, 분석가 3명
-
-**숫자 (관측 2026-12-15 11:23 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $2.54 → 30일 전 $2.54 → 현재 $3.37 (+32%)
-- 주가 2026-09-16 → 2026-12-14: -18.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -38% (저평가 입증 아님)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 100%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-16(채택 근거 없음)
-원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 최근 30일 상향 수정 1건(분석가 3명): 평균 변화가 한 곳의 수정에서 나왔을 수 있음 — 다른 분석가 추정이 따라오는지 확인
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
-
-**다음 확인**
-
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
-
-**출처**
-
-- [SHIP analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SHIP/analysis) (관측 2026-12-15)
-- [SHIP daily closes](https://finance.yahoo.com/quote/SHIP/history) (관측 2026-12-15)
-- [SHIP company profile](https://finance.yahoo.com/quote/SHIP/profile) (관측 2026-12-15)
-- [SEC 6-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1448397/000114036126044205/ef20085588_ex99-1.htm) (제출 2026-11-16)
-- [SEC 6-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1448397/000114036126038405/ef20083022_ex99-1.htm) (제출 2026-10-02)
-
-텔레그램: `/track CAN-A863BD6318B26C0F`
-
 ### 발굴 후보 · GPRE Green Plains Inc.
 CAN-5289D6512C83E305 · Chemicals · 미추적
 
@@ -1093,10 +1093,10 @@ CAN-5289D6512C83E305 · Chemicals · 미추적
 
 **후보가 된 이유**
 
-- A 15위: 이익수익률 변화 +5.02%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 15위: 이익수익률 변화 +4.97%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 2 / 하향 1, 분석가 5명
 
-**숫자 (관측 2026-12-15 11:21 UTC)**
+**숫자 (관측 2026-12-15 19:49 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.68 → 30일 전 $2.30 → 현재 $2.30 (+37%)
 - 주가 2026-09-16 → 2026-12-14: -18.3% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -40% (저평가 입증 아님)
@@ -1144,7 +1144,7 @@ CAN-2623D25A1D98BE0B · Software - Application · 미추적
 - B 15위: 내년 EPS 예상 90일 변화 +51% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 15 / 하향 0, 분석가 19명
 
-**숫자 (관측 2026-12-15 11:12 UTC)**
+**숫자 (관측 2026-12-15 19:41 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.74 → 30일 전 $2.53 → 현재 $2.62 (+51%)
 - 주가 2026-09-16 → 2026-12-14: +17.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -22% (저평가 입증 아님)
@@ -1177,6 +1177,101 @@ CAN-2623D25A1D98BE0B · Software - Application · 미추적
 
 텔레그램: `/track CAN-2623D25A1D98BE0B`
 
+### 발굴 후보 · BUR Burford Capital Limited
+CAN-719D0BAE3BE38043 · Asset Management · 미추적
+
+**무엇으로 돈을 버나**
+
+법률 분쟁에 필요한 자금을 제공하고 관련 서비스를 판매하여 수익을 얻습니다.
+<small>원문(영문): Burford Capital Limited provides legal finance products and services worldwide. The company operates in two segments, Principal Finance, and Asset Management and Other Services. The Principal Finance segment provides capital against the underlying value of high-value single or multiple litigation and arbitration matters at any stage of the process from before filing to after a final judgment has been entered; and to a law firm that has agreed to take a case on a contingent fee or alternative fee basis, as well as directly to the client. This segment also offers legal risk management and advers</small>
+
+**후보가 된 이유**
+
+- A 16위: 이익수익률 변화 +4.88%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- 최근 30일 추정 상향 1 / 하향 0, 분석가 3명
+
+**숫자 (관측 2026-12-15 19:50 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.54 → 30일 전 $0.53 → 현재 $0.69 (+28%)
+- 주가 2026-09-16 → 2026-12-14: -15.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -34% (저평가 입증 아님)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 최근 30일(2026-11-15 이후) 순변화가 90일 전체보다 큼(30일 전 값이 90일 전보다 낮았음). 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 최근 30일 상향 수정 1건(분석가 3명): 평균 변화가 한 곳의 수정에서 나왔을 수 있음 — 다른 분석가 추정이 따라오는지 확인
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
+
+**다음 확인**
+
+- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+
+**출처**
+
+- [BUR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/BUR/analysis) (관측 2026-12-15)
+- [BUR daily closes](https://finance.yahoo.com/quote/BUR/history) (관측 2026-12-15)
+- [BUR company profile](https://finance.yahoo.com/quote/BUR/profile) (관측 2026-12-15)
+- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1714174/000171417426000111/bur-20261104xex991.htm) (제출 2026-11-04)
+- [SEC 10-Q 10-Q](https://www.sec.gov/Archives/edgar/data/1714174/000171417426000112/bur-20260930.htm) (제출 2026-11-04)
+
+텔레그램: `/track CAN-719D0BAE3BE38043`
+
+### 발굴 후보 · CLMT Calumet, Inc.
+CAN-04067A837420C872 · Specialty Chemicals · 미추적
+
+**무엇으로 돈을 버나**
+
+특수 브랜드 제품과 재생 연료를 제조, 판매하여 수익을 창출합니다.
+<small>원문(영문): Calumet, Inc. manufactures, formulates, and markets a slate of specialty branded products and renewable fuels in North America and internationally. It operates through Specialty Products and Solutions; Performance Brands; and Montana/Renewables segments. The Specialty Products and Solutions segment manufactures and markets various solvents, waxes, customized lubricating oils, white oils, petrolatums, gels, esters, and other products. The Montana/Renewables segment processes geographically advantaged renewable feedstocks into renewable diesel, aviation fuel, and renewable naphtha. This segment</small>
+
+**후보가 된 이유**
+
+- B 16위: 내년 EPS 예상 90일 변화 +50% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
+- A 19위: 이익수익률 변화 +4.25%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- 최근 30일 추정 상향 3 / 하향 2, 분석가 6명
+
+**숫자 (관측 2026-12-15 19:47 UTC)**
+
+- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $2.19 → 30일 전 $2.91 → 현재 $3.28 (+50%)
+- 주가 2026-09-16 → 2026-12-14: -54.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -70% (저평가 입증 아님)
+
+**공식 발표에서 확인한 변화 (자동 정리·미검토)**
+
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 34%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-06(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
+
+**사람이 확인한 사업 근거**
+
+아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
+
+**미확인 · 반증**
+
+- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
+- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
+
+**다음 확인**
+
+- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+
+**출처**
+
+- [CLMT analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CLMT/analysis) (관측 2026-12-15)
+- [CLMT daily closes](https://finance.yahoo.com/quote/CLMT/history) (관측 2026-12-15)
+- [CLMT company profile](https://finance.yahoo.com/quote/CLMT/profile) (관측 2026-12-15)
+- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2013745/000201374526000032/clmt-20260930xex991.htm) (제출 2026-11-06)
+
+텔레그램: `/track CAN-04067A837420C872`
+
 ### 발굴 후보 · NMM Navios Maritime Partners L.P.
 CAN-029DB18061B03227 · Marine Shipping · 미추적
 
@@ -1187,10 +1282,10 @@ CAN-029DB18061B03227 · Marine Shipping · 미추적
 
 **후보가 된 이유**
 
-- A 16위: 이익수익률 변화 +4.97%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 17위: 이익수익률 변화 +4.83%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 1 / 하향 0, 분석가 3명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:18 UTC)**
+**숫자 (관측 2026-12-15 19:46 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $17.40 → 30일 전 $19.37 → 현재 $21.48 (+24%)
 - 주가 2026-09-16 → 2026-12-14: -11.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -28% (저평가 입증 아님)
@@ -1228,101 +1323,6 @@ CAN-029DB18061B03227 · Marine Shipping · 미추적
 
 텔레그램: `/track CAN-029DB18061B03227`
 
-### 발굴 후보 · CLMT Calumet, Inc.
-CAN-04067A837420C872 · Specialty Chemicals · 미추적
-
-**무엇으로 돈을 버나**
-
-특수 브랜드 제품과 재생 연료를 제조, 판매하여 수익을 창출합니다.
-<small>원문(영문): Calumet, Inc. manufactures, formulates, and markets a slate of specialty branded products and renewable fuels in North America and internationally. It operates through Specialty Products and Solutions; Performance Brands; and Montana/Renewables segments. The Specialty Products and Solutions segment manufactures and markets various solvents, waxes, customized lubricating oils, white oils, petrolatums, gels, esters, and other products. The Montana/Renewables segment processes geographically advantaged renewable feedstocks into renewable diesel, aviation fuel, and renewable naphtha. This segment</small>
-
-**후보가 된 이유**
-
-- B 16위: 내년 EPS 예상 90일 변화 +50% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
-- A 20위: 이익수익률 변화 +4.18%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
-- 최근 30일 추정 상향 3 / 하향 2, 분석가 6명
-
-**숫자 (관측 2026-12-15 11:18 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $2.19 → 30일 전 $2.91 → 현재 $3.28 (+50%)
-- 주가 2026-09-16 → 2026-12-14: -54.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -70% (저평가 입증 아님)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-15 이후) 몫 34%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-06(채택 근거 없음)
-원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
-
-**다음 확인**
-
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
-
-**출처**
-
-- [CLMT analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CLMT/analysis) (관측 2026-12-15)
-- [CLMT daily closes](https://finance.yahoo.com/quote/CLMT/history) (관측 2026-12-15)
-- [CLMT company profile](https://finance.yahoo.com/quote/CLMT/profile) (관측 2026-12-15)
-- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2013745/000201374526000032/clmt-20260930xex991.htm) (제출 2026-11-06)
-
-텔레그램: `/track CAN-04067A837420C872`
-
-### 발굴 후보 · BUR Burford Capital Limited
-CAN-719D0BAE3BE38043 · Asset Management · 미추적
-
-**무엇으로 돈을 버나**
-
-법률 분쟁에 필요한 자금을 제공하고 관련 서비스를 판매하여 수익을 얻습니다.
-<small>원문(영문): Burford Capital Limited provides legal finance products and services worldwide. The company operates in two segments, Principal Finance, and Asset Management and Other Services. The Principal Finance segment provides capital against the underlying value of high-value single or multiple litigation and arbitration matters at any stage of the process from before filing to after a final judgment has been entered; and to a law firm that has agreed to take a case on a contingent fee or alternative fee basis, as well as directly to the client. This segment also offers legal risk management and advers</small>
-
-**후보가 된 이유**
-
-- A 17위: 이익수익률 변화 +4.62%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
-- 최근 30일 추정 상향 1 / 하향 0, 분석가 3명
-
-**숫자 (관측 2026-12-15 11:21 UTC)**
-
-- 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.54 → 30일 전 $0.53 → 현재 $0.69 (+28%)
-- 주가 2026-09-16 → 2026-12-14: -15.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -34% (저평가 입증 아님)
-
-**공식 발표에서 확인한 변화 (자동 정리·미검토)**
-
-- 상향 시기: 최근 30일(2026-11-15 이후) 순변화가 90일 전체보다 큼(30일 전 값이 90일 전보다 낮았음). 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
-원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
-
-**사람이 확인한 사업 근거**
-
-아직 없음. EPS 예상 상향이 왜 생겼는지 원문으로 확인하지 않았습니다.
-
-**미확인 · 반증**
-
-- 최근 30일 상향 수정 1건(분석가 3명): 평균 변화가 한 곳의 수정에서 나왔을 수 있음 — 다른 분석가 추정이 따라오는지 확인
-- 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
-- 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
-
-**다음 확인**
-
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
-
-**출처**
-
-- [BUR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/BUR/analysis) (관측 2026-12-15)
-- [BUR daily closes](https://finance.yahoo.com/quote/BUR/history) (관측 2026-12-15)
-- [BUR company profile](https://finance.yahoo.com/quote/BUR/profile) (관측 2026-12-15)
-- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1714174/000171417426000111/bur-20261104xex991.htm) (제출 2026-11-04)
-- [SEC 10-Q 10-Q](https://www.sec.gov/Archives/edgar/data/1714174/000171417426000112/bur-20260930.htm) (제출 2026-11-04)
-
-텔레그램: `/track CAN-719D0BAE3BE38043`
-
 ### 발굴 후보 · CBRS Cerebras Systems Inc.
 CAN-B34795936AC4EF8E · Semiconductors · 미추적
 
@@ -1336,7 +1336,7 @@ AI 컴퓨팅 플랫폼과 독점 시스템, 소프트웨어를 설계 및 제조
 - B 17위: 내년 EPS 예상 90일 변화 +47% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 9 / 하향 0, 분석가 11명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:12 UTC)**
+**숫자 (관측 2026-12-15 19:41 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.27 → 30일 전 $1.28 → 현재 $1.87 (+47%)
 - 주가 2026-09-16 → 2026-12-14: -46.4% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -64% (저평가 입증 아님)
@@ -1381,10 +1381,10 @@ CAN-6791FD80ACF947E8 · Specialty Chemicals · 미추적
 
 **후보가 된 이유**
 
-- A 18위: 이익수익률 변화 +4.54%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
+- A 18위: 이익수익률 변화 +4.62%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 1 / 하향 0, 분석가 4명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:23 UTC)**
+**숫자 (관측 2026-12-15 19:51 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 -$0.18 → 30일 전 -$0.15 → 현재 $0.02 (적자→흑자)
 - 주가 2026-09-16 → 2026-12-14: -13.4% (분할 조정 종가, 배당 미조정)
@@ -1431,7 +1431,7 @@ CAN-E460E34B1D8B66CE · Oil & Gas Drilling · 미추적
 - B 18위: 내년 EPS 예상 90일 변화 +45% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 2 / 하향 0, 분석가 3명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-15 11:20 UTC)**
+**숫자 (관측 2026-12-15 19:49 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $3.61 → 30일 전 $4.00 → 현재 $5.24 (+45%)
 - 주가 2026-09-16 → 2026-12-14: -18.1% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -44% (저평가 입증 아님)
@@ -1489,12 +1489,12 @@ CAN-E460E34B1D8B66CE · Oil & Gas Drilling · 미추적
 |MU|`CAN-43EA86A18E5096A9`|2026-11-23|최신 관측에서 스크린 조건 미충족|
 |MPC|`CAN-77F79A3B05ABB893`|2026-11-21|최신 관측에서 스크린 조건 미충족|
 |DEC|`CAN-1F6D82ED5782C3F5`|2026-11-16|최신 관측에서 스크린 조건 미충족|
-|SMTC|`CAN-782282A0C20A29F1`|2026-11-16|스크린 조건은 통과했지만 A·B 상위 목록 밖|
+|SMTC|`CAN-782282A0C20A29F1`|2026-11-16|최신 관측에서 스크린 조건 미충족|
 |TALO|`CAN-ABBBE42278126D28`|2026-11-14|최신 관측에서 스크린 조건 미충족|
 |BLTE|`CAN-3D7A7E3B7BFBE2CE`|2026-11-14|최신 관측에서 스크린 조건 미충족|
 |PBF|`CAN-82719B27698E3C22`|2026-11-14|최신 관측에서 스크린 조건 미충족|
 |UCTT|`CAN-4BD491C8D3F1EC4F`|2026-11-13|스크린 조건은 통과했지만 A·B 상위 목록 밖|
-|TNK|`CAN-E95987D989EF1145`|2026-11-13|최신 관측에서 스크린 조건 미충족|
+|TNK|`CAN-E95987D989EF1145`|2026-11-13|스크린 조건은 통과했지만 A·B 상위 목록 밖|
 |CMRC|`CAN-8D0129B58E252637`|2026-11-12|최신 관측에서 EPS 자료 없음 또는 조회 대상 제외|
 |BP|`CAN-ECB2C73CA19DA4AB`|2026-11-12|스크린 조건은 통과했지만 A·B 상위 목록 밖|
 |SPT|`CAN-E87900AEFDDE7B07`|2026-11-10|스크린 조건은 통과했지만 A·B 상위 목록 밖|

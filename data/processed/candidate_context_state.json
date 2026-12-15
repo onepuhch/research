@@ -2277,11 +2277,11 @@
         "exchange": "Nasdaq",
         "name": "Space Exploration Technologies Corp.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "0ee6d8ecd9370f768c950d7c5da6b59457edff349d479245e23155d202744e97",
+        "mapping_observed_at": "2026-12-15T11:10:28+00:00"
       },
-      "attempted_at": "2026-12-11T15:04:18+00:00",
-      "eps_key": "2027-12-31|4.32953",
+      "attempted_at": "2026-12-15T19:53:08+00:00",
+      "eps_key": "2027-12-31|4.24953",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-BFAB16DB26870547"
@@ -2311,7 +2311,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-18T15:04:18+00:00",
+      "next_eligible_at": "2026-12-22T19:53:08+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-3FAB95DCD0644814",
       "context_input_sha": "3fab95dcd0644814caef0cd764feb56369d5913858283a03ca8caf37e1a5923f"
@@ -3424,11 +3424,11 @@
         "exchange": "Nasdaq",
         "name": "Chord Energy Corporation",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "0ee6d8ecd9370f768c950d7c5da6b59457edff349d479245e23155d202744e97",
+        "mapping_observed_at": "2026-12-15T11:10:28+00:00"
       },
-      "attempted_at": "2026-12-13T05:12:06+00:00",
-      "eps_key": "2027-12-31|21.34772",
+      "attempted_at": "2026-12-15T19:53:08+00:00",
+      "eps_key": "2027-12-31|21.34327",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-404CEDBB488F070B"
@@ -3469,7 +3469,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-20T05:12:06+00:00",
+      "next_eligible_at": "2026-12-22T19:53:08+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-62E2124EC4D24DE2",
       "context_input_sha": "62e2124ec4d24de27695b20c243a4bc206add3a373289906b57c9b92291dea97"
@@ -3966,8 +3966,8 @@
         "mapping_sha256": "0ee6d8ecd9370f768c950d7c5da6b59457edff349d479245e23155d202744e97",
         "mapping_observed_at": "2026-12-15T11:10:28+00:00"
       },
-      "attempted_at": "2026-12-15T11:24:22+00:00",
-      "eps_key": "2027-12-31|1.40082",
+      "attempted_at": "2026-12-15T19:53:08+00:00",
+      "eps_key": "2027-12-31|1.40928",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-F24541E925C9A104"
@@ -4026,7 +4026,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-22T11:24:22+00:00",
+      "next_eligible_at": "2026-12-22T19:53:08+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-835362EEDB8D2239",
       "context_input_sha": "835362eedb8d2239f229fa996404081a0c6baa2e4d300a87c91952589ad065cc"
@@ -6089,6 +6089,10 @@
       "http_attempts": 18
     },
     "2026-12-15": {
+      "companies": 3,
+      "http_attempts": 10
+    },
+    "2026-12-16": {
       "companies": 3,
       "http_attempts": 10
     }

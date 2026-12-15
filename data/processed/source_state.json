@@ -23192,7 +23192,7 @@
     "processed_run": "49069124051-1"
   },
   "0000730263-26-000038": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23203,21 +23203,66 @@
       "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/thoq1fy27-qa.htm",
       "published_at": "2026-12-08",
-      "raw_text": "THOR INDUSTRIES INC (THO) (CIK 0000730263) EX-99.3 2026-12-08. We have received extremely positive feedback and strong order intake for these refreshed units and expect incremental market share recovery as these units are fully absorbed into the market and strategic initiatives within Keystone progress. We continuously monitor dealer health as we assess dealer inventory levels, order intake and backlog. Independent dealers have behaved cautiously throughout the calendar year, with order intake and dealer inventory levels continuing that trend in the fall as we approach the seasonally slower winter months. EX-99.3 4 thoq1fy27-qa.htm EX-99.3 Document FIRST QUARTER FISCAL 2027 INVESTOR QUESTIONS & ANSWERS December 8, 2026 Forward-Looking Statements Reference is made to the forward-looking statements disclosure provided at the end of this document. Financial Highlights ($ in thousands, except for per share data) Three Months Ended October 31, Change 2026 2025 Net Sales $ 2,125,905 $ 2,389,123 (11.0) % Gross Profit $ 249,300 $ 320,974 (22.3) % Gross Profit Margin % 11.7% 13.4% (170) bps Net Income Attributable to THOR $ 1,440 $ 21,669 (93.4) % Diluted Earnings Per Share $ 0.03 $ 0.41 (92.7) % EBITDA (1) $ 86,739 $ 111,052 (21.9) % Adjusted EBITDA (1) $ 85,967 $ 134,517 (36.1) % (1) See reconciliation of non-GAAP measures to the most directly comparable GAAP financial measures included in this document Quick Reference to Contents Q&A Market Update & Outlook 2 Operations Update 5 Financial Update 6 Segment Data Summary of Key Quarterly Segment Data – North American Towable RVs 10 Summary of Key Quarterly Segment Data – North American Motorized RVs 11 Summary of Key Quarterly Segment Data – European RVs 12 Summary of Key Quarterly Segment Data – Supply 13 Non-GAAP Reconciliations 14 Forward-Looking Statements 15 Q&A MARKET UPDATE & OUTLOOK 1. THOR’s North American Towable retail market share continued to decline for the nine months ended September 30, 2026 while the North A"
+      "raw_text": "THOR INDUSTRIES INC (THO) (CIK 0000730263) EX-99.3 2026-12-08. We have received extremely positive feedback and strong order intake for these refreshed units and expect incremental market share recovery as these units are fully absorbed into the market and strategic initiatives within Keystone progress. We continuously monitor dealer health as we assess dealer inventory levels, order intake and backlog. Independent dealers have behaved cautiously throughout the calendar year, with order intake and dealer inventory levels continuing that trend in the fall as we approach the seasonally slower winter months. EX-99.3 4 thoq1fy27-qa.htm EX-99.3 Document FIRST QUARTER FISCAL 2027 INVESTOR QUESTIONS & ANSWERS December 8, 2026 Forward-Looking Statements Reference is made to the forward-looking statements disclosure provided at the end of this document. Financial Highlights ($ in thousands, except for per share data) Three Months Ended October 31, Change 2026 2025 Net Sales $ 2,125,905 $ 2,389,123 (11.0) % Gross Profit $ 249,300 $ 320,974 (22.3) % Gross Profit Margin % 11.7% 13.4% (170) bps Net Income Attributable to THOR $ 1,440 $ 21,669 (93.4) % Diluted Earnings Per Share $ 0.03 $ 0.41 (92.7) % EBITDA (1) $ 86,739 $ 111,052 (21.9) % Adjusted EBITDA (1) $ 85,967 $ 134,517 (36.1) % (1) See reconciliation of non-GAAP measures to the most directly comparable GAAP financial measures included in this document Quick Reference to Contents Q&A Market Update & Outlook 2 Operations Update 5 Financial Update 6 Segment Data Summary of Key Quarterly Segment Data – North American Towable RVs 10 Summary of Key Quarterly Segment Data – North American Motorized RVs 11 Summary of Key Quarterly Segment Data – European RVs 12 Summary of Key Quarterly Segment Data – Supply 13 Non-GAAP Reconciliations 14 Forward-Looking Statements 15 Q&A MARKET UPDATE & OUTLOOK 1. THOR’s North American Towable retail market share continued to decline for the nine months ended September 30, 2026 while the North A",
+      "_model_response": {
+        "evidence_quote": "We have received extremely positive feedback and strong order intake for these refreshed units and expect incremental market share recovery as these units are fully absorbed into the market and strategic initiatives within Keystone progress. We continuously monitor dealer health as we assess dealer inventory levels, order intake and backlog. Independent dealers have behaved cautiously throughout the calendar year, with order intake and dealer inventory levels continuing that trend in the fall as we approach the seasonally slower winter months.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "realized",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "전체적인 매출 및 순이익이 전년 동기 대비 크게 감소하였고(순이익 93.4% 급감), 딜러들의 보수적 태도와 시장 점유율 하락 등 실적 부진 및 엇갈린 신호가 혼재되어 구체적인 조기 투자 발굴 신호로 보기에 미흡함.",
+        "subject": "THOR INDUSTRIES INC",
+        "theme": "RV(레저용 차량)",
+        "signal_type": "수주/백로그",
+        "what_happened": "토르 인더스트리스는 2027 회계연도 1분기 실적 발표에서 매출과 순이익이 전년 대비 감소했으나, 신제품에 대한 긍정적인 반응과 수주 유입이 있었다고 밝혔다.",
+        "why_it_matters": "RV 시장의 수요 둔화와 딜러들의 보수적인 재고 관리 기조 속에서도 신제품에 대한 반응을 모니터링해야 하는 구간이기 때문이다.",
+        "what_to_watch": [
+          "딜러 재고 수준",
+          "북미 지역 RV 시장 점유율 회복 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "백로그(Backlog): 기업이 받은 주문 중에서 아직 고객에게 인도되지 않아 매출로 인식되지 않은 수주 잔고."
+      },
+      "_reject_reason": "전체적인 매출 및 순이익이 전년 동기 대비 크게 감소하였고(순이익 93.4% 급감), 딜러들의 보수적 태도와 시장 점유율 하락 등 실적 부진 및 엇갈린 신호가 혼재되어 구체적인 조기 투자 발굴 신호로 보기에 미흡함."
     },
     "content_hash": "40de2ba0c42a2f0aaedd44992b045fe608ef4a6459a57fb5c117f2c8da8bb22c",
     "prompt_version": "research-v2-20260906",
-    "attempts": 4,
-    "updated_at": "2026-12-15T14:10:30+00:00",
-    "reason": "provider_overloaded",
+    "attempts": 5,
+    "updated_at": "2026-12-15T19:38:46+00:00",
+    "reason": "전체적인 매출 및 순이익이 전년 동기 대비 크게 감소하였고(순이익 93.4% 급감), 딜러들의 보수적 태도와 시장 점유율 하락 등 실적 부진 및 엇갈린 신호가 혼재되어 구체적인 조기 투자 발굴 신호로 보기에 미흡함.",
     "http_status": 503,
     "next_retry_at": "2026-12-14T14:56:51+00:00",
-    "failure_class": "unserved",
-    "failure_day": "2026-12-15",
-    "failure_run": "49559408426-1"
+    "processed_day": "2026-12-16",
+    "processed_run": "49629526214-1",
+    "resolved": {
+      "failure_class": "unserved",
+      "failure_day": "2026-12-15",
+      "failure_run": "49559408426-1",
+      "day": "2026-12-16",
+      "run": "49629526214-1",
+      "by": "model answer"
+    }
   },
   "0001193125-26-491035": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23228,19 +23273,62 @@
       "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
       "published_at": "2026-12-08",
-      "raw_text": "SYNOPSYS INC (SNPS) (CIK 0000883241) EX-99.1 2026-12-08. • Exiting fiscal year 2026 with record backlog of approximately $14 billion up more than $3 billion quarter over quarter, reflecting portfolio strength and durable customer demand. “Record backlog of approximately $14 billion, up more than $3 billion sequentially, shows our momentum and reinforces our confidence in achieving our growth targets.” GAAP Results On a U.S. EX-99.1 2 d165275dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 PRESS RELEASE INVESTOR CONTACT : Tushar Jain Synopsys, Inc. 650-584-4289 Synopsys-ir@synopsys.com EDITORIAL CONTACT : Cara Walker Synopsys, Inc. 650-584-5000 corp-pr@synopsys.com Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026 Results Summary • Outstanding finish with record fourth-quarter revenue of $2.612 billion and record full-year 2026 revenue of $9.774 billion, exceeding high-end of guidance. • Exiting fiscal year 2026 with record backlog of approximately $14 billion up more than $3 billion quarter over quarter, reflecting portfolio strength and durable customer demand. • Expecting a strong first quarter with revenue of $2.850 billion at the midpoint, up approximately 18% year-over-year (YoY); expecting fiscal year 2027 revenue of $11.150 billion at the midpoint, consistent with guidance provided at Investor Day. SUNNYVALE, Calif. – December 08, 2026 – Synopsys, Inc . (Nasdaq: SNPS ) today reported results for its fourth quarter and fiscal year 2026. Revenue for the fourth quarter of fiscal year 2026 was $2.612 billion, compared to $2.255 billion for the fourth quarter of fiscal year 2025. Revenue for fiscal year 2026 was $9.774 billion, an increase of approximately 39% from $7.054 billion in fiscal year 2025. Ansys contributed $3.030 billion in revenue for fiscal year 2026. “We achieved a record year while positioning Synopsys to capitalize on the AI transformation of engineering. Fiscal 2026 marked the emergence of a new Synopsys, with a differentiated silic"
+      "raw_text": "SYNOPSYS INC (SNPS) (CIK 0000883241) EX-99.1 2026-12-08. • Exiting fiscal year 2026 with record backlog of approximately $14 billion up more than $3 billion quarter over quarter, reflecting portfolio strength and durable customer demand. “Record backlog of approximately $14 billion, up more than $3 billion sequentially, shows our momentum and reinforces our confidence in achieving our growth targets.” GAAP Results On a U.S. EX-99.1 2 d165275dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 PRESS RELEASE INVESTOR CONTACT : Tushar Jain Synopsys, Inc. 650-584-4289 Synopsys-ir@synopsys.com EDITORIAL CONTACT : Cara Walker Synopsys, Inc. 650-584-5000 corp-pr@synopsys.com Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026 Results Summary • Outstanding finish with record fourth-quarter revenue of $2.612 billion and record full-year 2026 revenue of $9.774 billion, exceeding high-end of guidance. • Exiting fiscal year 2026 with record backlog of approximately $14 billion up more than $3 billion quarter over quarter, reflecting portfolio strength and durable customer demand. • Expecting a strong first quarter with revenue of $2.850 billion at the midpoint, up approximately 18% year-over-year (YoY); expecting fiscal year 2027 revenue of $11.150 billion at the midpoint, consistent with guidance provided at Investor Day. SUNNYVALE, Calif. – December 08, 2026 – Synopsys, Inc . (Nasdaq: SNPS ) today reported results for its fourth quarter and fiscal year 2026. Revenue for the fourth quarter of fiscal year 2026 was $2.612 billion, compared to $2.255 billion for the fourth quarter of fiscal year 2025. Revenue for fiscal year 2026 was $9.774 billion, an increase of approximately 39% from $7.054 billion in fiscal year 2025. Ansys contributed $3.030 billion in revenue for fiscal year 2026. “We achieved a record year while positioning Synopsys to capitalize on the AI transformation of engineering. Fiscal 2026 marked the emergence of a new Synopsys, with a differentiated silic",
+      "_model_response": {
+        "evidence_quote": "Exiting fiscal year 2026 with record backlog of approximately $14 billion up more than $3 billion quarter over quarter, reflecting portfolio strength and durable customer demand. “Record backlog of approximately $14 billion, up more than $3 billion sequentially, shows our momentum and reinforces our confidence in achieving our growth targets.” GAAP Results On a U.S. EX-99.1 2 d165275dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 PRESS RELEASE INVESTOR CONTACT : Tushar Jain Synopsys, Inc. 650-584-4289 Synopsys-ir@synopsys.com EDITORIAL CONTACT : Cara Walker Synopsys, Inc. 650-584-5000 corp-pr@synopsys.com Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026 Results Summary • Outstanding finish with record fourth-quarter revenue of $2.612 billion and record full-year 2026 revenue of $9.774 billion, exceeding high-end of guidance.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Synopsys는 반도체 설계 자산(IP) 및 EDA(전자 설계 자동화) 분야의 핵심 기업으로 포트폴리오 강점이 백로그 증가로 증명되고 있습니다.",
+          "earnings_leverage": "2026 회계연도 매출 97억 7,400만 달러로 전년 대비 약 39% 증가하였으며 Ansys 실적 기여가 포함되었습니다.",
+          "supply_demand_tightness": "백로그가 140억 달러로 전분기 대비 30억 달러 이상 급증하여 견조한 고객 수요를 보여줍니다.",
+          "structural_ai_demand": "AI 전환에 발맞추어 엔지니어링 영역에서의 제품 포트폴리오를 확장하고 있습니다.",
+          "revision_momentum": "2026 회계연도 4분기 및 연간 실적이 가이던스 상단(high-end)을 초과 달성했습니다.",
+          "catalyst_visibility": "2027 회계연도 매출 가이던스를 111억 5,000만 달러(중간값 기준)로 제시하였습니다."
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "EDA/반도체 설계",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "SNPS",
+        "theme": "EDA 및 반도체 설계",
+        "signal_type": "수주/백로그",
+        "what_happened": "시놉시스(Synopsys)가 2026 회계연도 4분기 및 연간 실적 발표를 통해 역대 최대 규모인 약 140억 달러의 백로그와 가이던스를 상회하는 실적을 기록했다고 공시했습니다.",
+        "why_it_matters": "반도체 설계 자동화(EDA) 분야의 독보적인 시장 지위를 바탕으로 수주 잔고가 급증해 향후 안정적인 실적 성장이 기대됩니다.",
+        "what_to_watch": [
+          "2027 회계연도 분기별 매출 달성 여부",
+          "백로그(수주 잔고)의 후속 유지 및 확대 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 2,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 11,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "백로그(Backlog): 기업이 수주받았으나 아직 매출로 인식되지 않은 수주 잔고를 의미하며, 미래 매출의 가시성을 높여줍니다. EDA(Electronic Design Automation): 반도체 회로 설계를 자동화하는 소프트웨어 및 도구입니다."
+      }
     },
     "content_hash": "758e9b67c0c4a2c8b5e0d7ae49117aab0272977dfc839c75c2d36ff10e75c035",
     "prompt_version": "research-v2-20260906",
-    "attempts": 1,
-    "updated_at": "2026-12-14T14:26:50+00:00",
-    "reason": "provider_overloaded",
-    "failure_class": "unserved",
-    "failure_day": "2026-12-14",
-    "failure_run": "49308703869-1"
+    "attempts": 2,
+    "updated_at": "2026-12-15T19:38:53+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true,
+    "resolved": {
+      "failure_class": "unserved",
+      "failure_day": "2026-12-14",
+      "failure_run": "49308703869-1",
+      "day": "2026-12-16",
+      "run": "49629526214-1",
+      "by": "evidence check"
+    }
   },
   "0000918541-26-000124": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23251,12 +23339,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/918541/000091854126000124/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/918541/000091854126000124/nnincoppenheimerdecember.htm",
       "published_at": "2026-12-08",
-      "raw_text": "NN INC (NNBR) (CIK 0000918541) EX-99.1 2026-12-08. Targeted end markets, new products, new customers, new capabilities, new certifications • Exit of low-value auto Eliminate by 2029 • Hold share in high-value auto Financially the same profile as other strategic markets • Bolt-on M&A in strategic areas Further increase business in targeted growth markets Dilutive Auto High Value Vehicle High Value Vehicle Strategic Growth Markets Strategic Growth Markets Today Long Term Goal 2026* 2029 Long Term Sales Mix Gameplan Strategic, Profitable Programs Eliminate 2x to 4x Market Growth Through New Wins Notes: * Midpoint of 2026 guidance with Q3 YTD 2026 approximate end-market ratios ** Total vehicle amounts confirmed; split estimated and pending final customer segmentation during 2027 Business Planning process 75% 25% Multi-Year Business Goals: (1) Above-Market Growth in Attractive End-Markets, (2) Higher Margins via Sales Mix and Cost-Out, (3) M&A at Right Time 8 01 Sales growing 02 Gross margins steadily increasing $424M Non-auto Auto $483M Non-auto Auto +26% Non-auto growth +2% Auto growth 2025 Q3 TTM Sales Accretive growth + steady cost-out program L T M A D J U S T E D G R O S S M A R G I N 14.9% 19.3% Q2’23 Q3’262026 Q3 TTM Sales Growing in the Right Areas, Winning New Business for 2027 and Beyond Gross margins on new business wins are approximately ~30% 9 Sales Program Launch Rates Increased Throughout 2026, Full Year Estimate at 175 programs → Worth $100+M of additional sales at full run-rate Tracking to ~$35 million of capex in 2026, with majority being new capacity for newly won sales growth programs in multiple targeted end-markets • Data Center • Electric Grid • Robotic Medical Equipment • Anti-Drone Munitions • Weapons Components • Humanoid Robots (new) * Full year estimate * 10 Keys to Continuing our Successful Transformation • Proactive, intelligent targeting and prospecting – Data Center & Defense especially • Strong core team and add people as we go along - D"
+      "raw_text": "NN INC (NNBR) (CIK 0000918541) EX-99.1 2026-12-08. Targeted end markets, new products, new customers, new capabilities, new certifications • Exit of low-value auto Eliminate by 2029 • Hold share in high-value auto Financially the same profile as other strategic markets • Bolt-on M&A in strategic areas Further increase business in targeted growth markets Dilutive Auto High Value Vehicle High Value Vehicle Strategic Growth Markets Strategic Growth Markets Today Long Term Goal 2026* 2029 Long Term Sales Mix Gameplan Strategic, Profitable Programs Eliminate 2x to 4x Market Growth Through New Wins Notes: * Midpoint of 2026 guidance with Q3 YTD 2026 approximate end-market ratios ** Total vehicle amounts confirmed; split estimated and pending final customer segmentation during 2027 Business Planning process 75% 25% Multi-Year Business Goals: (1) Above-Market Growth in Attractive End-Markets, (2) Higher Margins via Sales Mix and Cost-Out, (3) M&A at Right Time 8 01 Sales growing 02 Gross margins steadily increasing $424M Non-auto Auto $483M Non-auto Auto +26% Non-auto growth +2% Auto growth 2025 Q3 TTM Sales Accretive growth + steady cost-out program L T M A D J U S T E D G R O S S M A R G I N 14.9% 19.3% Q2’23 Q3’262026 Q3 TTM Sales Growing in the Right Areas, Winning New Business for 2027 and Beyond Gross margins on new business wins are approximately ~30% 9 Sales Program Launch Rates Increased Throughout 2026, Full Year Estimate at 175 programs → Worth $100+M of additional sales at full run-rate Tracking to ~$35 million of capex in 2026, with majority being new capacity for newly won sales growth programs in multiple targeted end-markets • Data Center • Electric Grid • Robotic Medical Equipment • Anti-Drone Munitions • Weapons Components • Humanoid Robots (new) * Full year estimate * 10 Keys to Continuing our Successful Transformation • Proactive, intelligent targeting and prospecting – Data Center & Defense especially • Strong core team and add people as we go along - D",
+      "_model_response": {
+        "evidence_quote": "Sales Program Launch Rates Increased Throughout 2026, Full Year Estimate at 175 programs → Worth $100+M of additional sales at full run-rate Tracking to ~$35 million of capex in 2026, with majority being new capacity for newly won sales growth programs in multiple targeted end-markets • Data Center • Electric Grid • Robotic Medical Equipment • Anti-Drone Munitions • Weapons Components • Humanoid Robots (new)",
+        "axes_evidence": {
+          "underfollowed_pure_play": "NN INC (NNBR) EX-99.1 presentation details strategic transition towards high-value growth markets including data center, electric grid, and humanoid robots.",
+          "earnings_leverage": "Gross margins on new business wins are approximately ~30%, significantly higher than historical levels, showing margin expansion potential.",
+          "supply_demand_tightness": "Tracking to ~$35 million of capex in 2026, with majority being new capacity for newly won sales growth programs.",
+          "structural_ai_demand": "Targeted end markets expanded to include Data Center and Humanoid Robots (new) with new product wins.",
+          "revision_momentum": "Full year estimate at 175 programs worth $100+M of additional sales at full run-rate.",
+          "catalyst_visibility": "Clear multi-year targets and program launch metrics outlined through 2029."
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "정밀 부품 및 제조 캡파",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "NNBR",
+        "theme": "로보틱스/데이터센터 부품",
+        "signal_type": "수주/백로그",
+        "what_happened": "NN INC가 2026년 신규 프로그램 런칭 증가로 1억 달러 이상의 추가 매출 잠재력을 확보하고 데이터센터 및 휴머노이드 로봇 등 신규 타겟 시장 확대를 위한 3,500만 달러 규모의 CAPEX 집행 계획을 발표함.",
+        "why_it_matters": "고마익 신규 수주 비중 확대와 데이터센터·로봇 등 구조적 성장 산업으로의 진입을 통해 수익성과 성장성이 동시에 개선될 수 있음을 보여줍니다.",
+        "what_to_watch": [
+          "신규 프로그램 양산 진행률 및 매출 반영 속도",
+          "CAPEX 집행에 따른 신규 캐파 가동률"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 2,
+          "revision_momentum": 2,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 10,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "CAPEX: 미래의 수익 창출을 위한 자본적 지출(설비투자)을 의미합니다.\n풀런레이트(Full Run-Rate): 시설이나 프로그램이 완전히 가동되었을 때 기대할 수 있는 최대 매출 또는 생산 능력을 뜻합니다."
+      }
     },
     "content_hash": "b52390d06ec29c283a92b8a7d74b46494d171b0a416e40553b7a3354eca4cfc7",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-15T19:39:03+00:00",
+    "signal_id": "SIG-0992",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-16",
+    "processed_run": "49629526214-1"
   },
   "0001279569-26-001132": {
     "status": "rejected",
@@ -23319,7 +23448,7 @@
     "processed_run": "48293434055-1"
   },
   "0001104659-26-135575": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23330,12 +23459,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d2.htm",
       "published_at": "2026-12-08",
-      "raw_text": "AeroVironment Inc (AVAV) (CIK 0001368622) EX-99.2 2026-12-08. $42 million for FY27 o Adj EBITDA Q3FY27 = 1/3; Q4FY27 = 2/3 Non-GAAP Earnings Per Share (diluted)2 $1.46 $3.50 to $3.82 o Includes increased depreciation resulting from planned facility and capacity expansion o Q3FY27 = 30%; Q4FY27 = 70% Capital Expenditures3 14% 12% to 13% o FY27 guidance remains elevated YoY reflecting planned manufacturing capability & facility expansion o Results include integration-related capital expenditures 1 1H FY27 GAAP NET INCOME WAS $7.8 MILLION. EX-99.2 3 avav-ex99d2.htm EX-99.2 Exhibit 99.2 SECOND QUARTER FISCAL YEAR 2027 Earnings Conference Call DECEMBER 8, 2026 [2] © 2026 AEROVIRONMENT, INC. Safe Harbor Statement This presentation contains \"forward-looking statements\" as that term is defined in the Private Securities Litigation Reform Act of 1995. Forward-looking statements include, without limitation, any statement that may predict, forecast, indicate or imply future results, performance or achievements, and may contain words such as “will,” “believe,” “anticipate,” “expect,” “estimate,” “intend,” “project,” “plan,” or words or phrases with similar meaning. Forward-looking statements are based on current expectations, forecasts and assumptions that involve risks and uncertainties, including, but not limited to, economic, competitive, governmental and technological factors outside of our control, that may cause our business, strategy or actual results to differ materially from the forward-looking statements. Factors that could cause actual results to differ materially from the forward-looking statements include, but are not limited to, the impact of our ability to successfully close and integrate acquisitions into our operations and avoid disruptions from acquisition transactions that will harm our business; the recording of goodwill and other intangible assets as part of acquisitions that are subject to potential impairments in the future and any realization of such impa"
+      "raw_text": "AeroVironment Inc (AVAV) (CIK 0001368622) EX-99.2 2026-12-08. $42 million for FY27 o Adj EBITDA Q3FY27 = 1/3; Q4FY27 = 2/3 Non-GAAP Earnings Per Share (diluted)2 $1.46 $3.50 to $3.82 o Includes increased depreciation resulting from planned facility and capacity expansion o Q3FY27 = 30%; Q4FY27 = 70% Capital Expenditures3 14% 12% to 13% o FY27 guidance remains elevated YoY reflecting planned manufacturing capability & facility expansion o Results include integration-related capital expenditures 1 1H FY27 GAAP NET INCOME WAS $7.8 MILLION. EX-99.2 3 avav-ex99d2.htm EX-99.2 Exhibit 99.2 SECOND QUARTER FISCAL YEAR 2027 Earnings Conference Call DECEMBER 8, 2026 [2] © 2026 AEROVIRONMENT, INC. Safe Harbor Statement This presentation contains \"forward-looking statements\" as that term is defined in the Private Securities Litigation Reform Act of 1995. Forward-looking statements include, without limitation, any statement that may predict, forecast, indicate or imply future results, performance or achievements, and may contain words such as “will,” “believe,” “anticipate,” “expect,” “estimate,” “intend,” “project,” “plan,” or words or phrases with similar meaning. Forward-looking statements are based on current expectations, forecasts and assumptions that involve risks and uncertainties, including, but not limited to, economic, competitive, governmental and technological factors outside of our control, that may cause our business, strategy or actual results to differ materially from the forward-looking statements. Factors that could cause actual results to differ materially from the forward-looking statements include, but are not limited to, the impact of our ability to successfully close and integrate acquisitions into our operations and avoid disruptions from acquisition transactions that will harm our business; the recording of goodwill and other intangible assets as part of acquisitions that are subject to potential impairments in the future and any realization of such impa",
+      "_model_response": {
+        "evidence_quote": "AeroVironment Inc (AVAV) (CIK 0001368622) EX-99.2 2026-12-08. $42 million for FY27 o Adj EBITDA Q3FY27 = 1/3; Q4FY27 = 2/3 Non-GAAP Earnings Per Share (diluted)2 $1.46 $3.50 to $3.82 o Includes increased depreciation resulting from planned facility and capacity expansion o Q3FY27 = 30%; Q4FY27 = 70% Capital Expenditures3 14% 12% to 13% o FY27 guidance remains elevated YoY reflecting planned manufacturing capability & facility expansion",
+        "axes_evidence": {
+          "underfollowed_pure_play": "AeroVironment Inc (AVAV) (CIK 0001368622)",
+          "earnings_leverage": "Non-GAAP Earnings Per Share (diluted)2 $1.46 $3.50 to $3.82",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "FY27 guidance remains elevated YoY reflecting planned manufacturing capability & facility expansion",
+          "catalyst_visibility": "Adj EBITDA Q3FY27 = 1/3; Q4FY27 = 2/3"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "방산/무인기 제조",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "AVAV",
+        "theme": "방산/무인기",
+        "signal_type": "가이던스상향",
+        "what_happened": "에어로바이런먼트가 FY27 가이던스에서 주당순이익(Non-GAAP EPS) $3.50~$3.82를 제시하고 시설 및 생산능력 확장을 반영한 높은 수준의 실적 전망을 유지했습니다.",
+        "why_it_matters": "회사가 생산 능력 확장을 추진하면서도 향상된 수익성 전망을 유지하고 있어, 향후 실적 성장 가시성이 높음을 보여줍니다.",
+        "what_to_watch": [
+          "Q3 및 Q4 FY27 실제 조정 상각전 영업이익(Adj EBITDA) 달성 여부",
+          "설비 투자(CAPEX) 집행에 따른 생산능력 확대 속도"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 2,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 7,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "Adj EBITDA: 감가상각비 등을 빼기 전의 순이익으로, 기업의 실제 현금 창출력을 보여주는 지표입니다.\nNon-GAAP EPS: 일회성 비용 등을 제외하여 기업의 본연의 이익 창출 능력을 나타내는 주당순이익입니다."
+      }
     },
     "content_hash": "a946c033361758645806a9e0c9e97224697bb3bf673617cd07fc610b0dca66d3",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-09T11:39:06.574450+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-15T19:39:10+00:00",
+    "signal_id": "SIG-0993",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-16",
+    "processed_run": "49629526214-1"
   },
   "0000746598-26-000060": {
     "status": "deferred",
@@ -23756,7 +23926,7 @@
     "processed_run": "49526186634-1"
   },
   "0001193125-26-495914": {
-    "status": "retry",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23767,17 +23937,119 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2130999/000119312526495914/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/2130999/000119312526495914/d356370dex991.htm",
       "published_at": "2026-12-14",
-      "raw_text": "Axiom Solutions International, Inc. (AXM) (CIK 0002130999) EX-99.1 2026-12-14. Data center operators are seeking localized manufacturing, modular deployment strategies, and more efficient power and cooling architectures to reduce lead times and manage operational risk. • Constrained supply and dependence on single- or limited-source components may elongate lead times, increase costs, and create misalignment with customer obligations. We may not be able to replace lost revenue from a key customer with revenue from new customers or increased sales to existing customers on a timely basis or at all. We generally do not obtain firm, long-term purchase commitments from our customers, and we often experience reduced lead times in customer orders that may be shorter than the lead time we require to procure necessary components and materials. 38 Supply Chain, Technology, and Operational Risks Constrained supply and dependence on single- or limited-source components may elongate lead times, increase costs, and create misalignment with customer obligations. Limitations on power generation, transmission, and distribution capacity, utility interconnection lead times, curtailments, outages, and volatility in energy markets may delay energization, restrict available capacity, increase operating costs, and materially affect project economics and contractual performance. Geopolitical tensions-including those affecting the China-Taiwan corridor and other critical regions for semiconductor manufacturing and component sourcing, as well as the conflicts in Ukraine and the Middle East, including the recent conflict involving Iran, can exacerbate supply disruptions, extend lead times, and increase costs. Market disruptions, interest rate volatility, bank sector instability, or adverse credit conditions could increase borrowing costs, limit available capital, or delay funding, constraining project delivery and capacity expansion. 1a) Reclassification Adjustments for EPC (Balance Sheet as o"
+      "raw_text": "Axiom Solutions International, Inc. (AXM) (CIK 0002130999) EX-99.1 2026-12-14. Data center operators are seeking localized manufacturing, modular deployment strategies, and more efficient power and cooling architectures to reduce lead times and manage operational risk. • Constrained supply and dependence on single- or limited-source components may elongate lead times, increase costs, and create misalignment with customer obligations. We may not be able to replace lost revenue from a key customer with revenue from new customers or increased sales to existing customers on a timely basis or at all. We generally do not obtain firm, long-term purchase commitments from our customers, and we often experience reduced lead times in customer orders that may be shorter than the lead time we require to procure necessary components and materials. 38 Supply Chain, Technology, and Operational Risks Constrained supply and dependence on single- or limited-source components may elongate lead times, increase costs, and create misalignment with customer obligations. Limitations on power generation, transmission, and distribution capacity, utility interconnection lead times, curtailments, outages, and volatility in energy markets may delay energization, restrict available capacity, increase operating costs, and materially affect project economics and contractual performance. Geopolitical tensions-including those affecting the China-Taiwan corridor and other critical regions for semiconductor manufacturing and component sourcing, as well as the conflicts in Ukraine and the Middle East, including the recent conflict involving Iran, can exacerbate supply disruptions, extend lead times, and increase costs. Market disruptions, interest rate volatility, bank sector instability, or adverse credit conditions could increase borrowing costs, limit available capital, or delay funding, constraining project delivery and capacity expansion. 1a) Reclassification Adjustments for EPC (Balance Sheet as o",
+      "_model_response": {
+        "evidence_quote": "Constrained supply and dependence on single- or limited-source components may elongate lead times, increase costs, and create misalignment with customer obligations. We may not be able to replace lost revenue from a key customer with revenue from new customers or increased sales to existing customers on a timely basis or at all.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "회사의 일반적인 리스크 요인(Risk Factors)을 나열한 공시 문구로, 구체적인 조기 투자 발굴 지표(수주, 가이던스 상향, 실적 등)가 없는 루틴한 법률/사업 위험 설명임.",
+        "subject": "AXM",
+        "theme": "데이터센터 및 공급망 리스크",
+        "signal_type": "기타",
+        "what_happened": "Axiom Solutions International이 공급망 제약, 부품 조달 리스크, 고객사 주문 리드타임 단축 등에 대한 사업 위험 요소를 공시했습니다.",
+        "why_it_matters": "일반적인 위험 고지 수준의 내용으로, 구체적인 실적 개선이나 수혜를 판단할 근거가 없어 투자 관점의 직접적인 신호로 활용하기 어렵습니다.",
+        "what_to_watch": [
+          "실제 수주 잔고 변화",
+          "분기별 매출액 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "리스크 요인: 기업이 사업을 수행하는 동안 직면할 수 있는 잠재적인 위험이나 불확실성을 주주와 투자자에게 알리는 공시 항목입니다."
+      },
+      "_reject_reason": "회사의 일반적인 리스크 요인(Risk Factors)을 나열한 공시 문구로, 구체적인 조기 투자 발굴 지표(수주, 가이던스 상향, 실적 등)가 없는 루틴한 법률/사업 위험 설명임."
     },
     "content_hash": "0f653eee162a5bc7d76ab1fcde31dda813512f75c8d3e700de6e4c8723f09bc0",
     "prompt_version": "research-v2-20260906",
-    "attempts": 2,
-    "updated_at": "2026-12-15T14:10:26+00:00",
-    "reason": "provider_overloaded",
+    "attempts": 3,
+    "updated_at": "2026-12-15T19:38:34+00:00",
+    "reason": "회사의 일반적인 리스크 요인(Risk Factors)을 나열한 공시 문구로, 구체적인 조기 투자 발굴 지표(수주, 가이던스 상향, 실적 등)가 없는 루틴한 법률/사업 위험 설명임.",
     "http_status": 503,
     "next_retry_at": "2026-12-15T15:10:31+00:00",
-    "failure_class": "unserved",
-    "failure_day": "2026-12-15",
-    "failure_run": "49559408426-1"
+    "processed_day": "2026-12-16",
+    "processed_run": "49629526214-1",
+    "resolved": {
+      "failure_class": "unserved",
+      "failure_day": "2026-12-15",
+      "failure_run": "49559408426-1",
+      "day": "2026-12-16",
+      "run": "49629526214-1",
+      "by": "model answer"
+    }
+  },
+  "0001628280-26-079083": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001628280-26-079083",
+      "entity_id": "CIK:0000819793",
+      "source_role": "candidate",
+      "title": "ALBANY INTERNATIONAL CORP /DE/ (AIN) (CIK 0000819793) EX-99.1 2026-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079083/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079083/ain_investordayxfullxdec.htm",
+      "published_at": "2026-12-15",
+      "raw_text": "ALBANY INTERNATIONAL CORP /DE/ (AIN) (CIK 0000819793) EX-99.1 2026-12-15. 30-50% weight reduction, fewer parts, longer life cycle, and shorter lead time to replace components for commercial and defense applications Titanium Replacement New Program Wins New long-term awards for composite structural components including new long-term awards for GTF engine with Pratt & Whitney and on next gen defense aircrafts 18 Advanced Composites Solve More Than a Weight Problem Advanced composites enable lighter, faster, more available and more secure solutions Traditional Titanium Heavier, more expensive, take longer to make, and limited availability Weight reduction Faster manufacturability Better material availability Lower Cost Proven Capabilities Create Opportunities in New End Markets 19 • Complex, highly engineered woven structures • Deep fibers, weaving and materials science expertise • Ability to tailor strength, flexibility, weight and durability for specific applications • Apply proven Albany know-how in new ways • Target applications where conventional materials require significant tradeoffs • Expand the addressable market leveraging Albany’s core technology • Higher performance requirements • Demand for lighter, stronger and more adaptable materials • Greater emphasis on durability, resilience and domestic supply New end markets Proven capabilities Evolving customer needs0201 03 A Clear Path To Sustained Long-Term Growth 20 2026 Revenue Core market growth and Industrial Process Solutions expansion Production ramps, defense growth and new program wins Additional upside from innovation and expansion into new applications ~$1.8B Long-Term Revenue Opportunity 2030 and Beyond Engineered Composites ~$1.3B Engineered Fabrics Key Takeaways 21 Executing our strategy for innovation and growth A more focused Albany built around proprietary weaving and materials science A stronger foundation with improved execution and financial discipline The next leg of growth is already support"
+    },
+    "content_hash": "a9da7c842d19255b1c85f5f0d4f90b2f388b89d43f11821174fc9d420513a48c",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-15T19:38:32.498196+00:00"
+  },
+  "0001171843-26-008049": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001171843-26-008049",
+      "entity_id": "CIK:0001937926",
+      "source_role": "candidate",
+      "title": "Brookfield Asset Management Ltd. (BAM) (CIK 0001937926) EX-99.1 2026-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326008049/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326008049/exh_991.htm",
+      "published_at": "2026-12-15",
+      "raw_text": "Brookfield Asset Management Ltd. (BAM) (CIK 0001937926) EX-99.1 2026-12-15. The pool of buyers for large, complex assets keeps shrinking, which means less competition and more pricing power for investors with capital ready to deploy. EX-99.1 2 exh_991.htm PRESS RELEASE EdgarFiling EXHIBIT 99.1 Brookfield’s 2027 Investment Outlook: Where Demand Meets Opportunity Accelerating demand and constrained supply are creating compelling investment opportunities across asset classes NEW YORK, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Brookfield today published its 2027 Investment Outlook, which highlights how growing demand for private capital and constrained supply are creating investment opportunities across asset classes. Artificial intelligence, electrification, and the pursuit of energy and supply-chain security are driving unprecedented demand for real assets and essential services. At the same time, constraints on power, infrastructure, new real estate supply and traditional sources of financing are reshaping the investment landscape. Against a backdrop of normalized rates and sticky inflation, the ability to pair capital with operating expertise and disciplined underwriting is becoming an increasingly important differentiator. Connor Teskey, CEO, Brookfield Asset Management, said: “Across all our businesses, the same principle is being reinforced in today’s market: access to capital remains essential but is no longer sufficient to succeed. Structural demand growth and constrained supply is putting a premium on disciplined managers with leading scale, operating capabilities, and experience through cycles. This environment will reward investors who pair long-term and prudent capital with the capacity to build, operate and underwrite.” As these dynamics reshape global markets, Brookfield continues to focus on investing in the real assets and essential services that underpin the global economy. Key investment themes for 2027 include: Infrastructure: Resilient foundations, relentle"
+    },
+    "content_hash": "70e2b482913477ae93cb7ba67b22abd2c8aa5ca47c3bbffd6c830227769c9e17",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-15T19:38:32.498196+00:00"
+  },
+  "0001437749-26-039776": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001437749-26-039776",
+      "entity_id": "CIK:0000763532",
+      "source_role": "candidate",
+      "title": "LSI INDUSTRIES INC (LYTS) (CIK 0000763532) EX-99.1 2026-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/763532/000143774926039776/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/763532/000143774926039776/ex_1058168.htm",
+      "published_at": "2026-12-15",
+      "raw_text": "LSI INDUSTRIES INC (LYTS) (CIK 0000763532) EX-99.1 2026-12-15. Our commercial pillar emphasizes organic growth by increasing share of wallet with underpenetrated existing LSI customers, winning market share with new customer logos, and introducing new products and solutions, all with a focus on price discipline. These risks and uncertainties include, but are not limited to, the following: our ability to achieve our FY32 and FY28 financial targets and the assumptions underlying them; our ability to successfully integrate Royston and realize the anticipated benefits and synergies of the acquisition; our ability to win new customers and gain market share; our ability to realize price and mix improvements, sourcing savings and cost-optimization benefits; our ability to generate free cash flow and reduce net leverage as planned; the availability of suitable acquisition candidates on acceptable terms; the accuracy of our estimates of market size, installed base and refresh cycles, many of which are based on LSI estimates and third-party data that we have not independently verified; the impact of competitive products and services; product and pricing demands, and market acceptance risks; LSI's reliance on third-party manufacturers and suppliers; substantial changes to the refueling and convenience store and grocery markets; LSI's stock price volatility; potential costs associated with litigation, other proceedings and regulatory compliance; LSI's ability to develop, produce and market quality products that meet customers' needs; LSI's ability to adequately protect intellectual property; information technology security threats and computer crime; reliance on customers and partner relationships; financial difficulties experienced by customers; the cyclical and seasonal nature of our business; the adequacy of reserves and allowances for doubtful accounts; the failure of investments, acquisitions or acquired companies to achieve their plans or objectives generally, unexpected "
+    },
+    "content_hash": "ce79a82e8072f7a0a6040f7ea8d61af7276e35e8b0314f4b242ac00cc2c49bb7",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-15T19:38:32.498196+00:00"
   }
 }
