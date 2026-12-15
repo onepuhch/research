@@ -1254,10 +1254,10 @@
         "exchange": "Nasdaq",
         "name": "Cracker Barrel Old Country Store, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
-        "mapping_observed_at": "2026-12-05T02:21:33+00:00"
+        "mapping_sha256": "0ee6d8ecd9370f768c950d7c5da6b59457edff349d479245e23155d202744e97",
+        "mapping_observed_at": "2026-12-15T11:10:28+00:00"
       },
-      "attempted_at": "2026-12-08T11:14:45+00:00",
+      "attempted_at": "2026-12-15T11:24:22+00:00",
       "eps_key": "2028-07-31|2.99388",
       "eps_target_period": "2028-07-31",
       "document_ids": [
@@ -1271,7 +1271,7 @@
         "DOC-D70EE3410CF45533"
       ],
       "notes": [],
-      "next_eligible_at": "2026-12-15T11:14:45+00:00",
+      "next_eligible_at": "2026-12-22T11:24:22+00:00",
       "draft_status": "no_supported_claims",
       "draft_error": "TimeoutError",
       "draft_failure": "failed",
@@ -3963,11 +3963,11 @@
         "exchange": "NYSE",
         "name": "Glaukos Corporation",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "0ee6d8ecd9370f768c950d7c5da6b59457edff349d479245e23155d202744e97",
+        "mapping_observed_at": "2026-12-15T11:10:28+00:00"
       },
-      "attempted_at": "2026-12-14T14:41:00+00:00",
-      "eps_key": "2027-12-31|1.40114",
+      "attempted_at": "2026-12-15T11:24:22+00:00",
+      "eps_key": "2027-12-31|1.40082",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-F24541E925C9A104"
@@ -4026,7 +4026,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-21T14:41:00+00:00",
+      "next_eligible_at": "2026-12-22T11:24:22+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-835362EEDB8D2239",
       "context_input_sha": "835362eedb8d2239f229fa996404081a0c6baa2e4d300a87c91952589ad065cc"
@@ -5022,11 +5022,11 @@
         "exchange": "NYSE",
         "name": "Blackstone Digital Infrastructure Trust Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "0ee6d8ecd9370f768c950d7c5da6b59457edff349d479245e23155d202744e97",
+        "mapping_observed_at": "2026-12-15T11:10:28+00:00"
       },
-      "attempted_at": "2026-12-13T05:12:06+00:00",
-      "eps_key": "2027-12-31|1.01697",
+      "attempted_at": "2026-12-15T11:24:22+00:00",
+      "eps_key": "2027-12-31|1.10836",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-68BDAEB740996C62",
@@ -5059,7 +5059,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-20T05:12:06+00:00",
+      "next_eligible_at": "2026-12-22T11:24:22+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-F29F245C088E9D3F",
       "context_input_sha": "f29f245c088e9d3fcf27c6af1a5bbc8c8ef8a29bb70ffe505529110e727225c5"
@@ -6087,6 +6087,10 @@
     "2026-12-14": {
       "companies": 5,
       "http_attempts": 18
+    },
+    "2026-12-15": {
+      "companies": 3,
+      "http_attempts": 10
     }
   },
   "documents_by_source": {
