@@ -4065,12 +4065,20 @@
       "signal_id": null,
       "verdict": "low",
       "day": "2026-12-17",
-      "status": "reserved",
-      "attempts": [],
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "2026-12-17T06:20:18+00:00",
+          "status": "sent",
+          "message_id": 295,
+          "error": null
+        }
+      ],
       "reserved_by": "49988780197-1",
       "reserved_at": "2026-12-17T06:20:13+00:00",
       "payload_text": "<b>🆕 새 발굴 후보 · SB Safe Bulkers, Inc.</b>\n<b>⚪ 시스템 판단: 관심 낮음</b>\n선박을 소유하고 운영하여 석탄, 곡물, 철광석 등의 해상 화물 운송 서비스를 제공한다.\n내년 이익 예상(EPS, 2027-12-31 회계연도 말) 90일 전 $0.64 → 지금 $0.89 (+39%) · 주가 같은 기간 -16.8%\n\n👍 주가는 같은 90일에 -17%로, 이익 예상 상향(+39%)보다 덜 움직임\n👎 최근 30일 분석가 3명 중 1명만 올림 — 한 곳의 수정일 수 있음\n👎 이 회사를 보는 분석가가 3명뿐이라 예상치가 몇 명의 수정에 크게 흔들림\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 19위로 들어옴\n❓ 11/24 회사 공식 발표(SEC 6-K) 무렵에 예상이 대부분 올라감 — 발표 내용이 원인일 가능성(내용은 아직 확인 전)\n→ 지금은 답장 안 하셔도 됩니다. 관심 있으면 &#x27;추적&#x27;으로 답장해 주세요.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-9508C59F2B266E46</code> · 추적 <code>/track CAN-9508C59F2B266E46</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
-      "payload_sha256": "50f542d3382a05cc13e88388d7cf2b4939bcac4024a6c27b41df097a635ee1cb"
+      "payload_sha256": "50f542d3382a05cc13e88388d7cf2b4939bcac4024a6c27b41df097a635ee1cb",
+      "message_id": 295
     },
     "NYSE:P|eps-revision-review:v1|new_discovery": {
       "channel": "screen",
@@ -4083,12 +4091,20 @@
       "signal_id": null,
       "verdict": "watch",
       "day": "2026-12-17",
-      "status": "reserved",
-      "attempts": [],
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "2026-12-17T06:20:18+00:00",
+          "status": "sent",
+          "message_id": 296,
+          "error": null
+        }
+      ],
       "reserved_by": "49988780197-1",
       "reserved_at": "2026-12-17T06:20:13+00:00",
       "payload_text": "<b>🆕 새 발굴 후보 · P Everpure, Inc.</b>\n<b>🟡 시스템 판단: 지켜보기</b>\n기업용 데이터 저장 및 관리 기술, 제품, 서비스를 제공한다.\n내년 이익 예상(EPS, 2028-01-31 회계연도 말) 90일 전 $3.10 → 지금 $4.29 (+38%) · 주가 같은 기간 +16.3%\n\n👍 주가는 같은 90일에 +16%로, 이익 예상 상향(+38%)보다 덜 움직임\n👎 최근 30일 분석가 19명 중 11명만 올림 — 일부 분석가의 상향\n👎 같은 30일에 내린 분석가도 7명\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 20위로 들어옴\n❓ 왜 올랐는지는 아직 모름(회사 발표 원문 미확인)\n→ 지금은 답장 안 하셔도 됩니다. 이익 예상이 알림 때보다 25% 이상 더 오르거나 새 공식 발표가 확인되면 &#x27;재검토&#x27; 알림으로 다시 알려 드립니다.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-F1FA9947A7FEA01D</code> · 추적 <code>/track CAN-F1FA9947A7FEA01D</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
-      "payload_sha256": "5561affaddd8fd1ead78524e781b681d30079d860bd74a6f270fc1f06999e828"
+      "payload_sha256": "5561affaddd8fd1ead78524e781b681d30079d860bd74a6f270fc1f06999e828",
+      "message_id": 296
     }
   },
   "bootstrap": {
