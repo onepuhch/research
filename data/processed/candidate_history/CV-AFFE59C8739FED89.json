@@ -1,0 +1,157 @@
+{
+  "candidate_id": "CAN-F1FA9947A7FEA01D",
+  "candidate_version": "CV-AFFE59C8739FED89",
+  "identity": {
+    "entity_id": "NYSE:P",
+    "ticker": "P",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Everpure, Inc.",
+  "industry": "Computer Hardware",
+  "sector": "Technology",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "기업용 데이터 저장 및 관리 기술, 제품, 서비스를 제공한다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Everpure, Inc. provides data storage and management technologies, products, and services in the United States and internationally. Its Purity software is shared across its products and provides enterprise-class data services, such as always-on data reduction, data protection, and encryption, as well as storage protocols, such as block, file, and object. The company also provides FlashArray, including FlashArray//ST, FlashArray//X, FlashArray//C, FlashArray//XL, FlashArray//E, and FlashArray File Services, addressing databases, applications, virtual machines, and other traditional workloads; an"
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "P analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/P/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-17T06:07:27+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "P daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/P/history",
+      "published_at": null,
+      "observed_at": "2026-12-17T06:07:27+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "P company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/P/profile",
+      "published_at": null,
+      "observed_at": "2026-12-17T06:07:27+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-B456F8E50CCE5745",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+      "title": "SEC 8-K EX-99.1",
+      "published_at": null,
+      "filed_at": "2026-11-18",
+      "observed_at": "2026-12-17T06:19:31+00:00",
+      "fields": "8-K EX-99.1"
+    },
+    {
+      "id": "DOC-17C49F91B2BD315A",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000084/everpure-ex991q2fy2027xpre.htm",
+      "title": "SEC 8-K EX-99.1",
+      "published_at": null,
+      "filed_at": "2026-08-26",
+      "observed_at": "2026-12-17T06:19:31+00:00",
+      "fields": "8-K EX-99.1"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-D0C228B5142348E9",
+    "input_sha": "d0c228b5142348e9fee7de37af8e01e1e6e43440b40953f8e70463d64ba2f341",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [],
+    "next_check": [
+      "향후 분기에도 구독 서비스 매출 성장세가 지속되는지 확인할 것",
+      "비일반회계기준 영업이익 전망치와 일반회계기준 지표 간의 조정 내역이 향후 제공되는지 확인할 것"
+    ],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-B456F8E50CCE5745",
+        "title": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
+        "filed_at": "2026-11-18",
+        "observed_at": "2026-12-17T06:19:31+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      },
+      {
+        "document_id": "DOC-17C49F91B2BD315A",
+        "title": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000084/everpure-ex991q2fy2027xpre.htm",
+        "filed_at": "2026-08-26",
+        "observed_at": "2026-12-17T06:19:31+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-17T06:19:55+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 4.29029,
+    "eps_30d": 4.16505,
+    "eps_90d": 3.09899,
+    "eps_target_period": "2028-01-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 19,
+    "up30": 11,
+    "down30": 7,
+    "pct_90": 38.4,
+    "steady": false,
+    "turnaround": false
+  }
+}

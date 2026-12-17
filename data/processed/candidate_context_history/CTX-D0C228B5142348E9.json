@@ -1,0 +1,115 @@
+{
+  "context_id": "CTX-D0C228B5142348E9",
+  "candidate_id": "CAN-F1FA9947A7FEA01D",
+  "ticker": "P",
+  "issuer_cik": "0001474432",
+  "document_ids": [
+    "DOC-B456F8E50CCE5745",
+    "DOC-17C49F91B2BD315A"
+  ],
+  "eps_target_period": "2028-01-31",
+  "source_blocks": [
+    "DOC-B456F8E50CCE5745#p5",
+    "DOC-B456F8E50CCE5745#p6",
+    "DOC-B456F8E50CCE5745#p10",
+    "DOC-B456F8E50CCE5745#p11",
+    "DOC-B456F8E50CCE5745#p12",
+    "DOC-B456F8E50CCE5745#p13",
+    "DOC-B456F8E50CCE5745#p15",
+    "DOC-B456F8E50CCE5745#p16",
+    "DOC-B456F8E50CCE5745#p21",
+    "DOC-B456F8E50CCE5745#p37",
+    "DOC-B456F8E50CCE5745#t1",
+    "DOC-B456F8E50CCE5745#t2",
+    "DOC-B456F8E50CCE5745#p38",
+    "DOC-B456F8E50CCE5745#p70",
+    "DOC-B456F8E50CCE5745#p71",
+    "DOC-B456F8E50CCE5745#p73",
+    "DOC-B456F8E50CCE5745#p74",
+    "DOC-B456F8E50CCE5745#t5",
+    "DOC-B456F8E50CCE5745#t6",
+    "DOC-B456F8E50CCE5745#p99",
+    "DOC-17C49F91B2BD315A#p7",
+    "DOC-17C49F91B2BD315A#p22",
+    "DOC-17C49F91B2BD315A#p42",
+    "DOC-17C49F91B2BD315A#t2",
+    "DOC-17C49F91B2BD315A#p43",
+    "DOC-17C49F91B2BD315A#t6"
+  ],
+  "input_sha": "d0c228b5142348e9fee7de37af8e01e1e6e43440b40953f8e70463d64ba2f341",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-17T06:19:55+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "향후 분기에도 구독 서비스 매출 성장세가 지속되는지 확인할 것",
+    "비일반회계기준 영업이익 전망치와 일반회계기준 지표 간의 조정 내역이 향후 제공되는지 확인할 것"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "전년 같은 기간보다 늘었다",
+      "figures": [
+        "$1.5 billion"
+      ],
+      "quote": "•Revenue $1.5 billion, up 51% year-over-year",
+      "where": "DOC-B456F8E50CCE5745#DOC-B456F8E50CCE5745#p10"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "총이익률을 기록했다",
+      "figures": [
+        "68.0%"
+      ],
+      "quote": "•GAAP gross margin 68.0%; non-GAAP gross margin 69.2%",
+      "where": "DOC-B456F8E50CCE5745#DOC-B456F8E50CCE5745#p15"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 총이익률을 기록했다",
+      "figures": [
+        "69.2%"
+      ],
+      "quote": "•GAAP gross margin 68.0%; non-GAAP gross margin 69.2%",
+      "where": "DOC-B456F8E50CCE5745#DOC-B456F8E50CCE5745#p15"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "영업이익을 기록했다",
+      "figures": [
+        "$150 million"
+      ],
+      "quote": "•GAAP operating income $150 million; non-GAAP operating income $345 million",
+      "where": "DOC-B456F8E50CCE5745#DOC-B456F8E50CCE5745#p16"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 영업이익을 기록했다",
+      "figures": [
+        "$345 million"
+      ],
+      "quote": "•GAAP operating income $150 million; non-GAAP operating income $345 million",
+      "where": "DOC-B456F8E50CCE5745#DOC-B456F8E50CCE5745#p16"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "조정 영업이익 전망치와 이에 상응하는 일반회계기준 지표와의 일치 내역은 특정 항목들을 통제할 수 없거나 합리적으로 예측할 수 없기 때문에 제공되지 않는다",
+      "figures": [],
+      "quote": "Everpure has not reconciled its guidance for non-GAAP operating income and related year-over-year growth rate to their most directly comparable GAAP measures because certain items that impact these me",
+      "where": "DOC-B456F8E50CCE5745#DOC-B456F8E50CCE5745#p38"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

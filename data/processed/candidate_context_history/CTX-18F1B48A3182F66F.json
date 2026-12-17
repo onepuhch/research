@@ -1,0 +1,144 @@
+{
+  "context_id": "CTX-18F1B48A3182F66F",
+  "candidate_id": "CAN-9508C59F2B266E46",
+  "ticker": "SB",
+  "issuer_cik": "0001434754",
+  "document_ids": [
+    "DOC-34EB05EFB5B59D95",
+    "DOC-6892BB644F63A961"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-34EB05EFB5B59D95#p56",
+    "DOC-34EB05EFB5B59D95#p59",
+    "DOC-34EB05EFB5B59D95#p99",
+    "DOC-34EB05EFB5B59D95#p102",
+    "DOC-34EB05EFB5B59D95#p107",
+    "DOC-34EB05EFB5B59D95#p122",
+    "DOC-34EB05EFB5B59D95#p127",
+    "DOC-34EB05EFB5B59D95#p134",
+    "DOC-34EB05EFB5B59D95#p140",
+    "DOC-34EB05EFB5B59D95#p142",
+    "DOC-34EB05EFB5B59D95#p164",
+    "DOC-34EB05EFB5B59D95#t14",
+    "DOC-34EB05EFB5B59D95#p295",
+    "DOC-34EB05EFB5B59D95#p314",
+    "DOC-6892BB644F63A961#p140",
+    "DOC-6892BB644F63A961#p152",
+    "DOC-6892BB644F63A961#p153",
+    "DOC-6892BB644F63A961#p192"
+  ],
+  "input_sha": "18f1b48a3182f66f3085b49597985b5c6a8ff291e1db3c794da32b440d7c3991",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-17T06:19:55+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [
+    {
+      "text_ko": "Voyage expenses · third quarter of 2026: $4.5 million / $7.3 million — 항해 비용이 이전 같은 기간보다 감소했다",
+      "note_ko": "항해 비용이 이전 같은 기간보다 감소했다",
+      "kind": "fact",
+      "quote": "Voyage expenses decreased to $4.5 million for the third quarter of 2026, from $7.3 million for the same period in 2025 mainly due to decreased bunker consumption costs for scrubber fitted vessels under charter agreements, which provide for variable consideration based on the bunker consumption.",
+      "document_id": "DOC-6892BB644F63A961",
+      "block_id": "p140",
+      "metric": "Voyage expenses",
+      "figures": [
+        "$4.5 million",
+        "$7.3 million"
+      ],
+      "period": "third quarter of 2026",
+      "currency": "USD",
+      "gaap": "unknown",
+      "subject": "issuer",
+      "subject_name": null,
+      "core": false,
+      "figure_roles": [
+        "level",
+        "level"
+      ],
+      "figure_readings": [
+        {
+          "role": "level",
+          "unit": "amount",
+          "direction": null
+        },
+        {
+          "role": "level",
+          "unit": "amount",
+          "direction": null
+        }
+      ],
+      "drivers": [
+        "margin_cost"
+      ],
+      "direction": "positive"
+    }
+  ],
+  "limitations": [
+    {
+      "text_ko": "순이익(Net income) — 일회성 자산 처분 이익이나 파생상품 평가손익 등은 매년 변동될 수 있어 지속적인 영업 성과로 보기 어렵다",
+      "note_ko": "일회성 자산 처분 이익이나 파생상품 평가손익 등은 매년 변동될 수 있어 지속적인 영업 성과로 보기 어렵다",
+      "kind": "fact",
+      "quote": "The calculation of Adjusted EBITDA and Adjusted Net Income/(loss) generally further eliminates from EBITDA and Net Income/(loss) respectively the effects from impairment and loss on vessels held for sale, gain/(loss) on sale of assets, gain/(loss) on derivatives, early redelivery income/(cost), other operating expenses and gain/(loss) on foreign currency, items which may vary from year to year and for different companies for reasons unrelated to overall operating performance.",
+      "document_id": "DOC-6892BB644F63A961",
+      "block_id": "p192",
+      "metric": "Net income",
+      "figures": [],
+      "period": "unknown",
+      "currency": null,
+      "gaap": "non-GAAP",
+      "subject": "issuer",
+      "subject_name": null,
+      "core": false,
+      "figure_roles": [],
+      "figure_readings": [],
+      "drivers": [
+        "unknown"
+      ],
+      "direction": "unknown"
+    }
+  ],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "figure_belongs_to_another_metric",
+      "note_ko": "보통주주에게 귀속된 순이익과 주당순이익이 이전 기간보다 증가했다",
+      "figures": [
+        "$90.3 million",
+        "$0.88",
+        "$20.7 million",
+        "$0.20"
+      ],
+      "quote": "Net income attributed to common shareholders was $90.3 million, or earnings per share of $0.88, in the nine-month period ended September 30, 2026, compared to $20.7 million, or earnings per share of $",
+      "where": "DOC-34EB05EFB5B59D95#p99"
+    },
+    {
+      "what": "claim",
+      "reason": "figure_from_another_period",
+      "note_ko": "항해 비용이 이전 같은 기간보다 감소했다",
+      "figures": [
+        "$14.2 million",
+        "$15.9 million"
+      ],
+      "quote": "During the nine-month period ended September 30, 2026, we recorded voyage expenses of $14.2 million, compared to $15.9 million during the nine-month period ended September 30, 2025.",
+      "where": "DOC-34EB05EFB5B59D95#p107"
+    },
+    {
+      "what": "claim",
+      "reason": "figure_from_another_period",
+      "note_ko": "파생상품 관련 손익이 변동했다",
+      "figures": [
+        "$1.6 million",
+        "$7.4 million"
+      ],
+      "quote": "Loss on derivatives amounted to $1.6 million for the nine-month period ended September 30, 2026, compared to a gain of $7.4 million for the nine-month period ended September 30, 2025, due to the prior",
+      "where": "DOC-34EB05EFB5B59D95#p134"
+    }
+  ],
+  "context_status": "insufficient_earnings_context"
+}

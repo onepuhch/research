@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-0A01F40AF2B6C3F3",
+  "candidate_id": "CAN-36582E27909720FE",
+  "candidate_version": "CV-B8599F799C3AA558",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:CODI",
+    "ticker": "CODI",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-17T06:15:37+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261217T060531Z_49988780197-1.json.gz",
+    "sha256": "21c32980818b05cb9a6dd698dc3c9397813dd5db25293e11a38e02189c43e5bc",
+    "run_id": "49988780197-1",
+    "finished_at": "2026-12-17T06:19:26+00:00"
+  },
+  "eps": {
+    "eps_now": 0.9,
+    "eps_30d": 0.67,
+    "eps_90d": 0.554,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 4,
+    "up30": 3,
+    "down30": 0,
+    "pct_90": 62.5,
+    "steady": false,
+    "turnaround": false,
+    "yield_change_90_pp": 2.592,
+    "yield_change_30_pp": 1.723
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-18",
+    "price_start_date": "2026-09-18",
+    "price_end_expected": "2026-12-16",
+    "price_end_date": "2026-12-16",
+    "close_start": 11.029999732971191,
+    "close_end": 13.350000381469727,
+    "price_pct_90": 21.0,
+    "adj_return_pct_90": 21.0,
+    "pe_change_pct": -25.5
+  },
+  "display_rank": 19,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 12
+    }
+  ],
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 1004400192,
+  "context_id": "CTX-35A0ED9AB4861310",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-17T06:19:31+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:CODI",
+  "approval_version": null,
+  "rendered_at": "2026-12-17T06:20:05+00:00"
+}

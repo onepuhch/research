@@ -1,0 +1,114 @@
+{
+  "context_id": "CTX-FE21A11C61EE76EA",
+  "candidate_id": "CAN-ECB2C73CA19DA4AB",
+  "ticker": "BP",
+  "issuer_cik": "0000313807",
+  "document_ids": [
+    "DOC-F1A5B3234798C0E7",
+    "DOC-699874E7EC4E2E01"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-F1A5B3234798C0E7#p1",
+    "DOC-F1A5B3234798C0E7#t1",
+    "DOC-F1A5B3234798C0E7#p27",
+    "DOC-F1A5B3234798C0E7#p28",
+    "DOC-F1A5B3234798C0E7#p29",
+    "DOC-F1A5B3234798C0E7#p32",
+    "DOC-F1A5B3234798C0E7#p34",
+    "DOC-F1A5B3234798C0E7#p36",
+    "DOC-F1A5B3234798C0E7#p38",
+    "DOC-F1A5B3234798C0E7#p40",
+    "DOC-F1A5B3234798C0E7#p45",
+    "DOC-F1A5B3234798C0E7#p47",
+    "DOC-F1A5B3234798C0E7#p49",
+    "DOC-F1A5B3234798C0E7#p51",
+    "DOC-F1A5B3234798C0E7#p53",
+    "DOC-F1A5B3234798C0E7#p55",
+    "DOC-F1A5B3234798C0E7#p57",
+    "DOC-F1A5B3234798C0E7#p64",
+    "DOC-F1A5B3234798C0E7#p66",
+    "DOC-F1A5B3234798C0E7#p68",
+    "DOC-F1A5B3234798C0E7#p70",
+    "DOC-F1A5B3234798C0E7#p72",
+    "DOC-F1A5B3234798C0E7#p74",
+    "DOC-F1A5B3234798C0E7#p93",
+    "DOC-F1A5B3234798C0E7#p94",
+    "DOC-F1A5B3234798C0E7#p95",
+    "DOC-F1A5B3234798C0E7#p96",
+    "DOC-F1A5B3234798C0E7#p99",
+    "DOC-699874E7EC4E2E01#p1",
+    "DOC-699874E7EC4E2E01#t1",
+    "DOC-699874E7EC4E2E01#p26",
+    "DOC-699874E7EC4E2E01#p28",
+    "DOC-699874E7EC4E2E01#p29",
+    "DOC-699874E7EC4E2E01#p31",
+    "DOC-699874E7EC4E2E01#p35",
+    "DOC-699874E7EC4E2E01#p46",
+    "DOC-699874E7EC4E2E01#p54",
+    "DOC-699874E7EC4E2E01#p63",
+    "DOC-699874E7EC4E2E01#p85",
+    "DOC-699874E7EC4E2E01#p120",
+    "DOC-699874E7EC4E2E01#p122",
+    "DOC-699874E7EC4E2E01#p123",
+    "DOC-699874E7EC4E2E01#p126",
+    "DOC-699874E7EC4E2E01#p127",
+    "DOC-699874E7EC4E2E01#p129"
+  ],
+  "input_sha": "fe21a11c61ee76eab333b7fee0598a9116726059ddf2e6ea65c29c2dbb42010c",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-17T06:19:55+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "자사주 매입 재개 조건인 조정 기어링 비율이 목표 범위 내에 도달하는가?",
+    "향후 유가 및 정제마진 환경이 회사의 가격 가정과 일치하는가?"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 주당순이익의 연평균 복합 성장률이 예상된다",
+      "figures": [
+        "10%"
+      ],
+      "quote": "Increased performance, cost and investment discipline will support expected compound annual growth in earnings per share of greater than 10% from 2025 to 2030 at BP’s price assumptions, alongside grow",
+      "where": "DOC-699874E7EC4E2E01#DOC-699874E7EC4E2E01#p28"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "배당금이 매년 증가할 것으로 예상된다",
+      "figures": [
+        "4%"
+      ],
+      "quote": "BP’s new capital allocation framework commits to a dividend with an expected annual increase of at least 4% per ordinary share and around $12 billion of annual sustaining capex, through the cycle.",
+      "where": "DOC-699874E7EC4E2E01#DOC-699874E7EC4E2E01#p29"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "비용 기반이 축소될 것으로 예상된다",
+      "figures": [
+        "30%"
+      ],
+      "quote": "By 2030, BP expects to reduce the cost base by around 30%, from $22 billion in 2025 to approximately $16 billion.",
+      "where": "DOC-699874E7EC4E2E01#DOC-699874E7EC4E2E01#p31"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "조정 항목에 대한 미래예측 정보를 제시할 수 없다",
+      "figures": [],
+      "quote": "We are unable to present reconciliations of forward-looking information for adjusting items, because without unreasonable efforts, we are unable to forecast accurately certain adjusting items required",
+      "where": "DOC-F1A5B3234798C0E7#DOC-F1A5B3234798C0E7#p99"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}
