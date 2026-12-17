@@ -27217,7 +27217,7 @@
             "views": "not_run"
           },
           "started_at": "2026-12-17T06:04:41+00:00",
-          "finished_at": null,
+          "finished_at": "2026-12-17T06:20:43+00:00",
           "code_version": "7efe9ae53b02",
           "policy_hash": "171cefb46b8c"
         }
@@ -27470,42 +27470,151 @@
           ]
         },
         "alerts": {
-          "execution_status": "started",
+          "execution_status": "success",
           "planned_by": "49988780197-1",
           "planned_at": "2026-12-17T06:04:41+00:00",
           "plan_reason": "not_run",
           "run_id": "49988780197-1",
           "started_at": "2026-12-17T06:20:10+00:00",
-          "finished_at": null,
-          "exit_code": null,
+          "finished_at": "2026-12-17T06:20:20+00:00",
+          "exit_code": 0,
           "quality_status": "unknown",
           "inputs": {
             "extract": "49988780197-1@2026-12-17T06:05:27+00:00"
-          }
+          },
+          "revision": "49988780197-1@2026-12-17T06:20:20+00:00",
+          "last_success_at": "2026-12-17T06:20:20+00:00",
+          "attempts": [
+            {
+              "run_id": "49988780197-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-17T06:20:10+00:00",
+              "finished_at": "2026-12-17T06:20:20+00:00",
+              "exit_code": 0,
+              "revision": "49988780197-1@2026-12-17T06:20:20+00:00",
+              "blocked_reason": null
+            }
+          ]
         },
         "baseline": {
-          "execution_status": "pending",
+          "execution_status": "success",
           "planned_by": "49988780197-1",
           "planned_at": "2026-12-17T06:04:41+00:00",
-          "plan_reason": "not_run"
+          "plan_reason": "not_run",
+          "run_id": "49988780197-1",
+          "started_at": "2026-12-17T06:20:20+00:00",
+          "finished_at": "2026-12-17T06:20:20+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "@cases": "5c4fa9eb6cdfa324"
+          },
+          "revision": "49988780197-1@2026-12-17T06:20:20+00:00",
+          "last_success_at": "2026-12-17T06:20:20+00:00",
+          "attempts": [
+            {
+              "run_id": "49988780197-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-17T06:20:20+00:00",
+              "finished_at": "2026-12-17T06:20:20+00:00",
+              "exit_code": 0,
+              "revision": "49988780197-1@2026-12-17T06:20:20+00:00",
+              "blocked_reason": null
+            }
+          ]
         },
         "returns": {
-          "execution_status": "pending",
+          "execution_status": "success",
           "planned_by": "49988780197-1",
           "planned_at": "2026-12-17T06:04:41+00:00",
-          "plan_reason": "not_run"
+          "plan_reason": "not_run",
+          "run_id": "49988780197-1",
+          "started_at": "2026-12-17T06:20:20+00:00",
+          "finished_at": "2026-12-17T06:20:21+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "baseline": "49988780197-1@2026-12-17T06:20:20+00:00"
+          },
+          "revision": "49988780197-1@2026-12-17T06:20:21+00:00",
+          "last_success_at": "2026-12-17T06:20:21+00:00",
+          "attempts": [
+            {
+              "run_id": "49988780197-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-17T06:20:20+00:00",
+              "finished_at": "2026-12-17T06:20:21+00:00",
+              "exit_code": 0,
+              "revision": "49988780197-1@2026-12-17T06:20:21+00:00",
+              "blocked_reason": null
+            }
+          ]
         },
         "candidate_prices": {
-          "execution_status": "pending",
+          "execution_status": "success",
           "planned_by": "49988780197-1",
           "planned_at": "2026-12-17T06:04:41+00:00",
-          "plan_reason": "not_run"
+          "plan_reason": "not_run",
+          "run_id": "49988780197-1",
+          "started_at": "2026-12-17T06:20:21+00:00",
+          "finished_at": "2026-12-17T06:20:37+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "revision": "49988780197-1@2026-12-17T06:20:37+00:00",
+          "last_success_at": "2026-12-17T06:20:37+00:00",
+          "attempts": [
+            {
+              "run_id": "49988780197-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-17T06:20:21+00:00",
+              "finished_at": "2026-12-17T06:20:37+00:00",
+              "exit_code": 0,
+              "revision": "49988780197-1@2026-12-17T06:20:37+00:00",
+              "blocked_reason": null
+            }
+          ]
         },
         "views": {
-          "execution_status": "pending",
+          "execution_status": "success",
           "planned_by": "49988780197-1",
           "planned_at": "2026-12-17T06:04:41+00:00",
-          "plan_reason": "not_run"
+          "plan_reason": "not_run",
+          "run_id": "49988780197-1",
+          "started_at": "2026-12-17T06:20:37+00:00",
+          "finished_at": "2026-12-17T06:20:43+00:00",
+          "exit_code": 0,
+          "quality_status": "unknown",
+          "inputs": {
+            "extract": "49988780197-1@2026-12-17T06:05:27+00:00",
+            "eps": "49988780197-1@2026-12-17T06:05:28+00:00",
+            "quarterly": "49988780197-1@2026-12-17T06:05:30+00:00",
+            "screen": "49988780197-1@2026-12-17T06:19:31+00:00",
+            "prices": "49988780197-1@2026-12-17T06:19:31+00:00",
+            "cards": "49988780197-1@2026-12-17T06:20:10+00:00",
+            "alerts": "49988780197-1@2026-12-17T06:20:20+00:00",
+            "baseline": "49988780197-1@2026-12-17T06:20:20+00:00",
+            "returns": "49988780197-1@2026-12-17T06:20:21+00:00",
+            "candidate_prices": "49988780197-1@2026-12-17T06:20:37+00:00"
+          },
+          "version": "views-v4",
+          "revision": "49988780197-1@2026-12-17T06:20:43+00:00",
+          "last_success_at": "2026-12-17T06:20:43+00:00",
+          "attempts": [
+            {
+              "run_id": "49988780197-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-17T06:20:37+00:00",
+              "finished_at": "2026-12-17T06:20:43+00:00",
+              "exit_code": 0,
+              "revision": "49988780197-1@2026-12-17T06:20:43+00:00",
+              "blocked_reason": null
+            }
+          ]
         }
       }
     }

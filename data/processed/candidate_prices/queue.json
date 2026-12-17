@@ -269,7 +269,9 @@
     "NNBR",
     "GMRS",
     "VTRS",
-    "FET"
+    "FET",
+    "CIVB",
+    "SHO"
   ],
   "days": {
     "2026-10-06": {
@@ -551,13 +553,17 @@
     "2026-12-16": {
       "requests": 0,
       "retries": 0
+    },
+    "2026-12-17": {
+      "requests": 19,
+      "retries": 2
     }
   },
   "fixed_at": "2026-10-06T06:49:07+00:00",
   "tickers": {
     "SPY": {
-      "attempts": 67,
-      "last_attempt_at": "2026-12-15T11:24:40.368400+00:00",
+      "attempts": 68,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -708,11 +714,11 @@
       "reason": null
     },
     "INDV": {
-      "attempts": 9,
-      "last_attempt_at": "2026-12-09T11:55:42.647910+00:00",
+      "attempts": 10,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "failed",
-      "failures": 7,
-      "next_eligible_at": "2026-12-16T11:55:42.647910+00:00",
+      "failures": 8,
+      "next_eligible_at": "2026-12-24T06:20:25.993462+00:00",
       "reason": "ValueError"
     },
     "IPI": {
@@ -1100,8 +1106,8 @@
       "reason": null
     },
     "GPRE": {
-      "attempts": 8,
-      "last_attempt_at": "2026-12-15T11:24:40.368400+00:00",
+      "attempts": 9,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -1284,8 +1290,8 @@
       "reason": null
     },
     "P": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-01T06:38:02.635394+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -1668,8 +1674,8 @@
       "reason": null
     },
     "CHRD": {
-      "attempts": 5,
-      "last_attempt_at": "2026-11-17T08:21:11.416014+00:00",
+      "attempts": 6,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -1884,8 +1890,8 @@
       "reason": null
     },
     "VG": {
-      "attempts": 7,
-      "last_attempt_at": "2026-11-21T07:39:08.005180+00:00",
+      "attempts": 8,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -2132,8 +2138,8 @@
       "reason": null
     },
     "BUR": {
-      "attempts": 9,
-      "last_attempt_at": "2026-12-10T14:49:28.591800+00:00",
+      "attempts": 10,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -2340,56 +2346,56 @@
       "reason": null
     },
     "ARDT": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-17T08:21:11.416014+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "IRWD": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-18T07:57:14.637700+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "KD": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-18T07:57:14.637700+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "SATL": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-18T07:57:14.637700+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "TTD": {
-      "attempts": 4,
-      "last_attempt_at": "2026-11-18T07:57:14.637700+00:00",
+      "attempts": 5,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "ACAD": {
-      "attempts": 3,
-      "last_attempt_at": "2026-11-18T07:57:14.637700+00:00",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
       "reason": null
     },
     "CLMT": {
-      "attempts": 2,
-      "last_attempt_at": "2026-11-18T07:57:14.637700+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -2532,12 +2538,12 @@
       "reason": null
     },
     "EMBJ": {
-      "attempts": 4,
-      "last_attempt_at": "2026-12-09T11:55:42.647910+00:00",
-      "failures": 4,
+      "attempts": 5,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
+      "failures": 5,
       "state": "failed",
       "reason": "ValueError",
-      "next_eligible_at": "2026-12-16T11:55:42.647910+00:00"
+      "next_eligible_at": "2026-12-24T06:20:25.993462+00:00"
     },
     "SBC": {
       "attempts": 3,
@@ -2548,8 +2554,8 @@
       "reason": null
     },
     "SB": {
-      "attempts": 2,
-      "last_attempt_at": "2026-12-02T21:57:32.161653+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
@@ -2700,8 +2706,24 @@
       "reason": null
     },
     "FET": {
+      "attempts": 2,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "CIVB": {
       "attempts": 1,
-      "last_attempt_at": "2026-12-15T11:24:40.368400+00:00",
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
+      "state": "ok",
+      "failures": 0,
+      "next_eligible_at": null,
+      "reason": null
+    },
+    "SHO": {
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T06:20:25.993462+00:00",
       "state": "ok",
       "failures": 0,
       "next_eligible_at": null,
