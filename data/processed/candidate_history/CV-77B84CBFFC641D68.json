@@ -1,0 +1,154 @@
+{
+  "candidate_id": "CAN-82227BF2B97E62D8",
+  "candidate_version": "CV-77B84CBFFC641D68",
+  "identity": {
+    "entity_id": "NYSE:GEO",
+    "ticker": "GEO",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "The GEO Group, Inc.",
+  "industry": "Security & Protection Services",
+  "sector": "Industrials",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "정부 기관을 대신해 교도소, 보호시설 등의 보안 시설을 운영하고 관련 서비스를 제공한다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "The GEO Group, Inc. is a leading diversified government service provider, specializing in design, financing, development, and support services for secure facilities, processing centers, and community reentry centers in the United States, Australia, South Africa, and the United Kingdom. GEO's diversified services include enhanced in-custody rehabilitation and post-release support through the award-winning GEO Continuum of Care, secure transportation, electronic monitoring, community-based programs, and correctional health and mental health care. GEO's worldwide operations include the ownership"
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "GEO analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GEO/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-18T05:41:50+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "GEO daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GEO/history",
+      "published_at": null,
+      "observed_at": "2026-12-18T05:41:50+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "GEO company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GEO/profile",
+      "published_at": null,
+      "observed_at": "2026-12-18T05:41:50+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-EDE276666C5252BF",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/d167150d8k.htm",
+      "title": "SEC 8-K 8-K",
+      "published_at": null,
+      "filed_at": "2026-11-19",
+      "observed_at": "2026-12-18T05:49:49+00:00",
+      "fields": "8-K 8-K"
+    },
+    {
+      "id": "DOC-5FE2ACFC687FE040",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526448438/d311130dex991.htm",
+      "title": "SEC 8-K EX-99.1",
+      "published_at": null,
+      "filed_at": "2026-11-05",
+      "observed_at": "2026-12-18T05:49:49+00:00",
+      "fields": "8-K EX-99.1"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-5F0DBB7BBBD9FEA8",
+    "input_sha": "5f0dbb7bbbd9fea8aeb7a319470d1fab15df410adc52f443f3fe56fcaec1cc32",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [],
+    "next_check": [],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-EDE276666C5252BF",
+        "title": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/d167150d8k.htm",
+        "filed_at": "2026-11-19",
+        "observed_at": "2026-12-18T05:49:49+00:00",
+        "form": "8-K",
+        "document_type": "8-K"
+      },
+      {
+        "document_id": "DOC-5FE2ACFC687FE040",
+        "title": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526448438/d311130dex991.htm",
+        "filed_at": "2026-11-05",
+        "observed_at": "2026-12-18T05:49:49+00:00",
+        "form": "8-K",
+        "document_type": "EX-99.1"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-18T05:50:10+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 2.3625,
+    "eps_30d": 2.3025,
+    "eps_90d": 1.71,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 4,
+    "up30": 2,
+    "down30": 0,
+    "pct_90": 38.2,
+    "steady": true,
+    "turnaround": false
+  }
+}

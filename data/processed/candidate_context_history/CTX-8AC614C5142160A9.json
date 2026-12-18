@@ -1,0 +1,104 @@
+{
+  "context_id": "CTX-8AC614C5142160A9",
+  "candidate_id": "CAN-5289D6512C83E305",
+  "ticker": "GPRE",
+  "issuer_cik": "0001309402",
+  "document_ids": [
+    "DOC-45C22F4E4BF965B1"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-45C22F4E4BF965B1#p5",
+    "DOC-45C22F4E4BF965B1#p6",
+    "DOC-45C22F4E4BF965B1#p9",
+    "DOC-45C22F4E4BF965B1#p10",
+    "DOC-45C22F4E4BF965B1#p11",
+    "DOC-45C22F4E4BF965B1#p16",
+    "DOC-45C22F4E4BF965B1#p17",
+    "DOC-45C22F4E4BF965B1#p20",
+    "DOC-45C22F4E4BF965B1#t2",
+    "DOC-45C22F4E4BF965B1#p32",
+    "DOC-45C22F4E4BF965B1#p51",
+    "DOC-45C22F4E4BF965B1#t6",
+    "DOC-45C22F4E4BF965B1#t7",
+    "DOC-45C22F4E4BF965B1#t8"
+  ],
+  "input_sha": "8ac614c5142160a92f5e2df2ea84539813ffb631b9c6ea1cffa4926c656e1e48",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-18T05:50:10+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "세액공제 수익화 계약의 실제 현금 유입 시기와 조건을 확인할 것",
+    "에탄올 생산 부문의 자산 처분 이후 판매량 회복 추이를 확인할 것"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "지배지분 순이익이 발생했다",
+      "figures": [
+        "$85.4 million"
+      ],
+      "quote": "•Net income attributable to Green Plains of $85.4 million, or EPS of $1.03 per diluted share",
+      "where": "DOC-45C22F4E4BF965B1#DOC-45C22F4E4BF965B1#p5"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "희석 주당순이익을 기록했다",
+      "figures": [
+        "$1.03"
+      ],
+      "quote": "•Net income attributable to Green Plains of $85.4 million, or EPS of $1.03 per diluted share",
+      "where": "DOC-45C22F4E4BF965B1#DOC-45C22F4E4BF965B1#p5"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "조정 에비타를 기록했다",
+      "figures": [
+        "$118.0 million"
+      ],
+      "quote": "•Record adjusted EBITDA of $118.0 million, including $52.6 million from the base business and $65.4 million in 45Z production tax credit value net of discounts and other costs",
+      "where": "DOC-45C22F4E4BF965B1#DOC-45C22F4E4BF965B1#p6"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "연간 조정 에비타 기여분 전망을 수정했다",
+      "figures": [
+        "$230 million to $250 million"
+      ],
+      "quote": "•Updated 2026 full-year guidance to $230 million to $250 million of adjusted EBITDA contribution from 45Z tax credit value net of discounts and other costs",
+      "where": "DOC-45C22F4E4BF965B1#DOC-45C22F4E4BF965B1#p9"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "매출액을 기록했다",
+      "figures": [
+        "$496.0 million"
+      ],
+      "quote": "Revenues were $496.0 million for the third quarter of 2026 compared with $508.5 million for the same period last year.",
+      "where": "DOC-45C22F4E4BF965B1#DOC-45C22F4E4BF965B1#p11"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "매출 감소는 자산 처분과 판매량 감소 등의 영향이 있었다",
+      "figures": [
+        "$12.5 million"
+      ],
+      "quote": "Consolidated revenues decreased $12.5 million for the three months ended September 30, 2026, compared with the same period in 2025, primarily due to lower revenues within our ethanol production segmen",
+      "where": "DOC-45C22F4E4BF965B1#DOC-45C22F4E4BF965B1#p16"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

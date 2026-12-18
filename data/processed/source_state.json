@@ -23734,7 +23734,7 @@
     "validation_rejected": true
   },
   "0001193125-26-492181": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23745,15 +23745,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/90498/000119312526492181/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/90498/000119312526492181/d134956dex991.htm",
       "published_at": "2026-12-09",
-      "raw_text": "SIMMONS FIRST NATIONAL CORP (SFNC) (CIK 0000090498) EX-99.1 2026-12-09. These forward-looking statements include, without limitation, statements relating to the Company’s future growth (including, among other things, the Company’s 2027 outlook, estimates for the fourth quarter of 2026 and medium-term financial targets, including with respect to net interest margin, efficiency ratio, net charge-offs, return on average assets, return on average tangible common equity, provision expense, operating leverage, and loan and customer deposit growth); business strategies (including, among others, the Company’s Summit transformation strategy and initiatives; balance sheet repositioning and deleveraging; branch network optimization; changes to the Company’s operating and client coverage model; and investments in talent, technology, data and artificial intelligence, digital capabilities and marketing) and the expected benefits thereof; product development; revenue; expenses (including interest expense and non-interest expenses, cost savings and the internal operational investments); assets; loan demand (including loan growth, loan capacity, and other lending activity); deposit levels; dividends; asset quality; profitability; earnings; critical accounting policies; net interest margin; noninterest income; the Company’s common stock repurchase program and capital allocation priorities; capital levels and targeted capital ranges (including the Company’s targeted common equity tier 1 (“CET1”) capital ratio range); adequacy of the allowance for credit losses; income tax deductions; credit quality; level of credit losses from lending commitments; interest rate sensitivity (including, among other things, the potential impact of rising or falling rates); loan loss experience; liquidity; capital resources; future economic conditions and market risk; interest rates; the Company’s securities portfolio; legal and regulatory limitations and compliance and competition; anticipated loan princ"
+      "raw_text": "SIMMONS FIRST NATIONAL CORP (SFNC) (CIK 0000090498) EX-99.1 2026-12-09. These forward-looking statements include, without limitation, statements relating to the Company’s future growth (including, among other things, the Company’s 2027 outlook, estimates for the fourth quarter of 2026 and medium-term financial targets, including with respect to net interest margin, efficiency ratio, net charge-offs, return on average assets, return on average tangible common equity, provision expense, operating leverage, and loan and customer deposit growth); business strategies (including, among others, the Company’s Summit transformation strategy and initiatives; balance sheet repositioning and deleveraging; branch network optimization; changes to the Company’s operating and client coverage model; and investments in talent, technology, data and artificial intelligence, digital capabilities and marketing) and the expected benefits thereof; product development; revenue; expenses (including interest expense and non-interest expenses, cost savings and the internal operational investments); assets; loan demand (including loan growth, loan capacity, and other lending activity); deposit levels; dividends; asset quality; profitability; earnings; critical accounting policies; net interest margin; noninterest income; the Company’s common stock repurchase program and capital allocation priorities; capital levels and targeted capital ranges (including the Company’s targeted common equity tier 1 (“CET1”) capital ratio range); adequacy of the allowance for credit losses; income tax deductions; credit quality; level of credit losses from lending commitments; interest rate sensitivity (including, among other things, the potential impact of rising or falling rates); loan loss experience; liquidity; capital resources; future economic conditions and market risk; interest rates; the Company’s securities portfolio; legal and regulatory limitations and compliance and competition; anticipated loan princ",
+      "_model_response": {
+        "evidence_quote": "These forward-looking statements include, without limitation, statements relating to the Company’s future growth (including, among other things, the Company’s 2027 outlook, estimates for the fourth quarter of 2026 and medium-term financial targets, including with respect to net interest margin, efficiency ratio, net charge-offs, return on average assets, return on average tangible common equity, provision expense, operating leverage, and loan and customer deposit growth)",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "전형적인 면책 조항 및 미래예측 진술(Forward-looking statements) 안내 문구로, 구체적인 수주, 가이던스 상향, 실적 수치 등 실질적인 조기 투자 발굴 신호가 포함되어 있지 않음.",
+        "subject": "SFNC",
+        "theme": "금융/은행",
+        "signal_type": "기타",
+        "what_happened": "시몬스 퍼스트 내셔널 코퍼레이션이 미래예측 진술 및 가이던스 관련 면책 조항을 공시했습니다.",
+        "why_it_matters": "일반적인 법적 면책 문구로 실제 기업의 펀더멘털 변화나 투자 기회를 파악하기 어렵습니다.",
+        "what_to_watch": [
+          "실제 분기 실적 발표",
+          "2027년 가이던스 확정 공시"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "미래예측 진술: 기업이 향후 실적이나 사업 계획에 대해 밝히는 예상치로, 실제 결과와 다를 수 있음을 경고하는 법적 문구입니다."
+      },
+      "_reject_reason": "전형적인 면책 조항 및 미래예측 진술(Forward-looking statements) 안내 문구로, 구체적인 수주, 가이던스 상향, 실적 수치 등 실질적인 조기 투자 발굴 신호가 포함되어 있지 않음."
     },
     "content_hash": "7493d04ccb0c6ecd730ba3668f48407ff81545b75596c633c769168c939552b7",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-10T14:34:16.415157+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-18T05:35:13+00:00",
+    "reason": "전형적인 면책 조항 및 미래예측 진술(Forward-looking statements) 안내 문구로, 구체적인 수주, 가이던스 상향, 실적 수치 등 실질적인 조기 투자 발굴 신호가 포함되어 있지 않음.",
+    "processed_day": "2026-12-18",
+    "processed_run": "50233242405-1"
   },
   "0001402829-26-000063": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23764,15 +23805,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1402829/000140282926000063/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1402829/000140282926000063/orn-ex99d1.htm",
       "published_at": "2026-12-09",
-      "raw_text": "Orion Group Holdings Inc (ORN) (CIK 0001402829) EX-99.1 2026-12-09. PRE-2022 2022-2026 2026+ LEGACY BUSINESS MODEL BUSINESS TRANSFORMATION SCALING FOR PROFITABLE GROWTH • Broader project pursuit strategy • Opportunity to strengthen operating discipline • More concentrated on smaller-scale projects • Instituted disciplined bidding and risk management • Improved project execution and profitability • Expanded capabilities and addressable markets • Positioned Orion to pursue larger, more complex $200M+ opportunities • Enhanced financial flexibility through a new long-term credit facility • Positioned in attractive infrastructure end markets • Complement organic growth through M&A • Modernized ERP and project management systems to enhance operating execution • Significant operating leverage as revenue scales • Focus on converting growth into higher EBITDA and cash flow • Targeting mid-teen adjusted EBITDA margin by 2030 • Growing demand across defense, ports and coastal resilience supports better project selection and pricing power • Continued application of disciplined bidding and risk management practices installed since 2022 • Scale from larger, more complex awards creates operating leverage as volume grows #3 ENR RANKING IN MARINE AND PORTS Source: ENR Magazine, September 2026 Design, salvage, demolition, towing and diving Underwater inspection, excavation, repair, and engineering • Targeting high-single digit adjusted EBITDA margin by 2030 • Growing AI and cloud investment fueling demand for data center infrastructure • Applying Marine’s disciplined bidding and risk management playbook • Shifting mix toward higher-margin data center and structural work • Targeting high-single digit adjusted EBITDA margin by 2030 • Growing AI and cloud investment fueling demand for data center infrastructure • Applying Marine’s disciplined bidding and risk management playbook • Shifting mix toward higher-margin data center and structural work #12 ENR RANKING IN SPECIALTY CONCRETE Sou"
+      "raw_text": "Orion Group Holdings Inc (ORN) (CIK 0001402829) EX-99.1 2026-12-09. PRE-2022 2022-2026 2026+ LEGACY BUSINESS MODEL BUSINESS TRANSFORMATION SCALING FOR PROFITABLE GROWTH • Broader project pursuit strategy • Opportunity to strengthen operating discipline • More concentrated on smaller-scale projects • Instituted disciplined bidding and risk management • Improved project execution and profitability • Expanded capabilities and addressable markets • Positioned Orion to pursue larger, more complex $200M+ opportunities • Enhanced financial flexibility through a new long-term credit facility • Positioned in attractive infrastructure end markets • Complement organic growth through M&A • Modernized ERP and project management systems to enhance operating execution • Significant operating leverage as revenue scales • Focus on converting growth into higher EBITDA and cash flow • Targeting mid-teen adjusted EBITDA margin by 2030 • Growing demand across defense, ports and coastal resilience supports better project selection and pricing power • Continued application of disciplined bidding and risk management practices installed since 2022 • Scale from larger, more complex awards creates operating leverage as volume grows #3 ENR RANKING IN MARINE AND PORTS Source: ENR Magazine, September 2026 Design, salvage, demolition, towing and diving Underwater inspection, excavation, repair, and engineering • Targeting high-single digit adjusted EBITDA margin by 2030 • Growing AI and cloud investment fueling demand for data center infrastructure • Applying Marine’s disciplined bidding and risk management playbook • Shifting mix toward higher-margin data center and structural work • Targeting high-single digit adjusted EBITDA margin by 2030 • Growing AI and cloud investment fueling demand for data center infrastructure • Applying Marine’s disciplined bidding and risk management playbook • Shifting mix toward higher-margin data center and structural work #12 ENR RANKING IN SPECIALTY CONCRETE Sou",
+      "_model_response": {
+        "evidence_quote": "Growing AI and cloud investment fueling demand for data center infrastructure • Applying Marine’s disciplined bidding and risk management playbook • Shifting mix toward higher-margin data center and structural work",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Orion Group Holdings Inc (ORN)",
+          "earnings_leverage": "Significant operating leverage as revenue scales • Focus on converting growth into higher EBITDA and cash flow",
+          "supply_demand_tightness": "Growing demand across defense, ports and coastal resilience supports better project selection and pricing power",
+          "structural_ai_demand": "Growing AI and cloud investment fueling demand for data center infrastructure",
+          "revision_momentum": "",
+          "catalyst_visibility": "Targeting mid-teen adjusted EBITDA margin by 2030"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "data_center_infrastructure",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "ORN",
+        "theme": "Data Center Infrastructure",
+        "signal_type": "수주/백로그",
+        "what_happened": "오리온 그룹 홀딩스가 AI 및 클라우드 투자 확대에 발맞추어 고마진 데이터 센터 및 구조물 공사로 사업 믹스를 전환하고 있다.",
+        "why_it_matters": "AI 인프라 수요 증가에 따라 마진이 높은 데이터 센터 건설 프로젝트로 사업 영역을 확장하면서 실적 성장 레버리지를 기대할 수 있습니다.",
+        "what_to_watch": [
+          "데이터 센터 관련 신규 수주 잔고(Backlog)",
+          "조정 EBITDA 마진 개선 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 2,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 7,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "EBITDA 마진은 이자, 세금, 감가상각비 등을 빼기 전의 이익률로, 기업의 본질적인 현금 창출력을 보여줍니다."
+      }
     },
     "content_hash": "b1b4804d8469fd33a5c8170b6e682586209474fcea9d577186bf76f4cd51e806",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-10T14:34:16.415157+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-18T05:35:20+00:00",
+    "signal_id": "SIG-0994",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-18",
+    "processed_run": "50233242405-1"
   },
   "0001193125-26-492581": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23783,15 +23865,46 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1649744/000119312526492581/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1649744/000119312526492581/dlth-ex99_2.htm",
       "published_at": "2026-12-10",
-      "raw_text": "DULUTH HOLDINGS INC. (DLTH) (CIK 0001649744) EX-99.2 2026-12-10. laws affecting the importation and taxation of goods, including imposition of unilateral tariffs on imported goods; our ability to secure the personal and/or financial information of our customers and employees; disruptions to our distribution network, supply chains and operations; failure to effectively manage inventory levels; our ability to maintain and enhance a strong brand and sub-brand image; adapting to declines in consumer confidence, inflation and decreases in consumer spending; disruptions to our e-commerce platform; our ability to meet customer delivery time expectations; our ability to properly allocate inventory throughout our distribution network to fulfill customer demand; our failure to meet our debt covenant ratios; natural disasters, unusually adverse weather conditions, boycotts, prolonged public health crises, epidemics or pandemics and unanticipated events; generating adequate cash from our existing stores and direct sales to support our growth; the impact of changes in corporate tax regulations and sales tax; identifying and responding to new and changing customer preferences; the success of the locations in which our stores are located; effectively relying on sources for merchandise located in foreign markets; transportation delays and interruptions, including port congestion; our inability to timely and effectively obtain shipments of products from our suppliers and deliver merchandise to our customers; the inability to maintain the performance of our maturing store portfolio; our inability to deploy marketing tactics and commit adequate resources to support marketing in order to retain and attract new customers; our ability to successfully open new stores; effectively adapting to new challenges associated with our expansion into new geographic markets; competing effectively in an environment of intense competition or elevated promotions; our ability to adapt to significant cha"
+      "raw_text": "DULUTH HOLDINGS INC. (DLTH) (CIK 0001649744) EX-99.2 2026-12-10. laws affecting the importation and taxation of goods, including imposition of unilateral tariffs on imported goods; our ability to secure the personal and/or financial information of our customers and employees; disruptions to our distribution network, supply chains and operations; failure to effectively manage inventory levels; our ability to maintain and enhance a strong brand and sub-brand image; adapting to declines in consumer confidence, inflation and decreases in consumer spending; disruptions to our e-commerce platform; our ability to meet customer delivery time expectations; our ability to properly allocate inventory throughout our distribution network to fulfill customer demand; our failure to meet our debt covenant ratios; natural disasters, unusually adverse weather conditions, boycotts, prolonged public health crises, epidemics or pandemics and unanticipated events; generating adequate cash from our existing stores and direct sales to support our growth; the impact of changes in corporate tax regulations and sales tax; identifying and responding to new and changing customer preferences; the success of the locations in which our stores are located; effectively relying on sources for merchandise located in foreign markets; transportation delays and interruptions, including port congestion; our inability to timely and effectively obtain shipments of products from our suppliers and deliver merchandise to our customers; the inability to maintain the performance of our maturing store portfolio; our inability to deploy marketing tactics and commit adequate resources to support marketing in order to retain and attract new customers; our ability to successfully open new stores; effectively adapting to new challenges associated with our expansion into new geographic markets; competing effectively in an environment of intense competition or elevated promotions; our ability to adapt to significant cha",
+      "_model_response": {
+        "evidence_quote": "DULUTH HOLDINGS INC. (DLTH) (CIK 0001649744) EX-99.2 2026-12-10. laws affecting the importation and taxation of goods, including imposition of unilateral tariffs on imported goods; our ability to secure the personal and/or financial information of our customers and employees; disruptions to our distribution network, supply chains and operations; failure to effectively manage inventory levels;",
+        "axes_evidence": {},
+        "event_state": "unknown",
+        "signal_direction": "unknown",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "SEC 공시의 일반적인 위험 요소(Risk Factors) 상투적 문구로, 구체적인 조기 투자 발굴 지표나 실적 변화 신호가 없음",
+        "subject": "DULUTH HOLDINGS INC.",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "덜루스 홀딩스의 SEC 공시 자료에 일반적인 사업상 위험 요소와 리스크가 나열되었습니다.",
+        "why_it_matters": "기업이 직면할 수 있는 통상적인 리스크를 기재한 법적 문구로, 구체적인 투자나 실적의 변화를 알 수 없습니다.",
+        "what_to_watch": "실제 분기 실적 및 재고 관리 지표",
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "위험 요소(Risk Factors): 기업이 사업을 영위하면서 직면할 수 있는 잠재적 리스크를 공시하는 항목입니다."
+      },
+      "_reject_reason": "SEC 공시의 일반적인 위험 요소(Risk Factors) 상투적 문구로, 구체적인 조기 투자 발굴 지표나 실적 변화 신호가 없음"
     },
     "content_hash": "94aa77ebf12cefb69c7ebd2c474081d92f06705c34d3e570b901dff057077405",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-10T14:34:16.415157+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-18T05:35:26+00:00",
+    "reason": "SEC 공시의 일반적인 위험 요소(Risk Factors) 상투적 문구로, 구체적인 조기 투자 발굴 지표나 실적 변화 신호가 없음",
+    "processed_day": "2026-12-18",
+    "processed_run": "50233242405-1"
   },
   "0001193125-26-491533": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -23802,12 +23915,43 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/jill-ex99_1.htm",
       "published_at": "2026-12-09",
-      "raw_text": "J.Jill, Inc. (JILL) (CIK 0001687932) EX-99.1 2026-12-09. Important factors that could cause actual results to differ materially from those in any forward-looking statements include regional, national or global political, economic, business, competitive, market and regulatory conditions, including risks regarding: (1) our sensitivity to changes in economic conditions and discretionary consumer spending; (2) the material adverse impact of pandemics, other health crises or natural disasters on our operations, business and financial results; (3) our ability to anticipate and respond to changing customer preferences, shifts in fashion and industry trends in a timely manner; (4) our ability to maintain our brand image, engage new and existing customers and gain market share; (5) the impact of operating in a highly competitive industry with increased competition; (6) our ability to successfully optimize our omnichannel operations, including our ability to enhance our marketing efforts and successfully realize the benefits from our investments in new technology, for example our new predictive AI-powered inventory forecasting model and other AI tools, our upgraded point-of-sale system and recently implemented order management system; (7) our ability to use effective marketing strategies and increase existing and new customer traffic; (8) any interruptions in our foreign sourcing operations and the relationships with our suppliers and agents; (9) any increases in the demand for, or the price of, raw materials used to manufacture our merchandise and other fluctuations in sourcing and distribution costs; (10) any material damage or interruptions to our information systems; (11) our ability to protect our trademarks and other intellectual property rights; (12) our indebtedness restricting our operational and financial flexibility; (13) our ability to manage our inventory levels, size assortments and merchandise mix; (14) the fact that we are no longer a controlled company; (15) "
+      "raw_text": "J.Jill, Inc. (JILL) (CIK 0001687932) EX-99.1 2026-12-09. Important factors that could cause actual results to differ materially from those in any forward-looking statements include regional, national or global political, economic, business, competitive, market and regulatory conditions, including risks regarding: (1) our sensitivity to changes in economic conditions and discretionary consumer spending; (2) the material adverse impact of pandemics, other health crises or natural disasters on our operations, business and financial results; (3) our ability to anticipate and respond to changing customer preferences, shifts in fashion and industry trends in a timely manner; (4) our ability to maintain our brand image, engage new and existing customers and gain market share; (5) the impact of operating in a highly competitive industry with increased competition; (6) our ability to successfully optimize our omnichannel operations, including our ability to enhance our marketing efforts and successfully realize the benefits from our investments in new technology, for example our new predictive AI-powered inventory forecasting model and other AI tools, our upgraded point-of-sale system and recently implemented order management system; (7) our ability to use effective marketing strategies and increase existing and new customer traffic; (8) any interruptions in our foreign sourcing operations and the relationships with our suppliers and agents; (9) any increases in the demand for, or the price of, raw materials used to manufacture our merchandise and other fluctuations in sourcing and distribution costs; (10) any material damage or interruptions to our information systems; (11) our ability to protect our trademarks and other intellectual property rights; (12) our indebtedness restricting our operational and financial flexibility; (13) our ability to manage our inventory levels, size assortments and merchandise mix; (14) the fact that we are no longer a controlled company; (15) ",
+      "_model_response": {
+        "evidence_quote": "J.Jill, Inc. (JILL) (CIK 0001687932) EX-99.1 2026-12-09. Important factors that could cause actual results to differ materially from those in any forward-looking statements include regional, national or global political, economic, business, competitive, market and regulatory conditions",
+        "axes_evidence": {},
+        "event_state": "unknown",
+        "signal_direction": "unknown",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "전형적인 SEC 8-K/EX-99.1의 면책 조항(Safe Harbor) 및 리스크 요인(Risk Factors) 안내문으로, 특정 회사의 구체적인 조기 투자 발굴 신호(실적 상향, 수주, 신제품 등)가 포함되어 있지 않습니다.",
+        "subject": "JILL",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "J.Jill, Inc.가 정기 공시를 통해 미래예측 진술에 대한 일반적인 리스크 요인들을 공개했습니다.",
+        "why_it_matters": "단순 리스크 안내문으로 구체적인 투자 판단이나 실적 변화를 유추할 근거가 없습니다.",
+        "what_to_watch": "해당 없음",
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "면책 조항(Safe Harbor): 기업이 미래 전망을 밝힐 때 예상과 실제 결과가 다를 수 있음을 경고하여 법적 책임을 면하기 위한 문구입니다."
+      },
+      "_reject_reason": "전형적인 SEC 8-K/EX-99.1의 면책 조항(Safe Harbor) 및 리스크 요인(Risk Factors) 안내문으로, 특정 회사의 구체적인 조기 투자 발굴 신호(실적 상향, 수주, 신제품 등)가 포함되어 있지 않습니다."
     },
     "content_hash": "b166343b1e3d4a9a340cba183d4c0f37b3196db16499c1b34e947db9c50f03ec",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-10T14:34:16.415157+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-18T05:35:31+00:00",
+    "reason": "전형적인 SEC 8-K/EX-99.1의 면책 조항(Safe Harbor) 및 리스크 요인(Risk Factors) 안내문으로, 특정 회사의 구체적인 조기 투자 발굴 신호(실적 상향, 수주, 신제품 등)가 포함되어 있지 않습니다.",
+    "processed_day": "2026-12-18",
+    "processed_run": "50233242405-1"
   },
   "0001628280-26-078520": {
     "status": "deferred",
@@ -23825,8 +23969,9 @@
     },
     "content_hash": "21ecfb3097275442ea3e3b53fa953b654c6fb508e91d9016062b247df21799ed",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-11T14:50:08.559656+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-18T05:35:41+00:00",
+    "reason": "deferred_budget"
   },
   "0000015847-26-000056": {
     "status": "deferred",
@@ -24335,5 +24480,81 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-17T06:04:55.859624+00:00"
+  },
+  "0000065270-26-000079": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0000065270-26-000079",
+      "entity_id": "CIK:0000065270",
+      "source_role": "candidate",
+      "title": "METHODE ELECTRONICS INC (MEI) (CIK 0000065270) EX-99.2 2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000079/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000079/mei-ex99_2.htm",
+      "published_at": "2026-12-17",
+      "raw_text": "METHODE ELECTRONICS INC (MEI) (CIK 0000065270) EX-99.2 2026-12-17. FY27E is guidance midpoint Net sales, $M FY27E is ~6% below FY24 despite the NAA loss What this team has done since taking over in early FY25 Legacy issues closed SEC investigation Shareholder lawsuit Compliance matters resolved Material weakness remediated Together cost us ~$14M over the past 2+ years Leadership rebuilt 9 of 10 executives, including 4 open roles, and ~half of the top 100 roles changed Operational Improvements Improved Egypt and Mexico operations Reduced freight and scrap Reduced inefficiencies & adjusted headcount Improved quality Working to reallocate capacity Data center scaled Sales increased from ~$45M (FY24) to ~$130M (FY27E); direct to hyperscalers-second source to codeveloper Non-core assets sold dataMate ($11M gain) Harwood Heights ($0.6M gain) Hetronic (sale price of ~$100M) Capital allocation discipline Net debt down 13% in FY26 CapEx reduced to ~2% of sales in FY26 Footprint consolidated HQ relocated to owned facility UK, Germany and China Customer recoveries Creatively negotiated ~$45M regarding the EV issue for program changes without impairment Adjusted EBITDA, $M FY27E is +27% vs FY24 Protected shareholders; removed barriers to a faster transformation Roadmap forward Methode Electronics METHODE’S HISTORY AND PROGRESS IN PROGRESS Operational improvements Fix North American automotive and Egypt, reallocate fixed assets, and cut scrap, freight and inventory Portfolio simplification Wind down Interface and continue to simplify the portfolio – dataMate, Hetronic Strengthen balance sheet Strengthen balance sheet through debt reduction Footprint consolidation Consolidate sites to reduce cost and improve utilization Earning the right to win Win long-term contracts, shorten lead times, and strengthen service levels and customer relationships Automotive exposure Reduce exposure to automotive lines that are not aligned with megatrends Strategically curated leadership team Method"
+    },
+    "content_hash": "3a1a2729195f30ee1091438e383351c7a7606f86daa62dd552f188bf57fb434e",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-18T05:35:11.621937+00:00"
+  },
+  "0001140361-26-048511": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001140361-26-048511",
+      "entity_id": "CIK:0000022701",
+      "source_role": "candidate",
+      "title": "SUNation Energy, Inc. (SUNE) (CIK 0000022701) 8-K 2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/ef20087863_8k.htm",
+      "published_at": "2026-12-17",
+      "raw_text": "SUNation Energy, Inc. (SUNE) (CIK 0000022701) 8-K 2026-12-17. Suniva’s Laurens County, SC expansion builds directly on the operational success of its Norcross factory, pairing a fully operational facility with a major new capacity expansion. United States SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (date of earliest event reported): December 17, 2026 SUNation Energy, Inc. (Exact name of Registrant as Specified in its Charter) Delaware (State Or Other Jurisdiction Of Incorporation) 001-31588 41-0957999 (Commission File Number) (I.R.S. Employer Identification No.) 171 Remington Boulevard Ronkonkoma , NY 11779 (Address of Principal Executive Offices) (Zip Code) ( 631 ) 750-9454 Registrant’s Telephone Number, Including Area Code Securities registered pursuant to Section 12(b) of the Act Title of Each Class Trading Symbol Name of each exchange on which registered Common Stock, par value, $.05 per share SUNE The Nasdaq Stock Market, LLC Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised fina"
+    },
+    "content_hash": "d90f2f836e88031b57bab2e15fcca7f2c81b5d77c89e4fddacdfc9fd68fc3b55",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-18T05:35:11.621937+00:00"
+  },
+  "0001493152-26-057244": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001493152-26-057244",
+      "entity_id": "CIK:0000064463",
+      "source_role": "candidate",
+      "title": "Soluna Holdings, Inc (SLNH, SLNHP) (CIK 0000064463) 8-K 2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/form8-k.htm",
+      "published_at": "2026-12-17",
+      "raw_text": "Soluna Holdings, Inc (SLNH, SLNHP) (CIK 0000064463) 8-K 2026-12-17. false 0000064463 0000064463 2026-12-11 2026-12-11 0000064463 SLNH:CommonStockParValue0.001PerShareMember 2026-12-11 2026-12-11 0000064463 SLNH:Sec9.0SeriesCumulativePerpetualPreferredStockParValue0.001PerShareMember 2026-12-11 2026-12-11 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 11, 2026 SOLUNA HOLDINGS, INC. (Exact name of Registrant as Specified in Its Charter) Nevada 001-40261 14-1462255 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 325 Washington Avenue Extension Albany , New York (Address of Principal Executive Offices) 12205 (Zip Code) Registrant’s Telephone Number, Including Area Code: (516) 216-9257 N/A (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.001 per share SLNH The Nasdaq Stock Market LLC 9.0% Series A Cumulative Perpetual Preferred Stock, par value $0.001 per share SLNHP The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth com"
+    },
+    "content_hash": "ab30c289b91930973b8f40cd67bebde5b75ba24b56a94808db90fa52ca372512",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-18T05:35:11.621937+00:00"
+  },
+  "0001104659-26-138117": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-138117",
+      "entity_id": "CIK:0000836690",
+      "source_role": "candidate",
+      "title": "INNOVATIVE SOLUTIONS & SUPPORT INC (IA) (CIK 0000836690) EX-99.1 2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/tm2632106d1_ex99-1.htm",
+      "published_at": "2026-12-17",
+      "raw_text": "INNOVATIVE SOLUTIONS & SUPPORT INC (IA) (CIK 0000836690) EX-99.1 2026-12-17. “We finished fiscal 2026 on a strong note, with fourth quarter revenue up 55% compared to last year, including 22% organic growth, and important new customer wins, including our first awards for the Liberty Flight Deck,” stated Shahram Askarpour, President and Chief Executive Officer of Innovative Aerosystems. EX-99.1 2 tm2632106d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 INNOVATIVE AEROSYSTEMS REPORTS FOURTH QUARTER AND FULL-YEAR FISCAL 2026 RESULTS · Fourth quarter net sales of $34.5 million, up 55.1% (22% organic); full-year net sales of $105.4 million, up 25.1% (14% organic) · Fourth quarter net income of $4.1 million, or $0.22 per diluted share; full-year net income of $16.1 million, or $0.88 per diluted share · Fourth quarter Adjusted EBITDA (1) of $10.1 million; full-year Adjusted EBITDA (1) of $32.0 million · Backlog of $100.9 million, up from $77.4 million a year earlier · Full-year free cash flow (1) of $9.3 million, up 36.8%; net debt to trailing twelve-month Adjusted EBITDA (1) of 2.2x (1) This release includes non-GAAP financial measures: Adjusted Net Income, Adjusted EPS, EBITDA, Adjusted EBITDA, EBITDA Margin, Adjusted EBITDA Margin, free cash flow, organic growth and net debt. Definitions and reconciliations to the most directly comparable GAAP measures appear below. Exton, PA, December 17, 2026 – Innovative Solutions & Support, Inc. (Nasdaq: IA) dba Innovative Aerosystems and its subsidiaries (“IA” or the “Company”), a leading provider of advanced avionic solutions for commercial, business and military aviation, today announced results for its fiscal 2026 fourth quarter and full year ended September 30, 2026. “We finished fiscal 2026 on a strong note, with fourth quarter revenue up 55% compared to last year, including 22% organic growth, and important new customer wins, including our first awards for the Liberty Flight Deck,” stated Shahram Askarpour, President and Chief Execut"
+    },
+    "content_hash": "2992774c228b58c176310b6b3a9a8c5d265b5f82e77a40b29a50310e79d0eba3",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-18T05:35:11.621937+00:00"
   }
 }
