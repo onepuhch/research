@@ -1,4 +1,4 @@
-# 데이터 누적 현황 — 2026-12-18
+# 데이터 누적 현황 — 2026-12-19
 
 숫자 관측 2033건 / 비교 가능한 정의 45개
 연간 EPS 6개 시계열 · 변동 없는 날도 보존
@@ -11,51 +11,51 @@ CSV 원장의 live 관측만 집계합니다. 시계열은 기업·지표·대�
 
 |기업|지표|대상 기간|출처 / 기준|관측 건 / 일|최초 → 최근|최초값 → 최근값|값 변동 일수|최근 관측 경과일|
 |---|---|---|---|---|---|---|---|---|
-|ALAB|EPS consensus|2026-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|100 / 100|2026-09-09 → 2026-12-18|4.0322 → 4.38292|10|0|
-|ALAB|EPS consensus|2027-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|100 / 100|2026-09-09 → 2026-12-18|6.39348 → 7.25179|13|0|
-|ALAB|Gross margin|2026-06-30|ALAB IR / non-GAAP / not-applicable percent|1 / 1|2026-09-09 → 2026-09-09|73.7 → 73.7|0|100|
-|ALAB|Quarterly EPS consensus|2026-09-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|49 / 42|2026-09-24 → 2026-11-04|1.19161 → 1.19211|1|44|
-|ALAB|Quarterly EPS consensus|2026-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|91 / 84|2026-09-25 → 2026-12-18|1.41847 → 1.64586|9|0|
-|ALAB|Quarterly EPS consensus|2027-03-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|43 / 43|2026-11-05 → 2026-12-18|1.51886 → 1.67395|6|0|
-|ALAB|Quarterly revenue consensus|2026-09-30|Yahoo Finance non-GAAP / not-applicable / USD million|49 / 42|2026-09-24 → 2026-11-04|550.63635 → 550.80302|1|44|
-|ALAB|Quarterly revenue consensus|2026-12-31|Yahoo Finance non-GAAP / not-applicable / USD million|91 / 84|2026-09-25 → 2026-12-18|655.30752 → 742.15216|9|0|
-|ALAB|Quarterly revenue consensus|2027-03-31|Yahoo Finance non-GAAP / not-applicable / USD million|43 / 43|2026-11-05 → 2026-12-18|707.75305 → 777.07304|7|0|
-|ALAB|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|105 / 94|2026-09-14 → 2026-12-18|268.205 → 237.81|68|0|
-|ALAB|Revenue|2026-06-30|ALAB IR / GAAP / USD million|1 / 1|2026-09-09 → 2026-09-09|392.4 → 392.4|0|100|
-|CRDO|Diluted EPS|2026-05-02|Credo IR / GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|0.88 → 0.88|0|103|
-|CRDO|Diluted EPS|2026-05-02|Credo IR / non-GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|1.16 → 1.16|0|103|
-|CRDO|Diluted EPS|2026-08-01|Credo IR / GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|0.67 → 0.67|0|103|
-|CRDO|Diluted EPS|2026-08-01|Credo IR / non-GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|1.2 → 1.2|0|103|
-|CRDO|EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|101 / 101|2026-09-07 → 2026-12-18|6.2736 → 6.30139|10|0|
-|CRDO|EPS consensus|2028-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|101 / 101|2026-09-07 → 2026-12-18|9.62603 → 9.87192|12|0|
-|CRDO|Gross margin|2026-05-02|Credo IR / GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|68.2 → 68.2|0|103|
-|CRDO|Gross margin|2026-05-02|Credo IR / non-GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|68.3 → 68.3|0|103|
-|CRDO|Gross margin|2026-08-01|Credo IR / GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|64.5 → 64.5|0|103|
-|CRDO|Gross margin|2026-08-01|Credo IR / non-GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|68.0 → 68.0|0|103|
-|CRDO|Quarterly EPS consensus|2026-10-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|85 / 78|2026-09-24 → 2026-12-12|1.28252 → 1.2835|2|6|
-|CRDO|Quarterly EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|82 / 75|2026-09-25 → 2026-12-18|1.59273 → 1.60895|4|0|
-|CRDO|Quarterly EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|16 / 16|2026-12-03 → 2026-12-18|2.1613 → 2.1613|0|0|
-|CRDO|Quarterly revenue consensus|2026-10-31|Yahoo Finance non-GAAP / not-applicable / USD million|85 / 78|2026-09-24 → 2026-12-12|531.75574 → 531.94658|2|6|
-|CRDO|Quarterly revenue consensus|2027-01-31|Yahoo Finance non-GAAP / not-applicable / USD million|82 / 75|2026-09-25 → 2026-12-18|638.75488 → 650.11097|4|0|
-|CRDO|Quarterly revenue consensus|2027-04-30|Yahoo Finance non-GAAP / not-applicable / USD million|16 / 16|2026-12-03 → 2026-12-18|840.8122 → 848.15792|1|0|
-|CRDO|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|105 / 94|2026-09-14 → 2026-12-18|152.16 → 107.14|68|0|
-|CRDO|Revenue|2026-05-02|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|437.0 → 437.0|0|103|
-|CRDO|Revenue|2026-08-01|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|479.0 → 479.0|0|103|
-|CRDO|Revenue guidance high|2026-08-01|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|475 → 475|0|103|
-|CRDO|Revenue guidance high|2026-10-31|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|535 → 535|0|103|
-|CRDO|Revenue guidance low|2026-08-01|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|465 → 465|0|103|
-|CRDO|Revenue guidance low|2026-10-31|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|525 → 525|0|103|
-|MRVL|EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|100 / 100|2026-09-09 → 2026-12-18|4.20105 → 4.34378|18|0|
-|MRVL|EPS consensus|2028-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|100 / 100|2026-09-09 → 2026-12-18|6.72085 → 8.66589|26|0|
-|MRVL|Gross margin|2026-08-01|MRVL IR / non-GAAP / not-applicable percent|1 / 1|2026-09-09 → 2026-09-09|58.9 → 58.9|0|100|
-|MRVL|Quarterly EPS consensus|2026-10-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|85 / 78|2026-09-24 → 2026-12-12|1.09978 → 1.10098|7|6|
-|MRVL|Quarterly EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|91 / 84|2026-09-25 → 2026-12-18|1.35573 → 1.47227|8|0|
-|MRVL|Quarterly EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|7 / 7|2026-12-03 → 2026-12-18|1.70148 → 1.70104|1|0|
-|MRVL|Quarterly revenue consensus|2026-10-31|Yahoo Finance non-GAAP / not-applicable / USD million|85 / 78|2026-09-24 → 2026-12-12|3149.22325 → 3152.21494|8|6|
-|MRVL|Quarterly revenue consensus|2027-01-31|Yahoo Finance non-GAAP / not-applicable / USD million|91 / 84|2026-09-25 → 2026-12-18|3720.50093 → 3895.48388|11|0|
-|MRVL|Quarterly revenue consensus|2027-04-30|Yahoo Finance non-GAAP / not-applicable / USD million|7 / 7|2026-12-03 → 2026-12-18|4447.47949 → 4446.75117|1|0|
-|MRVL|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|105 / 94|2026-09-14 → 2026-12-18|220.84 → 176.685|68|0|
-|MRVL|Revenue|2026-08-01|MRVL IR / GAAP / USD million|1 / 1|2026-09-09 → 2026-09-09|2739 → 2739|0|100|
+|ALAB|EPS consensus|2026-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|100 / 100|2026-09-09 → 2026-12-18|4.0322 → 4.38292|10|1|
+|ALAB|EPS consensus|2027-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|100 / 100|2026-09-09 → 2026-12-18|6.39348 → 7.25179|13|1|
+|ALAB|Gross margin|2026-06-30|ALAB IR / non-GAAP / not-applicable percent|1 / 1|2026-09-09 → 2026-09-09|73.7 → 73.7|0|101|
+|ALAB|Quarterly EPS consensus|2026-09-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|49 / 42|2026-09-24 → 2026-11-04|1.19161 → 1.19211|1|45|
+|ALAB|Quarterly EPS consensus|2026-12-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|91 / 84|2026-09-25 → 2026-12-18|1.41847 → 1.64586|9|1|
+|ALAB|Quarterly EPS consensus|2027-03-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|43 / 43|2026-11-05 → 2026-12-18|1.51886 → 1.67395|6|1|
+|ALAB|Quarterly revenue consensus|2026-09-30|Yahoo Finance non-GAAP / not-applicable / USD million|49 / 42|2026-09-24 → 2026-11-04|550.63635 → 550.80302|1|45|
+|ALAB|Quarterly revenue consensus|2026-12-31|Yahoo Finance non-GAAP / not-applicable / USD million|91 / 84|2026-09-25 → 2026-12-18|655.30752 → 742.15216|9|1|
+|ALAB|Quarterly revenue consensus|2027-03-31|Yahoo Finance non-GAAP / not-applicable / USD million|43 / 43|2026-11-05 → 2026-12-18|707.75305 → 777.07304|7|1|
+|ALAB|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|105 / 94|2026-09-14 → 2026-12-18|268.205 → 237.81|68|1|
+|ALAB|Revenue|2026-06-30|ALAB IR / GAAP / USD million|1 / 1|2026-09-09 → 2026-09-09|392.4 → 392.4|0|101|
+|CRDO|Diluted EPS|2026-05-02|Credo IR / GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|0.88 → 0.88|0|104|
+|CRDO|Diluted EPS|2026-05-02|Credo IR / non-GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|1.16 → 1.16|0|104|
+|CRDO|Diluted EPS|2026-08-01|Credo IR / GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|0.67 → 0.67|0|104|
+|CRDO|Diluted EPS|2026-08-01|Credo IR / non-GAAP / USD per share|1 / 1|2026-09-06 → 2026-09-06|1.2 → 1.2|0|104|
+|CRDO|EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|101 / 101|2026-09-07 → 2026-12-18|6.2736 → 6.30139|10|1|
+|CRDO|EPS consensus|2028-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|101 / 101|2026-09-07 → 2026-12-18|9.62603 → 9.87192|12|1|
+|CRDO|Gross margin|2026-05-02|Credo IR / GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|68.2 → 68.2|0|104|
+|CRDO|Gross margin|2026-05-02|Credo IR / non-GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|68.3 → 68.3|0|104|
+|CRDO|Gross margin|2026-08-01|Credo IR / GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|64.5 → 64.5|0|104|
+|CRDO|Gross margin|2026-08-01|Credo IR / non-GAAP / not-applicable percent|1 / 1|2026-09-06 → 2026-09-06|68.0 → 68.0|0|104|
+|CRDO|Quarterly EPS consensus|2026-10-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|85 / 78|2026-09-24 → 2026-12-12|1.28252 → 1.2835|2|7|
+|CRDO|Quarterly EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|82 / 75|2026-09-25 → 2026-12-18|1.59273 → 1.60895|4|1|
+|CRDO|Quarterly EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|16 / 16|2026-12-03 → 2026-12-18|2.1613 → 2.1613|0|1|
+|CRDO|Quarterly revenue consensus|2026-10-31|Yahoo Finance non-GAAP / not-applicable / USD million|85 / 78|2026-09-24 → 2026-12-12|531.75574 → 531.94658|2|7|
+|CRDO|Quarterly revenue consensus|2027-01-31|Yahoo Finance non-GAAP / not-applicable / USD million|82 / 75|2026-09-25 → 2026-12-18|638.75488 → 650.11097|4|1|
+|CRDO|Quarterly revenue consensus|2027-04-30|Yahoo Finance non-GAAP / not-applicable / USD million|16 / 16|2026-12-03 → 2026-12-18|840.8122 → 848.15792|1|1|
+|CRDO|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|105 / 94|2026-09-14 → 2026-12-18|152.16 → 107.14|68|1|
+|CRDO|Revenue|2026-05-02|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|437.0 → 437.0|0|104|
+|CRDO|Revenue|2026-08-01|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|479.0 → 479.0|0|104|
+|CRDO|Revenue guidance high|2026-08-01|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|475 → 475|0|104|
+|CRDO|Revenue guidance high|2026-10-31|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|535 → 535|0|104|
+|CRDO|Revenue guidance low|2026-08-01|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|465 → 465|0|104|
+|CRDO|Revenue guidance low|2026-10-31|Credo IR / GAAP / USD million|1 / 1|2026-09-06 → 2026-09-06|525 → 525|0|104|
+|MRVL|EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|100 / 100|2026-09-09 → 2026-12-18|4.20105 → 4.34378|18|1|
+|MRVL|EPS consensus|2028-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|100 / 100|2026-09-09 → 2026-12-18|6.72085 → 8.66589|26|1|
+|MRVL|Gross margin|2026-08-01|MRVL IR / non-GAAP / not-applicable percent|1 / 1|2026-09-09 → 2026-09-09|58.9 → 58.9|0|101|
+|MRVL|Quarterly EPS consensus|2026-10-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|85 / 78|2026-09-24 → 2026-12-12|1.09978 → 1.10098|7|7|
+|MRVL|Quarterly EPS consensus|2027-01-31|Yahoo Finance non-GAAP / non-GAAP / USD per share|91 / 84|2026-09-25 → 2026-12-18|1.35573 → 1.47227|8|1|
+|MRVL|Quarterly EPS consensus|2027-04-30|Yahoo Finance non-GAAP / non-GAAP / USD per share|7 / 7|2026-12-03 → 2026-12-18|1.70148 → 1.70104|1|1|
+|MRVL|Quarterly revenue consensus|2026-10-31|Yahoo Finance non-GAAP / not-applicable / USD million|85 / 78|2026-09-24 → 2026-12-12|3149.22325 → 3152.21494|8|7|
+|MRVL|Quarterly revenue consensus|2027-01-31|Yahoo Finance non-GAAP / not-applicable / USD million|91 / 84|2026-09-25 → 2026-12-18|3720.50093 → 3895.48388|11|1|
+|MRVL|Quarterly revenue consensus|2027-04-30|Yahoo Finance non-GAAP / not-applicable / USD million|7 / 7|2026-12-03 → 2026-12-18|4447.47949 → 4446.75117|1|1|
+|MRVL|Regular session price|시세|Yahoo Finance chart / not-applicable / USD per share|105 / 94|2026-09-14 → 2026-12-18|220.84 → 176.685|68|1|
+|MRVL|Revenue|2026-08-01|MRVL IR / GAAP / USD million|1 / 1|2026-09-09 → 2026-09-09|2739 → 2739|0|101|
 
 ## 원장과 보존 위치
 
