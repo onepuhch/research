@@ -4142,12 +4142,20 @@
       "observation_id": null,
       "signal_id": "SIG-0995",
       "day": "2026-12-19",
-      "status": "reserved",
-      "attempts": [],
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "2026-12-19T04:13:19+00:00",
+          "status": "sent",
+          "message_id": 298,
+          "error": null
+        }
+      ],
       "reserved_by": "50440498241-1",
       "reserved_at": "2026-12-19T04:13:14+00:00",
       "payload_text": "📡 새 발굴 신호 · 2026-12-19\n\n<b>🅱️ CSPI · 6/12점</b>\nSIG-0995 · 검토 우선순위 B · Cybersecurity and Tech Solutions\n근거: realized · 변화 방향: positive\n\n· 무슨 일: CSPi의 기술 솔루션(TS) 부문 백로그가 전년 대비 약 23% 증가하며 역대 최고치를 기록하고 신규 고객을 확보함.\n· 왜 중요: 고객 수요가 강하고 수주 잔고가 쌓여 있어 향후 매출 전환 가능성과 실적 성장 잠재력을 보여줍니다.\n· 볼 것: [&#x27;공급망 제약 해소에 따른 백로그의 실제 매출 전환 속도&#x27;, &#x27;AZT PROTECT 보안 솔루션의 추가 고객사 확장세&#x27;]\n· 용어: 백로그(Backlog): 앞으로 처리해야 할 주문 잔고나 수주 총액을 의미합니다.\n출처: <a href=\"https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/cspi-ex99d1.htm\">SEC EDGAR</a> (2026-12-18)\n\n추적 <code>/track SIG-0995</code>",
-      "payload_sha256": "1686909ccfca7ec0841e4a5954ad448bfe75b24f47a96dbee03e3b0527738a07"
+      "payload_sha256": "1686909ccfca7ec0841e4a5954ad448bfe75b24f47a96dbee03e3b0527738a07",
+      "message_id": 298
     }
   },
   "bootstrap": {
