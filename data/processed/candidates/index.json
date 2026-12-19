@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:25:48+00:00",
+  "generated_at": "2026-12-19T12:32:14+00:00",
   "generator_version": "cards-v10",
   "thesis_key": "eps-revision-review:v1",
   "stale": [],
@@ -5001,58 +5001,16 @@
       },
       "thesis_key": "eps-revision-review:v1",
       "context": {
-        "context_id": "CTX-461AC4D8BDF1DC83",
-        "input_sha": "461ac4d8bdf1dc839a8f3b8d451675abccfc7bf814a5f0a4e93f08c912c11857",
-        "context_status": "draft_ready",
-        "claims": [
-          {
-            "text_ko": "매출(Revenue) · Third Quarter 2026 — 회사가 기록적인 매출을 달성했다",
-            "note_ko": "회사가 기록적인 매출을 달성했다",
-            "kind": "fact",
-            "quote": "Cerebras Systems Delivers Record Revenue in Third Quarter 2026",
-            "document_id": "DOC-2EFDFE539943BBFE",
-            "block_id": "p3",
-            "metric": "Revenue",
-            "figures": [],
-            "period": "Third Quarter 2026",
-            "currency": null,
-            "gaap": "unknown",
-            "subject": "issuer",
-            "subject_name": null,
-            "core": true,
-            "figure_roles": [],
-            "figure_readings": [],
-            "drivers": [
-              "unknown"
-            ],
-            "direction": "positive"
-          },
-          {
-            "text_ko": "Outlook · Full-Year — 회사가 연간 전망을 상향 조정했다",
-            "note_ko": "회사가 연간 전망을 상향 조정했다",
-            "kind": "guidance",
-            "quote": "Raises Full-Year Outlook",
-            "document_id": "DOC-2EFDFE539943BBFE",
-            "block_id": "p4",
-            "metric": "Outlook",
-            "figures": [],
-            "period": "Full-Year",
-            "currency": null,
-            "gaap": "unknown",
-            "subject": "issuer",
-            "subject_name": null,
-            "core": false,
-            "figure_roles": [],
-            "figure_readings": [],
-            "drivers": [
-              "unknown"
-            ],
-            "direction": "positive"
-          }
-        ],
+        "context_id": "CTX-5A1B47D54E6043AF",
+        "input_sha": "5a1b47d54e6043afe2af7be8b20261c735aa3c66887883ec0be625ab59205ef1",
+        "context_status": "no_supported_claims",
+        "claims": [],
         "limitations": [],
-        "next_check": [],
-        "link": "temporal_context",
+        "next_check": [
+          "핵심 매출 성장을 이끄는 주요 제품 판매량과 가격 변동 추이는 어떠한가?",
+          "향후 데이터 센터 용량 계약이 실제 매출 인식으로 이어지는 시점은 언제인가?"
+        ],
+        "link": "unconfirmed",
         "link_note": null,
         "source_coverage": "partial",
         "documents": [
@@ -5064,21 +5022,12 @@
             "observed_at": "2026-11-27T09:02:08+00:00",
             "form": "8-K",
             "document_type": "EX-99.1"
-          },
-          {
-            "document_id": "DOC-0A1EECE466DE433E",
-            "title": "EX-99.1",
-            "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026056186/cbrsannouncesfinancialresu.htm",
-            "filed_at": "2026-08-12",
-            "observed_at": "2026-11-27T09:02:08+00:00",
-            "form": "8-K",
-            "document_type": "EX-99.1"
           }
         ],
         "source_parser_version": "context-check-v11",
         "display_validator_version": "context-check-v11",
         "validation_scope": "as_generated",
-        "generated_at": "2026-11-27T09:02:29+00:00"
+        "generated_at": "2026-12-19T12:32:11+00:00"
       },
       "context_hold": null,
       "name": "Cerebras Systems Inc.",
@@ -5176,22 +5125,12 @@
           "filed_at": "2026-11-12",
           "observed_at": "2026-11-27T09:02:08+00:00",
           "fields": "8-K EX-99.1"
-        },
-        {
-          "id": "DOC-0A1EECE466DE433E",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026056186/cbrsannouncesfinancialresu.htm",
-          "title": "SEC 8-K EX-99.1",
-          "published_at": null,
-          "filed_at": "2026-08-12",
-          "observed_at": "2026-11-27T09:02:08+00:00",
-          "fields": "8-K EX-99.1"
         }
       ],
       "generator_version": "cards-v10",
-      "candidate_version": "CV-BBD26051C6173E8C",
+      "candidate_version": "CV-56F31AF31A97A8FA",
       "classification": "found",
-      "observation_id": "OB-6E3D3F128DD2C87D",
+      "observation_id": "OB-9A1BC8B60CDA0911",
       "approval": null,
       "review_note": null,
       "evidence_problems": [
@@ -5228,19 +5167,15 @@
         "status": "untracked",
         "idea_ids": []
       },
-      "research_status": "draft_ready",
+      "research_status": "source_linked",
       "source_quality": "complete",
       "source_failures": 0,
       "source_failure_reasons": [],
       "source_attempt_at": "2026-12-19T04:12:49+00:00",
       "source_status": "success",
-      "last_valid_context": {
-        "context_id": "CTX-461AC4D8BDF1DC83",
-        "generated_at": "2026-11-27T09:02:29+00:00",
-        "eps_target_period": "2027-12-31"
-      },
+      "last_valid_context": null,
       "research_note": null,
-      "context_id": "CTX-461AC4D8BDF1DC83",
+      "context_id": "CTX-5A1B47D54E6043AF",
       "source_snapshot": {
         "path": "data/processed/revision_screen/20261219T035850Z_50440498241-1.json.gz",
         "sha256": "0fc1c907a26dd406ac8dcad8a390d61fa5b62bd07f091650123ea5dfa0058412",
@@ -10306,8 +10241,8 @@
       "ticker": "CBRS",
       "first_seen_at": "2026-11-27T08:50:33+00:00",
       "last_seen_at": "2026-12-19T04:00:51+00:00",
-      "latest_observation": "OB-6E3D3F128DD2C87D",
-      "latest_version": "CV-BBD26051C6173E8C",
+      "latest_observation": "OB-9A1BC8B60CDA0911",
+      "latest_version": "CV-56F31AF31A97A8FA",
       "timeline": [
         {
           "version": "CV-E7D2FB33D87FAD02",
@@ -10332,6 +10267,11 @@
         {
           "version": "CV-BBD26051C6173E8C",
           "from": "2026-12-17T06:07:49+00:00",
+          "to": "2026-12-19T04:00:51+00:00"
+        },
+        {
+          "version": "CV-56F31AF31A97A8FA",
+          "from": "2026-12-19T04:00:51+00:00",
           "to": "2026-12-19T04:00:51+00:00"
         }
       ]

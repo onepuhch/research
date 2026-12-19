@@ -1104,9 +1104,8 @@ AI 컴퓨팅 플랫폼과 독점 시스템, 소프트웨어를 설계 및 제조
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-19 이후) 몫 3%. 근거 문장 원문 최신 제출 2026-11-12(최근 30일 시작 이전)
-- [실적] 매출(Revenue) · Third Quarter 2026 — 회사가 기록적인 매출을 달성했다 — “Cerebras Systems Delivers Record Revenue in Third Quarter 2026” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm), 제출 2026-11-12, 기간 Third Quarter 2026)
-- [회사 전망] Outlook · Full-Year — 회사가 연간 전망을 상향 조정했다 — “Raises Full-Year Outlook” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm), 제출 2026-11-12, 기간 Full-Year)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-19 이후) 몫 3%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-12(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
 
@@ -1116,11 +1115,11 @@ AI 컴퓨팅 플랫폼과 독점 시스템, 소프트웨어를 설계 및 제조
 
 - 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
 - 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
-- EPS 예상 상향과 같은 시기의 회사 발표(인과 미확인)
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
 
 **다음 확인**
 
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+- 핵심 매출 성장을 이끄는 주요 제품 판매량과 가격 변동 추이는 어떠한가? (자동 제안)
 
 **출처**
 
@@ -1128,7 +1127,6 @@ AI 컴퓨팅 플랫폼과 독점 시스템, 소프트웨어를 설계 및 제조
 - [CBRS daily closes](https://finance.yahoo.com/quote/CBRS/history) (관측 2026-12-19)
 - [CBRS company profile](https://finance.yahoo.com/quote/CBRS/profile) (관측 2026-12-19)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm) (제출 2026-11-12)
-- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2021728/000162828026056186/cbrsannouncesfinancialresu.htm) (제출 2026-08-12)
 
 텔레그램: `/track CAN-B34795936AC4EF8E`
 
