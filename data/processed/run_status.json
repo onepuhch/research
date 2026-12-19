@@ -1,27 +1,27 @@
 {
   "eps": {
-    "checked_at": "2026-12-18T05:35:43+00:00",
+    "checked_at": "2026-12-19T03:58:47+00:00",
     "status": "success",
-    "last_success_at": "2026-12-18T05:35:43+00:00",
+    "last_success_at": "2026-12-19T03:58:47+00:00",
     "targets": 3,
     "observations": 6,
     "failures": [],
     "provider": "yahoo"
   },
   "collect": {
-    "checked_at": "2026-12-18T05:35:11+00:00",
+    "checked_at": "2026-12-19T03:58:19+00:00",
     "status": "success",
-    "last_success_at": "2026-12-18T05:35:11+00:00",
+    "last_success_at": "2026-12-19T03:58:19+00:00",
     "item_count": 23,
     "errors": [],
-    "collected_at": "2026-12-18T05:35:11.443260+00:00"
+    "collected_at": "2026-12-19T03:58:19.600797+00:00"
   },
   "extract": {
-    "checked_at": "2026-12-18T05:35:41+00:00",
+    "checked_at": "2026-12-19T03:58:46+00:00",
     "status": "success",
-    "last_success_at": "2026-12-18T05:35:41+00:00",
-    "accepted": 1,
-    "deferred_budget": 1,
+    "last_success_at": "2026-12-19T03:58:46+00:00",
+    "accepted": 2,
+    "deferred_budget": 0,
     "rejected": 3,
     "validation_rejected": 0,
     "validation_rejected_total": 133,
@@ -29,20 +29,20 @@
     "unserved_failed": 0,
     "overload_deferred": 0,
     "expired": 0,
-    "processed_today": 4,
+    "processed_today": 5,
     "open_errors": 0,
     "open_unserved": 0,
-    "pending": 22,
+    "pending": 21,
     "outcome": "ok",
-    "day": "2026-12-18",
-    "run_id": "50233242405-1",
+    "day": "2026-12-19",
+    "run_id": "50440498241-1",
     "model": "gemini-2.5-flash",
     "prompt_version": "research-v2-20260906"
   },
   "commands": {
-    "checked_at": "2026-12-18T22:11:48+00:00",
+    "checked_at": "2026-12-19T03:58:05+00:00",
     "status": "success",
-    "last_success_at": "2026-12-18T22:11:48+00:00",
+    "last_success_at": "2026-12-19T03:58:05+00:00",
     "processed": 0,
     "failed": 0
   },
@@ -58,14 +58,14 @@
     "last_success_at": "2026-12-14T14:41:31+00:00"
   },
   "notify": {
-    "checked_at": "2026-12-18T05:35:43+00:00",
+    "checked_at": "2026-12-19T03:58:48+00:00",
     "status": "success",
-    "last_success_at": "2026-12-18T05:35:43+00:00"
+    "last_success_at": "2026-12-19T03:58:48+00:00"
   },
   "prices": {
-    "checked_at": "2026-12-18T05:49:49+00:00",
+    "checked_at": "2026-12-19T04:12:49+00:00",
     "status": "success",
-    "last_success_at": "2026-12-18T05:49:49+00:00",
+    "last_success_at": "2026-12-19T04:12:49+00:00",
     "targets": 3,
     "observations": 3,
     "failures": []
@@ -78,19 +78,19 @@
     "failures": []
   },
   "quarterly": {
-    "checked_at": "2026-12-18T05:35:44+00:00",
+    "checked_at": "2026-12-19T03:58:50+00:00",
     "status": "success",
-    "last_success_at": "2026-12-18T05:35:44+00:00",
+    "last_success_at": "2026-12-19T03:58:50+00:00",
     "targets": 3,
     "observations": 12,
     "failures": []
   },
   "revision_screen": {
-    "checked_at": "2026-12-18T05:49:48+00:00",
+    "checked_at": "2026-12-19T04:12:48+00:00",
     "status": "success",
-    "last_success_at": "2026-12-18T05:49:48+00:00",
-    "snapshot": "20261218T053545Z_50233242405-1.json.gz",
-    "candidates": 98,
+    "last_success_at": "2026-12-19T04:12:48+00:00",
+    "snapshot": "20261219T035850Z_50440498241-1.json.gz",
+    "candidates": 92,
     "alert": false,
     "stages": {
       "universe": {
@@ -102,39 +102,39 @@
         "success": 1
       },
       "quotes": {
-        "requested": 7566,
-        "success": 7566
+        "requested": 7558,
+        "success": 7558
       },
       "earnings": {
-        "requested": 3152,
-        "success": 2393,
-        "unavailable": 759
+        "requested": 3127,
+        "success": 2390,
+        "unavailable": 737
       },
       "profile": {
-        "requested": 98,
-        "success": 98
+        "requested": 92,
+        "success": 92
       },
       "price": {
-        "requested": 32,
-        "success": 32
+        "requested": 33,
+        "success": 33
       }
     }
   },
   "cards": {
-    "checked_at": "2026-12-18T05:50:28+00:00",
+    "checked_at": "2026-12-19T04:13:10+00:00",
     "status": "success",
-    "last_success_at": "2026-12-18T05:50:28+00:00",
+    "last_success_at": "2026-12-19T04:13:10+00:00",
     "translation": {
-      "requested": 1,
-      "translated": 1,
+      "requested": 0,
+      "translated": 0,
       "rejected": 0,
       "failed_calls": 0,
-      "calls": 1
+      "calls": 0
     },
-    "new_versions": 7,
+    "new_versions": 4,
     "new_observations": 33,
     "migrated_legacy": 0,
-    "cards": 32,
+    "cards": 33,
     "unidentified": 0,
     "stale": []
   },
@@ -159,69 +159,64 @@
     "selected": 1
   },
   "candidate_context": {
-    "checked_at": "2026-12-18T05:50:24+00:00",
-    "status": "success",
+    "checked_at": "2026-12-19T04:13:07+00:00",
+    "status": "degraded",
     "last_success_at": "2026-12-18T05:50:24+00:00",
     "held": [],
-    "researched": 10,
+    "researched": 6,
     "statuses": {
-      "success": 9,
-      "no_relevant_document": 1
+      "success": 6
     },
     "targets": 33,
     "current": {
       "CAN-53CAB32910212188": "2027-12-31",
       "CAN-7F0690B785E31226": "2027-12-31",
-      "CAN-3968C0864F9CF991": "2027-12-31",
       "CAN-F451582E2056444F": "2027-12-31",
+      "CAN-3968C0864F9CF991": "2027-12-31",
       "CAN-5790099EDC6F3301": "2027-12-31",
-      "CAN-A7167939B6E22B83": "2027-12-31",
       "CAN-C7441C81400C10F2": "2027-12-31",
+      "CAN-A7167939B6E22B83": "2027-12-31",
       "CAN-D5381380E1067E0B": "2027-12-31",
-      "CAN-1CA530B11452E8C2": "2027-12-31",
+      "CAN-5FD7409FDFE8F5EA": "2028-06-30",
       "CAN-CE287F3D97C627F9": "2027-12-31",
       "CAN-DF76D3AD7ADC73CF": "2028-07-31",
-      "CAN-7506B6BECE695B39": "2027-12-31",
-      "CAN-B1B08FCA210F3004": "2028-04-30",
-      "CAN-5FD7409FDFE8F5EA": "2028-06-30",
       "CAN-C4FE27DDC21163EF": "2027-12-31",
-      "CAN-28C87560B108D8FC": "2028-06-30",
+      "CAN-B1B08FCA210F3004": "2028-04-30",
+      "CAN-7506B6BECE695B39": "2027-12-31",
+      "CAN-1CA530B11452E8C2": "2027-12-31",
       "CAN-71C24817F9DA0FA8": "2027-12-31",
-      "CAN-FD88AA0D924CF1C8": "2027-12-31",
+      "CAN-28C87560B108D8FC": "2028-06-30",
       "CAN-36582E27909720FE": "2027-12-31",
       "CAN-A863BD6318B26C0F": "2027-12-31",
-      "CAN-2623D25A1D98BE0B": "2027-12-31",
+      "CAN-DEEE3039EE887F32": "2027-12-31",
+      "CAN-FD88AA0D924CF1C8": "2027-12-31",
       "CAN-719D0BAE3BE38043": "2027-12-31",
-      "CAN-5289D6512C83E305": "2027-12-31",
       "CAN-B34795936AC4EF8E": "2027-12-31",
-      "CAN-6791FD80ACF947E8": "2027-12-31",
+      "CAN-5289D6512C83E305": "2027-12-31",
       "CAN-E460E34B1D8B66CE": "2027-12-31",
-      "CAN-ECB2C73CA19DA4AB": "2027-12-31",
+      "CAN-6791FD80ACF947E8": "2027-12-31",
       "CAN-9508C59F2B266E46": "2027-12-31",
-      "CAN-029DB18061B03227": "2027-12-31",
+      "CAN-ECB2C73CA19DA4AB": "2027-12-31",
       "CAN-F1FA9947A7FEA01D": "2028-01-31",
-      "CAN-FE3575B3BB2443B0": "2027-12-31",
+      "CAN-029DB18061B03227": "2027-12-31",
       "CAN-82227BF2B97E62D8": "2027-12-31",
-      "CAN-DEEE3039EE887F32": "2027-12-31"
+      "CAN-FE3575B3BB2443B0": "2027-12-31",
+      "CAN-7D75F8332DBCEEFC": "2027-12-31"
     },
-    "folded": [
-      "CAN-DEEE3039EE887F32"
-    ],
-    "alert_first": [
-      "CAN-82227BF2B97E62D8"
-    ],
-    "http_attempts": 42,
+    "folded": [],
+    "alert_first": [],
+    "http_attempts": 21,
     "coverage": {
       "success": 31,
       "no_relevant_document": 2
     },
     "drafts": {
-      "requests": 4,
+      "requests": 3,
       "drafted": 0,
       "insufficient_earnings_context": 0,
-      "no_supported_claims": 4,
+      "no_supported_claims": 2,
       "deferred": 0,
-      "failed": 0
+      "failed": 1
     }
   },
   "context_verification": {

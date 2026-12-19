@@ -2143,25 +2143,25 @@
         "exchange": "NYSE",
         "name": "Oscar Health, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "c4c73cd3ccd0ef974d9f70462abb7d1ec84b3102d7f95e1e1cdb6497fb71e408",
-        "mapping_observed_at": "2026-10-23T05:02:53+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-10-23T05:17:16+00:00",
-      "eps_key": "2027-12-31|2.22094",
+      "attempted_at": "2026-12-19T04:12:49+00:00",
+      "eps_key": "2027-12-31|2.58677",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-500424566A8FD0B0"
+        "DOC-5D54D93EE9F17BEE"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
-        "DOC-B2D749D039B5BF2F",
-        "DOC-500424566A8FD0B0"
+        "DOC-DEFAD319E873527A",
+        "DOC-5D54D93EE9F17BEE"
       ],
       "notes": [],
       "update_checks": [
         {
-          "document_id": "DOC-B2D749D039B5BF2F",
+          "document_id": "DOC-DEFAD319E873527A",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -2169,7 +2169,7 @@
           "alert_reasons": []
         },
         {
-          "document_id": "DOC-500424566A8FD0B0",
+          "document_id": "DOC-5D54D93EE9F17BEE",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -2177,10 +2177,10 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-10-30T05:17:16+00:00",
+      "next_eligible_at": "2026-12-26T04:12:49+00:00",
       "draft_status": "no_supported_claims",
-      "context_id": "CTX-D088715174947728",
-      "context_input_sha": "d088715174947728b0cc23fc2158f51aaa42af47276d5567a39705dde05f1b48"
+      "context_id": "CTX-CF2BA3E7731F02D7",
+      "context_input_sha": "cf2ba3e7731f02d7d1962816afbf06cc15fe10de7bf2b3b7a001c655c1b3cf8d"
     },
     "CAN-CA0C8E92D2718B06": {
       "status": "success",
@@ -4660,11 +4660,11 @@
         "exchange": "Nasdaq",
         "name": "Strategy Inc",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d800509a6c337c9f2359bfb23d30218dd39121993213f5a0dd1296a670b464f6",
-        "mapping_observed_at": "2026-12-17T06:05:31+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-12-18T05:49:49+00:00",
-      "eps_key": "2027-12-31|24.06866",
+      "attempted_at": "2026-12-19T04:12:49+00:00",
+      "eps_key": "2027-12-31|24.58268",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-C5325D1208A3B12A"
@@ -4703,7 +4703,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-25T05:49:49+00:00",
+      "next_eligible_at": "2026-12-26T04:12:49+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-D47CBB44FD77441C",
       "context_input_sha": "d47cbb44fd77441c00f57eef2d3d982249e7baea11c47c2e9b7da8ab08fa90e6"
@@ -5324,21 +5324,19 @@
         "exchange": "Nasdaq",
         "name": "Cerebras Systems Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-12-10T14:48:52+00:00",
-      "eps_key": "2027-12-31|1.86852",
+      "attempted_at": "2026-12-19T04:12:49+00:00",
+      "eps_key": "2027-12-31|1.87447",
       "eps_target_period": "2027-12-31",
       "document_ids": [
-        "DOC-2EFDFE539943BBFE",
-        "DOC-0A1EECE466DE433E"
+        "DOC-2EFDFE539943BBFE"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
-        "DOC-2EFDFE539943BBFE",
-        "DOC-0A1EECE466DE433E"
+        "DOC-2EFDFE539943BBFE"
       ],
       "notes": [],
       "update_checks": [
@@ -5349,22 +5347,16 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-0A1EECE466DE433E",
-          "eligible": true,
-          "search_eligible": true,
-          "alert_eligible": false,
-          "reason": "update-check-v5:capacity:p23",
-          "alert_reasons": [
-            "event_date_unknown"
-          ]
         }
       ],
-      "next_eligible_at": "2026-12-17T14:48:52+00:00",
-      "draft_status": "draft_ready",
+      "next_eligible_at": "2026-12-26T04:12:49+00:00",
+      "draft_status": "failed",
       "context_id": "CTX-461AC4D8BDF1DC83",
-      "context_input_sha": "461ac4d8bdf1dc839a8f3b8d451675abccfc7bf814a5f0a4e93f08c912c11857"
+      "context_input_sha": "461ac4d8bdf1dc839a8f3b8d451675abccfc7bf814a5f0a4e93f08c912c11857",
+      "draft_error": "HTTPError",
+      "draft_http_status": 503,
+      "draft_failure": "provider_overloaded",
+      "draft_next_at": "2026-12-19T04:43:00+00:00"
     },
     "CAN-0C65BA885B2610F1": {
       "status": "success",
@@ -5443,23 +5435,21 @@
         "exchange": "NYSE",
         "name": "Presidio Production Company",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-12-11T15:04:18+00:00",
+      "attempted_at": "2026-12-19T04:12:49+00:00",
       "eps_key": "2027-12-31|0.53667",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-E548CF65F768E43B",
-        "DOC-97B44E81BFD2A428",
-        "DOC-6AABD98A26409C68"
+        "DOC-97B44E81BFD2A428"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
         "DOC-E548CF65F768E43B",
-        "DOC-97B44E81BFD2A428",
-        "DOC-6AABD98A26409C68"
+        "DOC-97B44E81BFD2A428"
       ],
       "notes": [],
       "update_checks": [
@@ -5480,23 +5470,15 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-6AABD98A26409C68",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-18T15:04:18+00:00",
+      "next_eligible_at": "2026-12-26T04:12:49+00:00",
       "draft_status": "no_supported_claims",
       "draft_error": "JSONDecodeError",
       "draft_failure": "failed",
       "draft_http_status": null,
-      "context_id": "CTX-005CC7510DBF0BC2",
-      "context_input_sha": "005cc7510dbf0bc27a44a988831b113162b8c89f4d78e5723ec3393088dfcdb4"
+      "context_id": "CTX-01150312FF457C0D",
+      "context_input_sha": "01150312ff457c0d74c3d82d3f8cac1d028a0783b090897dd89cd3dcd7be9359"
     },
     "CAN-28C87560B108D8FC": {
       "status": "success",
@@ -5507,10 +5489,10 @@
         "exchange": "Nasdaq",
         "name": "Avnet, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-12-11T15:04:18+00:00",
+      "attempted_at": "2026-12-19T04:12:49+00:00",
       "eps_key": "2028-06-30|14.65",
       "eps_target_period": "2028-06-30",
       "document_ids": [
@@ -5544,7 +5526,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-18T15:04:18+00:00",
+      "next_eligible_at": "2026-12-26T04:12:49+00:00",
       "draft_status": "no_supported_claims",
       "draft_error": "JSONDecodeError",
       "draft_failure": "failed",
@@ -5561,11 +5543,11 @@
         "exchange": "Nasdaq",
         "name": "MiniMed Group, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-12-10T14:48:52+00:00",
-      "eps_key": "2028-04-30|1.10238",
+      "attempted_at": "2026-12-19T04:12:49+00:00",
+      "eps_key": "2028-04-30|1.10605",
       "eps_target_period": "2028-04-30",
       "document_ids": [
         "DOC-6273F54DA08E6B03",
@@ -5612,7 +5594,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-17T14:48:52+00:00",
+      "next_eligible_at": "2026-12-26T04:12:49+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-F3944B61FD58543F",
       "context_input_sha": "f3944b61fd58543f57c16dc3e6999c18b091d270fd54a9fd8955d4e1d8eee19e"
@@ -6245,6 +6227,10 @@
     "2026-12-18": {
       "companies": 10,
       "http_attempts": 42
+    },
+    "2026-12-19": {
+      "companies": 6,
+      "http_attempts": 21
     }
   },
   "documents_by_source": {
@@ -6691,6 +6677,8 @@
     "0001171843-26-008044|https://www.sec.gov/Archives/edgar/data/1140625/000117184326008044/f6k_121526.htm": "DOC-1F93E265038CEB82",
     "0001171843-26-008044|https://www.sec.gov/Archives/edgar/data/1140625/000117184326008044/eqnr_attachment.pdf": "DOC-B9723AF79DB14D97",
     "0001193125-26-498519|https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/mstr-20261215.htm": "DOC-CB6ED09983129F17",
-    "0001193125-26-495265|https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm": "DOC-E8D58CA36FFECC7E"
+    "0001193125-26-495265|https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm": "DOC-E8D58CA36FFECC7E",
+    "0001568651-26-000111|https://www.sec.gov/Archives/edgar/data/1568651/000156865126000111/oscr-20261201.htm": "DOC-DEFAD319E873527A",
+    "0001568651-26-000082|https://www.sec.gov/Archives/edgar/data/1568651/000156865126000082/oscarhealththirdquarter202.htm": "DOC-5D54D93EE9F17BEE"
   }
 }
