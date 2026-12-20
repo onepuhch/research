@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-71F2C72DDD310B14",
+  "candidate_id": "CAN-5790099EDC6F3301",
+  "candidate_version": "CV-0C1DCDD50455332D",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NASDAQ:SPCX",
+    "ticker": "SPCX",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-20T01:16:11+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261220T010251Z_50562553405-1.json.gz",
+    "sha256": "8177fa7a77c6edf56f1ae2fe6a391c24f13da197d8fb67422608c3c75741025c",
+    "run_id": "50562553405-1",
+    "finished_at": "2026-12-20T01:16:52+00:00"
+  },
+  "eps": {
+    "eps_now": 4.24953,
+    "eps_30d": 4.16831,
+    "eps_90d": 1.86094,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 36,
+    "up30": 6,
+    "down30": 0,
+    "pct_90": 128.4,
+    "steady": false,
+    "turnaround": false,
+    "yield_change_90_pp": 1.551,
+    "yield_change_30_pp": 0.053
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-21",
+    "price_start_date": "2026-09-21",
+    "price_end_expected": "2026-12-18",
+    "price_end_date": "2026-12-18",
+    "close_start": 151.85000610351562,
+    "close_end": 154.0,
+    "price_pct_90": 1.4,
+    "adj_return_pct_90": 1.4,
+    "pe_change_pct": -55.6
+  },
+  "display_rank": 5,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 3
+    }
+  ],
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 2091483922432,
+  "context_id": "CTX-3FAB95DCD0644814",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-15T19:53:08+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NASDAQ:SPCX",
+  "approval_version": null,
+  "rendered_at": "2026-12-20T01:17:20+00:00"
+}

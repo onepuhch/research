@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-5B13487C50DC6CD9",
+  "candidate_id": "CAN-82227BF2B97E62D8",
+  "candidate_version": "CV-77B84CBFFC641D68",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:GEO",
+    "ticker": "GEO",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-20T01:08:51+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261220T010251Z_50562553405-1.json.gz",
+    "sha256": "8177fa7a77c6edf56f1ae2fe6a391c24f13da197d8fb67422608c3c75741025c",
+    "run_id": "50562553405-1",
+    "finished_at": "2026-12-20T01:16:52+00:00"
+  },
+  "eps": {
+    "eps_now": 2.3625,
+    "eps_30d": 2.3025,
+    "eps_90d": 1.71,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 4,
+    "up30": 2,
+    "down30": 0,
+    "pct_90": 38.2,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 1.896,
+    "yield_change_30_pp": 0.174
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-21",
+    "price_start_date": "2026-09-21",
+    "price_end_expected": "2026-12-18",
+    "price_end_date": "2026-12-18",
+    "close_start": 30.25,
+    "close_end": 34.40999984741211,
+    "price_pct_90": 13.8,
+    "adj_return_pct_90": 13.8,
+    "pe_change_pct": -17.7
+  },
+  "display_rank": 29,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 18
+    }
+  ],
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 4529029632,
+  "context_id": "CTX-5F0DBB7BBBD9FEA8",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-18T05:49:49+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:GEO",
+  "approval_version": null,
+  "rendered_at": "2026-12-20T01:17:20+00:00"
+}

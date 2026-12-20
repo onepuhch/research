@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-4849D669A74E4814",
+  "candidate_id": "CAN-7D75F8332DBCEEFC",
+  "candidate_version": "CV-1CB44FA11B998A4C",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:OSCR",
+    "ticker": "OSCR",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-20T01:07:18+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261220T010251Z_50562553405-1.json.gz",
+    "sha256": "8177fa7a77c6edf56f1ae2fe6a391c24f13da197d8fb67422608c3c75741025c",
+    "run_id": "50562553405-1",
+    "finished_at": "2026-12-20T01:16:52+00:00"
+  },
+  "eps": {
+    "eps_now": 2.58677,
+    "eps_30d": 2.31052,
+    "eps_90d": 1.8819,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 8,
+    "up30": 5,
+    "down30": 0,
+    "pct_90": 37.5,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 2.809,
+    "yield_change_30_pp": 1.101
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-21",
+    "price_start_date": "2026-09-21",
+    "price_end_expected": "2026-12-18",
+    "price_end_date": "2026-12-18",
+    "close_start": 31.290000915527344,
+    "close_end": 25.09000015258789,
+    "price_pct_90": -19.8,
+    "adj_return_pct_90": -19.8,
+    "pe_change_pct": -41.7
+  },
+  "display_rank": 31,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 19
+    }
+  ],
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 7795111936,
+  "context_id": "CTX-CF2BA3E7731F02D7",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-19T04:12:49+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:OSCR",
+  "approval_version": null,
+  "rendered_at": "2026-12-20T01:17:20+00:00"
+}

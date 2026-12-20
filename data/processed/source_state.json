@@ -24190,7 +24190,7 @@
     "processed_run": "50440498241-1"
   },
   "0001193125-26-493171": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -24201,15 +24201,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
       "published_at": "2026-12-10",
-      "raw_text": "Planet Labs PBC (PL) (CIK 0001836833) EX-99.1 2026-12-10. The reactivation period must be within 24 months from the last active contract with the customer; otherwise, the customer is counted as a new customer and therefore excluded from the retention rate metrics. EX-99.1 2 pl-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 Delivered Third Quarter Revenue of $107 Million, up 32% YoY Successfully Launched Suncatcher, Tanager, Pelican, and SuperDove Satellites End of Period Cash, Cash Equivalents, and Short-Term Investments Increased 16% YoY to $785 Million San Francisco, CA – December 10, 2026 – Planet Labs PBC (NYSE: PL) (“Planet” or the “Company”), a leading provider of daily data and insights about change on Earth, today announced financial results for the period ended October 31, 2026. “Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet’s history, a €450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,” said Will Marshall, Planet’s Co-Founder, Chief Executive Officer and Chairperson. “We also launched 20 satellites of 4 different kinds across 2 launches, announced 2 launch partnerships, and opened our Planet AI app up to the world. ” Ashley Johnson, Planet’s President and Chief Financial Officer, added, “Our robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth.” Ms. Johnson continued, “The exceptional execution of our teams combined with our strong balance sheet allow us the visibility and strategic flexibility to confidently invest behind o"
+      "raw_text": "Planet Labs PBC (PL) (CIK 0001836833) EX-99.1 2026-12-10. The reactivation period must be within 24 months from the last active contract with the customer; otherwise, the customer is counted as a new customer and therefore excluded from the retention rate metrics. EX-99.1 2 pl-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 Delivered Third Quarter Revenue of $107 Million, up 32% YoY Successfully Launched Suncatcher, Tanager, Pelican, and SuperDove Satellites End of Period Cash, Cash Equivalents, and Short-Term Investments Increased 16% YoY to $785 Million San Francisco, CA – December 10, 2026 – Planet Labs PBC (NYSE: PL) (“Planet” or the “Company”), a leading provider of daily data and insights about change on Earth, today announced financial results for the period ended October 31, 2026. “Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet’s history, a €450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,” said Will Marshall, Planet’s Co-Founder, Chief Executive Officer and Chairperson. “We also launched 20 satellites of 4 different kinds across 2 launches, announced 2 launch partnerships, and opened our Planet AI app up to the world. ” Ashley Johnson, Planet’s President and Chief Financial Officer, added, “Our robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth.” Ms. Johnson continued, “The exceptional execution of our teams combined with our strong balance sheet allow us the visibility and strategic flexibility to confidently invest behind o",
+      "_model_response": {
+        "evidence_quote": "Excitingly, our momentum continued into November, when we signed the largest deal in Planet’s history, a €450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Planet Labs PBC (NYSE: PL) (“Planet” or the “Company”), a leading provider of daily data and insights about change on Earth",
+          "earnings_leverage": "Our robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth.",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "and opened our Planet AI app up to the world.",
+          "revision_momentum": "Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth",
+          "catalyst_visibility": "signed the largest deal in Planet’s history, a €450 million contract expansion with a European Defense & Intelligence customer"
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "위성 데이터 및 방산/인텔리전스 서비스",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "PL",
+        "theme": "위성 데이터 및 방산 AI",
+        "signal_type": "수주/백로그",
+        "what_happened": "플래닛 랩스가 유럽 방산 및 정보 고객과 회사 역사상 최대 규모인 4억 5천만 유로 규모의 계약 확장을 체결함.",
+        "why_it_matters": "대규모 수주 확보로 향후 매출 성장이 가시화되고 영업 레버리지 효과가 기대되어 투자 매력도가 높아짐.",
+        "what_to_watch": [
+          "유럽 방산 고객과의 계약에 따른 매출 인식 속도",
+          "분기별 매출 성장률 및 영업이익률 개선 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 2,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 1,
+          "revision_momentum": 2,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 10,
+        "tier": "A",
+        "stage": "초기후반",
+        "glossary": "영업 레버리지: 매출이 증가할 때 고정비 효과로 인해 이익이 훨씬 더 큰 폭으로 증가하는 현상."
+      }
     },
     "content_hash": "120bbede76f07f4ff3d0e0e170f52e17b7562512d44557885fd31d35ee409d0f",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-11T14:50:08.559656+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-20T01:02:20+00:00",
+    "signal_id": "SIG-0997",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-20",
+    "processed_run": "50562553405-1"
   },
   "0001104659-26-136599": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -24220,15 +24261,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2063863/000110465926136599/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/2063863/000110465926136599/tm2631784d1_ex99-1.htm",
       "published_at": "2026-12-11",
-      "raw_text": "Elauwit Connection, Inc. (ELWT) (CIK 0002063863) EX-99.1 2026-12-11. Management is therefore evaluating alternative capital and financing arrangements that will reduce debt and intended to better align the funding requirements of new customer growth with the long-term economic value generated by established, revenue-producing networks. EX-99.1 2 tm2631784d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 FOR IMMEDIATE RELEASE Elauwit Connection Announces Leadership Transition and Market Update COLUMBIA, SC, December 11, 2026 – Elauwit Connection, Inc. (Nasdaq: ELWT) (“Elauwit” or the “Company”), a national provider of managed broadband and property-wide connectivity solutions serving multifamily residential communities, today provided an outline of strategic initiatives designed to enhance shareholder value, including a leadership transition. Demonstrated Strong Organic Growth Despite Capital Inefficiencies in 2026 During 2026, Elauwit demonstrated its ability to secure contracts representing substantially more than 10,000 new residential units, an important validation of the Company’s commercial capabilities and the market demand for its services. Management believes that establishing this level of organic growth capability represents an important milestone in the development of the business. This growth required substantial investment in customer acquisition and infrastructure deployment. The capital requirements and current structure associated with rapid infrastructure deployment are not optimally aligned with the economics of its recurring revenue business or the objectives of its public market shareholders. Management is therefore evaluating alternative capital and financing arrangements that will reduce debt and intended to better align the funding requirements of new customer growth with the long-term economic value generated by established, revenue-producing networks. As part of this strategic initiative, Barry Rubens, co-founder and Chief Executive Officer of Elauwit"
+      "raw_text": "Elauwit Connection, Inc. (ELWT) (CIK 0002063863) EX-99.1 2026-12-11. Management is therefore evaluating alternative capital and financing arrangements that will reduce debt and intended to better align the funding requirements of new customer growth with the long-term economic value generated by established, revenue-producing networks. EX-99.1 2 tm2631784d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 FOR IMMEDIATE RELEASE Elauwit Connection Announces Leadership Transition and Market Update COLUMBIA, SC, December 11, 2026 – Elauwit Connection, Inc. (Nasdaq: ELWT) (“Elauwit” or the “Company”), a national provider of managed broadband and property-wide connectivity solutions serving multifamily residential communities, today provided an outline of strategic initiatives designed to enhance shareholder value, including a leadership transition. Demonstrated Strong Organic Growth Despite Capital Inefficiencies in 2026 During 2026, Elauwit demonstrated its ability to secure contracts representing substantially more than 10,000 new residential units, an important validation of the Company’s commercial capabilities and the market demand for its services. Management believes that establishing this level of organic growth capability represents an important milestone in the development of the business. This growth required substantial investment in customer acquisition and infrastructure deployment. The capital requirements and current structure associated with rapid infrastructure deployment are not optimally aligned with the economics of its recurring revenue business or the objectives of its public market shareholders. Management is therefore evaluating alternative capital and financing arrangements that will reduce debt and intended to better align the funding requirements of new customer growth with the long-term economic value generated by established, revenue-producing networks. As part of this strategic initiative, Barry Rubens, co-founder and Chief Executive Officer of Elauwit",
+      "_model_response": {
+        "evidence_quote": "During 2026, Elauwit demonstrated its ability to secure contracts representing substantially more than 10,000 new residential units, an important validation of the Company’s commercial capabilities and the market demand for its services.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "During 2026, Elauwit demonstrated its ability to secure contracts representing substantially more than 10,000 new residential units, an important validation of the Company’s commercial capabilities and the market demand for its services.",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "broadband_connectivity",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "ELWT",
+        "theme": "Managed Broadband",
+        "signal_type": "수주/백로그",
+        "what_happened": "Elauwit Connection이 2026년 동안 10,000세대 이상의 신규 주거용 유닛 계약을 체결했다고 발표했습니다.",
+        "why_it_matters": "회사의 서비스에 대한 강력한 시장 수요와 수주 능력을 증명하지만, 자본 효율성 개선과 부채 축소를 위한 자금조달 구조조정이 동시에 진행 중입니다.",
+        "what_to_watch": [
+          "부채 감축 및 자본 재조정 계획의 실행 여부",
+          "신규 수주 유닛의 매출 전환 속도와 수익성 개선 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 3,
+        "tier": "관망",
+        "stage": "관찰",
+        "glossary": "관리형 광대역(Managed Broadband): 주거용 단지 등에 통신망과 연결 솔루션을 일괄 제공하고 구독형 수익을 창출하는 서비스입니다."
+      }
     },
     "content_hash": "d797e7be8937c88af456091683f99c5ab4546f44ee065f32bfebdb7177d44e78",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-13T04:57:23.648249+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-20T01:02:26+00:00",
+    "signal_id": "SIG-0998",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-20",
+    "processed_run": "50562553405-1"
   },
   "0001104659-26-136769": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -24239,15 +24321,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926136769/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926136769/tm2631833d1_ex99-2.htm",
       "published_at": "2026-12-14",
-      "raw_text": "Braemar Hotels & Resorts Inc. (BHR, BHR-PB, BHR-PD) (CIK 0001574085) EX-99.2 2026-12-14. RevPAR by Chain Scale — Indexed to 100 (Jan 1988) 1 Investor Presentation | December 2026 19 Braemar’s markets expect virtually no supply growth over the next three years — well below the 0.7% 1 market - wide forecast for 2027 - 2028 and the 1.6% 2 long - term average Limited new supply, coupled with luxury guests’ lower price sensitivity, supports pricing power and reduces reliance on promotional discounting, contributing to our 10.7% YoY RevPAR growth through September 2026 YTD for our go - forward portfolio Supply - Constrained Markets Protect Braemar’s Pricing Power (1) Forecasted U.S. EX-99.2 3 tm2631833d1_ex99-2.htm EXHIBIT 99.2 Exhibit 99.2 The Next Chapter of Braemar Starts Now Investor Presentation – December 2026 The Ritz - Carlton, Lake Tahoe Investor Presentation | December 2026 2 Forward - Looking Statements Forward - Looking Statements Certain statements in this communication contain or are based upon “forward - looking” information and are made pursuant to the sa fe harbor provisions of the Private Securities Litigation Reform Act of 1995. Forward - looking statements include, among others, statements about the Company’s strategy, outlook and futur e plans. When we use words such as “will likely result,” “may,” “anticipate,” “estimate,” “should,” “expect,” “believe,” “intend,” or similar expressions, we intend to identify forwa rd - looking statements. These statements are subject to known and unknown risks and uncertainties, many of which are outside Braemar’s control, which could cause actual results to differ mate ria lly from those anticipated, including, without limitation: the transition to self - management and related transition arrangements; the outcome of any pending or future litigation or other lega l proceedings; the election of our directors; potential risks related to actions or proposals from stockholders; our ability to repay, refinance or restruc"
+      "raw_text": "Braemar Hotels & Resorts Inc. (BHR, BHR-PB, BHR-PD) (CIK 0001574085) EX-99.2 2026-12-14. RevPAR by Chain Scale — Indexed to 100 (Jan 1988) 1 Investor Presentation | December 2026 19 Braemar’s markets expect virtually no supply growth over the next three years — well below the 0.7% 1 market - wide forecast for 2027 - 2028 and the 1.6% 2 long - term average Limited new supply, coupled with luxury guests’ lower price sensitivity, supports pricing power and reduces reliance on promotional discounting, contributing to our 10.7% YoY RevPAR growth through September 2026 YTD for our go - forward portfolio Supply - Constrained Markets Protect Braemar’s Pricing Power (1) Forecasted U.S. EX-99.2 3 tm2631833d1_ex99-2.htm EXHIBIT 99.2 Exhibit 99.2 The Next Chapter of Braemar Starts Now Investor Presentation – December 2026 The Ritz - Carlton, Lake Tahoe Investor Presentation | December 2026 2 Forward - Looking Statements Forward - Looking Statements Certain statements in this communication contain or are based upon “forward - looking” information and are made pursuant to the sa fe harbor provisions of the Private Securities Litigation Reform Act of 1995. Forward - looking statements include, among others, statements about the Company’s strategy, outlook and futur e plans. When we use words such as “will likely result,” “may,” “anticipate,” “estimate,” “should,” “expect,” “believe,” “intend,” or similar expressions, we intend to identify forwa rd - looking statements. These statements are subject to known and unknown risks and uncertainties, many of which are outside Braemar’s control, which could cause actual results to differ mate ria lly from those anticipated, including, without limitation: the transition to self - management and related transition arrangements; the outcome of any pending or future litigation or other lega l proceedings; the election of our directors; potential risks related to actions or proposals from stockholders; our ability to repay, refinance or restruc",
+      "_model_response": {
+        "evidence_quote": "Braemar’s markets expect virtually no supply growth over the next three years — well below the 0.7% 1 market - wide forecast for 2027 - 2028 and the 1.6% 2 long - term average Limited new supply, coupled with luxury guests’ lower price sensitivity, supports pricing power and reduces reliance on promotional discounting, contributing to our 10.7% YoY RevPAR growth through September 2026 YTD for our go - forward portfolio Supply - Constrained Markets Protect Braemar’s Pricing Power",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "contributing to our 10.7% YoY RevPAR growth through September 2026 YTD for our go - forward portfolio",
+          "supply_demand_tightness": "Braemar’s markets expect virtually no supply growth over the next three years — well below the 0.7% 1 market - wide forecast for 2027 - 2028 and the 1.6% 2 long - term average Limited new supply, coupled with luxury guests’ lower price sensitivity, supports pricing power",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "호텔 공급 제한 및 가격 결정력",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "BHR",
+        "theme": "호텔/레저",
+        "signal_type": "ASP/가격",
+        "what_happened": "브레마 호텔 앤 리조트(Braemar Hotels & Resorts)는 향후 3년간 공급 증가가 거의 없을 것으로 예상되는 시장 환경 속에서 2026년 9월 누적 기준 전년 동기 대비 10.7%의 객실당 매출(RevPAR) 성장을 기록했다고 발표했습니다.",
+        "why_it_matters": "경쟁 호텔 공급이 제한된 지역에서 럭셔리 고객의 낮은 가격 민감도와 맞물려 가격 결정력을 유지하고 할인 경쟁을 줄일 수 있어 수익성 개선에 유리합니다.",
+        "what_to_watch": [
+          "향후 분기별 RevPAR 성장률 추이",
+          "공급 제한 지역에서의 객실 평균 요금(ADR) 변화"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 3,
+        "tier": "관망",
+        "stage": "관찰",
+        "glossary": "RevPAR는 'Revenue Per Available Room'의 약자로 가용 객실당 매출을 뜻하며, 호텔의 객실 가동률과 객실 단가를 동시에 평가하는 핵심 지표입니다."
+      }
     },
     "content_hash": "e481b2c16390f554ae73e61dcaf84665386c41e1d19d58c3d7c173d1921f90be",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-14T14:26:35.023345+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-20T01:02:32+00:00",
+    "signal_id": "SIG-0999",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-20",
+    "processed_run": "50562553405-1"
   },
   "0001213900-26-129094": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -24258,15 +24381,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026129094/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026129094/ea031500801ex99-1.htm",
       "published_at": "2026-12-14",
-      "raw_text": "Zedge, Inc. (ZDGE) (CIK 0001667313) EX-99.1 2026-12-14. Subsequent to quarter-end, we secured our largest order to date - from a new customer in Europe, which we are currently fulfilling. EX-99.1 2 ea031500801ex99-1.htm EARNINGS RELEASE, DATED DECEMBER 14, 2026, REPORTING THE RESULTS OF OPERATIONS FOR ZEDGE, INC.'S FISCAL QUARTER ENDED OCTOBER 31, 2026 Exhibit 99.1 Zedge Reports First Quarter Fiscal 2027 Results Emerging DataSeeds.AI business revenue increased 934% to $331K; Subscription revenue increased 16%; active subscriptions 1 grew 31% and ARPMAU 1 increased 22% Ended the quarter with $28.3 million in cash and cash equivalents, with no debt New York, NY – Dec. 14, 2026: Zedge, Inc. (NYSE AMERICAN: ZDGE) , $ZDGE, a company that builds and operates creator communities serving 18 million monthly active users, today announced its financial results for the first quarter of fiscal 2027, ended October 31, 2026. Morris Berger, Chief Executive Officer, commented: “DataSeeds continued building on the commercial progress we made in fiscal 2026. We are seeing repeat orders from existing customers and a developing pipeline in both U.S. and international markets. Subsequent to quarter-end, we secured our largest order to date - from a new customer in Europe, which we are currently fulfilling. We are also investing in sales, marketing, product development, engineering and operations to scale the business. While DataSeeds revenue is likely to remain uneven from quarter to quarter until we achieve greater scale, we are encouraged by growing customer interest and the opportunities we are seeing. “We are also expanding the types of data and services we offer customers. We launched a platform that enables subject matter experts to evaluate imagery and video, with Bria.AI, an advanced generative AI model developer, as our launch customer for imagery evaluations. In robotics, we developed our own application to capture first- and third-person video for training purposes and are alr"
+      "raw_text": "Zedge, Inc. (ZDGE) (CIK 0001667313) EX-99.1 2026-12-14. Subsequent to quarter-end, we secured our largest order to date - from a new customer in Europe, which we are currently fulfilling. EX-99.1 2 ea031500801ex99-1.htm EARNINGS RELEASE, DATED DECEMBER 14, 2026, REPORTING THE RESULTS OF OPERATIONS FOR ZEDGE, INC.'S FISCAL QUARTER ENDED OCTOBER 31, 2026 Exhibit 99.1 Zedge Reports First Quarter Fiscal 2027 Results Emerging DataSeeds.AI business revenue increased 934% to $331K; Subscription revenue increased 16%; active subscriptions 1 grew 31% and ARPMAU 1 increased 22% Ended the quarter with $28.3 million in cash and cash equivalents, with no debt New York, NY – Dec. 14, 2026: Zedge, Inc. (NYSE AMERICAN: ZDGE) , $ZDGE, a company that builds and operates creator communities serving 18 million monthly active users, today announced its financial results for the first quarter of fiscal 2027, ended October 31, 2026. Morris Berger, Chief Executive Officer, commented: “DataSeeds continued building on the commercial progress we made in fiscal 2026. We are seeing repeat orders from existing customers and a developing pipeline in both U.S. and international markets. Subsequent to quarter-end, we secured our largest order to date - from a new customer in Europe, which we are currently fulfilling. We are also investing in sales, marketing, product development, engineering and operations to scale the business. While DataSeeds revenue is likely to remain uneven from quarter to quarter until we achieve greater scale, we are encouraged by growing customer interest and the opportunities we are seeing. “We are also expanding the types of data and services we offer customers. We launched a platform that enables subject matter experts to evaluate imagery and video, with Bria.AI, an advanced generative AI model developer, as our launch customer for imagery evaluations. In robotics, we developed our own application to capture first- and third-person video for training purposes and are alr",
+      "_model_response": {
+        "evidence_quote": "Subsequent to quarter-end, we secured our largest order to date - from a new customer in Europe, which we are currently fulfilling.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Zedge, Inc. (NYSE AMERICAN: ZDGE) , $ZDGE, a company that builds and operates creator communities serving 18 million monthly active users",
+          "earnings_leverage": "Emerging DataSeeds.AI business revenue increased 934% to $331K; Subscription revenue increased 16%",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "We launched a platform that enables subject matter experts to evaluate imagery and video, with Bria.AI, an advanced generative AI model developer, as our launch customer for imagery evaluations.",
+          "revision_momentum": "",
+          "catalyst_visibility": "Subsequent to quarter-end, we secured our largest order to date - from a new customer in Europe, which we are currently fulfilling."
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "AI 학습용 데이터 및 평가 플랫폼",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "ZDGE",
+        "theme": "AI 학습 데이터 및 평가",
+        "signal_type": "수주/백로그",
+        "what_happened": "제즈(Zedge)가 분기 마감 이후 유럽의 신규 고객으로부터 역대 최대 규모의 수주를 확보하여 현재 이행 중이라고 공시했습니다.",
+        "why_it_matters": "신사업인 AI 데이터 및 평가 부문(DataSeeds)에서 대형 계약을 체결하며 가시적인 매출 성장 가능성을 보여주어 실적 레버리지 기대감을 높입니다.",
+        "what_to_watch": [
+          "DataSeeds 사업부의 분기별 매출 성장세",
+          "유럽 신규 고객과의 추가 계약 및 파이프라인 확장 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 1,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 6,
+        "tier": "B",
+        "stage": "초기후반",
+        "glossary": "DataSeeds: Zedge가 운영하는 AI 학습용 데이터 및 전문가 평가 솔루션 신사업 부문입니다. / ARPMAU: 월간 활성 사용자당 평균 수익(Average Revenue Per Monthly Active User)을 뜻합니다."
+      }
     },
     "content_hash": "3158ee1789ccda6b4bee9be92921e0febb99c93fb7a7fddcc144846f504ca5c0",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-14T14:26:35.023345+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-20T01:02:39+00:00",
+    "signal_id": "SIG-1000",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-20",
+    "processed_run": "50562553405-1"
   },
   "0001213900-26-129151": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -24277,12 +24441,48 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-2.htm",
       "published_at": "2026-12-14",
-      "raw_text": "USA Rare Earth, Inc. (USAR) (CIK 0001970622) EX-99.2 2026-12-14. The plan adopts a phased development approach that aligns capacity expansion more closely with industry demand, feedstock availability and investment returns, while preserving strategic upside. EX-99.2 5 ea031537401ex99-2.htm PRESS RELEASE OF USA RARE EARTH, INC., DATED DECEMBER 14, 2026 Exhibit 99.2 USA Rare Earth Announces Fully Funded 2027 Capital Plan to Leverage its Unique Position as a Heavy Rare Earth Producer, Address Acute Heavy Rare Earth Shortages and Reduce Capital Requirements to Achieve Free Cash Flow Approximately $650 million 2027 investment plan focuses on the Company’s strategic heavy rare earth assets to benefit from the acute shortages of heavy rare earths and related value-added products outside China Plan prioritizes returns on shareholder capital, significantly reduces near-term capital requirements and preserves strategic optionality Fully funded for 2027 with pro forma cash of approximately $1.2 billion following the separately announced $300 million common stock offering Company reaffirms 2027 key operational targets and will prioritize future growth investments based on feedstock availability, market demand and expected returns on capital STILLWATER, Okla., Dec. 14, 2026 – USA Rare Earth, Inc. (Nasdaq: USAR) (“USAR” or the “Company”) today announced a 2027 capital plan of approximately $650 million. The plan prioritizes investment in the Company’s strategic heavy rare earth assets that address acute shortages of heavy rare earths and related products outside of China, offering the fastest path to increasing revenue and reducing the capital requirements to achieve free cash flow. The Company reaffirmed the 2027 key operational targets previously announced on November 9, 2026. The plan adopts a phased development approach that aligns capacity expansion more closely with industry demand, feedstock availability and investment returns, while preserving strategic upside. In a separ"
+      "raw_text": "USA Rare Earth, Inc. (USAR) (CIK 0001970622) EX-99.2 2026-12-14. The plan adopts a phased development approach that aligns capacity expansion more closely with industry demand, feedstock availability and investment returns, while preserving strategic upside. EX-99.2 5 ea031537401ex99-2.htm PRESS RELEASE OF USA RARE EARTH, INC., DATED DECEMBER 14, 2026 Exhibit 99.2 USA Rare Earth Announces Fully Funded 2027 Capital Plan to Leverage its Unique Position as a Heavy Rare Earth Producer, Address Acute Heavy Rare Earth Shortages and Reduce Capital Requirements to Achieve Free Cash Flow Approximately $650 million 2027 investment plan focuses on the Company’s strategic heavy rare earth assets to benefit from the acute shortages of heavy rare earths and related value-added products outside China Plan prioritizes returns on shareholder capital, significantly reduces near-term capital requirements and preserves strategic optionality Fully funded for 2027 with pro forma cash of approximately $1.2 billion following the separately announced $300 million common stock offering Company reaffirms 2027 key operational targets and will prioritize future growth investments based on feedstock availability, market demand and expected returns on capital STILLWATER, Okla., Dec. 14, 2026 – USA Rare Earth, Inc. (Nasdaq: USAR) (“USAR” or the “Company”) today announced a 2027 capital plan of approximately $650 million. The plan prioritizes investment in the Company’s strategic heavy rare earth assets that address acute shortages of heavy rare earths and related products outside of China, offering the fastest path to increasing revenue and reducing the capital requirements to achieve free cash flow. The Company reaffirmed the 2027 key operational targets previously announced on November 9, 2026. The plan adopts a phased development approach that aligns capacity expansion more closely with industry demand, feedstock availability and investment returns, while preserving strategic upside. In a separ",
+      "_model_response": {
+        "evidence_quote": "USA Rare Earth Announces Fully Funded 2027 Capital Plan to Leverage its Unique Position as a Heavy Rare Earth Producer, Address Acute Heavy Rare Earth Shortages and Reduce Capital Requirements to Achieve Free Cash Flow Approximately $650 million 2027 investment plan focuses on the Company’s strategic heavy rare earth assets to benefit from the acute shortages of heavy rare earths and related value-added products outside China Plan prioritizes returns on shareholder capital, significantly reduces near-term capital requirements and preserves strategic optionality Fully funded for 2027 with pro forma cash of approximately $1.2 billion following the separately announced $300 million common stock offering Company reaffirms 2027 key operational targets and will prioritize future growth investments based on feedstock availability, market demand and expected returns on capital",
+        "axes_evidence": {
+          "underfollowed_pure_play": "USA Rare Earth, Inc. (Nasdaq: USAR) (“USAR” or the “Company”) today announced a 2027 capital plan of approximately $650 million. The plan prioritizes investment in the Company’s strategic heavy rare earth assets that address acute shortages of heavy rare earths and related products outside of China",
+          "earnings_leverage": "Approximately $650 million 2027 investment plan focuses on the Company’s strategic heavy rare earth assets to benefit from the acute shortages of heavy rare earths and related value-added products outside China... reducing the capital requirements to achieve free cash flow.",
+          "supply_demand_tightness": "Address Acute Heavy Rare Earth Shortages and Reduce Capital Requirements to Achieve Free Cash Flow Approximately $650 million 2027 investment plan focuses on the Company’s strategic heavy rare earth assets to benefit from the acute shortages of heavy rare earths and related value-added products outside China",
+          "structural_ai_demand": "",
+          "revision_momentum": "Company reaffirms 2027 key operational targets and will prioritize future growth investments based on feedstock availability, market demand and expected returns on capital",
+          "catalyst_visibility": "Fully funded for 2027 with pro forma cash of approximately $1.2 billion following the separately announced $300 million common stock offering"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "rare_earth",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "USAR",
+        "theme": "희토류",
+        "signal_type": "CAPEX",
+        "what_happened": "USA Rare Earth가 6억 5,000만 달러 규모의 2027년 자본 투자 계획을 발표하고, 12억 달러의 자금 조달을 통해 중희토류 공급 부족 대응 및 현금흐름 창출을 가속화한다고 밝혔다.",
+        "why_it_matters": "중국 외 지역의 심각한 희토류 공급 부족 상황에서 핵심 자산에 대한 대규모 투자가 완전히 자금 조달되어 실행 단계에 들어가며, 조기 현금흐름 창출 기대감을 높인다.",
+        "what_to_watch": "2027년 자본 집행 진행 상황 및 중희토류 생산/매출 가시화 여부",
+        "upside_axes": {
+          "underfollowed_pure_play": 2,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 0,
+          "revision_momentum": 1,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 8,
+        "tier": "A",
+        "stage": "초기",
+        "glossary": "중희토류(Heavy Rare Earths): 첨단 산업과 방산 등에 필수적으로 쓰이지만 매장량과 생산국이 편중되어 공급 부족이 심한 광물 자원입니다."
+      }
     },
     "content_hash": "6c93527815d50468fbc246d8dd962973536bbf780ac9c0c9f244ec900988c41e",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-15T11:10:06.636045+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-20T01:02:45+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0001104659-26-137021": {
     "status": "deferred",

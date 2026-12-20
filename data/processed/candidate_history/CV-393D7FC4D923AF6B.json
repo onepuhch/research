@@ -1,0 +1,157 @@
+{
+  "candidate_id": "CAN-ECB2C73CA19DA4AB",
+  "candidate_version": "CV-393D7FC4D923AF6B",
+  "identity": {
+    "entity_id": "NYSE:BP",
+    "ticker": "BP",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "BP p.l.c.",
+  "industry": "Oil & Gas Integrated",
+  "sector": "Energy",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "석유, 가스, 재생에너지 사업을 하며 연료, 윤활유, 충전 서비스 등을 제공합니다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "BP p.l.c., an integrated energy company, engages in the oil and gas business worldwide. The company operates through Gas & Low Carbon Energy, Oil Production & Operations, and Customers & Products segments. It engages in the production of natural gas, marketing, and trading activities, as well as solar, wind, and hydrogen businesses. The company also offers aviation fuel products and services, such as jet fuel; aviation gasoline; UL91 aviation fuel; and sustainable aviation fuel. In addition, it engages in the convenience and retail fuel; EV charging; Castrol lubricants and fluids; B2B; midstre"
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "BP analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BP/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-20T01:03:45+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "BP daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BP/history",
+      "published_at": null,
+      "observed_at": "2026-12-20T01:03:45+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "BP company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BP/profile",
+      "published_at": null,
+      "observed_at": "2026-12-20T01:03:45+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-F1A5B3234798C0E7",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm",
+      "title": "SEC 6-K 6-K — BP OUTLOOK AND GUIDANCE - 2026 AND 2027",
+      "published_at": null,
+      "filed_at": "2026-12-15",
+      "observed_at": "2026-12-17T06:19:31+00:00",
+      "fields": "6-K 6-K"
+    },
+    {
+      "id": "DOC-699874E7EC4E2E01",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
+      "title": "SEC 6-K 6-K — BP STRATEGY AND OUTLOOK UPDATE 2026",
+      "published_at": null,
+      "filed_at": "2026-12-15",
+      "observed_at": "2026-12-17T06:19:31+00:00",
+      "fields": "6-K 6-K"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-FE21A11C61EE76EA",
+    "input_sha": "fe21a11c61ee76eab333b7fee0598a9116726059ddf2e6ea65c29c2dbb42010c",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [],
+    "next_check": [
+      "자사주 매입 재개 조건인 조정 기어링 비율이 목표 범위 내에 도달하는가?",
+      "향후 유가 및 정제마진 환경이 회사의 가격 가정과 일치하는가?"
+    ],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-F1A5B3234798C0E7",
+        "title": "BP OUTLOOK AND GUIDANCE - 2026 AND 2027",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm",
+        "filed_at": "2026-12-15",
+        "observed_at": "2026-12-17T06:19:31+00:00",
+        "form": "6-K",
+        "document_type": "6-K"
+      },
+      {
+        "document_id": "DOC-699874E7EC4E2E01",
+        "title": "BP STRATEGY AND OUTLOOK UPDATE 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
+        "filed_at": "2026-12-15",
+        "observed_at": "2026-12-17T06:19:31+00:00",
+        "form": "6-K",
+        "document_type": "6-K"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-17T06:19:55+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 6.27185,
+    "eps_30d": 6.12597,
+    "eps_90d": 4.88287,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 14,
+    "up30": 6,
+    "down30": 3,
+    "pct_90": 28.4,
+    "steady": true,
+    "turnaround": false
+  }
+}
