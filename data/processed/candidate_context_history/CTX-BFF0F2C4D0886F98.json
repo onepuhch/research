@@ -1,0 +1,104 @@
+{
+  "context_id": "CTX-BFF0F2C4D0886F98",
+  "candidate_id": "CAN-2A443736CEF4057C",
+  "ticker": "JBL",
+  "issuer_cik": "0000898293",
+  "document_ids": [
+    "DOC-D8D7060F4CB20135",
+    "DOC-1FA85624CE05EA83"
+  ],
+  "eps_target_period": "2028-08-31",
+  "source_blocks": [
+    "DOC-D8D7060F4CB20135#p5",
+    "DOC-D8D7060F4CB20135#p8",
+    "DOC-D8D7060F4CB20135#p13",
+    "DOC-D8D7060F4CB20135#p18",
+    "DOC-D8D7060F4CB20135#t5",
+    "DOC-D8D7060F4CB20135#t6",
+    "DOC-D8D7060F4CB20135#t7",
+    "DOC-1FA85624CE05EA83#p7",
+    "DOC-1FA85624CE05EA83#p21",
+    "DOC-1FA85624CE05EA83#p22",
+    "DOC-1FA85624CE05EA83#p24",
+    "DOC-1FA85624CE05EA83#t6"
+  ],
+  "input_sha": "bff0f2c4d0886f98b0b890abf12b4caa16246c00678009abae2cd16945984215",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-20T12:38:16+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "핵심 영업이익률 개선세가 지속되는지 확인할 것",
+    "고객 수요 증가세가 향후 실적에 미치는 영향을 확인할 것"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "매출액을 기록했다.",
+      "figures": [
+        "$12,546"
+      ],
+      "quote": "Net revenue ; $12,546 ; $8,305",
+      "where": "DOC-D8D7060F4CB20135#t5"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "순이익을 기록했다.",
+      "figures": [
+        "$405"
+      ],
+      "quote": "Net income attributable to Jabil Inc. ; $405 ; $146",
+      "where": "DOC-D8D7060F4CB20135#t5"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "희석 주당순이익을 기록했다.",
+      "figures": [
+        "$3.88"
+      ],
+      "quote": "Diluted ; $3.88 ; $1.35",
+      "where": "DOC-D8D7060F4CB20135#t5"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "핵심 영업이익을 기록했다.",
+      "figures": [
+        "$735"
+      ],
+      "quote": "Core operating income (Non-GAAP) ; $735 ; $454",
+      "where": "DOC-D8D7060F4CB20135#t7"
+    },
+    {
+      "what": "claim",
+      "reason": "bad_kind",
+      "note_ko": "희석 핵심 주당순이익을 기록했다.",
+      "figures": [
+        "$4.96"
+      ],
+      "quote": "Diluted core earnings per share (Non-GAAP) ; $4.96 ; $2.85",
+      "where": "DOC-D8D7060F4CB20135#t7"
+    },
+    {
+      "what": "limitation",
+      "reason": "metric_not_in_quote",
+      "note_ko": "주당 수치 변화에 구조조정 비용 및 기타 항목이 포함되어 있다.",
+      "figures": [
+        "$3.88",
+        "$1.35"
+      ],
+      "quote": "Diluted ; $3.88 ; $1.35",
+      "where": "DOC-D8D7060F4CB20135#t5"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

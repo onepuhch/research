@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-C8087B9E0A2F8569",
+  "candidate_id": "CAN-2A443736CEF4057C",
+  "candidate_version": "CV-76064FDFF26BA731",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:JBL",
+    "ticker": "JBL",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-20T01:04:57+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261220T010251Z_50562553405-1.json.gz",
+    "sha256": "8177fa7a77c6edf56f1ae2fe6a391c24f13da197d8fb67422608c3c75741025c",
+    "run_id": "50562553405-1",
+    "finished_at": "2026-12-20T01:16:52+00:00"
+  },
+  "eps": {
+    "eps_now": 27.74094,
+    "eps_30d": 22.16809,
+    "eps_90d": 20.25172,
+    "eps_target_period": "2028-08-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 9,
+    "up30": 5,
+    "down30": 0,
+    "pct_90": 37.0,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 2.393,
+    "yield_change_30_pp": 1.781
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-21",
+    "price_start_date": "2026-09-21",
+    "price_end_expected": "2026-12-18",
+    "price_end_date": "2026-12-18",
+    "close_start": 303.6700134277344,
+    "close_end": 312.9599914550781,
+    "price_pct_90": 3.1,
+    "adj_return_pct_90": 3.1,
+    "pe_change_pct": -24.8
+  },
+  "display_rank": 33,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 20
+    }
+  ],
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 32122761216,
+  "context_id": "CTX-BFF0F2C4D0886F98",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-20T01:16:57+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:JBL",
+  "approval_version": null,
+  "rendered_at": "2026-12-20T12:38:19+00:00"
+}
