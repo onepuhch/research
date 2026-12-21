@@ -27452,6 +27452,27 @@
           "finished_at": "2026-12-21T06:07:49+00:00",
           "code_version": "b2d33c46758e",
           "policy_hash": "171cefb46b8c"
+        },
+        {
+          "run_id": "50774206327-1",
+          "mode": "auto",
+          "event": "workflow_dispatch",
+          "planned": [
+            "prices",
+            "views",
+            "community",
+            "weekly_report"
+          ],
+          "reasons": {
+            "prices": "failed",
+            "views": "dependency_rerun",
+            "community": "failed",
+            "weekly_report": "dependency_rerun"
+          },
+          "started_at": "2026-12-21T09:52:41+00:00",
+          "finished_at": "2026-12-21T09:52:50+00:00",
+          "code_version": "fefcbb765f80",
+          "policy_hash": "171cefb46b8c"
         }
       ],
       "steps": {
@@ -27612,19 +27633,19 @@
           ]
         },
         "prices": {
-          "execution_status": "failed",
-          "planned_by": "50738417363-1",
-          "planned_at": "2026-12-21T05:52:21+00:00",
-          "plan_reason": "not_run",
-          "run_id": "50738417363-1",
-          "started_at": "2026-12-21T06:07:15+00:00",
-          "finished_at": "2026-12-21T06:07:15+00:00",
-          "exit_code": 1,
+          "execution_status": "success",
+          "planned_by": "50774206327-1",
+          "planned_at": "2026-12-21T09:52:41+00:00",
+          "plan_reason": "failed",
+          "run_id": "50774206327-1",
+          "started_at": "2026-12-21T09:52:41+00:00",
+          "finished_at": "2026-12-21T09:52:42+00:00",
+          "exit_code": 0,
           "quality_status": "unknown",
           "inputs": {
             "@tracking": "a0de1eafa9d4994f"
           },
-          "revision": "50738417363-1@2026-12-21T06:07:15+00:00",
+          "revision": "50774206327-1@2026-12-21T09:52:42+00:00",
           "attempts": [
             {
               "run_id": "50738417363-1",
@@ -27635,8 +27656,19 @@
               "exit_code": 1,
               "revision": "50738417363-1@2026-12-21T06:07:15+00:00",
               "blocked_reason": null
+            },
+            {
+              "run_id": "50774206327-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-21T09:52:41+00:00",
+              "finished_at": "2026-12-21T09:52:42+00:00",
+              "exit_code": 0,
+              "revision": "50774206327-1@2026-12-21T09:52:42+00:00",
+              "blocked_reason": null
             }
-          ]
+          ],
+          "last_success_at": "2026-12-21T09:52:42+00:00"
         },
         "context": {
           "execution_status": "success",
@@ -27811,12 +27843,12 @@
         },
         "views": {
           "execution_status": "success",
-          "planned_by": "50738417363-1",
-          "planned_at": "2026-12-21T05:52:21+00:00",
-          "plan_reason": "not_run",
-          "run_id": "50738417363-1",
-          "started_at": "2026-12-21T06:07:39+00:00",
-          "finished_at": "2026-12-21T06:07:45+00:00",
+          "planned_by": "50774206327-1",
+          "planned_at": "2026-12-21T09:52:41+00:00",
+          "plan_reason": "dependency_rerun",
+          "run_id": "50774206327-1",
+          "started_at": "2026-12-21T09:52:42+00:00",
+          "finished_at": "2026-12-21T09:52:48+00:00",
           "exit_code": 0,
           "quality_status": "unknown",
           "inputs": {
@@ -27824,7 +27856,7 @@
             "eps": "50738417363-1@2026-12-21T05:53:07+00:00",
             "quarterly": "50738417363-1@2026-12-21T05:53:09+00:00",
             "screen": "50738417363-1@2026-12-21T06:07:14+00:00",
-            "prices": "50738417363-1@2026-12-21T06:07:15+00:00",
+            "prices": "50774206327-1@2026-12-21T09:52:42+00:00",
             "cards": "50738417363-1@2026-12-21T06:07:28+00:00",
             "alerts": "50738417363-1@2026-12-21T06:07:31+00:00",
             "baseline": "50738417363-1@2026-12-21T06:07:32+00:00",
@@ -27832,8 +27864,8 @@
             "candidate_prices": "50738417363-1@2026-12-21T06:07:39+00:00"
           },
           "version": "views-v4",
-          "revision": "50738417363-1@2026-12-21T06:07:45+00:00",
-          "last_success_at": "2026-12-21T06:07:45+00:00",
+          "revision": "50774206327-1@2026-12-21T09:52:48+00:00",
+          "last_success_at": "2026-12-21T09:52:48+00:00",
           "attempts": [
             {
               "run_id": "50738417363-1",
@@ -27844,20 +27876,30 @@
               "exit_code": 0,
               "revision": "50738417363-1@2026-12-21T06:07:45+00:00",
               "blocked_reason": null
+            },
+            {
+              "run_id": "50774206327-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-21T09:52:42+00:00",
+              "finished_at": "2026-12-21T09:52:48+00:00",
+              "exit_code": 0,
+              "revision": "50774206327-1@2026-12-21T09:52:48+00:00",
+              "blocked_reason": null
             }
           ]
         },
         "community": {
           "execution_status": "failed",
-          "planned_by": "50738417363-1",
-          "planned_at": "2026-12-21T05:52:21+00:00",
-          "plan_reason": "not_run",
-          "run_id": "50738417363-1",
-          "started_at": "2026-12-21T06:07:45+00:00",
-          "finished_at": "2026-12-21T06:07:46+00:00",
+          "planned_by": "50774206327-1",
+          "planned_at": "2026-12-21T09:52:41+00:00",
+          "plan_reason": "failed",
+          "run_id": "50774206327-1",
+          "started_at": "2026-12-21T09:52:48+00:00",
+          "finished_at": "2026-12-21T09:52:49+00:00",
           "exit_code": 1,
           "quality_status": "unknown",
-          "revision": "50738417363-1@2026-12-21T06:07:46+00:00",
+          "revision": "50774206327-1@2026-12-21T09:52:49+00:00",
           "attempts": [
             {
               "run_id": "50738417363-1",
@@ -27868,21 +27910,31 @@
               "exit_code": 1,
               "revision": "50738417363-1@2026-12-21T06:07:46+00:00",
               "blocked_reason": null
+            },
+            {
+              "run_id": "50774206327-1",
+              "execution_status": "failed",
+              "quality_status": "unknown",
+              "started_at": "2026-12-21T09:52:48+00:00",
+              "finished_at": "2026-12-21T09:52:49+00:00",
+              "exit_code": 1,
+              "revision": "50774206327-1@2026-12-21T09:52:49+00:00",
+              "blocked_reason": null
             }
           ]
         },
         "weekly_report": {
           "execution_status": "success",
-          "planned_by": "50738417363-1",
-          "planned_at": "2026-12-21T05:52:21+00:00",
-          "plan_reason": "not_run",
-          "run_id": "50738417363-1",
-          "started_at": "2026-12-21T06:07:46+00:00",
-          "finished_at": "2026-12-21T06:07:49+00:00",
+          "planned_by": "50774206327-1",
+          "planned_at": "2026-12-21T09:52:41+00:00",
+          "plan_reason": "dependency_rerun",
+          "run_id": "50774206327-1",
+          "started_at": "2026-12-21T09:52:49+00:00",
+          "finished_at": "2026-12-21T09:52:50+00:00",
           "exit_code": 0,
           "quality_status": "unknown",
-          "revision": "50738417363-1@2026-12-21T06:07:49+00:00",
-          "last_success_at": "2026-12-21T06:07:49+00:00",
+          "revision": "50774206327-1@2026-12-21T09:52:50+00:00",
+          "last_success_at": "2026-12-21T09:52:50+00:00",
           "attempts": [
             {
               "run_id": "50738417363-1",
@@ -27892,6 +27944,16 @@
               "finished_at": "2026-12-21T06:07:49+00:00",
               "exit_code": 0,
               "revision": "50738417363-1@2026-12-21T06:07:49+00:00",
+              "blocked_reason": null
+            },
+            {
+              "run_id": "50774206327-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2026-12-21T09:52:49+00:00",
+              "finished_at": "2026-12-21T09:52:50+00:00",
+              "exit_code": 0,
+              "revision": "50774206327-1@2026-12-21T09:52:50+00:00",
               "blocked_reason": null
             }
           ]
