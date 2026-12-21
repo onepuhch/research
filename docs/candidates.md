@@ -1,44 +1,44 @@
-# EPS 상향 발굴 후보 카드 (2026-12-20)
+# EPS 상향 발굴 후보 카드 (2026-12-21)
 
 매일 전 종목 스크린에서 내년 EPS 예상이 꾸준히 오른 회사를 골라 카드로 정리합니다. '발굴 후보'는 숫자 조건만 통과한 상태이고, '추적 추천'은 사람이 원문 근거를 확인·승인한 경우에만 붙습니다. 매수 추천·목표가·상승 확률이 아닙니다.
 
-관측 2026-12-20T01:16:52+00:00 · 조회 2,394/3,163종목 · 스크린 통과 90개 · 카드 33개 · 원자료 `data/processed/revision_screen/20261220T010251Z_50562553405-1.json.gz`
+관측 2026-12-21T06:07:10+00:00 · 조회 2,393/3,163종목 · 스크린 통과 90개 · 카드 33개 · 원자료 `data/processed/revision_screen/20261221T055310Z_50738417363-1.json.gz`
 
 |순서|종목|분류|업종|내년 EPS 예상 90일|주가 90일|추적|후보 ID|
 |---|---|---|---|---|---|---|---|
 |1|MSTR|발굴 후보|Software - Application|+91%|-65%|미추적|`CAN-53CAB32910212188`|
-|2|CLF|발굴 후보|Steel|+228%|-1%|미추적|`CAN-7F0690B785E31226`|
-|3|CVI|발굴 후보|Oil & Gas Refining & Marketing|+124%|-52%|미추적|`CAN-F451582E2056444F`|
-|4|GKOS|발굴 후보|Medical Devices|+179%|+65%|미추적|`CAN-3968C0864F9CF991`|
-|5|SPCX|발굴 후보|Aerospace & Defense|+128%|+1%|미추적|`CAN-5790099EDC6F3301`|
-|6|FTW|발굴 후보|Oil & Gas E&P|적자→흑자|-1%|미추적|`CAN-C7441C81400C10F2`|
-|7|REPX|발굴 후보|Oil & Gas E&P|+49%|-12%|미추적|`CAN-A7167939B6E22B83`|
-|8|BXDC|발굴 후보|REIT - Specialty|+119%|-21%|미추적|`CAN-D5381380E1067E0B`|
+|2|CLF|발굴 후보|Steel|+228%|-5%|미추적|`CAN-7F0690B785E31226`|
+|3|CVI|발굴 후보|Oil & Gas Refining & Marketing|+124%|-50%|미추적|`CAN-F451582E2056444F`|
+|4|GKOS|발굴 후보|Medical Devices|+179%|+67%|미추적|`CAN-3968C0864F9CF991`|
+|5|SPCX|발굴 후보|Aerospace & Defense|+128%|-0%|미추적|`CAN-5790099EDC6F3301`|
+|6|FTW|발굴 후보|Oil & Gas E&P|적자→흑자|-2%|미추적|`CAN-C7441C81400C10F2`|
+|7|REPX|발굴 후보|Oil & Gas E&P|+49%|-11%|미추적|`CAN-A7167939B6E22B83`|
+|8|BXDC|발굴 후보|REIT - Specialty|+119%|-22%|미추적|`CAN-D5381380E1067E0B`|
 |9|SMCI|발굴 후보|Computer Hardware|+30%|-37%|미추적|`CAN-5FD7409FDFE8F5EA`|
-|10|VG|발굴 후보|Oil & Gas Midstream|+70%|-18%|미추적|`CAN-CE287F3D97C627F9`|
-|11|CBRL|발굴 후보|Restaurants|+81%|+44%|미추적|`CAN-DF76D3AD7ADC73CF`|
-|12|AMC|발굴 후보|Entertainment|적자→흑자|+27%|미추적|`CAN-C4FE27DDC21163EF`|
-|13|INSW|발굴 후보|Oil & Gas Midstream|+78%|-6%|미추적|`CAN-71C24817F9DA0FA8`|
-|14|FRO|발굴 후보|Oil & Gas Midstream|+53%|-4%|미추적|`CAN-7506B6BECE695B39`|
+|10|VG|발굴 후보|Oil & Gas Midstream|+70%|-13%|미추적|`CAN-CE287F3D97C627F9`|
+|11|CBRL|발굴 후보|Restaurants|+81%|+42%|미추적|`CAN-DF76D3AD7ADC73CF`|
+|12|AMC|발굴 후보|Entertainment|적자→흑자|+24%|미추적|`CAN-C4FE27DDC21163EF`|
+|13|INSW|발굴 후보|Oil & Gas Midstream|+78%|-1%|미추적|`CAN-71C24817F9DA0FA8`|
+|14|FRO|발굴 후보|Oil & Gas Midstream|+53%|-0%|미추적|`CAN-7506B6BECE695B39`|
 |15|MMED|발굴 후보|Medical Instruments & Supplies|+71%|-6%|미추적|`CAN-B1B08FCA210F3004`|
-|16|SATL|발굴 후보|Aerospace & Defense|적자→흑자|-49%|미추적|`CAN-1CA530B11452E8C2`|
-|17|SHIP|발굴 후보|Marine Shipping|+32%|-13%|미추적|`CAN-A863BD6318B26C0F`|
-|18|CODI|발굴 후보|Conglomerates|+62%|+25%|미추적|`CAN-36582E27909720FE`|
-|19|BUR|발굴 후보|Asset Management|+28%|-23%|미추적|`CAN-719D0BAE3BE38043`|
-|20|CMBT|발굴 후보|Oil & Gas Midstream|+62%|-1%|미추적|`CAN-DEEE3039EE887F32`|
-|21|GPRE|발굴 후보|Chemicals|+37%|-15%|미추적|`CAN-5289D6512C83E305`|
-|22|CBRS|발굴 후보|Semiconductors|+47%|-32%|미추적|`CAN-B34795936AC4EF8E`|
-|23|ASPN|발굴 후보|Specialty Chemicals|적자→흑자|-10%|미추적|`CAN-6791FD80ACF947E8`|
-|24|NBR|발굴 후보|Oil & Gas Drilling|+45%|-9%|미추적|`CAN-E460E34B1D8B66CE`|
-|25|SB|발굴 후보|Marine Shipping|+39%|-7%|미추적|`CAN-9508C59F2B266E46`|
+|16|SATL|발굴 후보|Aerospace & Defense|적자→흑자|-50%|미추적|`CAN-1CA530B11452E8C2`|
+|17|SHIP|발굴 후보|Marine Shipping|+32%|-10%|미추적|`CAN-A863BD6318B26C0F`|
+|18|CODI|발굴 후보|Conglomerates|+62%|+24%|미추적|`CAN-36582E27909720FE`|
+|19|BUR|발굴 후보|Asset Management|+28%|-26%|미추적|`CAN-719D0BAE3BE38043`|
+|20|CMBT|발굴 후보|Oil & Gas Midstream|+62%|+1%|미추적|`CAN-DEEE3039EE887F32`|
+|21|GPRE|발굴 후보|Chemicals|+37%|-16%|미추적|`CAN-5289D6512C83E305`|
+|22|CBRS|발굴 후보|Semiconductors|+47%|-33%|미추적|`CAN-B34795936AC4EF8E`|
+|23|ASPN|발굴 후보|Specialty Chemicals|적자→흑자|-14%|미추적|`CAN-6791FD80ACF947E8`|
+|24|NBR|발굴 후보|Oil & Gas Drilling|+45%|-8%|미추적|`CAN-E460E34B1D8B66CE`|
+|25|SB|발굴 후보|Marine Shipping|+39%|-3%|미추적|`CAN-9508C59F2B266E46`|
 |26|BP|발굴 후보|Oil & Gas Integrated|+28%|-3%|미추적|`CAN-ECB2C73CA19DA4AB`|
-|27|P|발굴 후보|Computer Hardware|+38%|+18%|미추적|`CAN-F1FA9947A7FEA01D`|
-|28|NMM|발굴 후보|Marine Shipping|+16%|+1%|미추적|`CAN-029DB18061B03227`|
-|29|GEO|발굴 후보|Security & Protection Services|+38%|+14%|미추적|`CAN-82227BF2B97E62D8`|
-|30|MEOH|발굴 후보|Chemicals|+32%|-0%|미추적|`CAN-E5730D76803BA930`|
-|31|OSCR|발굴 후보|Healthcare Plans|+38%|-20%|미추적|`CAN-7D75F8332DBCEEFC`|
-|32|EQNR|발굴 후보|Oil & Gas Integrated|+29%|-11%|미추적|`CAN-FE3575B3BB2443B0`|
-|33|JBL|발굴 후보|Electronic Components|+37%|+3%|미추적|`CAN-2A443736CEF4057C`|
+|27|P|발굴 후보|Computer Hardware|+38%|+20%|미추적|`CAN-F1FA9947A7FEA01D`|
+|28|NMM|발굴 후보|Marine Shipping|+16%|+4%|미추적|`CAN-029DB18061B03227`|
+|29|GEO|발굴 후보|Security & Protection Services|+38%|+16%|미추적|`CAN-82227BF2B97E62D8`|
+|30|MEOH|발굴 후보|Chemicals|+32%|+1%|미추적|`CAN-E5730D76803BA930`|
+|31|OSCR|발굴 후보|Healthcare Plans|+38%|-18%|미추적|`CAN-7D75F8332DBCEEFC`|
+|32|EQNR|발굴 후보|Oil & Gas Integrated|+29%|-10%|미추적|`CAN-FE3575B3BB2443B0`|
+|33|JBL|발굴 후보|Electronic Components|+37%|+1%|미추적|`CAN-2A443736CEF4057C`|
 
 ## 같은 업종 동반 상향 (묶음)
 
@@ -64,14 +64,14 @@ CAN-53CAB32910212188 · Software - Application · 미추적
 - B 6위: 내년 EPS 예상 90일 변화 +91% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 3 / 하향 2, 분석가 8명
 
-**숫자 (관측 2026-12-20 01:05 UTC)**
+**숫자 (관측 2026-12-21 05:55 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $13.14 → 30일 전 $21.35 → 현재 $25.09 (+91%)
-- 주가 2026-09-21 → 2026-12-18: -64.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -82% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -64.7% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -82% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 31%. 근거 문장 원문 최신 제출 2026-10-29(최근 30일 시작 이전)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 31%. 근거 문장 원문 최신 제출 2026-10-29(최근 30일 시작 이전)
 - [실적] 영업이익(Operating Income) · Q3: $21 billion — 회사 역사상 가장 큰 영업 이익을 기록했다 — “Q3 operating income of $21 billion was the largest ever in Strategy’s history.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm), 제출 2026-10-29, 기간 Q3)
 
 **사람이 확인한 사업 근거**
@@ -91,9 +91,9 @@ CAN-53CAB32910212188 · Software - Application · 미추적
 
 **출처**
 
-- [MSTR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/MSTR/analysis) (관측 2026-12-20)
-- [MSTR daily closes](https://finance.yahoo.com/quote/MSTR/history) (관측 2026-12-20)
-- [MSTR company profile](https://finance.yahoo.com/quote/MSTR/profile) (관측 2026-12-20)
+- [MSTR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/MSTR/analysis) (관측 2026-12-21)
+- [MSTR daily closes](https://finance.yahoo.com/quote/MSTR/history) (관측 2026-12-21)
+- [MSTR company profile](https://finance.yahoo.com/quote/MSTR/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm) (제출 2026-10-29)
 
 텔레그램: `/track CAN-53CAB32910212188`
@@ -112,14 +112,14 @@ CAN-7F0690B785E31226 · Steel · 미추적
 - A 3위: 이익수익률 변화 +14.17%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 2 / 하향 0, 분석가 8명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:07 UTC)**
+**숫자 (관측 2026-12-21 05:58 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.74 → 30일 전 $1.86 → 현재 $2.43 (+228%)
-- 주가 2026-09-21 → 2026-12-18: -1.3% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -70% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -4.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -71% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 33%. 근거 문장 원문 최신 제출 2026-10-19(최근 30일 시작 이전)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 33%. 근거 문장 원문 최신 제출 2026-10-19(최근 30일 시작 이전)
 - [실적] GAAP net income · Third quarter of 2026: $165 million — 회사의 순이익이다 — “For the third quarter of 2026, the Company recorded GAAP net income of $165 million, or $0.26 per diluted share, with an adjusted net income1 of $0.28 per diluted share.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/764065/000076406526000112/clf-202609308xkex991.htm), 제출 2026-10-19, 기간 Third quarter of 2026)
 - [실적] 매출(Revenues) · Third-quarter 2026: $5.6 billion — 회사의 매출액이다 — “Third-quarter 2026 consolidated revenues were $5.6 billion, compared to $5.2 billion in the second quarter of 2026.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/764065/000076406526000112/clf-202609308xkex991.htm), 제출 2026-10-19, 기간 Third-quarter 2026)
 - [실적] Adjusted EBITDA2 · Third quarter of 2026: $612 million — 회사의 조정 EBITDA이다 — “For the third quarter of 2026, the Company reported Adjusted EBITDA2 of $612 million, a $326 million improvement compared to Adjusted EBITDA2 of $286 million recorded in the second quarter of 2026.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/764065/000076406526000112/clf-202609308xkex991.htm), 제출 2026-10-19, 기간 Third quarter of 2026)
@@ -141,9 +141,9 @@ CAN-7F0690B785E31226 · Steel · 미추적
 
 **출처**
 
-- [CLF analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CLF/analysis) (관측 2026-12-20)
-- [CLF daily closes](https://finance.yahoo.com/quote/CLF/history) (관측 2026-12-20)
-- [CLF company profile](https://finance.yahoo.com/quote/CLF/profile) (관측 2026-12-20)
+- [CLF analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CLF/analysis) (관측 2026-12-21)
+- [CLF daily closes](https://finance.yahoo.com/quote/CLF/history) (관측 2026-12-21)
+- [CLF company profile](https://finance.yahoo.com/quote/CLF/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/764065/000076406526000112/clf-202609308xkex991.htm) (제출 2026-10-19)
 
 텔레그램: `/track CAN-7F0690B785E31226`
@@ -162,14 +162,14 @@ CAN-F451582E2056444F · Oil & Gas Refining & Marketing · 미추적
 - B 4위: 내년 EPS 예상 90일 변화 +124% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 4 / 하향 0, 분석가 4명
 
-**숫자 (관측 2026-12-20 01:09 UTC)**
+**숫자 (관측 2026-12-21 06:00 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $3.03 → 30일 전 $4.17 → 현재 $6.80 (+124%)
-- 주가 2026-09-21 → 2026-12-18: -51.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -78% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -50.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -78% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 70%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-03(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 70%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-03(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -188,9 +188,9 @@ CAN-F451582E2056444F · Oil & Gas Refining & Marketing · 미추적
 
 **출처**
 
-- [CVI analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CVI/analysis) (관측 2026-12-20)
-- [CVI daily closes](https://finance.yahoo.com/quote/CVI/history) (관측 2026-12-20)
-- [CVI company profile](https://finance.yahoo.com/quote/CVI/profile) (관측 2026-12-20)
+- [CVI analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CVI/analysis) (관측 2026-12-21)
+- [CVI daily closes](https://finance.yahoo.com/quote/CVI/history) (관측 2026-12-21)
+- [CVI company profile](https://finance.yahoo.com/quote/CVI/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1376139/000119312526444434/d897437dex991.htm) (제출 2026-11-03)
 
 텔레그램: `/track CAN-F451582E2056444F`
@@ -208,14 +208,14 @@ CAN-3968C0864F9CF991 · Medical Devices · 미추적
 - B 2위: 내년 EPS 예상 90일 변화 +179% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 13 / 하향 0, 분석가 13명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:05 UTC)**
+**숫자 (관측 2026-12-21 05:56 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.50 → 30일 전 $1.40 → 현재 $1.41 (+179%)
-- 주가 2026-09-21 → 2026-12-18: +65.4% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -41% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: +67.1% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -40% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 1%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-10-28(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 1%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-10-28(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -234,9 +234,9 @@ CAN-3968C0864F9CF991 · Medical Devices · 미추적
 
 **출처**
 
-- [GKOS analyst estimates (EPS trend)](https://finance.yahoo.com/quote/GKOS/analysis) (관측 2026-12-20)
-- [GKOS daily closes](https://finance.yahoo.com/quote/GKOS/history) (관측 2026-12-20)
-- [GKOS company profile](https://finance.yahoo.com/quote/GKOS/profile) (관측 2026-12-20)
+- [GKOS analyst estimates (EPS trend)](https://finance.yahoo.com/quote/GKOS/analysis) (관측 2026-12-21)
+- [GKOS daily closes](https://finance.yahoo.com/quote/GKOS/history) (관측 2026-12-21)
+- [GKOS company profile](https://finance.yahoo.com/quote/GKOS/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1192448/000119312526436147/gkos-ex99_1.htm) (제출 2026-10-28)
 
 텔레그램: `/track CAN-3968C0864F9CF991`
@@ -254,14 +254,14 @@ CAN-5790099EDC6F3301 · Aerospace & Defense · 미추적
 - B 3위: 내년 EPS 예상 90일 변화 +128% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 6 / 하향 0, 분석가 36명
 
-**숫자 (관측 2026-12-20 01:16 UTC)**
+**숫자 (관측 2026-12-21 06:06 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.86 → 30일 전 $4.17 → 현재 $4.25 (+128%)
-- 주가 2026-09-21 → 2026-12-18: +1.4% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -56% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -0.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -56% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 3%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-10-20(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 3%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-10-20(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -280,9 +280,9 @@ CAN-5790099EDC6F3301 · Aerospace & Defense · 미추적
 
 **출처**
 
-- [SPCX analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SPCX/analysis) (관측 2026-12-20)
-- [SPCX daily closes](https://finance.yahoo.com/quote/SPCX/history) (관측 2026-12-20)
-- [SPCX company profile](https://finance.yahoo.com/quote/SPCX/profile) (관측 2026-12-20)
+- [SPCX analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SPCX/analysis) (관측 2026-12-21)
+- [SPCX daily closes](https://finance.yahoo.com/quote/SPCX/history) (관측 2026-12-21)
+- [SPCX company profile](https://finance.yahoo.com/quote/SPCX/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) (제출 2026-10-20)
 
 텔레그램: `/track CAN-5790099EDC6F3301`
@@ -300,14 +300,14 @@ CAN-C7441C81400C10F2 · Oil & Gas E&P · 미추적
 - A 4위: 이익수익률 변화 +11.18%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 2 / 하향 1, 분석가 3명
 
-**숫자 (관측 2026-12-20 01:15 UTC)**
+**숫자 (관측 2026-12-21 06:06 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 -$0.59 → 30일 전 -$0.09 → 현재 $0.54 (적자→흑자)
-- 주가 2026-09-21 → 2026-12-18: -1.4% (분할 조정 종가, 배당 미조정)
+- 주가 2026-09-22 → 2026-12-18: -2.0% (분할 조정 종가, 배당 미조정)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 56%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-19(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 56%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-19(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -326,9 +326,9 @@ CAN-C7441C81400C10F2 · Oil & Gas E&P · 미추적
 
 **출처**
 
-- [FTW analyst estimates (EPS trend)](https://finance.yahoo.com/quote/FTW/analysis) (관측 2026-12-20)
-- [FTW daily closes](https://finance.yahoo.com/quote/FTW/history) (관측 2026-12-20)
-- [FTW company profile](https://finance.yahoo.com/quote/FTW/profile) (관측 2026-12-20)
+- [FTW analyst estimates (EPS trend)](https://finance.yahoo.com/quote/FTW/analysis) (관측 2026-12-21)
+- [FTW daily closes](https://finance.yahoo.com/quote/FTW/history) (관측 2026-12-21)
+- [FTW company profile](https://finance.yahoo.com/quote/FTW/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1 — PRESS RELEASE, DATED NOVEMBER 18, 2026](https://www.sec.gov/Archives/edgar/data/2083125/000121390026121969/ea031282201ex99-1.htm) (제출 2026-11-19)
 - [SEC 8-K EX-99.1 — PRESS RELEASE, DATED NOVEMBER 12, 2026](https://www.sec.gov/Archives/edgar/data/2083125/000121390026119139/ea031195401ex99-1.htm) (제출 2026-11-13)
 
@@ -348,14 +348,14 @@ CAN-A7167939B6E22B83 · Oil & Gas E&P · 미추적
 - B 13위: 내년 EPS 예상 90일 변화 +49% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 4 / 하향 0, 분석가 5명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:13 UTC)**
+**숫자 (관측 2026-12-21 06:04 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $8.14 → 30일 전 $11.94 → 현재 $12.10 (+49%)
-- 주가 2026-09-21 → 2026-12-18: -12.4% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -41% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -11.4% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -40% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 4%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 4%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -374,9 +374,9 @@ CAN-A7167939B6E22B83 · Oil & Gas E&P · 미추적
 
 **출처**
 
-- [REPX analyst estimates (EPS trend)](https://finance.yahoo.com/quote/REPX/analysis) (관측 2026-12-20)
-- [REPX daily closes](https://finance.yahoo.com/quote/REPX/history) (관측 2026-12-20)
-- [REPX company profile](https://finance.yahoo.com/quote/REPX/profile) (관측 2026-12-20)
+- [REPX analyst estimates (EPS trend)](https://finance.yahoo.com/quote/REPX/analysis) (관측 2026-12-21)
+- [REPX daily closes](https://finance.yahoo.com/quote/REPX/history) (관측 2026-12-21)
+- [REPX company profile](https://finance.yahoo.com/quote/REPX/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1001614/000100161426000061/q32026earningsrelease.htm) (제출 2026-11-04)
 
 텔레그램: `/track CAN-A7167939B6E22B83`
@@ -395,14 +395,14 @@ CAN-D5381380E1067E0B · REIT - Specialty · 미추적
 - A 16위: 이익수익률 변화 +3.75%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 2 / 하향 0, 분석가 5명
 
-**숫자 (관측 2026-12-20 01:11 UTC)**
+**숫자 (관측 2026-12-21 06:02 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.48 → 30일 전 $0.48 → 현재 $1.05 (+119%)
-- 주가 2026-09-21 → 2026-12-18: -20.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -64% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -21.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -64% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 100%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-16(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 100%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-16(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -422,9 +422,9 @@ CAN-D5381380E1067E0B · REIT - Specialty · 미추적
 
 **출처**
 
-- [BXDC analyst estimates (EPS trend)](https://finance.yahoo.com/quote/BXDC/analysis) (관측 2026-12-20)
-- [BXDC daily closes](https://finance.yahoo.com/quote/BXDC/history) (관측 2026-12-20)
-- [BXDC company profile](https://finance.yahoo.com/quote/BXDC/profile) (관측 2026-12-20)
+- [BXDC analyst estimates (EPS trend)](https://finance.yahoo.com/quote/BXDC/analysis) (관측 2026-12-21)
+- [BXDC daily closes](https://finance.yahoo.com/quote/BXDC/history) (관측 2026-12-21)
+- [BXDC company profile](https://finance.yahoo.com/quote/BXDC/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2100161/000119312526461954/d115778dex991.htm) (제출 2026-11-16)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2100161/000210016126000015/exhibit991-20260930.htm) (제출 2026-11-16)
 
@@ -443,14 +443,14 @@ CAN-5FD7409FDFE8F5EA · Computer Hardware · 미추적
 - A 6위: 이익수익률 변화 +6.21%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 17 / 하향 0, 분석가 18명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:05 UTC)**
+**숫자 (관측 2026-12-21 05:56 UTC)**
 
 - 내년 EPS 예상 (2028-06-30 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $5.33 → 30일 전 $5.59 → 현재 $6.95 (+30%)
-- 주가 2026-09-21 → 2026-12-18: -36.7% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -52% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -37.3% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -52% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 84%. 근거 문장 원문 최신 제출 2026-11-03(최근 30일 시작 이전) — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 84%. 근거 문장 원문 최신 제출 2026-11-03(최근 30일 시작 이전) — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음
 - [회사 전망] 매출(net sales) · second quarter of fiscal year 2027: $19.5 billion and $21.5 billion — 다음 분기 순매출 전망치를 제시했다. — “The Company expects net sales in the range of $19.5 billion and $21.5 billion for the second quarter of fiscal year 2027 ending December 31, 2026, GAAP net income per diluted share of $1.59 to $1.83 and non-GAAP net income per diluted share of $1.66 to $1.90.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm), 제출 2026-11-03, 기간 second quarter of fiscal year 2027)
 - [회사 전망] 매출(net sales) · fiscal year 2027: $72.0 billion to $82.0 billion — 회계연도 전체 순매출 전망치를 제시했다. — “For fiscal year 2027, the Company expects net sales in the range of $72.0 billion to $82.0 billion.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm), 제출 2026-11-03, 기간 fiscal year 2027)
 
@@ -471,9 +471,9 @@ CAN-5FD7409FDFE8F5EA · Computer Hardware · 미추적
 
 **출처**
 
-- [SMCI analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SMCI/analysis) (관측 2026-12-20)
-- [SMCI daily closes](https://finance.yahoo.com/quote/SMCI/history) (관측 2026-12-20)
-- [SMCI company profile](https://finance.yahoo.com/quote/SMCI/profile) (관측 2026-12-20)
+- [SMCI analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SMCI/analysis) (관측 2026-12-21)
+- [SMCI daily closes](https://finance.yahoo.com/quote/SMCI/history) (관측 2026-12-21)
+- [SMCI company profile](https://finance.yahoo.com/quote/SMCI/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/exhibit991_20260930.htm) (제출 2026-11-03)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smcifirstquarterfy2027busi.htm) (제출 2026-10-20)
 
@@ -494,14 +494,14 @@ CAN-CE287F3D97C627F9 · Oil & Gas Midstream · 미추적
 - 최근 30일 추정 상향 7 / 하향 0, 분석가 10명, 30일·90일 모두 상향
 - 같은 업종 동반 상향: Oil & Gas Midstream 6곳이 함께 조건 통과 — 개별 카드 4곳, 업종 제한으로 접힘 1곳(DHT), 일반 순위 밖 1곳. 업종 공통 요인일 수 있음(원인은 미확인)
 
-**숫자 (관측 2026-12-20 01:05 UTC)**
+**숫자 (관측 2026-12-21 05:55 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.00 → 30일 전 $1.66 → 현재 $1.69 (+70%)
-- 주가 2026-09-21 → 2026-12-18: -17.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -52% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -13.1% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -49% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 4%. 근거 문장 원문 최신 제출 2026-11-10(최근 30일 시작 이전)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 4%. 근거 문장 원문 최신 제출 2026-11-10(최근 30일 시작 이전)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -522,9 +522,9 @@ CAN-CE287F3D97C627F9 · Oil & Gas Midstream · 미추적
 
 **출처**
 
-- [VG analyst estimates (EPS trend)](https://finance.yahoo.com/quote/VG/analysis) (관측 2026-12-20)
-- [VG daily closes](https://finance.yahoo.com/quote/VG/history) (관측 2026-12-20)
-- [VG company profile](https://finance.yahoo.com/quote/VG/profile) (관측 2026-12-20)
+- [VG analyst estimates (EPS trend)](https://finance.yahoo.com/quote/VG/analysis) (관측 2026-12-21)
+- [VG daily closes](https://finance.yahoo.com/quote/VG/history) (관측 2026-12-21)
+- [VG company profile](https://finance.yahoo.com/quote/VG/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm) (제출 2026-11-10)
 - [SEC 8-K 8-K](https://www.sec.gov/Archives/edgar/data/2007855/000200785526000069/vg-20261007.htm) (제출 2026-10-07)
 
@@ -543,14 +543,14 @@ CAN-DF76D3AD7ADC73CF · Restaurants · 미추적
 - B 7위: 내년 EPS 예상 90일 변화 +81% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 6 / 하향 0, 분석가 9명
 
-**숫자 (관측 2026-12-20 01:12 UTC)**
+**숫자 (관측 2026-12-21 06:02 UTC)**
 
 - 내년 EPS 예상 (2028-07-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.65 → 30일 전 $2.20 → 현재 $2.99 (+81%)
-- 주가 2026-09-21 → 2026-12-18: +44.0% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -20% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: +42.1% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -21% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 59%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-12-02(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 59%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-12-02(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -569,9 +569,9 @@ CAN-DF76D3AD7ADC73CF · Restaurants · 미추적
 
 **출처**
 
-- [CBRL analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CBRL/analysis) (관측 2026-12-20)
-- [CBRL daily closes](https://finance.yahoo.com/quote/CBRL/history) (관측 2026-12-20)
-- [CBRL company profile](https://finance.yahoo.com/quote/CBRL/profile) (관측 2026-12-20)
+- [CBRL analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CBRL/analysis) (관측 2026-12-21)
+- [CBRL daily closes](https://finance.yahoo.com/quote/CBRL/history) (관측 2026-12-21)
+- [CBRL company profile](https://finance.yahoo.com/quote/CBRL/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1067294/000110465926133605/tm2630883d1_ex99-1.htm) (제출 2026-12-02)
 - [SEC 8-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1067294/000110465926109812/tm2625926d1_ex99-1.htm) (제출 2026-09-23)
 
@@ -590,14 +590,14 @@ CAN-C4FE27DDC21163EF · Entertainment · 미추적
 - A 8위: 이익수익률 변화 +5.86%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 1 / 하향 0, 분석가 3명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:09 UTC)**
+**숫자 (관측 2026-12-21 06:00 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 -$0.12 → 30일 전 $0.08 → 현재 $0.09 (적자→흑자)
-- 주가 2026-09-21 → 2026-12-18: +27.0% (분할 조정 종가, 배당 미조정)
+- 주가 2026-09-22 → 2026-12-18: +23.6% (분할 조정 종가, 배당 미조정)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 5%. 근거 문장 원문 최신 제출 2026-11-04(최근 30일 시작 이전)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 5%. 근거 문장 원문 최신 제출 2026-11-04(최근 30일 시작 이전)
 - [회사 전망] 잉여현금흐름(Free Cash Flow) · full year 2026 — 회사는 연간 잉여 현금 흐름이 긍정적일 것으로 예상한다 — “This gives us confidence to expect that AMC will achieve the much-welcomed milestone of positive annual Free Cash Flow for the full year 2026.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1411579/000141157926000073/amc-ex99d1.htm), 제출 2026-11-04, 기간 full year 2026)
 
 **사람이 확인한 사업 근거**
@@ -620,9 +620,9 @@ CAN-C4FE27DDC21163EF · Entertainment · 미추적
 
 **출처**
 
-- [AMC analyst estimates (EPS trend)](https://finance.yahoo.com/quote/AMC/analysis) (관측 2026-12-20)
-- [AMC daily closes](https://finance.yahoo.com/quote/AMC/history) (관측 2026-12-20)
-- [AMC company profile](https://finance.yahoo.com/quote/AMC/profile) (관측 2026-12-20)
+- [AMC analyst estimates (EPS trend)](https://finance.yahoo.com/quote/AMC/analysis) (관측 2026-12-21)
+- [AMC daily closes](https://finance.yahoo.com/quote/AMC/history) (관측 2026-12-21)
+- [AMC company profile](https://finance.yahoo.com/quote/AMC/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1411579/000141157926000073/amc-ex99d1.htm) (제출 2026-11-04)
 
 텔레그램: `/track CAN-C4FE27DDC21163EF`
@@ -642,14 +642,14 @@ CAN-71C24817F9DA0FA8 · Oil & Gas Midstream · 미추적
 - 최근 30일 추정 상향 2 / 하향 1, 분석가 5명
 - 같은 업종 동반 상향: Oil & Gas Midstream 6곳이 함께 조건 통과 — 개별 카드 4곳, 업종 제한으로 접힘 1곳(DHT), 일반 순위 밖 1곳. 업종 공통 요인일 수 있음(원인은 미확인)
 
-**숫자 (관측 2026-12-20 01:08 UTC)**
+**숫자 (관측 2026-12-21 05:58 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $6.42 → 30일 전 $9.81 → 현재 $11.46 (+78%)
-- 주가 2026-09-21 → 2026-12-18: -5.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -47% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -0.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -44% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 33%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-05(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 33%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-05(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -668,9 +668,9 @@ CAN-71C24817F9DA0FA8 · Oil & Gas Midstream · 미추적
 
 **출처**
 
-- [INSW analyst estimates (EPS trend)](https://finance.yahoo.com/quote/INSW/analysis) (관측 2026-12-20)
-- [INSW daily closes](https://finance.yahoo.com/quote/INSW/history) (관측 2026-12-20)
-- [INSW company profile](https://finance.yahoo.com/quote/INSW/profile) (관측 2026-12-20)
+- [INSW analyst estimates (EPS trend)](https://finance.yahoo.com/quote/INSW/analysis) (관측 2026-12-21)
+- [INSW daily closes](https://finance.yahoo.com/quote/INSW/history) (관측 2026-12-21)
+- [INSW company profile](https://finance.yahoo.com/quote/INSW/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm) (제출 2026-11-05)
 
 텔레그램: `/track CAN-71C24817F9DA0FA8`
@@ -689,15 +689,16 @@ CAN-7506B6BECE695B39 · Oil & Gas Midstream · 미추적
 - 최근 30일 추정 상향 2 / 하향 1, 분석가 5명, 30일·90일 모두 상향
 - 같은 업종 동반 상향: Oil & Gas Midstream 6곳이 함께 조건 통과 — 개별 카드 4곳, 업종 제한으로 접힘 1곳(DHT), 일반 순위 밖 1곳. 업종 공통 요인일 수 있음(원인은 미확인)
 
-**숫자 (관측 2026-12-20 01:06 UTC)**
+**숫자 (관측 2026-12-21 05:57 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $5.23 → 30일 전 $6.24 → 현재 $8.02 (+53%)
-- 주가 2026-09-21 → 2026-12-18: -4.3% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -38% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -0.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -35% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 64%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음
-최근 120일 공식 발표에서 관련 원문을 확인하지 못했습니다(원문에서 확인 못 함).
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 64%. 근거 문장 원문 최신 제출 2026-11-20(최근 30일 시작 이전) — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음
+- [실적] profit · third quarter ended September 30, 2026: $641.4 million — 회사의 이익은 이전 분기보다 줄었다 — “The Company reported profit of $641.4 million for the third quarter ended September 30, 2026, compared with profit of $659.2 million in the previous quarter.” ([SEC 6-K EX-99](https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm), 제출 2026-11-20, 기간 third quarter ended September 30, 2026)
+- [실적] adjusted profit · third quarter of 2026: $530.9 million — 조정 이익은 이전 분기보다 줄었다 — “The adjusted profit was $530.9 million for the third quarter of 2026 compared with adjusted profit of $580.2 million in the previous quarter.” ([SEC 6-K EX-99](https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm), 제출 2026-11-20, 기간 third quarter of 2026)
 
 **사람이 확인한 사업 근거**
 
@@ -707,6 +708,7 @@ CAN-7506B6BECE695B39 · Oil & Gas Midstream · 미추적
 
 - 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
 - 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
 
 **다음 확인**
 
@@ -714,9 +716,11 @@ CAN-7506B6BECE695B39 · Oil & Gas Midstream · 미추적
 
 **출처**
 
-- [FRO analyst estimates (EPS trend)](https://finance.yahoo.com/quote/FRO/analysis) (관측 2026-12-20)
-- [FRO daily closes](https://finance.yahoo.com/quote/FRO/history) (관측 2026-12-20)
-- [FRO company profile](https://finance.yahoo.com/quote/FRO/profile) (관측 2026-12-20)
+- [FRO analyst estimates (EPS trend)](https://finance.yahoo.com/quote/FRO/analysis) (관측 2026-12-21)
+- [FRO daily closes](https://finance.yahoo.com/quote/FRO/history) (관측 2026-12-21)
+- [FRO company profile](https://finance.yahoo.com/quote/FRO/profile) (관측 2026-12-21)
+- [SEC 6-K EX-99 — p15160196_exh-1.htm](https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm) (제출 2026-11-20)
+- [SEC 6-K 6-K](https://www.sec.gov/Archives/edgar/data/913290/000162828026062234/fro-20260630.htm) (제출 2026-09-16)
 
 텔레그램: `/track CAN-7506B6BECE695B39`
 
@@ -733,14 +737,14 @@ CAN-B1B08FCA210F3004 · Medical Instruments & Supplies · 미추적
 - B 9위: 내년 EPS 예상 90일 변화 +71% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 8 / 하향 0, 분석가 11명
 
-**숫자 (관측 2026-12-20 01:08 UTC)**
+**숫자 (관측 2026-12-21 05:58 UTC)**
 
 - 내년 EPS 예상 (2028-04-30 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.64 → 30일 전 $0.71 → 현재 $1.09 (+71%)
-- 주가 2026-09-21 → 2026-12-18: -5.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -45% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -6.0% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -45% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 85%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-24(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 85%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-24(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -759,9 +763,9 @@ CAN-B1B08FCA210F3004 · Medical Instruments & Supplies · 미추적
 
 **출처**
 
-- [MMED analyst estimates (EPS trend)](https://finance.yahoo.com/quote/MMED/analysis) (관측 2026-12-20)
-- [MMED daily closes](https://finance.yahoo.com/quote/MMED/history) (관측 2026-12-20)
-- [MMED company profile](https://finance.yahoo.com/quote/MMED/profile) (관측 2026-12-20)
+- [MMED analyst estimates (EPS trend)](https://finance.yahoo.com/quote/MMED/analysis) (관측 2026-12-21)
+- [MMED daily closes](https://finance.yahoo.com/quote/MMED/history) (관측 2026-12-21)
+- [MMED company profile](https://finance.yahoo.com/quote/MMED/profile) (관측 2026-12-21)
 - [SEC 8-K 8-K — FORM 8-K](https://www.sec.gov/Archives/edgar/data/2062583/000110465926127725/tm2629842d1_8k.htm) (제출 2026-11-16)
 - [SEC 8-K EX-99.1 — EX-99.1 Q2 2027 EARNINGS RELEASE](https://www.sec.gov/Archives/edgar/data/2062583/000162828026075612/exhibit991-fy27q2earningsr.htm) (제출 2026-11-24)
 - [SEC 8-K EX-99.1 — EX-99.1 Q1 2027 EARNINGS RELEASE](https://www.sec.gov/Archives/edgar/data/2062583/000162828026059699/exhibit991-fy27q1earningsr.htm) (제출 2026-09-01)
@@ -781,14 +785,14 @@ CAN-1CA530B11452E8C2 · Aerospace & Defense · 미추적
 - A 10위: 이익수익률 변화 +5.42%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 3 / 하향 0, 분석가 5명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:15 UTC)**
+**숫자 (관측 2026-12-21 06:06 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 -$0.03 → 30일 전 $0.11 → 현재 $0.12 (적자→흑자)
-- 주가 2026-09-21 → 2026-12-18: -49.1% (분할 조정 종가, 배당 미조정)
+- 주가 2026-09-22 → 2026-12-18: -50.5% (분할 조정 종가, 배당 미조정)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 8%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-10(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 8%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-10(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -807,9 +811,9 @@ CAN-1CA530B11452E8C2 · Aerospace & Defense · 미추적
 
 **출처**
 
-- [SATL analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SATL/analysis) (관측 2026-12-20)
-- [SATL daily closes](https://finance.yahoo.com/quote/SATL/history) (관측 2026-12-20)
-- [SATL company profile](https://finance.yahoo.com/quote/SATL/profile) (관측 2026-12-20)
+- [SATL analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SATL/analysis) (관측 2026-12-21)
+- [SATL daily closes](https://finance.yahoo.com/quote/SATL/history) (관측 2026-12-21)
+- [SATL company profile](https://finance.yahoo.com/quote/SATL/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1874315/000143774926036168/ex_1042327.htm) (제출 2026-11-10)
 
 텔레그램: `/track CAN-1CA530B11452E8C2`
@@ -827,14 +831,14 @@ CAN-A863BD6318B26C0F · Marine Shipping · 미추적
 - A 11위: 이익수익률 변화 +5.14%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 1 / 하향 0, 분석가 3명
 
-**숫자 (관측 2026-12-20 01:15 UTC)**
+**숫자 (관측 2026-12-21 06:06 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $2.54 → 30일 전 $2.54 → 현재 $3.37 (+32%)
-- 주가 2026-09-21 → 2026-12-18: -13.3% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -35% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -9.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -32% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 100%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-16(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 100%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-16(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -854,9 +858,9 @@ CAN-A863BD6318B26C0F · Marine Shipping · 미추적
 
 **출처**
 
-- [SHIP analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SHIP/analysis) (관측 2026-12-20)
-- [SHIP daily closes](https://finance.yahoo.com/quote/SHIP/history) (관측 2026-12-20)
-- [SHIP company profile](https://finance.yahoo.com/quote/SHIP/profile) (관측 2026-12-20)
+- [SHIP analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SHIP/analysis) (관측 2026-12-21)
+- [SHIP daily closes](https://finance.yahoo.com/quote/SHIP/history) (관측 2026-12-21)
+- [SHIP company profile](https://finance.yahoo.com/quote/SHIP/profile) (관측 2026-12-21)
 - [SEC 6-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1448397/000114036126044205/ef20085588_ex99-1.htm) (제출 2026-11-16)
 - [SEC 6-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1448397/000114036126038405/ef20083022_ex99-1.htm) (제출 2026-10-02)
 
@@ -875,14 +879,14 @@ CAN-36582E27909720FE · Conglomerates · 미추적
 - B 11위: 내년 EPS 예상 90일 변화 +62% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 3 / 하향 0, 분석가 4명
 
-**숫자 (관측 2026-12-20 01:12 UTC)**
+**숫자 (관측 2026-12-21 06:03 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.55 → 30일 전 $0.67 → 현재 $0.90 (+62%)
-- 주가 2026-09-21 → 2026-12-18: +24.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -23% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: +23.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -24% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 66%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 66%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -901,9 +905,9 @@ CAN-36582E27909720FE · Conglomerates · 미추적
 
 **출처**
 
-- [CODI analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CODI/analysis) (관측 2026-12-20)
-- [CODI daily closes](https://finance.yahoo.com/quote/CODI/history) (관측 2026-12-20)
-- [CODI company profile](https://finance.yahoo.com/quote/CODI/profile) (관측 2026-12-20)
+- [CODI analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CODI/analysis) (관측 2026-12-21)
+- [CODI daily closes](https://finance.yahoo.com/quote/CODI/history) (관측 2026-12-21)
+- [CODI company profile](https://finance.yahoo.com/quote/CODI/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1345122/000134512626000072/exhibit991earningsreleaseq.htm) (제출 2026-11-04)
 
 텔레그램: `/track CAN-36582E27909720FE`
@@ -921,14 +925,14 @@ CAN-719D0BAE3BE38043 · Asset Management · 미추적
 - A 12위: 이익수익률 변화 +4.97%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 1 / 하향 0, 분석가 3명
 
-**숫자 (관측 2026-12-20 01:14 UTC)**
+**숫자 (관측 2026-12-21 06:04 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.54 → 30일 전 $0.53 → 현재 $0.69 (+28%)
-- 주가 2026-09-21 → 2026-12-18: -22.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -40% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -25.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -42% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 최근 30일(2026-11-20 이후) 순변화가 90일 전체보다 큼(30일 전 값이 90일 전보다 낮았음). 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
+- 상향 시기: 최근 30일(2026-11-21 이후) 순변화가 90일 전체보다 큼(30일 전 값이 90일 전보다 낮았음). 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-04(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -948,9 +952,9 @@ CAN-719D0BAE3BE38043 · Asset Management · 미추적
 
 **출처**
 
-- [BUR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/BUR/analysis) (관측 2026-12-20)
-- [BUR daily closes](https://finance.yahoo.com/quote/BUR/history) (관측 2026-12-20)
-- [BUR company profile](https://finance.yahoo.com/quote/BUR/profile) (관측 2026-12-20)
+- [BUR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/BUR/analysis) (관측 2026-12-21)
+- [BUR daily closes](https://finance.yahoo.com/quote/BUR/history) (관측 2026-12-21)
+- [BUR company profile](https://finance.yahoo.com/quote/BUR/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1714174/000171417426000111/bur-20261104xex991.htm) (제출 2026-11-04)
 - [SEC 10-Q 10-Q](https://www.sec.gov/Archives/edgar/data/1714174/000171417426000112/bur-20260930.htm) (제출 2026-11-04)
 
@@ -970,14 +974,14 @@ CAN-DEEE3039EE887F32 · Oil & Gas Midstream · 미추적
 - 최근 30일 추정 상향 2 / 하향 0, 분석가 4명, 30일·90일 모두 상향
 - 같은 업종 동반 상향: Oil & Gas Midstream 6곳이 함께 조건 통과 — 개별 카드 4곳, 업종 제한으로 접힘 1곳(DHT), 일반 순위 밖 1곳. 업종 공통 요인일 수 있음(원인은 미확인)
 
-**숫자 (관측 2026-12-20 01:08 UTC)**
+**숫자 (관측 2026-12-21 05:58 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.34 → 30일 전 $1.54 → 현재 $2.16 (+62%)
-- 주가 2026-09-21 → 2026-12-18: -0.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -39% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: +0.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -38% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 75%. 근거 문장 원문 최신 제출 2026-11-24(최근 30일 시작 이후)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 75%. 근거 문장 원문 최신 제출 2026-11-24(최근 30일 시작 이후)
 - [실적] net profit · third quarter of 2026: USD 373.9 million — 회사는 해당 기간에 순이익을 실현했다 — “For the third quarter of 2026, the company realised a net profit of USD 373.9 million or USD 1.29 per share (third quarter 2025: a net profit of 17.3 USD million or USD 0.08 per share attributable to the owners of the company).” ([SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm), 제출 2026-11-24, 기간 third quarter of 2026)
 - [실적 · 기간 미확인] contract backlog: USD 3.1 billion — 회사의 계약 잔고는 안정적이다 — “CMB.TECH’s contract backlog stable at USD 3.1 billion.” ([SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm), 제출 2026-11-24, 기간 unknown)
 - [실적] net profit · third quarter 2025: 17.3 USD million — 회사는 해당 기간에 순이익을 실현했다 — “For the third quarter of 2026, the company realised a net profit of USD 373.9 million or USD 1.29 per share (third quarter 2025: a net profit of 17.3 USD million or USD 0.08 per share attributable to the owners of the company).” ([SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm), 제출 2026-11-24, 기간 third quarter 2025)
@@ -998,9 +1002,9 @@ CAN-DEEE3039EE887F32 · Oil & Gas Midstream · 미추적
 
 **출처**
 
-- [CMBT analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CMBT/analysis) (관측 2026-12-20)
-- [CMBT daily closes](https://finance.yahoo.com/quote/CMBT/history) (관측 2026-12-20)
-- [CMBT company profile](https://finance.yahoo.com/quote/CMBT/profile) (관측 2026-12-20)
+- [CMBT analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CMBT/analysis) (관측 2026-12-21)
+- [CMBT daily closes](https://finance.yahoo.com/quote/CMBT/history) (관측 2026-12-21)
+- [CMBT company profile](https://finance.yahoo.com/quote/CMBT/profile) (관측 2026-12-21)
 - [SEC 6-K EX-99.1 — p15165084_exh99-1.htm](https://www.sec.gov/Archives/edgar/data/1604481/000091957426008238/p15165084_exh99-1.htm) (제출 2026-11-24)
 
 텔레그램: `/track CAN-DEEE3039EE887F32`
@@ -1018,14 +1022,14 @@ CAN-5289D6512C83E305 · Chemicals · 미추적
 - A 14위: 이익수익률 변화 +4.87%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 2 / 하향 1, 분석가 5명
 
-**숫자 (관측 2026-12-20 01:13 UTC)**
+**숫자 (관측 2026-12-21 06:03 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.68 → 30일 전 $2.30 → 현재 $2.30 (+37%)
-- 주가 2026-09-21 → 2026-12-18: -14.7% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -38% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -16.0% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -38% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 0%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-05(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 0%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-05(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -1044,9 +1048,9 @@ CAN-5289D6512C83E305 · Chemicals · 미추적
 
 **출처**
 
-- [GPRE analyst estimates (EPS trend)](https://finance.yahoo.com/quote/GPRE/analysis) (관측 2026-12-20)
-- [GPRE daily closes](https://finance.yahoo.com/quote/GPRE/history) (관측 2026-12-20)
-- [GPRE company profile](https://finance.yahoo.com/quote/GPRE/profile) (관측 2026-12-20)
+- [GPRE analyst estimates (EPS trend)](https://finance.yahoo.com/quote/GPRE/analysis) (관측 2026-12-21)
+- [GPRE daily closes](https://finance.yahoo.com/quote/GPRE/history) (관측 2026-12-21)
+- [GPRE company profile](https://finance.yahoo.com/quote/GPRE/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1309402/000162828026071049/gpreq32026earningsrelease.htm) (제출 2026-11-05)
 
 텔레그램: `/track CAN-5289D6512C83E305`
@@ -1064,14 +1068,14 @@ AI 컴퓨팅 플랫폼과 독점 시스템, 소프트웨어를 설계 및 제조
 - B 14위: 내년 EPS 예상 90일 변화 +47% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 9 / 하향 0, 분석가 12명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:04 UTC)**
+**숫자 (관측 2026-12-21 05:55 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.27 → 30일 전 $1.86 → 현재 $1.87 (+47%)
-- 주가 2026-09-21 → 2026-12-18: -31.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -54% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -32.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -54% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 3%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-12(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 3%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-12(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -1090,9 +1094,9 @@ AI 컴퓨팅 플랫폼과 독점 시스템, 소프트웨어를 설계 및 제조
 
 **출처**
 
-- [CBRS analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CBRS/analysis) (관측 2026-12-20)
-- [CBRS daily closes](https://finance.yahoo.com/quote/CBRS/history) (관측 2026-12-20)
-- [CBRS company profile](https://finance.yahoo.com/quote/CBRS/profile) (관측 2026-12-20)
+- [CBRS analyst estimates (EPS trend)](https://finance.yahoo.com/quote/CBRS/analysis) (관측 2026-12-21)
+- [CBRS daily closes](https://finance.yahoo.com/quote/CBRS/history) (관측 2026-12-21)
+- [CBRS company profile](https://finance.yahoo.com/quote/CBRS/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm) (제출 2026-11-12)
 
 텔레그램: `/track CAN-B34795936AC4EF8E`
@@ -1110,14 +1114,14 @@ CAN-6791FD80ACF947E8 · Specialty Chemicals · 미추적
 - A 15위: 이익수익률 변화 +4.13%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 1 / 하향 0, 분석가 4명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:15 UTC)**
+**숫자 (관측 2026-12-21 06:05 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 -$0.18 → 30일 전 -$0.15 → 현재 $0.02 (적자→흑자)
-- 주가 2026-09-21 → 2026-12-18: -9.6% (분할 조정 종가, 배당 미조정)
+- 주가 2026-09-22 → 2026-12-18: -14.4% (분할 조정 종가, 배당 미조정)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 88%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-05(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 88%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-05(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -1137,9 +1141,9 @@ CAN-6791FD80ACF947E8 · Specialty Chemicals · 미추적
 
 **출처**
 
-- [ASPN analyst estimates (EPS trend)](https://finance.yahoo.com/quote/ASPN/analysis) (관측 2026-12-20)
-- [ASPN daily closes](https://finance.yahoo.com/quote/ASPN/history) (관측 2026-12-20)
-- [ASPN company profile](https://finance.yahoo.com/quote/ASPN/profile) (관측 2026-12-20)
+- [ASPN analyst estimates (EPS trend)](https://finance.yahoo.com/quote/ASPN/analysis) (관측 2026-12-21)
+- [ASPN daily closes](https://finance.yahoo.com/quote/ASPN/history) (관측 2026-12-21)
+- [ASPN company profile](https://finance.yahoo.com/quote/ASPN/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1 — PRESS RELEASE](https://www.sec.gov/Archives/edgar/data/1145986/000117184326007142/exh_991.htm) (제출 2026-11-05)
 
 텔레그램: `/track CAN-6791FD80ACF947E8`
@@ -1157,14 +1161,14 @@ CAN-E460E34B1D8B66CE · Oil & Gas Drilling · 미추적
 - B 15위: 내년 EPS 예상 90일 변화 +45% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 2 / 하향 0, 분석가 3명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:12 UTC)**
+**숫자 (관측 2026-12-21 06:03 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $3.61 → 30일 전 $4.00 → 현재 $5.24 (+45%)
-- 주가 2026-09-21 → 2026-12-18: -8.7% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -37% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -8.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -37% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 76%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-10-27(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 76%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-10-27(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -1183,9 +1187,9 @@ CAN-E460E34B1D8B66CE · Oil & Gas Drilling · 미추적
 
 **출처**
 
-- [NBR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/NBR/analysis) (관측 2026-12-20)
-- [NBR daily closes](https://finance.yahoo.com/quote/NBR/history) (관측 2026-12-20)
-- [NBR company profile](https://finance.yahoo.com/quote/NBR/profile) (관측 2026-12-20)
+- [NBR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/NBR/analysis) (관측 2026-12-21)
+- [NBR daily closes](https://finance.yahoo.com/quote/NBR/history) (관측 2026-12-21)
+- [NBR company profile](https://finance.yahoo.com/quote/NBR/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/1163739/000110465926119167/tm2628332d1_ex99-1.htm) (제출 2026-10-27)
 
 텔레그램: `/track CAN-E460E34B1D8B66CE`
@@ -1203,14 +1207,14 @@ CAN-9508C59F2B266E46 · Marine Shipping · 미추적
 - B 16위: 내년 EPS 예상 90일 변화 +39% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 1 / 하향 0, 분석가 3명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:13 UTC)**
+**숫자 (관측 2026-12-21 06:03 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $0.64 → 30일 전 $0.70 → 현재 $0.89 (+39%)
-- 주가 2026-09-21 → 2026-12-18: -7.4% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -33% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -3.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -30% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 76%. 근거 문장 원문 최신 제출 2026-11-13(최근 30일 시작 이전) — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-24(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 76%. 근거 문장 원문 최신 제출 2026-11-13(최근 30일 시작 이전) — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-11-24(채택 근거 없음)
 - [실적] Voyage expenses · third quarter of 2026: $4.5 million / $7.3 million — 항해 비용이 이전 같은 기간보다 감소했다 — “Voyage expenses decreased to $4.5 million for the third quarter of 2026, from $7.3 million for the same period in 2025 mainly due to decreased bunker consumption costs for scrubber fitted vessels under charter agreements, which provide for variable consideration based on the bunker consumption.” ([SEC 6-K 6-K](https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm), 제출 2026-11-13, 기간 third quarter of 2026)
 
 **사람이 확인한 사업 근거**
@@ -1231,9 +1235,9 @@ CAN-9508C59F2B266E46 · Marine Shipping · 미추적
 
 **출처**
 
-- [SB analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SB/analysis) (관측 2026-12-20)
-- [SB daily closes](https://finance.yahoo.com/quote/SB/history) (관측 2026-12-20)
-- [SB company profile](https://finance.yahoo.com/quote/SB/profile) (관측 2026-12-20)
+- [SB analyst estimates (EPS trend)](https://finance.yahoo.com/quote/SB/analysis) (관측 2026-12-21)
+- [SB daily closes](https://finance.yahoo.com/quote/SB/history) (관측 2026-12-21)
+- [SB company profile](https://finance.yahoo.com/quote/SB/profile) (관측 2026-12-21)
 - [SEC 6-K 6-K](https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm) (제출 2026-11-24)
 - [SEC 6-K 6-K — f111326sb6k.htm](https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm) (제출 2026-11-13)
 
@@ -1252,14 +1256,14 @@ CAN-ECB2C73CA19DA4AB · Oil & Gas Integrated · 미추적
 - A 17위: 이익수익률 변화 +3.32%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 6 / 하향 3, 분석가 14명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:03 UTC)**
+**숫자 (관측 2026-12-21 05:54 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $4.88 → 30일 전 $6.13 → 현재 $6.27 (+28%)
-- 주가 2026-09-21 → 2026-12-18: -3.0% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -24% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -2.9% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -24% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 11%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-12-15(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 11%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-12-15(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -1278,9 +1282,9 @@ CAN-ECB2C73CA19DA4AB · Oil & Gas Integrated · 미추적
 
 **출처**
 
-- [BP analyst estimates (EPS trend)](https://finance.yahoo.com/quote/BP/analysis) (관측 2026-12-20)
-- [BP daily closes](https://finance.yahoo.com/quote/BP/history) (관측 2026-12-20)
-- [BP company profile](https://finance.yahoo.com/quote/BP/profile) (관측 2026-12-20)
+- [BP analyst estimates (EPS trend)](https://finance.yahoo.com/quote/BP/analysis) (관측 2026-12-21)
+- [BP daily closes](https://finance.yahoo.com/quote/BP/history) (관측 2026-12-21)
+- [BP company profile](https://finance.yahoo.com/quote/BP/profile) (관측 2026-12-21)
 - [SEC 6-K 6-K — BP OUTLOOK AND GUIDANCE - 2026 AND 2027](https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm) (제출 2026-12-15)
 - [SEC 6-K 6-K — BP STRATEGY AND OUTLOOK UPDATE 2026](https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm) (제출 2026-12-15)
 
@@ -1299,14 +1303,14 @@ CAN-F1FA9947A7FEA01D · Computer Hardware · 미추적
 - B 17위: 내년 EPS 예상 90일 변화 +38% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 11 / 하향 7, 분석가 19명
 
-**숫자 (관측 2026-12-20 01:04 UTC)**
+**숫자 (관측 2026-12-21 05:54 UTC)**
 
 - 내년 EPS 예상 (2028-01-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $3.10 → 30일 전 $4.17 → 현재 $4.29 (+38%)
-- 주가 2026-09-21 → 2026-12-18: +17.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -15% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: +20.5% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -13% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 11%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-18(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 11%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-18(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -1325,9 +1329,9 @@ CAN-F1FA9947A7FEA01D · Computer Hardware · 미추적
 
 **출처**
 
-- [P analyst estimates (EPS trend)](https://finance.yahoo.com/quote/P/analysis) (관측 2026-12-20)
-- [P daily closes](https://finance.yahoo.com/quote/P/history) (관측 2026-12-20)
-- [P company profile](https://finance.yahoo.com/quote/P/profile) (관측 2026-12-20)
+- [P analyst estimates (EPS trend)](https://finance.yahoo.com/quote/P/analysis) (관측 2026-12-21)
+- [P daily closes](https://finance.yahoo.com/quote/P/history) (관측 2026-12-21)
+- [P company profile](https://finance.yahoo.com/quote/P/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm) (제출 2026-11-18)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1474432/000147443226000084/everpure-ex991q2fy2027xpre.htm) (제출 2026-08-26)
 
@@ -1346,14 +1350,14 @@ CAN-029DB18061B03227 · Marine Shipping · 미추적
 - A 18위: 이익수익률 변화 +3.31%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 1 / 하향 0, 분석가 3명
 
-**숫자 (관측 2026-12-20 01:10 UTC)**
+**숫자 (관측 2026-12-21 06:00 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $18.78 → 30일 전 $21.48 → 현재 $21.81 (+16%)
-- 주가 2026-09-21 → 2026-12-18: +0.6% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -13% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: +4.0% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -10% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 11%. 근거 문장 원문 최신 제출 2026-08-27(최근 30일 시작 이전) · 최근 조사 문서 2026-11-18(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 11%. 근거 문장 원문 최신 제출 2026-08-27(최근 30일 시작 이전) · 최근 조사 문서 2026-11-18(채택 근거 없음)
 - [실적] Time charter and voyage expenses · three month period ended June 30, 2026: $45.6 million — 전년 같은 기간보다 증가했다 — “Time charter and voyage expenses for the three month period ended June 30, 2026 increased by $14.4 million to $45.6 million, as compared to $31.2 million for the same period in 2025.” ([SEC 6-K 6-K](https://www.sec.gov/Archives/edgar/data/1415921/000119312526371239/nmm-20260630.htm), 제출 2026-08-27, 기간 three month period ended June 30, 2026)
 - [실적] Depreciation and amortization · three month period ended June 30, 2026: $83.0 million — 전년 같은 기간보다 증가했다 — “Depreciation and amortization amounted to $83.0 million for the three month period ended June 30, 2026, as compared to $80.8 million for the same period in 2025.” ([SEC 6-K 6-K](https://www.sec.gov/Archives/edgar/data/1415921/000119312526371239/nmm-20260630.htm), 제출 2026-08-27, 기간 three month period ended June 30, 2026)
 - [실적] Time charter and voyage expenses · six month period ended June 30, 2026: $76.6 million — 전년 같은 기간보다 증가했다 — “Time charter and voyage expenses for the six month period ended June 30, 2026 increased by $15.4 million to $76.6 million, as compared to $61.2 million for the same period in 2025.” ([SEC 6-K 6-K](https://www.sec.gov/Archives/edgar/data/1415921/000119312526371239/nmm-20260630.htm), 제출 2026-08-27, 기간 six month period ended June 30, 2026)
@@ -1376,9 +1380,9 @@ CAN-029DB18061B03227 · Marine Shipping · 미추적
 
 **출처**
 
-- [NMM analyst estimates (EPS trend)](https://finance.yahoo.com/quote/NMM/analysis) (관측 2026-12-20)
-- [NMM daily closes](https://finance.yahoo.com/quote/NMM/history) (관측 2026-12-20)
-- [NMM company profile](https://finance.yahoo.com/quote/NMM/profile) (관측 2026-12-20)
+- [NMM analyst estimates (EPS trend)](https://finance.yahoo.com/quote/NMM/analysis) (관측 2026-12-21)
+- [NMM daily closes](https://finance.yahoo.com/quote/NMM/history) (관측 2026-12-21)
+- [NMM company profile](https://finance.yahoo.com/quote/NMM/profile) (관측 2026-12-21)
 - [SEC 6-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1415921/000119312526467061/nmm-ex99_1.htm) (제출 2026-11-18)
 - [SEC 6-K 6-K](https://www.sec.gov/Archives/edgar/data/1415921/000119312526371239/nmm-20260630.htm) (제출 2026-08-27)
 
@@ -1397,14 +1401,14 @@ CAN-82227BF2B97E62D8 · Security & Protection Services · 미추적
 - B 18위: 내년 EPS 예상 90일 변화 +38% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 2 / 하향 0, 분석가 4명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:08 UTC)**
+**숫자 (관측 2026-12-21 05:59 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.71 → 30일 전 $2.30 → 현재 $2.36 (+38%)
-- 주가 2026-09-21 → 2026-12-18: +13.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -18% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: +15.7% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -16% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 9%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-19(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 9%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-19(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -1423,9 +1427,9 @@ CAN-82227BF2B97E62D8 · Security & Protection Services · 미추적
 
 **출처**
 
-- [GEO analyst estimates (EPS trend)](https://finance.yahoo.com/quote/GEO/analysis) (관측 2026-12-20)
-- [GEO daily closes](https://finance.yahoo.com/quote/GEO/history) (관측 2026-12-20)
-- [GEO company profile](https://finance.yahoo.com/quote/GEO/profile) (관측 2026-12-20)
+- [GEO analyst estimates (EPS trend)](https://finance.yahoo.com/quote/GEO/analysis) (관측 2026-12-21)
+- [GEO daily closes](https://finance.yahoo.com/quote/GEO/history) (관측 2026-12-21)
+- [GEO company profile](https://finance.yahoo.com/quote/GEO/profile) (관측 2026-12-21)
 - [SEC 8-K 8-K](https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/d167150d8k.htm) (제출 2026-11-19)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/923796/000119312526448438/d311130dex991.htm) (제출 2026-11-05)
 
@@ -1444,15 +1448,15 @@ CAN-E5730D76803BA930 · Chemicals · 미추적
 - A 19위: 이익수익률 변화 +3.18%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 8 / 하향 0, 분석가 10명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:08 UTC)**
+**숫자 (관측 2026-12-21 05:59 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $5.77 → 30일 전 $7.45 → 현재 $7.64 (+32%)
-- 주가 2026-09-21 → 2026-12-18: -0.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -25% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: +1.3% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -23% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 10%. 채택된 근거 문장의 원문 없음
-아직 공식 발표 원문을 연결하지 않았습니다.
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 10%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-10-29(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
 
@@ -1462,6 +1466,7 @@ CAN-E5730D76803BA930 · Chemicals · 미추적
 
 - 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
 - 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
 
 **다음 확인**
 
@@ -1469,9 +1474,10 @@ CAN-E5730D76803BA930 · Chemicals · 미추적
 
 **출처**
 
-- [MEOH analyst estimates (EPS trend)](https://finance.yahoo.com/quote/MEOH/analysis) (관측 2026-12-20)
-- [MEOH daily closes](https://finance.yahoo.com/quote/MEOH/history) (관측 2026-12-20)
-- [MEOH company profile](https://finance.yahoo.com/quote/MEOH/profile) (관측 2026-12-20)
+- [MEOH analyst estimates (EPS trend)](https://finance.yahoo.com/quote/MEOH/analysis) (관측 2026-12-21)
+- [MEOH daily closes](https://finance.yahoo.com/quote/MEOH/history) (관측 2026-12-21)
+- [MEOH company profile](https://finance.yahoo.com/quote/MEOH/profile) (관측 2026-12-21)
+- [SEC 6-K 6-K](https://www.sec.gov/Archives/edgar/data/886977/000162828026068305/mdafsnotes_q32026.htm) (제출 2026-10-29)
 
 텔레그램: `/track CAN-E5730D76803BA930`
 
@@ -1488,14 +1494,14 @@ CAN-7D75F8332DBCEEFC · Healthcare Plans · 미추적
 - B 19위: 내년 EPS 예상 90일 변화 +38% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 5 / 하향 0, 분석가 8명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:07 UTC)**
+**숫자 (관측 2026-12-21 05:57 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $1.88 → 30일 전 $2.31 → 현재 $2.59 (+38%)
-- 주가 2026-09-21 → 2026-12-18: -19.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -42% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -18.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -40% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 39%. 근거 문장 원문 최신 제출 2026-11-05(최근 30일 시작 이전)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 39%. 근거 문장 원문 최신 제출 2026-11-05(최근 30일 시작 이전)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -1516,9 +1522,9 @@ CAN-7D75F8332DBCEEFC · Healthcare Plans · 미추적
 
 **출처**
 
-- [OSCR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/OSCR/analysis) (관측 2026-12-20)
-- [OSCR daily closes](https://finance.yahoo.com/quote/OSCR/history) (관측 2026-12-20)
-- [OSCR company profile](https://finance.yahoo.com/quote/OSCR/profile) (관측 2026-12-20)
+- [OSCR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/OSCR/analysis) (관측 2026-12-21)
+- [OSCR daily closes](https://finance.yahoo.com/quote/OSCR/history) (관측 2026-12-21)
+- [OSCR company profile](https://finance.yahoo.com/quote/OSCR/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/1568651/000156865126000082/oscarhealththirdquarter202.htm) (제출 2026-11-05)
 
 텔레그램: `/track CAN-7D75F8332DBCEEFC`
@@ -1536,14 +1542,14 @@ CAN-FE3575B3BB2443B0 · Oil & Gas Integrated · 미추적
 - A 20위: 이익수익률 변화 +3.15%p (내년 EPS 예상 증가분 ÷ 현재 주가, 기준 1.0%p 이상)
 - 최근 30일 추정 상향 2 / 하향 0, 분석가 6명
 
-**숫자 (관측 2026-12-20 01:03 UTC)**
+**숫자 (관측 2026-12-21 05:54 UTC)**
 
 - 내년 EPS 예상 (2027-12-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $4.04 → 30일 전 $4.98 → 현재 $5.23 (+29%)
-- 주가 2026-09-21 → 2026-12-18: -11.2% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -31% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: -9.8% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -30% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 21%. 채택된 근거 문장의 원문 없음
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 21%. 채택된 근거 문장의 원문 없음
 최근 120일 공식 발표에서 관련 원문을 확인하지 못했습니다(원문에서 확인 못 함).
 
 **사람이 확인한 사업 근거**
@@ -1561,9 +1567,9 @@ CAN-FE3575B3BB2443B0 · Oil & Gas Integrated · 미추적
 
 **출처**
 
-- [EQNR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/EQNR/analysis) (관측 2026-12-20)
-- [EQNR daily closes](https://finance.yahoo.com/quote/EQNR/history) (관측 2026-12-20)
-- [EQNR company profile](https://finance.yahoo.com/quote/EQNR/profile) (관측 2026-12-20)
+- [EQNR analyst estimates (EPS trend)](https://finance.yahoo.com/quote/EQNR/analysis) (관측 2026-12-21)
+- [EQNR daily closes](https://finance.yahoo.com/quote/EQNR/history) (관측 2026-12-21)
+- [EQNR company profile](https://finance.yahoo.com/quote/EQNR/profile) (관측 2026-12-21)
 
 텔레그램: `/track CAN-FE3575B3BB2443B0`
 
@@ -1580,14 +1586,14 @@ CAN-2A443736CEF4057C · Electronic Components · 미추적
 - B 20위: 내년 EPS 예상 90일 변화 +37% (기준 +25% 이상, 90일 전 EPS $0.25 이상)
 - 최근 30일 추정 상향 5 / 하향 0, 분석가 9명, 30일·90일 모두 상향
 
-**숫자 (관측 2026-12-20 01:04 UTC)**
+**숫자 (관측 2026-12-21 05:55 UTC)**
 
 - 내년 EPS 예상 (2028-08-31 회계연도 말, USD, Yahoo Finance earningsTrend (+1y), 회계기준 미표시): 90일 전 $20.25 → 30일 전 $22.17 → 현재 $27.74 (+37%)
-- 주가 2026-09-21 → 2026-12-18: +3.1% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -25% (저평가 입증 아님)
+- 주가 2026-09-22 → 2026-12-18: +1.3% (분할 조정 종가, 배당 미조정) · 같은 기간 PER 참고 변화 -26% (저평가 입증 아님)
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-20 이후) 몫 74%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-12-16(채택 근거 없음)
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-21 이후) 몫 74%. 채택된 근거 문장의 원문 없음 — 최근 상향의 원인을 이 원문이 설명하지 못할 수 있음 · 최근 조사 문서 2026-12-16(채택 근거 없음)
 원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
@@ -1606,9 +1612,9 @@ CAN-2A443736CEF4057C · Electronic Components · 미추적
 
 **출처**
 
-- [JBL analyst estimates (EPS trend)](https://finance.yahoo.com/quote/JBL/analysis) (관측 2026-12-20)
-- [JBL daily closes](https://finance.yahoo.com/quote/JBL/history) (관측 2026-12-20)
-- [JBL company profile](https://finance.yahoo.com/quote/JBL/profile) (관측 2026-12-20)
+- [JBL analyst estimates (EPS trend)](https://finance.yahoo.com/quote/JBL/analysis) (관측 2026-12-21)
+- [JBL daily closes](https://finance.yahoo.com/quote/JBL/history) (관측 2026-12-21)
+- [JBL company profile](https://finance.yahoo.com/quote/JBL/profile) (관측 2026-12-21)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm) (제출 2026-12-16)
 - [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/898293/000162828026063890/jbl-20260930ex991.htm) (제출 2026-09-30)
 

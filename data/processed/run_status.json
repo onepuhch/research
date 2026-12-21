@@ -1,95 +1,111 @@
 {
   "eps": {
-    "checked_at": "2026-12-20T01:02:47+00:00",
+    "checked_at": "2026-12-21T05:53:07+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T01:02:47+00:00",
+    "last_success_at": "2026-12-21T05:53:07+00:00",
     "targets": 3,
     "observations": 6,
     "failures": [],
     "provider": "yahoo"
   },
   "collect": {
-    "checked_at": "2026-12-20T01:02:18+00:00",
+    "checked_at": "2026-12-21T05:52:34+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T01:02:18+00:00",
+    "last_success_at": "2026-12-21T05:52:34+00:00",
     "item_count": 23,
     "errors": [],
-    "collected_at": "2026-12-20T01:02:18.547411+00:00"
+    "collected_at": "2026-12-21T05:52:34.987069+00:00"
   },
   "extract": {
-    "checked_at": "2026-12-20T01:02:45+00:00",
+    "checked_at": "2026-12-21T05:53:06+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T01:02:45+00:00",
-    "accepted": 4,
+    "last_success_at": "2026-12-21T05:53:06+00:00",
+    "accepted": 2,
     "deferred_budget": 0,
-    "rejected": 1,
-    "validation_rejected": 1,
+    "rejected": 3,
+    "validation_rejected": 0,
     "validation_rejected_total": 134,
     "failed": 0,
     "unserved_failed": 0,
     "overload_deferred": 0,
     "expired": 0,
-    "processed_today": 4,
+    "processed_today": 5,
     "open_errors": 0,
     "open_unserved": 0,
-    "pending": 16,
+    "pending": 11,
     "outcome": "ok",
-    "day": "2026-12-20",
-    "run_id": "50562553405-1",
+    "day": "2026-12-21",
+    "run_id": "50738417363-1",
     "model": "gemini-2.5-flash",
     "prompt_version": "research-v2-20260906"
   },
   "commands": {
-    "checked_at": "2026-12-20T21:46:24+00:00",
+    "checked_at": "2026-12-21T05:52:20+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T21:46:24+00:00",
+    "last_success_at": "2026-12-21T05:52:20+00:00",
     "processed": 0,
     "failed": 0
   },
   "telegram_delivery": {
-    "checked_at": "2026-12-20T01:17:32+00:00",
+    "checked_at": "2026-12-21T06:07:49+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T01:17:32+00:00",
-    "message_id": 300
+    "last_success_at": "2026-12-21T06:07:49+00:00",
+    "message_id": 303
   },
   "review_report": {
-    "checked_at": "2026-12-14T14:41:31+00:00",
+    "checked_at": "2026-12-21T06:07:49+00:00",
     "status": "success",
-    "last_success_at": "2026-12-14T14:41:31+00:00"
+    "last_success_at": "2026-12-21T06:07:49+00:00"
   },
   "notify": {
-    "checked_at": "2026-12-20T01:02:48+00:00",
+    "checked_at": "2026-12-21T05:53:07+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T01:02:48+00:00"
+    "last_success_at": "2026-12-21T05:53:07+00:00"
   },
   "prices": {
-    "checked_at": "2026-12-20T01:16:57+00:00",
-    "status": "success",
+    "checked_at": "2026-12-21T06:07:15+00:00",
+    "status": "degraded",
     "last_success_at": "2026-12-20T01:16:57+00:00",
     "targets": 3,
-    "observations": 3,
-    "failures": []
+    "observations": 0,
+    "failures": [
+      {
+        "ticker": "CRDO",
+        "error_type": "HTTPError",
+        "http_status": 429
+      },
+      {
+        "ticker": "ALAB",
+        "error_type": "HTTPError",
+        "http_status": 429
+      },
+      {
+        "ticker": "MRVL",
+        "error_type": "HTTPError",
+        "http_status": 429
+      }
+    ]
   },
   "returns": {
-    "checked_at": "2026-12-20T01:17:35+00:00",
+    "checked_at": "2026-12-21T06:07:32+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T01:17:35+00:00",
+    "last_success_at": "2026-12-21T06:07:32+00:00",
     "targets": 4,
     "failures": []
   },
   "quarterly": {
-    "checked_at": "2026-12-20T01:02:50+00:00",
+    "checked_at": "2026-12-21T05:53:09+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T01:02:50+00:00",
+    "last_success_at": "2026-12-21T05:53:09+00:00",
     "targets": 3,
     "observations": 12,
     "failures": []
   },
   "revision_screen": {
-    "checked_at": "2026-12-20T01:16:56+00:00",
+    "checked_at": "2026-12-21T06:07:14+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T01:16:56+00:00",
-    "snapshot": "20261220T010251Z_50562553405-1.json.gz",
+    "last_success_at": "2026-12-21T06:07:14+00:00",
+    "snapshot": "20261221T055310Z_50738417363-1.json.gz",
     "candidates": 90,
     "alert": false,
     "stages": {
@@ -107,8 +123,8 @@
       },
       "earnings": {
         "requested": 3163,
-        "success": 2394,
-        "unavailable": 769
+        "success": 2393,
+        "unavailable": 770
       },
       "profile": {
         "requested": 90,
@@ -121,9 +137,9 @@
     }
   },
   "cards": {
-    "checked_at": "2026-12-20T12:38:23+00:00",
+    "checked_at": "2026-12-21T06:07:28+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T12:38:23+00:00",
+    "last_success_at": "2026-12-21T06:07:28+00:00",
     "translation": {
       "requested": 0,
       "translated": 0,
@@ -131,18 +147,18 @@
       "failed_calls": 0,
       "calls": 0
     },
-    "new_versions": 1,
-    "new_observations": 1,
+    "new_versions": 2,
+    "new_observations": 34,
     "migrated_legacy": 0,
     "cards": 33,
     "unidentified": 0,
     "stale": []
   },
   "candidate_alerts": {
-    "checked_at": "2026-12-20T12:38:26+00:00",
+    "checked_at": "2026-12-21T06:07:31+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T12:38:26+00:00",
-    "slots": 1,
+    "last_success_at": "2026-12-21T06:07:31+00:00",
+    "slots": 3,
     "bootstrap": false,
     "material_eligible": 0,
     "legacy_unknown_entity": 0,
@@ -157,14 +173,15 @@
     "selected": 0
   },
   "candidate_context": {
-    "checked_at": "2026-12-20T12:38:19+00:00",
+    "checked_at": "2026-12-21T06:07:25+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T12:38:19+00:00",
+    "last_success_at": "2026-12-21T06:07:25+00:00",
     "held": [],
-    "researched": 0,
-    "statuses": {},
+    "researched": 4,
+    "statuses": {
+      "success": 4
+    },
     "targets": 34,
-    "drafts_only": true,
     "current": {
       "CAN-53CAB32910212188": "2027-12-31",
       "CAN-7F0690B785E31226": "2027-12-31",
@@ -205,6 +222,11 @@
       "CAN-FD88AA0D924CF1C8"
     ],
     "alert_first": [],
+    "http_attempts": 14,
+    "coverage": {
+      "success": 33,
+      "no_relevant_document": 1
+    },
     "drafts": {
       "requests": 1,
       "drafted": 0,
@@ -223,9 +245,9 @@
     "protected_state_unchanged": true
   },
   "candidate_prices": {
-    "checked_at": "2026-12-20T01:17:43+00:00",
+    "checked_at": "2026-12-21T06:07:39+00:00",
     "status": "success",
-    "last_success_at": "2026-12-20T01:17:43+00:00",
+    "last_success_at": "2026-12-21T06:07:39+00:00",
     "due": 4,
     "fresh": 2,
     "retry_waiting": 2,

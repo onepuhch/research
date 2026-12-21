@@ -1,0 +1,27 @@
+{
+  "component": "prices",
+  "checked_at": "2026-12-21T06:07:15+00:00",
+  "status": "degraded",
+  "last_success_at": "2026-12-20T01:16:57+00:00",
+  "targets": 3,
+  "observations": 0,
+  "failures": [
+    {
+      "ticker": "CRDO",
+      "error_type": "HTTPError",
+      "http_status": 429
+    },
+    {
+      "ticker": "ALAB",
+      "error_type": "HTTPError",
+      "http_status": 429
+    },
+    {
+      "ticker": "MRVL",
+      "error_type": "HTTPError",
+      "http_status": 429
+    }
+  ],
+  "run_id": "50738417363",
+  "run_attempt": "1"
+}

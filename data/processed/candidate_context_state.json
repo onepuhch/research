@@ -2525,7 +2525,7 @@
       "context_input_sha": "e8028915f7df5fdf7f2dad90657022a89157205d44f0c6861bcc9bfe3b503cc7"
     },
     "CAN-7506B6BECE695B39": {
-      "status": "no_relevant_document",
+      "status": "success",
       "ticker": "FRO",
       "issuer": {
         "cik": "0000913290",
@@ -2533,24 +2533,28 @@
         "exchange": "NYSE",
         "name": "Frontline plc",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-12-13T05:12:06+00:00",
-      "eps_key": "2027-12-31|7.25715",
+      "attempted_at": "2026-12-21T06:07:15+00:00",
+      "eps_key": "2027-12-31|8.01515",
       "eps_target_period": "2027-12-31",
-      "document_ids": [],
-      "quality": "unknown",
+      "document_ids": [
+        "DOC-5BC482F136ACE91C",
+        "DOC-9257C52A1302173B"
+      ],
+      "quality": "complete",
       "failures": 0,
       "examined": [
         "DOC-3BF706E054D18283",
         "DOC-F2504B6835FEE8A6",
         "DOC-36703E479FF791ED",
-        "DOC-89709108A0931E87"
+        "DOC-89709108A0931E87",
+        "DOC-5BC482F136ACE91C",
+        "DOC-9257C52A1302173B",
+        "DOC-E3806234A273B4D0"
       ],
-      "notes": [
-        "document budget reached before every results filing was read"
-      ],
+      "notes": [],
       "update_checks": [
         {
           "document_id": "DOC-3BF706E054D18283",
@@ -2585,9 +2589,33 @@
           "alert_eligible": false,
           "reason": "update-check-v5:no_event_sentence",
           "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-5BC482F136ACE91C",
+          "eligible": true,
+          "search_eligible": true,
+          "alert_eligible": true,
+          "reason": "update-check-v5:acquisition:p25",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-9257C52A1302173B",
+          "eligible": true,
+          "search_eligible": true,
+          "alert_eligible": true,
+          "reason": "update-check-v5:acquisition:p103",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-E3806234A273B4D0",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-20T05:12:06+00:00",
+      "next_eligible_at": "2026-12-28T06:07:15+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-389A35DB71F19684",
       "context_input_sha": "389a35db71f196845238fd8141da38905faf0b9d1b5f19656e3dbcfbe6526f97"
@@ -3634,10 +3662,10 @@
         "exchange": "Nasdaq",
         "name": "Super Micro Computer, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-12-13T05:12:06+00:00",
+      "attempted_at": "2026-12-21T06:07:15+00:00",
       "eps_key": "2028-06-30|6.94506",
       "eps_target_period": "2028-06-30",
       "document_ids": [
@@ -3669,7 +3697,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-20T05:12:06+00:00",
+      "next_eligible_at": "2026-12-28T06:07:15+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-C5486213E97D104D",
       "context_input_sha": "c5486213e97d104dcfa75d96c2794609c6344c186c2c8caec21ecdf49e38e6ba",
@@ -4834,10 +4862,10 @@
         "exchange": "Nasdaq",
         "name": "Satellogic Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-12-13T05:12:06+00:00",
+      "attempted_at": "2026-12-21T06:07:15+00:00",
       "eps_key": "2027-12-31|0.124",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4861,7 +4889,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-20T05:12:06+00:00",
+      "next_eligible_at": "2026-12-28T06:07:15+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-C7F680D4542EFBEC",
       "context_input_sha": "c7f680d4542efbec29fee06c7a9fc5db39e5f2aac4a9e13db9d76e2bd9fbe32d"
@@ -4875,10 +4903,10 @@
         "exchange": "NYSE",
         "name": "Burford Capital Limited",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
+        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
       },
-      "attempted_at": "2026-12-13T05:12:06+00:00",
+      "attempted_at": "2026-12-21T06:07:15+00:00",
       "eps_key": "2027-12-31|0.69003",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4928,7 +4956,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-20T05:12:06+00:00",
+      "next_eligible_at": "2026-12-28T06:07:15+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-08B0588058F8007E",
       "context_input_sha": "08b0588058f8007e5882346c54da21e84c225fed61351ccf341aac34cff4b0f5"
@@ -5918,11 +5946,12 @@
         }
       ],
       "next_eligible_at": "2026-12-27T01:16:57+00:00",
-      "draft_status": "failed",
+      "draft_status": "no_supported_claims",
       "draft_error": "JSONDecodeError",
       "draft_failure": "failed",
       "draft_http_status": null,
-      "draft_next_at": "2026-12-21T01:17:15+00:00"
+      "context_id": "CTX-07706B2C40B61D9A",
+      "context_input_sha": "07706b2c40b61d9a806180ed9d13076dd6f971c3a08cc52f4d8593cfdf7564ad"
     },
     "CAN-2A443736CEF4057C": {
       "status": "success",
@@ -6368,6 +6397,10 @@
       "companies": 7,
       "http_attempts": 35,
       "folded_companies": 1
+    },
+    "2026-12-21": {
+      "companies": 4,
+      "http_attempts": 14
     }
   },
   "documents_by_source": {

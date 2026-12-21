@@ -1,0 +1,94 @@
+{
+  "observation_id": "OB-E9746B9EC30CC184",
+  "candidate_id": "CAN-FD88AA0D924CF1C8",
+  "candidate_version": "CV-D3CE50E4A7D57397",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:DHT",
+    "ticker": "DHT",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-21T05:59:42+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261221T055310Z_50738417363-1.json.gz",
+    "sha256": "37742441b130ae3baab9981c588b1d61025ee2d9d5f21cc3487540db5d1edf7c",
+    "run_id": "50738417363-1",
+    "finished_at": "2026-12-21T06:07:10+00:00"
+  },
+  "eps": {
+    "eps_now": 3.35149,
+    "eps_30d": 3.34149,
+    "eps_90d": 2.4955,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 6,
+    "up30": 6,
+    "down30": 0,
+    "pct_90": 34.3,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 3.832,
+    "yield_change_30_pp": 0.045
+  },
+  "price": {
+    "price_status": "failed",
+    "price_note": "price_not_retrieved",
+    "price_basis": null,
+    "price_start_target": null,
+    "price_start_date": null,
+    "price_end_expected": null,
+    "price_end_date": null,
+    "close_start": null,
+    "close_end": null,
+    "price_pct_90": null,
+    "adj_return_pct_90": null,
+    "pe_change_pct": null
+  },
+  "display_rank": null,
+  "memberships": [],
+  "lists": [],
+  "missing": [
+    {
+      "field": "price_comparison",
+      "reason": "price_not_retrieved"
+    }
+  ],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "needs_evidence",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 3980113408,
+  "context_id": "CTX-E8028915F7DF5FDF",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-20T01:16:57+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "industry_folded",
+  "industry_group": {
+    "industry": "Oil & Gas Midstream",
+    "count": 6,
+    "shown": [
+      "VG",
+      "FRO",
+      "CMBT",
+      "INSW"
+    ],
+    "folded": [
+      "DHT"
+    ],
+    "outside": [
+      "LNG"
+    ]
+  },
+  "entity_id": "NYSE:DHT",
+  "approval_version": null,
+  "rendered_at": "2026-12-21T06:07:25+00:00"
+}

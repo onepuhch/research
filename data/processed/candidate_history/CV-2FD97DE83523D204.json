@@ -1,0 +1,135 @@
+{
+  "candidate_id": "CAN-E5730D76803BA930",
+  "candidate_version": "CV-2FD97DE83523D204",
+  "identity": {
+    "entity_id": "NASDAQ:MEOH",
+    "ticker": "MEOH",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "thesis_key": "eps-revision-review:v1",
+  "name": "Methanex Corporation",
+  "industry": "Chemicals",
+  "sector": "Basic Materials",
+  "eps_provider": "Yahoo Finance earningsTrend (+1y)",
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "base_classification": "found",
+  "explanations": {
+    "company_description_ko": {
+      "text": "메탄올과 암모니아를 생산 및 판매하고, 관련 저장 및 터미널 시설을 소유 및 임대한다.",
+      "kind": "fact",
+      "source_ids": [
+        "yahoo-profile"
+      ],
+      "status": "translated",
+      "model": "gemini-2.5-flash",
+      "source_text": "Methanex Corporation engages in the production and sale of methanol and ammonia in Asia Pacific, North America, Europe, and South America. It also owns and leases in-region storage and terminal facilities. The company serves chemical and petrochemical producers. Methanex Corporation was incorporated in 1968 and is headquartered in Vancouver, Canada."
+    },
+    "earnings_path": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "persistence_evidence": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "market_expectation_gap": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "falsification": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    },
+    "next_check": {
+      "statements": [],
+      "reason": "원문 근거 미연결 (EPS 스크린만 통과)"
+    }
+  },
+  "sources": [
+    {
+      "id": "yahoo-estimates",
+      "title": "MEOH analyst estimates (EPS trend)",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MEOH/analysis",
+      "published_at": null,
+      "observed_at": "2026-12-21T05:59:15+00:00",
+      "fields": "earningsTrend +1y: current, 30/90 days ago, up/down last 30 days, analysts"
+    },
+    {
+      "id": "yahoo-price",
+      "title": "MEOH daily closes",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MEOH/history",
+      "published_at": null,
+      "observed_at": "2026-12-21T05:59:15+00:00",
+      "fields": "chart close (split-adjusted)"
+    },
+    {
+      "id": "yahoo-profile",
+      "title": "MEOH company profile",
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MEOH/profile",
+      "published_at": null,
+      "observed_at": "2026-12-21T05:59:15+00:00",
+      "fields": "assetProfile industry, sector, business summary"
+    },
+    {
+      "id": "DOC-A986107250C92D36",
+      "provider": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/886977/000162828026068305/mdafsnotes_q32026.htm",
+      "title": "SEC 6-K 6-K",
+      "published_at": null,
+      "filed_at": "2026-10-29",
+      "observed_at": "2026-12-20T01:16:57+00:00",
+      "fields": "6-K 6-K"
+    }
+  ],
+  "generator_version": "cards-v10",
+  "context": {
+    "context_id": "CTX-07706B2C40B61D9A",
+    "input_sha": "07706b2c40b61d9a806180ed9d13076dd6f971c3a08cc52f4d8593cfdf7564ad",
+    "context_status": "no_supported_claims",
+    "claims": [],
+    "limitations": [],
+    "next_check": [],
+    "link": "unconfirmed",
+    "link_note": null,
+    "source_coverage": "partial",
+    "documents": [
+      {
+        "document_id": "DOC-A986107250C92D36",
+        "title": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/886977/000162828026068305/mdafsnotes_q32026.htm",
+        "filed_at": "2026-10-29",
+        "observed_at": "2026-12-20T01:16:57+00:00",
+        "form": "6-K",
+        "document_type": "6-K"
+      }
+    ],
+    "source_parser_version": "context-check-v11",
+    "display_validator_version": "context-check-v11",
+    "validation_scope": "as_generated",
+    "generated_at": "2026-12-21T06:07:23+00:00"
+  },
+  "context_hold": null,
+  "evidence_review": null,
+  "eps": {
+    "eps_now": 7.63677,
+    "eps_30d": 7.44977,
+    "eps_90d": 5.77336,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 10,
+    "up30": 8,
+    "down30": 0,
+    "pct_90": 32.3,
+    "steady": true,
+    "turnaround": false
+  }
+}

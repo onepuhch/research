@@ -1,0 +1,77 @@
+{
+  "context_id": "CTX-07706B2C40B61D9A",
+  "candidate_id": "CAN-E5730D76803BA930",
+  "ticker": "MEOH",
+  "issuer_cik": "0000886977",
+  "document_ids": [
+    "DOC-A986107250C92D36"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-A986107250C92D36#p28",
+    "DOC-A986107250C92D36#t9",
+    "DOC-A986107250C92D36#p45",
+    "DOC-A986107250C92D36#p48",
+    "DOC-A986107250C92D36#p54",
+    "DOC-A986107250C92D36#p56",
+    "DOC-A986107250C92D36#p64",
+    "DOC-A986107250C92D36#p70",
+    "DOC-A986107250C92D36#p73",
+    "DOC-A986107250C92D36#p109",
+    "DOC-A986107250C92D36#p112",
+    "DOC-A986107250C92D36#p129",
+    "DOC-A986107250C92D36#p135",
+    "DOC-A986107250C92D36#p182",
+    "DOC-A986107250C92D36#p215",
+    "DOC-A986107250C92D36#p244",
+    "DOC-A986107250C92D36#p255",
+    "DOC-A986107250C92D36#p332",
+    "DOC-A986107250C92D36#t41"
+  ],
+  "input_sha": "07706b2c40b61d9a806180ed9d13076dd6f971c3a08cc52f4d8593cfdf7564ad",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-21T06:07:23+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "해당 지역에서 생산량을 기록했다",
+      "figures": [
+        "221,000 tonnes"
+      ],
+      "quote": "Chile produced 221,000 tonnes in the third quarter of 2026 compared to 322,000 tonnes in the second quarter of 2026.",
+      "where": "DOC-A986107250C92D36#DOC-A986107250C92D36#p64"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "해당 지역에서 생산량을 기록했다",
+      "figures": [
+        "156,000 tonnes"
+      ],
+      "quote": "New Zealand produced 156,000 tonnes in the third quarter of 2026 compared to 46,000 tonnes in the second quarter of 2026.",
+      "where": "DOC-A986107250C92D36#DOC-A986107250C92D36#p70"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "자산 손상 차손 영향으로 순이익이 변동했다",
+      "figures": [
+        "$265 million",
+        "$198 million"
+      ],
+      "quote": "Net income in the third quarter of 2026 was higher compared to the prior quarter primarily due to the impact of the asset impairment charge recorded in the second quarter of 2026.",
+      "where": "DOC-A986107250C92D36#DOC-A986107250C92D36#p45"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}
