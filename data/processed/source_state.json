@@ -24912,7 +24912,7 @@
     "processed_run": "50738417363-1"
   },
   "0001213900-26-130132": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -24923,15 +24923,54 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026130132/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026130132/ea031573901ex99-1.htm",
       "published_at": "2026-12-16",
-      "raw_text": "AIB Data Centers Inc. (AIB) (CIK 0002070542) EX-99.1 2026-12-16. (\"AIB\"), such as anticipated financial performance, growth strategy, data center development, power capacity and potential commercial opportunities, as well as statements regarding the expected timing and delivery of capacity, the expected commencement of revenue, estimated development costs, projected revenue, net operating income and yield on cost, the illustrative value of CLT1, the expected issuance of the CLT1 building permit, the finalization of the CLT1 work order and guaranteed maximum price and the delivery of related payment and performance bonds, the development of CLT2, CLT3 and CLT4, AIB's development and financing plans, including the anticipated use of customer prepayments, project-level debt and preferred equity, the anticipated completion and commissioning of CLT1, the expected commencement of colocation services, the timing and conditions of escrow fund releases, the exercise of renewal options under the Master Colocation Services Agreement with Nebius Inc. 7 HOW CLT1 IS EXPECTED TO BE FUNDED AIB intends to fund CLT1 with customer prepayments and project-level debt and preferred equity SOURCES TARGET AMOUNT & SHARE PRELIMINARY PLANS Senior debt In process, not committed $620M 80% Project-level construction loan, with a plan to refinance loan after both halls open. Customer prepayment Signed and funded into escrow $100M 12% Prepaid amounts under the signed agreement, credited against later rent. Customer prepayments are held in escrow, are subject to release conditions and are refundable if the colocation agreement is terminated in certain circumstances. 3 Fund and build at the project level Customer prepayments, senior debt and preferred equity are expected to fund construction in the project entity."
+      "raw_text": "AIB Data Centers Inc. (AIB) (CIK 0002070542) EX-99.1 2026-12-16. (\"AIB\"), such as anticipated financial performance, growth strategy, data center development, power capacity and potential commercial opportunities, as well as statements regarding the expected timing and delivery of capacity, the expected commencement of revenue, estimated development costs, projected revenue, net operating income and yield on cost, the illustrative value of CLT1, the expected issuance of the CLT1 building permit, the finalization of the CLT1 work order and guaranteed maximum price and the delivery of related payment and performance bonds, the development of CLT2, CLT3 and CLT4, AIB's development and financing plans, including the anticipated use of customer prepayments, project-level debt and preferred equity, the anticipated completion and commissioning of CLT1, the expected commencement of colocation services, the timing and conditions of escrow fund releases, the exercise of renewal options under the Master Colocation Services Agreement with Nebius Inc. 7 HOW CLT1 IS EXPECTED TO BE FUNDED AIB intends to fund CLT1 with customer prepayments and project-level debt and preferred equity SOURCES TARGET AMOUNT & SHARE PRELIMINARY PLANS Senior debt In process, not committed $620M 80% Project-level construction loan, with a plan to refinance loan after both halls open. Customer prepayment Signed and funded into escrow $100M 12% Prepaid amounts under the signed agreement, credited against later rent. Customer prepayments are held in escrow, are subject to release conditions and are refundable if the colocation agreement is terminated in certain circumstances. 3 Fund and build at the project level Customer prepayments, senior debt and preferred equity are expected to fund construction in the project entity.",
+      "_model_response": {
+        "evidence_quote": "AIB Data Centers Inc. (AIB) (CIK 0002070542) EX-99.1 2026-12-16. (\"AIB\"), such as anticipated financial performance, growth strategy, data center development, power capacity and potential commercial opportunities, as well as statements regarding the expected timing and delivery of capacity, the expected commencement of revenue, estimated development costs, projected revenue, net operating income and yield on cost, the illustrative value of CLT1, the expected issuance of the CLT1 building permit, the finalization of the CLT1 work order and guaranteed maximum price and the delivery of related payment and performance bonds, the development of CLT2, CLT3 and CLT4, AIB's development and financing plans, including the anticipated use of customer prepayments, project-level debt and preferred equity, the anticipated completion and commissioning of CLT1, the expected commencement of colocation services, the timing and conditions of escrow fund releases, the exercise of renewal options under the Master Colocation Services Agreement with Nebius Inc. 7 HOW CLT1 IS EXPECTED TO BE FUNDED AIB intends to fund CLT1 with customer prepayments and project-level debt and preferred equity SOURCES TARGET AMOUNT & SHARE PRELIMINARY PLANS Senior debt In process, not committed $620M 80% Project-level construction loan, with a plan to refinance loan after both halls open. Customer prepayment Signed and funded into escrow $100M 12% Prepaid amounts under the signed agreement, credited against later rent. Customer prepayments are held in escrow, are subject to release conditions and are refundable if the colocation agreement is terminated in certain circumstances. 3 Fund and build at the project level Customer prepayments, senior debt and preferred equity are expected to fund construction in the project entity.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "AIB Data Centers Inc. (AIB) (CIK 0002070542) EX-99.1 2026-12-16",
+          "earnings_leverage": "projected revenue, net operating income and yield on cost",
+          "supply_demand_tightness": "Customer prepayment Signed and funded into escrow $100M 12% Prepaid amounts under the signed agreement",
+          "structural_ai_demand": "data center development, power capacity and potential commercial opportunities",
+          "revision_momentum": "",
+          "catalyst_visibility": "the expected issuance of the CLT1 building permit, the finalization of the CLT1 work order"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "Data Center Construction",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "AIB",
+        "theme": "Data Center",
+        "signal_type": "수주/백로그",
+        "what_happened": "AIB 데이터 센터는 CLT1 프로젝트를 위해 네비우스(Nebius Inc.)와의 마스터 코로케이션 서비스 계약 및 1억 달러 규모의 고객 선결제금을 에스크로에 예치하며 데이터 센터 건립 계획을 공개했다.",
+        "why_it_matters": "대형 고객사로부터 선결제금을 확보하고 데이터 센터 인프라 확장을 본격화함에 따라 향후 가시적인 매출 성장이 기대된다.",
+        "what_to_watch": [
+          "CLT1 건축 허가 및 공사 계약 최종 확정 여부",
+          "시니어 debt 자금 조달 확정 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 7,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "코로케이션(Colocation): 데이터 센터 공간과 전력, 네트워크 등을 여러 고객에게 임대하는 서비스. 백로그(Backlog): 수주 잔고로, 향후 매출로 이어질 수 있는 계약 금액."
+      }
     },
     "content_hash": "7ef397e9e361e257ee3c75c0da6308be54be916000c7beb9195219bc48dfe4e3",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-17T06:04:55.859624+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-22T00:17:54+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0001193125-26-497524": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -24942,12 +24981,50 @@
       "url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
       "published_at": "2026-12-15",
-      "raw_text": "Genasys Inc. (GNSS) (CIK 0000924383) EX-99.1 2026-12-15. Consolidated Balance Sheet (Unaudited - in thousands) September 30, 2026 2025 ASSETS Current assets: Cash and cash equivalents $ 5,558 $ 7,969 Short-term marketable securities — 70 Restricted cash 315 — Accounts receivable, net 7,145 7,596 Contract assets 4,748 6,117 Inventories, net 11,200 8,805 Prepaid expenses and other 8,479 8,742 Total current assets 37,445 39,299 Long-term restricted cash 585 585 Property and equipment, net 742 1,125 Goodwill 13,367 13,450 Intangible assets, net 3,926 6,147 Operating lease right of use assets, net 1,578 2,419 Other assets 826 844 Total assets $ 58,469 $ 63,869 LIABILITIES AND STOCKHOLDERS' EQUITY Current liabilities: Accounts payable $ 8,696 $ 8,181 Customer deposit 11,620 19,669 Accrued liabilities 9,991 7,451 Operating lease liabilities, current portion 1,188 1,125 Short-term loan payable, at carrying value 3,592 — Notes payable, at fair value 15,410 18,010 Total current liabilities 50,497 54,436 Warrant liability 1,600 3,570 Long-term deferred revenue 778 1,478 Operating lease liabilities, noncurrent 1,026 2,218 Total liabilities 53,901 61,702 Total stockholders' equity 4,568 2,167 Total liabilities and stockholders' equity $ 58,469 $ 63,869 Genasys Inc."
+      "raw_text": "Genasys Inc. (GNSS) (CIK 0000924383) EX-99.1 2026-12-15. Consolidated Balance Sheet (Unaudited - in thousands) September 30, 2026 2025 ASSETS Current assets: Cash and cash equivalents $ 5,558 $ 7,969 Short-term marketable securities — 70 Restricted cash 315 — Accounts receivable, net 7,145 7,596 Contract assets 4,748 6,117 Inventories, net 11,200 8,805 Prepaid expenses and other 8,479 8,742 Total current assets 37,445 39,299 Long-term restricted cash 585 585 Property and equipment, net 742 1,125 Goodwill 13,367 13,450 Intangible assets, net 3,926 6,147 Operating lease right of use assets, net 1,578 2,419 Other assets 826 844 Total assets $ 58,469 $ 63,869 LIABILITIES AND STOCKHOLDERS' EQUITY Current liabilities: Accounts payable $ 8,696 $ 8,181 Customer deposit 11,620 19,669 Accrued liabilities 9,991 7,451 Operating lease liabilities, current portion 1,188 1,125 Short-term loan payable, at carrying value 3,592 — Notes payable, at fair value 15,410 18,010 Total current liabilities 50,497 54,436 Warrant liability 1,600 3,570 Long-term deferred revenue 778 1,478 Operating lease liabilities, noncurrent 1,026 2,218 Total liabilities 53,901 61,702 Total stockholders' equity 4,568 2,167 Total liabilities and stockholders' equity $ 58,469 $ 63,869 Genasys Inc.",
+      "_model_response": {
+        "evidence_quote": "Genasys Inc. (GNSS) (CIK 0000924383) EX-99.1 2026-12-15. Consolidated Balance Sheet (Unaudited - in thousands) September 30, 2026 2025 ASSETS Current assets: Cash and cash equivalents $ 5,558 $ 7,969 Short-term marketable securities — 70 Restricted cash 315 — Accounts receivable, net 7,145 7,596 Contract assets 4,748 6,117 Inventories, net 11,200 8,805",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "realized",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "단순 재무제표(대차대조표) 공시 메타데이터 및 수치 나열로, 구체적인 조기 투자 발굴 신호(수주, 가이던스 상향, 신제품 디자인윈 등)를 포함하지 않음.",
+        "subject": "Genasys Inc.",
+        "theme": "재무제표",
+        "signal_type": "기타",
+        "what_happened": "Genasys Inc.의 2026년 9월 30일 기준 자산 및 부채 항목을 담은 연결 대차대조표가 공시되었습니다.",
+        "why_it_matters": "단순 재무 상태 공시로 투자 관점에서의 구체적인 실적 호조나 수주 증가 신호로 보기 어렵습니다.",
+        "what_to_watch": "향후 실적 발표 및 신규 수주 계약 공시",
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "대차대조표: 특정 시점의 기업의 자산, 부채, 자본 상태를 보여주는 재무제표입니다."
+      },
+      "_reject_reason": "단순 재무제표(대차대조표) 공시 메타데이터 및 수치 나열로, 구체적인 조기 투자 발굴 신호(수주, 가이던스 상향, 신제품 디자인윈 등)를 포함하지 않음."
     },
     "content_hash": "c4d8283322326e394ba3f57642602d8ee01fb2d80466cdc3bbb99f28ecb18009",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-17T06:04:55.859624+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-22T00:18:01+00:00",
+    "reason": "단순 재무제표(대차대조표) 공시 메타데이터 및 수치 나열로, 구체적인 조기 투자 발굴 신호(수주, 가이던스 상향, 신제품 디자인윈 등)를 포함하지 않음.",
+    "processed_day": "2026-12-22",
+    "processed_run": "50933410503-1"
   },
   "0001062993-26-006578": {
     "status": "rejected",
@@ -25008,7 +25085,7 @@
     "validation_rejected": true
   },
   "0001213900-26-129753": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25019,12 +25096,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026129753/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026129753/ea031562101ex99-1_planet.htm",
       "published_at": "2026-12-15",
-      "raw_text": "Planet Green Holdings Corp. (PLAG) (CIK 0001117057) EX-99.1 2026-12-15. Taihe Bio acquired the Product's formulation and registration rights on November 17, 2026, and now has a licensed production partner and its own consumer brand — without the capital expense or lead time of building and licensing a manufacturing plant. EX-99.1 2 ea031562101ex99-1_planet.htm PRESS RELEASE DATED DECEMBER 15, 2026 Exhibit 99.1 Planet Green Holdings Corp. Press Release · For Immediate Release Planet Green Holdings Signs Two-Year Manufacturing Agreement for Its Lactoferrin Immunity Tablets; First Production and Sales Expected in Early 2027 Established, ISO-certified manufacturer that exports to the U.S. will produce the Product under the Company's asset-light model, completing the manufacturing-partner step of the plan outlined on November 30, 2026 NEW YORK, December 15, 2026 /PRNewswire/ — Planet Green Holdings Corp. (NYSE American: PLAG) (\"Planet Green\" or the \"Company\"), a diversified holding company with operations in China and Canada, today announced that its wholly owned subsidiary, Hubei Taihe Biotechnology Co., Ltd. (\"Taihe Bio\"), has secured a manufacturer for its lactoferrin immunity chewable tablets (the \"Product\"). Under a two-year contract manufacturing agreement signed on December 15, 2026, Hubei Kangencui Pharmaceutical Co., Ltd. (\"Kangencui\"), a licensed nutritional products manufacturer with an export business that includes the United States, will produce the Product. A trademark use authorization signed on December 7, 2026 supports sales under both Taihe Bio's own \"Niugao\" brand and the established Aikesailun brand. The Company expects first production and first commercial sales in early 2027. The agreement puts in place the last major piece of the Product's operating model ahead of launch. Taihe Bio acquired the Product's formulation and registration rights on November 17, 2026, and now has a licensed production partner and its own consumer brand — without the capit"
+      "raw_text": "Planet Green Holdings Corp. (PLAG) (CIK 0001117057) EX-99.1 2026-12-15. Taihe Bio acquired the Product's formulation and registration rights on November 17, 2026, and now has a licensed production partner and its own consumer brand — without the capital expense or lead time of building and licensing a manufacturing plant. EX-99.1 2 ea031562101ex99-1_planet.htm PRESS RELEASE DATED DECEMBER 15, 2026 Exhibit 99.1 Planet Green Holdings Corp. Press Release · For Immediate Release Planet Green Holdings Signs Two-Year Manufacturing Agreement for Its Lactoferrin Immunity Tablets; First Production and Sales Expected in Early 2027 Established, ISO-certified manufacturer that exports to the U.S. will produce the Product under the Company's asset-light model, completing the manufacturing-partner step of the plan outlined on November 30, 2026 NEW YORK, December 15, 2026 /PRNewswire/ — Planet Green Holdings Corp. (NYSE American: PLAG) (\"Planet Green\" or the \"Company\"), a diversified holding company with operations in China and Canada, today announced that its wholly owned subsidiary, Hubei Taihe Biotechnology Co., Ltd. (\"Taihe Bio\"), has secured a manufacturer for its lactoferrin immunity chewable tablets (the \"Product\"). Under a two-year contract manufacturing agreement signed on December 15, 2026, Hubei Kangencui Pharmaceutical Co., Ltd. (\"Kangencui\"), a licensed nutritional products manufacturer with an export business that includes the United States, will produce the Product. A trademark use authorization signed on December 7, 2026 supports sales under both Taihe Bio's own \"Niugao\" brand and the established Aikesailun brand. The Company expects first production and first commercial sales in early 2027. The agreement puts in place the last major piece of the Product's operating model ahead of launch. Taihe Bio acquired the Product's formulation and registration rights on November 17, 2026, and now has a licensed production partner and its own consumer brand — without the capit",
+      "_model_response": {
+        "evidence_quote": "Taihe Bio acquired the Product's formulation and registration rights on November 17, 2026, and now has a licensed production partner and its own consumer brand — without the capital expense or lead time of building and licensing a manufacturing plant. EX-99.1 2 ea031562101ex99-1_planet.htm PRESS RELEASE DATED DECEMBER 15, 2026 Exhibit 99.1 Planet Green Holdings Corp. Press Release · For Immediate Release Planet Green Holdings Signs Two-Year Manufacturing Agreement for Its Lactoferrin Immunity Tablets; First Production and Sales Expected in Early 2027",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Planet Green Holdings Corp. (NYSE American: PLAG) (\"Planet Green\" or the \"Company\"), a diversified holding company with operations in China and Canada, today announced that its wholly owned subsidiary, Hubei Taihe Biotechnology Co., Ltd. (\"Taihe Bio\"), has secured a manufacturer for its lactoferrin immunity chewable tablets",
+          "earnings_leverage": "Under a two-year contract manufacturing agreement signed on December 15, 2026, Hubei Kangencui Pharmaceutical Co., Ltd. (\"Kangencui\"), a licensed nutritional products manufacturer with an export business that includes the United States, will produce the Product.",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "The Company expects first production and first commercial sales in early 2027. The agreement puts in place the last major piece of the Product's operating model ahead of launch."
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "바이오 제약/건기식 위탁생산(CMO)",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "PLAG",
+        "theme": "바이오/건강기능식품",
+        "signal_type": "수주/백로그",
+        "what_happened": "플래닛 그린 홀딩스의 자회사 타이헤 바이오가 락토페린 면역 츄어블 정의 2년 위탁생산 계약을 체결하고 2027년 초 첫 생산과 판매를 앞두고 있다.",
+        "why_it_matters": "공장 직접 건설 없이 자산 경량(Asset-light) 모델로 제조 파트너를 확보하여 신제품 출시 및 매출 발생 가시성이 높아졌다.",
+        "what_to_watch": [
+          "2027년초 실제 첫 생산 및 상업 판매 개시 여부",
+          "신제품 'Niugao' 및 'Aikesailun' 브랜드의 초기 판매 실적"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 4,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "자산 경량(Asset-light) 모델: 직접 생산 설비를 소유하지 않고 외주 생산을 활용하여 고정비를 낮추는 사업 방식입니다. 락토페린: 모유 등에 풍부하게 포함된 단백질로 면역력 강화에 도움을 주는 성분입니다."
+      }
     },
     "content_hash": "46a56f9b333ea7762fae144ce91ac3047ebea4851b7e652c466cf4f1a1dbcd09",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-17T06:04:55.859624+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-22T00:18:16+00:00",
+    "signal_id": "SIG-1004",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-22",
+    "processed_run": "50933410503-1"
   },
   "0001437749-26-040038": {
     "status": "deferred",
@@ -25042,8 +25160,9 @@
     },
     "content_hash": "ec42aa2fa461b6684f835f4f7dd2000e3657792773f3c2a9599bf8d803e907d9",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-17T06:04:55.859624+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-22T00:18:20+00:00",
+    "reason": "deferred_budget"
   },
   "0000065270-26-000079": {
     "status": "deferred",
@@ -25237,5 +25356,122 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-19T03:58:19.848121+00:00"
+  },
+  "0001437749-26-040490": {
+    "status": "accepted",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001437749-26-040490",
+      "entity_id": "CIK:0001000230",
+      "source_role": "candidate",
+      "title": "OPTICAL CABLE CORP (OCC) (CIK 0001000230) EX-99.2 2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/ex_1060515.htm",
+      "published_at": "2026-12-21",
+      "raw_text": "OPTICAL CABLE CORP (OCC) (CIK 0001000230) EX-99.2 2026-12-21. As we've described on the past couple of earnings calls, we have been affected by some industry-wide raw material availability and long lead times as a result of high fiber optic cable and connectivity product demand. The next question is, in the past, you talked about OCC selling also to new customers. How meaningful are sales to new customers? Next question: Could you expand a bit on the capacity expansions OCC is and was considering that you mentioned on the last call? Other than that, we don't generally comment publicly on any specific capacity expansion plans for various reasons including for competitive reasons. EX-99.2 3 ex_1060515.htm EXHIBIT 99.2 ex_1060515.htm Transcript: OCC –Q4 2026 Earnings Conference Call – 12/17/26 11:00 AM EST Exhibit 99.2 Corporate Speakers: ● Neil Wilkin Optical Cable Corporation - Chairman of the Board, President & CEO ● Tracy Smith Optical Cable Corporation - Executive Vice President & CFO ● Caroline Felix Joele Frank, Wilkinson Brimmer Katcher - Investor Relations Participants: ● Sergi Mascaro Eden Discovery Fund PRESENTATION Operator Good morning. (Operator Instructions) At this time I would like to welcome you to Optical Cable Corporation's fourth quarter and fiscal year 2026 Earnings Conference Call. (Operator Instructions) Ms. Felix, you may begin your conference. Caroline Felix Joele Frank, Wilkinson Brimmer Katcher - Investor Relations Good morning. And thank you for joining us for Optical Cable Corporation's fourth quarter and fiscal year 2026 conference call. By this time everyone should have a copy of the earnings press release issued earlier today. You can also visit www.occfiber.com for a copy. On the call with us today are Neil Wilkin, President and Chief Executive Officer of OCC; and Tracy Smith, Executive Vice President and Chief Financial Officer. Before we begin, I'd like to remind everyone that this call may contain forward-looking statements that inv",
+      "_model_response": {
+        "evidence_quote": "As we've described on the past couple of earnings calls, we have been affected by some industry-wide raw material availability and long lead times as a result of high fiber optic cable and connectivity product demand.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Optical Cable Corporation - Chairman of the Board, President & CEO",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "industry-wide raw material availability and long lead times as a result of high fiber optic cable and connectivity product demand",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "광케이블 및 커넥티비티",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "OPTICAL CABLE CORP",
+        "theme": "광케이블",
+        "signal_type": "수주/백로그",
+        "what_happened": "광케이블 및 커넥티비티 제품에 대한 높은 수요로 인해 업계 전반의 원자재 가용성 부족과 긴 리드타임이 발생했다고 밝혔다.",
+        "why_it_matters": "광케이블 수요가 매우 높아 공급이 타이트하다는 방증으로, 수혜 기업의 실적 성장 잠재력을 엿볼 수 있다.",
+        "what_to_watch": [
+          "분기별 매출액 증가율",
+          "리드타임 및 원자재 수급 상황 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 5,
+        "tier": "관망",
+        "stage": "관찰",
+        "glossary": "리드타임: 주문부터 실제 제품을 받아보기까지 걸리는 시간"
+      }
+    },
+    "content_hash": "c4c3a01d480b8c1838fbdc737d97312a4b848fdb994c479549dabb31a269d8c0",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2026-12-22T00:17:47+00:00",
+    "signal_id": "SIG-1003",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-22",
+    "processed_run": "50933410503-1"
+  },
+  "0001877939-26-000108": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001877939-26-000108",
+      "entity_id": "CIK:0001877939",
+      "source_role": "candidate",
+      "title": "Castellum, Inc. (CTM) (CIK 0001877939) EX-99.1 2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1877939/000187793926000108/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1877939/000187793926000108/exhibit991december212026.htm",
+      "published_at": "2026-12-21",
+      "raw_text": "Castellum, Inc. (CTM) (CIK 0001877939) EX-99.1 2026-12-21. Forward-looking statements include, but are not limited to, statements regarding the Company’s expectations for revenue growth and new customer opportunities, including opportunities arising from the modification to the NAVAIR PMA-290 contract. EX-99.1 2 exhibit991december212026.htm EX-99.1 Document Exhibit 99.1 Castellum Subsidiary GTMR Awarded $10.6 Million U.S. Navy Task Order VIENNA, Va., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Castellum, Inc. (NYSE-American: CTM) (“Castellum,” “CTM,” or the “Company”), a cybersecurity, electronic warfare, and software services company focused on the federal government, today announced that its subsidiary, Global Technology and Management Resources, Inc. (GTMR), has been awarded a five-year cost-plus-fixed-fee task order with a ceiling value of approximately $10.6 million to provide mission systems and signals intelligence (SIGINT) to support the Persistent Maritime Unmanned Aircraft Systems Program Office (PMA-262). The task order was awarded under a Naval Air Warfare Center Aircraft Division (NAWCAD) Multiple Award Contract (MAC). Under the task order, GTMR will provide engineering and program support to help develop, test, install, and maintain systems that collect intelligence and support military communications throughout the life cycle of the program. The work also includes research and development and training to help the Navy keep these systems ready for operational use. Glen Ives, President and Chief Executive Officer of Castellum, said, “This award reflects the specialized technical expertise of our GTMR team and its ability to support critical Navy missions. It adds a new NAVAIR program office to our customer base and builds on the momentum of our Maritime Patrol and Reconnaissance Aircraft (MPRA) Program Office (PMA-290) Special Missions work, the largest prime contract in Castellum's history. Expanding across Naval Air Systems Command (NAVAIR) programs are central"
+    },
+    "content_hash": "cc6e5621bc6d3592c2b078fd2707c213638daaafcef03f6f851b9bf7833112cd",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-22T00:17:45.188763+00:00"
+  },
+  "0001628280-26-080656": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001628280-26-080656",
+      "entity_id": "CIK:0001466258",
+      "source_role": "candidate",
+      "title": "Trane Technologies plc (TT) (CIK 0001466258) EX-2.1 2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/projectcamden-equitypurcha.htm",
+      "published_at": "2026-12-21",
+      "raw_text": "Trane Technologies plc (TT) (CIK 0001466258) EX-2.1 2026-12-21. “ Working Capital ” means, as of any time, (a) the sum of current assets of the Group Companies on a consolidated basis included in the “Working Capital” column of the Reference Balance Sheet, minus (b) the sum of current liabilities of the Group Companies on a consolidated basis included in the “Working Capital” column of the Reference Balance Sheet, together with the long-term warranty liabilities and long-term customer deposit liabilities included in such “Working Capital” column, in each case determined and calculated in accordance with the Accounting Principles. EX-2.1 2 projectcamden-equitypurcha.htm EX-2.1 Document Execution Version EQUITY PURCHASE AGREEMENT by and among AMSTED INDUSTRIES INCORPORATED, AMCONSTRUCT CORPORATION, BALTIMORE AIRCOIL COMPANY, INC., TRANE CAMDEN HOLDING COMPANY LLC, and TRANE TECHNOLOGIES PLC Dated as of December 19, 2026 TABLE OF CONTENTS Page 2. EQUITY PURCHASE AND SALE 22 2.1. Purchase and Sale 22 2.2. Closing 22 2.3. Closing Deliveries 22 3. CALCULATION OF THE CLOSING CONSIDERATION 24 3.1. Calculation of the Closing Consideration 24 3.2. Closing Consideration Adjustment 24 3.3. Withholding 27 4. REPRESENTATIONS AND WARRANTIES REGARDING THE SELLER PARENT AND THE SELLER 28 4.1. Organization 28 4.2. Power and Authority 28 4.3. Title to Equity Interests 28 4.4. Noncontravention 28 4.5. Litigation; Outstanding Orders 29 4.6. No Brokers 29 4.7. Disclaimer of Other Representations and Warranties 29 5. REPRESENTATIONS AND WARRANTIES REGARDING THE GROUP COMPANIES 30 5.1. Organization; Subsidiaries 30 5.2. Power and Authority 31 5.3. Authorization of Governmental Authorities 31 5.4. Noncontravention 31 5.5. Capitalization of the Company 32 5.6. Financial Matters 32 5.7. Absence of Undisclosed Liabilities 33 5.8. Absence of Certain Developments 33 5.9. Ownership of Tangible Assets 33 5.10. Real Property 33 5.11. Environmental Matters 35 5.12. Intellectual Property 36 5.13. Dat"
+    },
+    "content_hash": "856e26ff8c0f61e0308a9f80baa64255f173530eb813250637bfc577352b9ddc",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-22T00:17:45.188763+00:00"
+  },
+  "0001193125-26-505231": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001193125-26-505231",
+      "entity_id": "CIK:0001853962",
+      "source_role": "candidate",
+      "title": "i-80 Gold Corp. (IAUX, IAUX-WT) (CIK 0001853962) EX-99.1 2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1853962/000119312526505231/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1853962/000119312526505231/d78114dex991.htm",
+      "published_at": "2026-12-21",
+      "raw_text": "i-80 Gold Corp. (IAUX, IAUX-WT) (CIK 0001853962) EX-99.1 2026-12-21. EX-99.1 10 d78114dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 SEC Technical Report Summary Prefeasibility Study Cove Underground Project Nevada Effective Date: September 26, 2026 Report Date: December 17, 2026 Report Prepared for i-80 Gold Corp 150 York Street, Suite 1802 Toronto, ON M5H 3S5 Report Prepared by SRK Consulting (U.S.), Inc. 999 Seventeenth Street, Suite 400 Denver, CO 80202 SRK Project Number: USPR002301 December 17, 2026 SRK Consulting (U.S.), Inc. SEC Technical Report Summary – Cove Underground Project Page ii Table of Contents 1 Executive Summary 1 1.1 Property Description (Including Mineral Rights) and Ownership 1 1.2 Geology and Mineralization 2 1.3 Status of Exploration, Development and Operations 3 1.4 Mineral Resource and Mineral Reserve Estimates 4 1.4.1 Mineral Resource 4 1.4.2 Mineral Reserve 7 1.5 Permitting Requirements 10 1.6 Conclusions and Recommendations 13 1.6.1 Mineral Resource 13 1.6.2 Mineral Reserve 15 1.6.3 Permitting Requirements 15 2 Introduction 17 2.1 Registrant for Whom the Technical Report Summary was Prepared 17 2.2 Terms of Reference and Purpose of the Report 17 2.3 Specific Areas of Responsibility 17 2.4 Sources of Information 18 2.5 Report Version Update 18 3 Property Description 19 3.1 Property Area and Location 19 3.2 Mineral Tenure 20 3.2.1 Type of Mineral Tenure 22 3.2.2 Nature and Extent of Mineral Tenure Interest 23 3.3 Royalties, Agreements and Encumbrances 24 3.3.1 Summa (Maverix) 2% NSR 26 3.3.2 Newmont (Maverix) 1.5% NSR 26 3.3.3 Chiara – 2% NSR 26 3.3.4 Franco Nevada 1.5% to 3% NSR 27 3.3.5 Production Contingent Payment (Victoria – Franco Nevada) 27 3.4 Environmental Liabilities and Permitting 27 3.4.1 Environmental Liabilities 27 3.4.2 Required Permits and Status 28 3.5 Other Significant Factors and Risks 28 4 Accessibility, Climate, Local Resources, Infrastructure and Physiography 29 4.1 Topography, Elevation and Vegetation 29 December 17, 2026"
+    },
+    "content_hash": "bcddb21fcf4d43b5b863b589599aaa1a68330b68e5e6612b57a9d4263b424f65",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-22T00:17:45.188763+00:00"
   }
 }

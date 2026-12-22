@@ -4443,10 +4443,10 @@
         "exchange": "NYSE",
         "name": "AMC Entertainment Holdings, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
       },
-      "attempted_at": "2026-12-14T14:41:00+00:00",
+      "attempted_at": "2026-12-22T00:32:33+00:00",
       "eps_key": "2027-12-31|0.09",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4468,7 +4468,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-21T14:41:00+00:00",
+      "next_eligible_at": "2026-12-29T00:32:33+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-6F8645A6872263A5",
       "context_input_sha": "6f8645a6872263a529cd9bb60f4ce82d9447ace4fd1b76804ce14c47abdd2d13"
@@ -5063,10 +5063,10 @@
         "exchange": "NYSE",
         "name": "Cmb.Tech NV",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
       },
-      "attempted_at": "2026-12-14T14:41:00+00:00",
+      "attempted_at": "2026-12-22T00:32:33+00:00",
       "eps_key": "2027-12-31|2.16",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -5160,7 +5160,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-21T14:41:00+00:00",
+      "next_eligible_at": "2026-12-29T00:32:33+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-39E12DB258272FF5",
       "context_input_sha": "39e12db258272ff5d5b88b6e48737f72f6402865a8b38df7b4dfd7479b8ba582"
@@ -5642,10 +5642,10 @@
         "exchange": "Nasdaq",
         "name": "Seanergy Maritime Holdings Corp",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1",
-        "mapping_observed_at": "2026-12-09T11:40:04+00:00"
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
       },
-      "attempted_at": "2026-12-14T14:41:00+00:00",
+      "attempted_at": "2026-12-22T00:32:33+00:00",
       "eps_key": "2027-12-31|3.36667",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -5690,7 +5690,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-21T14:41:00+00:00",
+      "next_eligible_at": "2026-12-29T00:32:33+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-8EDF66ED29EB78B3",
       "context_input_sha": "8edf66ed29eb78b3a6eb1db4ce088004885beae57363ce49da2ce2167c144eeb"
@@ -6401,6 +6401,10 @@
     "2026-12-21": {
       "companies": 4,
       "http_attempts": 14
+    },
+    "2026-12-22": {
+      "companies": 3,
+      "http_attempts": 12
     }
   },
   "documents_by_source": {
