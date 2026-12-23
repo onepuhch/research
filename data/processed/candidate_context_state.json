@@ -2325,11 +2325,11 @@
         "exchange": "NYSE",
         "name": "BP p.l.c.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
-        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
       },
-      "attempted_at": "2026-12-20T01:16:57+00:00",
-      "eps_key": "2027-12-31|6.27185",
+      "attempted_at": "2026-12-23T06:28:00+00:00",
+      "eps_key": "2027-12-31|6.3047",
       "eps_target_period": "2027-12-31",
       "document_ids": [
         "DOC-F1A5B3234798C0E7",
@@ -2387,7 +2387,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-27T01:16:57+00:00",
+      "next_eligible_at": "2026-12-30T06:28:00+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-FE21A11C61EE76EA",
       "context_input_sha": "fe21a11c61ee76eab333b7fee0598a9116726059ddf2e6ea65c29c2dbb42010c"
@@ -3662,11 +3662,11 @@
         "exchange": "Nasdaq",
         "name": "Super Micro Computer, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
-        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
       },
-      "attempted_at": "2026-12-21T06:07:15+00:00",
-      "eps_key": "2028-06-30|6.94506",
+      "attempted_at": "2026-12-23T06:28:00+00:00",
+      "eps_key": "2028-06-30|6.99895",
       "eps_target_period": "2028-06-30",
       "document_ids": [
         "DOC-02C797FFF9CA747D",
@@ -3697,7 +3697,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-28T06:07:15+00:00",
+      "next_eligible_at": "2026-12-30T06:28:00+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-C5486213E97D104D",
       "context_input_sha": "c5486213e97d104dcfa75d96c2794609c6344c186c2c8caec21ecdf49e38e6ba",
@@ -3986,10 +3986,10 @@
         "exchange": "NYSE",
         "name": "Glaukos Corporation",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "0ee6d8ecd9370f768c950d7c5da6b59457edff349d479245e23155d202744e97",
-        "mapping_observed_at": "2026-12-15T11:10:28+00:00"
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
       },
-      "attempted_at": "2026-12-15T19:53:08+00:00",
+      "attempted_at": "2026-12-23T06:28:00+00:00",
       "eps_key": "2027-12-31|1.40928",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -3999,39 +3999,12 @@
       "failures": 0,
       "examined": [
         "DOC-10FFFA630EDF2595",
-        "DOC-1C2605DFC6C49D03",
-        "DOC-2EE23A041929E7EB",
-        "DOC-633E30EDA46DA35E",
         "DOC-F24541E925C9A104"
       ],
       "notes": [],
       "update_checks": [
         {
           "document_id": "DOC-10FFFA630EDF2595",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-1C2605DFC6C49D03",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-2EE23A041929E7EB",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-633E30EDA46DA35E",
           "eligible": false,
           "search_eligible": false,
           "alert_eligible": false,
@@ -4049,7 +4022,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-22T19:53:08+00:00",
+      "next_eligible_at": "2026-12-30T06:28:00+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-835362EEDB8D2239",
       "context_input_sha": "835362eedb8d2239f229fa996404081a0c6baa2e4d300a87c91952589ad065cc"
@@ -6008,6 +5981,109 @@
       "draft_failure": "provider_overloaded",
       "context_id": "CTX-BFF0F2C4D0886F98",
       "context_input_sha": "bff0f2c4d0886f98b0b890abf12b4caa16246c00678009abae2cd16945984215"
+    },
+    "CAN-CB8ED5EF5D00BAE7": {
+      "status": "success",
+      "ticker": "LSCC",
+      "issuer": {
+        "cik": "0000855658",
+        "ticker": "LSCC",
+        "exchange": "Nasdaq",
+        "name": "Lattice Semiconductor Corporation",
+        "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
+      },
+      "attempted_at": "2026-12-23T06:28:00+00:00",
+      "eps_key": "2027-12-31|4.39036",
+      "eps_target_period": "2027-12-31",
+      "document_ids": [
+        "DOC-6580592F3A3992AD"
+      ],
+      "quality": "complete",
+      "failures": 0,
+      "examined": [
+        "DOC-6580592F3A3992AD"
+      ],
+      "notes": [],
+      "update_checks": [
+        {
+          "document_id": "DOC-6580592F3A3992AD",
+          "eligible": true,
+          "search_eligible": true,
+          "alert_eligible": false,
+          "reason": "update-check-v5:customer_contract:p11",
+          "alert_reasons": [
+            "event_date_unknown"
+          ]
+        }
+      ],
+      "next_eligible_at": "2026-12-30T06:28:00+00:00",
+      "draft_status": "failed",
+      "draft_error": "HTTPError",
+      "draft_http_status": 503,
+      "draft_failure": "provider_overloaded",
+      "draft_next_at": "2026-12-23T06:58:11+00:00"
+    },
+    "CAN-700F27957400FC23": {
+      "status": "success",
+      "ticker": "HP",
+      "issuer": {
+        "cik": "0000046765",
+        "ticker": "HP",
+        "exchange": "NYSE",
+        "name": "Helmerich & Payne, Inc.",
+        "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
+      },
+      "attempted_at": "2026-12-23T06:28:00+00:00",
+      "eps_key": "2028-09-30|2.87963",
+      "eps_target_period": "2028-09-30",
+      "document_ids": [
+        "DOC-104A3C07C237EAA2",
+        "DOC-A1180C9E5ADAB0D3"
+      ],
+      "quality": "complete",
+      "failures": 0,
+      "examined": [
+        "DOC-57F6B2494EC16737",
+        "DOC-104A3C07C237EAA2",
+        "DOC-A1180C9E5ADAB0D3"
+      ],
+      "notes": [],
+      "update_checks": [
+        {
+          "document_id": "DOC-57F6B2494EC16737",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-104A3C07C237EAA2",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-A1180C9E5ADAB0D3",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        }
+      ],
+      "next_eligible_at": "2026-12-30T06:28:00+00:00",
+      "draft_status": "failed",
+      "draft_error": "HTTPError",
+      "draft_http_status": 503,
+      "draft_failure": "provider_overloaded",
+      "draft_next_at": "2026-12-23T06:58:32+00:00"
     }
   },
   "days": {
@@ -6405,6 +6481,10 @@
     "2026-12-22": {
       "companies": 3,
       "http_attempts": 12
+    },
+    "2026-12-23": {
+      "companies": 5,
+      "http_attempts": 22
     }
   },
   "documents_by_source": {
@@ -6860,6 +6940,10 @@
     "0001628280-26-068305|https://www.sec.gov/Archives/edgar/data/886977/000162828026068305/mdafsnotes_q32026.htm": "DOC-A986107250C92D36",
     "0001628280-26-079456|https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm": "DOC-D8D7060F4CB20135",
     "0001628280-26-063890|https://www.sec.gov/Archives/edgar/data/898293/000162828026063890/jbl-20260930ex991.htm": "DOC-1FA85624CE05EA83",
-    "0001654954-26-010237|https://www.sec.gov/Archives/edgar/data/313807/000165495426010237/a3630f.htm": "DOC-AD6C66B791A10784"
+    "0001654954-26-010237|https://www.sec.gov/Archives/edgar/data/313807/000165495426010237/a3630f.htm": "DOC-AD6C66B791A10784",
+    "0001437749-26-034452|https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm": "DOC-6580592F3A3992AD",
+    "0000046765-26-000066|https://www.sec.gov/Archives/edgar/data/46765/000004676526000066/hp-20261209.htm": "DOC-57F6B2494EC16737",
+    "0000046765-26-000058|https://www.sec.gov/Archives/edgar/data/46765/000004676526000058/q4fy26earningsrelease.htm": "DOC-104A3C07C237EAA2",
+    "0000046765-26-000055|https://www.sec.gov/Archives/edgar/data/46765/000004676526000055/a20261007guidanceupdate.htm": "DOC-A1180C9E5ADAB0D3"
   }
 }

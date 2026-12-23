@@ -1,0 +1,87 @@
+{
+  "observation_id": "OB-D1890E12A45E7CFD",
+  "candidate_id": "CAN-FE3575B3BB2443B0",
+  "candidate_version": "CV-7ACC6746AF3E386D",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:EQNR",
+    "ticker": "EQNR",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-23T06:15:11+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261223T061406Z_51263492511-1.json.gz",
+    "sha256": "00283a6f6e7ca34a6d026f53cfa734b19641de944eddbec3e1843eac84ce8253",
+    "run_id": "51263492511-1",
+    "finished_at": "2026-12-23T06:27:55+00:00"
+  },
+  "eps": {
+    "eps_now": 5.2291,
+    "eps_30d": 4.97692,
+    "eps_90d": 4.04169,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 6,
+    "up30": 2,
+    "down30": 0,
+    "pct_90": 29.4,
+    "steady": false,
+    "turnaround": false,
+    "yield_change_90_pp": 3.051,
+    "yield_change_30_pp": 0.648
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-24",
+    "price_start_date": "2026-09-24",
+    "price_end_expected": "2026-12-22",
+    "price_end_date": "2026-12-21",
+    "close_start": 43.16999816894531,
+    "close_end": 38.150001525878906,
+    "price_pct_90": -11.6,
+    "adj_return_pct_90": -10.8,
+    "pe_change_pct": -31.7
+  },
+  "display_rank": 30,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 19
+    }
+  ],
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 91935277056,
+  "context_id": null,
+  "research_status": "queued",
+  "research_note": "최근 120일 공식 발표에서 관련 원문을 확인하지 못했습니다(원문에서 확인 못 함).",
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [
+    "document budget reached before every results filing was read"
+  ],
+  "source_attempt_at": "2026-12-18T05:49:49+00:00",
+  "source_status": "no_relevant_document",
+  "last_valid_context": {
+    "context_id": "CTX-75A5DA2DC35BD08A",
+    "generated_at": "2026-10-31T06:11:41+00:00",
+    "eps_target_period": "2027-12-31"
+  },
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:EQNR",
+  "approval_version": null,
+  "rendered_at": "2026-12-23T06:28:13+00:00"
+}

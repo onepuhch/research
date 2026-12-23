@@ -1,0 +1,100 @@
+{
+  "observation_id": "OB-CA6DE4D8D8AADDFA",
+  "candidate_id": "CAN-DEEE3039EE887F32",
+  "candidate_version": "CV-C9C214DE89B5761A",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:CMBT",
+    "ticker": "CMBT",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-23T06:19:26+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261223T061406Z_51263492511-1.json.gz",
+    "sha256": "00283a6f6e7ca34a6d026f53cfa734b19641de944eddbec3e1843eac84ce8253",
+    "run_id": "51263492511-1",
+    "finished_at": "2026-12-23T06:27:55+00:00"
+  },
+  "eps": {
+    "eps_now": 2.16,
+    "eps_30d": 1.54,
+    "eps_90d": 1.33667,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 4,
+    "up30": 2,
+    "down30": 0,
+    "pct_90": 61.6,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 4.034,
+    "yield_change_30_pp": 3.038
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-24",
+    "price_start_date": "2026-09-24",
+    "price_end_expected": "2026-12-22",
+    "price_end_date": "2026-12-21",
+    "close_start": 19.040000915527344,
+    "close_end": 20.06999969482422,
+    "price_pct_90": 5.4,
+    "adj_return_pct_90": 12.8,
+    "pe_change_pct": -34.8
+  },
+  "display_rank": 18,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 11
+    }
+  ],
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 5922364928,
+  "context_id": "CTX-39E12DB258272FF5",
+  "research_status": "draft_ready",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-22T00:32:33+00:00",
+  "source_status": "success",
+  "last_valid_context": {
+    "context_id": "CTX-39E12DB258272FF5",
+    "generated_at": "2026-11-29T07:55:42+00:00",
+    "eps_target_period": "2027-12-31"
+  },
+  "display_state": "card",
+  "industry_group": {
+    "industry": "Oil & Gas Midstream",
+    "count": 6,
+    "shown": [
+      "VG",
+      "FRO",
+      "CMBT",
+      "INSW"
+    ],
+    "folded": [
+      "DHT"
+    ],
+    "outside": [
+      "LNG"
+    ]
+  },
+  "entity_id": "NYSE:CMBT",
+  "approval_version": null,
+  "rendered_at": "2026-12-23T06:28:13+00:00"
+}

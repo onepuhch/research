@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-B2F8E7AE5497EA03",
+  "candidate_id": "CAN-3968C0864F9CF991",
+  "candidate_version": "CV-558E88AA5B042FC7",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:GKOS",
+    "ticker": "GKOS",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-23T06:17:14+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261223T061406Z_51263492511-1.json.gz",
+    "sha256": "00283a6f6e7ca34a6d026f53cfa734b19641de944eddbec3e1843eac84ce8253",
+    "run_id": "51263492511-1",
+    "finished_at": "2026-12-23T06:27:55+00:00"
+  },
+  "eps": {
+    "eps_now": 1.40928,
+    "eps_30d": 1.40004,
+    "eps_90d": 0.50587,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 13,
+    "up30": 13,
+    "down30": 0,
+    "pct_90": 178.6,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 0.329,
+    "yield_change_30_pp": 0.003
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-24",
+    "price_start_date": "2026-09-24",
+    "price_end_expected": "2026-12-22",
+    "price_end_date": "2026-12-21",
+    "close_start": 154.8800048828125,
+    "close_end": 275.0,
+    "price_pct_90": 77.6,
+    "adj_return_pct_90": 77.6,
+    "pe_change_pct": -36.3
+  },
+  "display_rank": 4,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 2
+    }
+  ],
+  "lists": [
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 16276771840,
+  "context_id": "CTX-835362EEDB8D2239",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-23T06:28:00+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:GKOS",
+  "approval_version": null,
+  "rendered_at": "2026-12-23T06:28:13+00:00"
+}
