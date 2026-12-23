@@ -71,9 +71,9 @@
     "failures": []
   },
   "returns": {
-    "checked_at": "2026-12-22T00:32:50+00:00",
+    "checked_at": "2026-12-23T06:28:28+00:00",
     "status": "success",
-    "last_success_at": "2026-12-22T00:32:50+00:00",
+    "last_success_at": "2026-12-23T06:28:28+00:00",
     "targets": 4,
     "failures": []
   },
@@ -140,22 +140,24 @@
     "stale": []
   },
   "candidate_alerts": {
-    "checked_at": "2026-12-22T00:32:49+00:00",
+    "checked_at": "2026-12-23T06:28:28+00:00",
     "status": "success",
-    "last_success_at": "2026-12-22T00:32:49+00:00",
+    "last_success_at": "2026-12-23T06:28:28+00:00",
     "slots": 3,
     "bootstrap": false,
     "material_eligible": 0,
     "legacy_unknown_entity": 0,
     "retry_pending": 0,
     "quarantined": 0,
-    "sent": 0,
+    "sent": 3,
     "failed": 0,
     "uncertain": 0,
     "held_unconfirmed": [],
     "released_unconfirmed": [],
     "hold_not_compared": 0,
-    "selected": 0
+    "reservation_persisted": true,
+    "receipts_persisted": true,
+    "selected": 3
   },
   "candidate_context": {
     "checked_at": "2026-12-23T06:28:13+00:00",
@@ -232,20 +234,20 @@
     "protected_state_unchanged": true
   },
   "candidate_prices": {
-    "checked_at": "2026-12-22T00:33:03+00:00",
+    "checked_at": "2026-12-23T06:28:35+00:00",
     "status": "success",
-    "last_success_at": "2026-12-22T00:33:03+00:00",
-    "due": 10,
-    "fresh": 8,
+    "last_success_at": "2026-12-23T06:28:35+00:00",
+    "due": 4,
+    "fresh": 2,
     "retry_waiting": 2,
     "retry_ready": 0,
     "retries": 0,
-    "requests": 9,
-    "collected": 8,
+    "requests": 3,
+    "collected": 2,
     "failures": 0,
     "stopped": null,
     "retry_share_left": 5,
-    "day_requests": 9,
+    "day_requests": 3,
     "day_retries": 0
   }
 }
