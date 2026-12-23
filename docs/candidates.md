@@ -1486,7 +1486,7 @@ CAN-CB8ED5EF5D00BAE7 · Semiconductors · 미추적
 
 **무엇으로 돈을 버나**
 
-회사 설명 확인 중 (LSCC)
+사용자가 소프트웨어로 맞춤 설정할 수 있는 프로그래밍 가능 반도체와 관련 하드웨어를 개발 및 판매합니다.
 <small>원문(영문): Lattice Semiconductor Corporation, together with its subsidiaries, develops and sells semiconductor, silicon-based and silicon-enabling, evaluation boards, and development hardware products in Asia, Europe, and the Americas. It offers field programmable gate arrays (FPGA), which are regular arrays of logic that can be custom-configured by the user through software. The company's products include small FPGA platforms, including Lattice Nexus and Lattice Nexus 2; Lattice Avant, a mid-range FPGA platform; general purpose FPGA, such as Lattice Avant-G, Certus-NX, CertusPro, and Certus-N2; and spec</small>
 
 **후보가 된 이유**
@@ -1501,8 +1501,8 @@ CAN-CB8ED5EF5D00BAE7 · Semiconductors · 미추적
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-23 이후) 몫 0%. 채택된 근거 문장의 원문 없음
-아직 공식 발표 원문을 연결하지 않았습니다.
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-23 이후) 몫 0%. 채택된 근거 문장의 원문 없음 · 최근 조사 문서 2026-11-02(채택 근거 없음)
+원문은 확보했지만 근거가 붙은 문장을 만들지 못했습니다. 원문을 직접 확인해야 합니다.
 
 **사람이 확인한 사업 근거**
 
@@ -1512,16 +1512,18 @@ CAN-CB8ED5EF5D00BAE7 · Semiconductors · 미추적
 
 - 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
 - 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
 
 **다음 확인**
 
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+- 인수 기업 통합 과정에서 추가적인 비용이나 지연이 발생하는지 확인할 것 (자동 제안)
 
 **출처**
 
 - [LSCC analyst estimates (EPS trend)](https://finance.yahoo.com/quote/LSCC/analysis) (관측 2026-12-23)
 - [LSCC daily closes](https://finance.yahoo.com/quote/LSCC/history) (관측 2026-12-23)
 - [LSCC company profile](https://finance.yahoo.com/quote/LSCC/profile) (관측 2026-12-23)
+- [SEC 8-K EX-99.1 — EXHIBIT 99.1](https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm) (제출 2026-11-02)
 
 텔레그램: `/track CAN-CB8ED5EF5D00BAE7`
 
@@ -1530,7 +1532,7 @@ CAN-700F27957400FC23 · Oil & Gas Drilling · 미추적
 
 **무엇으로 돈을 버나**
 
-회사 설명 확인 중 (HP)
+석유 및 가스 탐사 및 생산 기업을 위해 시추 솔루션과 기술을 제공합니다.
 <small>원문(영문): Helmerich & Payne, Inc., together with its subsidiaries, provides drilling solutions and technologies for oil and gas exploration and production companies. The company operates through North America Solutions, Offshore Solutions, International Solutions, and Other Operations segments. The North America Solutions segment conducts operations in Texas. The International Solutions segment conducts drilling operations in Saudi Arabia, Oman, Argentina, and internationally. The Offshore Solutions segment operates offshore rig fleet on conventional fixed leg platforms and floating platforms attached t</small>
 
 **후보가 된 이유**
@@ -1545,8 +1547,8 @@ CAN-700F27957400FC23 · Oil & Gas Drilling · 미추적
 
 **공식 발표에서 확인한 변화 (자동 정리·미검토)**
 
-- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-23 이후) 몫 2%. 채택된 근거 문장의 원문 없음
-아직 공식 발표 원문을 연결하지 않았습니다.
+- 상향 시기: 제공처 30일·90일 값 기준 순변화 중 최근 30일(2026-11-23 이후) 몫 2%. 근거 문장 원문 최신 제출 2026-11-18(최근 30일 시작 이전)
+- [실적 · 기간 미확인] 매출(revenue): $1.1 billion — 연결 매출이 이전 기간에 비해 증가했다 — “▪H&P announced consolidated revenue of $1.1 billion, reflecting 6% sequential growth.” ([SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/46765/000004676526000058/q4fy26earningsrelease.htm), 제출 2026-11-18, 기간 unknown)
 
 **사람이 확인한 사업 근거**
 
@@ -1556,16 +1558,19 @@ CAN-700F27957400FC23 · Oil & Gas Drilling · 미추적
 
 - 스크린 조건 기준 반증: 다음 관측에서 내년 EPS 예상이 30일 전보다 낮아지거나 30일 하향 수가 상향 수 이상이면 후보 조건이 깨집니다.
 - 시장이 이 상향을 반영하지 않았는지는 확인되지 않았습니다. PER 변화는 참고 지표입니다.
+- EPS 예상 상향과 이 발표의 연결: 확인되지 않음(인과 미확인)
 
 **다음 확인**
 
-- 최근 실적 발표·가이던스 원문에서 이익 증가 원인과 지속 기간 확인
+- 중동 지역 자산 손상 차손 이후 후속 유지보수 비용은 어떻게 변동할 것인가? (자동 제안)
 
 **출처**
 
 - [HP analyst estimates (EPS trend)](https://finance.yahoo.com/quote/HP/analysis) (관측 2026-12-23)
 - [HP daily closes](https://finance.yahoo.com/quote/HP/history) (관측 2026-12-23)
 - [HP company profile](https://finance.yahoo.com/quote/HP/profile) (관측 2026-12-23)
+- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/46765/000004676526000058/q4fy26earningsrelease.htm) (제출 2026-11-18)
+- [SEC 8-K EX-99.1](https://www.sec.gov/Archives/edgar/data/46765/000004676526000055/a20261007guidanceupdate.htm) (제출 2026-10-07)
 
 텔레그램: `/track CAN-700F27957400FC23`
 

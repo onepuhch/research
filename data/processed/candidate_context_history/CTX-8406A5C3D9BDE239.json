@@ -1,0 +1,98 @@
+{
+  "context_id": "CTX-8406A5C3D9BDE239",
+  "candidate_id": "CAN-CB8ED5EF5D00BAE7",
+  "ticker": "LSCC",
+  "issuer_cik": "0000855658",
+  "document_ids": [
+    "DOC-6580592F3A3992AD"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-6580592F3A3992AD#p7",
+    "DOC-6580592F3A3992AD#p11",
+    "DOC-6580592F3A3992AD#t6",
+    "DOC-6580592F3A3992AD#p20",
+    "DOC-6580592F3A3992AD#p26",
+    "DOC-6580592F3A3992AD#p32",
+    "DOC-6580592F3A3992AD#t7",
+    "DOC-6580592F3A3992AD#t9",
+    "DOC-6580592F3A3992AD#t11"
+  ],
+  "input_sha": "8406a5c3d9bde23908585f4aea4aa3fe2dee44b97693e46422c1050b6eb31dd9",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-23T14:03:07+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [
+    "인수 기업 통합 과정에서 추가적인 비용이나 지연이 발생하는지 확인할 것",
+    "데이터 센터 및 산업용 수요가 지속적으로 유지되는지 확인할 것"
+  ],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "period_not_in_source",
+      "note_ko": "분기 매출이 기록적인 수준을 기록했다",
+      "figures": [
+        "$291 million"
+      ],
+      "quote": "Ford Tamer, Chief Executive Officer, said, \"We delivered record third quarter revenue of $291 million and non-GAAP EPS of $0.72, up 118% and approximately 160% year-over-year, respectively.",
+      "where": "DOC-6580592F3A3992AD#p11"
+    },
+    {
+      "what": "claim",
+      "reason": "figure_belongs_to_another_metric",
+      "note_ko": "주당 순이익이 전년 동기 대비 증가했다",
+      "figures": [
+        "$0.72"
+      ],
+      "quote": "Ford Tamer, Chief Executive Officer, said, \"We delivered record third quarter revenue of $291 million and non-GAAP EPS of $0.72, up 118% and approximately 160% year-over-year, respectively.",
+      "where": "DOC-6580592F3A3992AD#p11"
+    },
+    {
+      "what": "claim",
+      "reason": "period_not_a_period",
+      "note_ko": "다음 분기 매출 전망치를 제시했다",
+      "figures": [
+        "$335 million"
+      ],
+      "quote": "Strong bookings, backlog and design wins support our fourth-quarter revenue outlook of approximately $335 million and reinforce our confidence in growth into 2027 and beyond.",
+      "where": "DOC-6580592F3A3992AD#p11"
+    },
+    {
+      "what": "claim",
+      "reason": "ambiguous_table_figures",
+      "note_ko": "해당 분기 매출 예상 범위를 발표했다",
+      "figures": [
+        "$325 million and $345 million"
+      ],
+      "quote": "• ; Lattice revenue for the fourth quarter of 2026 is expected to be between $325 million and $345 million.",
+      "where": "DOC-6580592F3A3992AD#t6"
+    },
+    {
+      "what": "claim",
+      "reason": "ambiguous_table_figures",
+      "note_ko": "해당 분기 총이익률 예상치를 제시했다",
+      "figures": [
+        "72.0%",
+        "1%"
+      ],
+      "quote": "• ; Lattice gross margin for the fourth quarter of 2026 is expected to be 72.0% plus or minus 1% on a non-GAAP basis.",
+      "where": "DOC-6580592F3A3992AD#t6"
+    },
+    {
+      "what": "limitation",
+      "reason": "guidance_written_as_fact",
+      "note_ko": "미래 전망 지표에 대해 직접 비교 가능한 GAAP 수치를 산출할 수 없다",
+      "figures": [],
+      "quote": "Consequently, the Company is unable to calculate the most directly comparable GAAP measure to non-GAAP gross margin percentage, non-GAAP total operating expenses, non-GAAP income tax rate, non-GAAP EP",
+      "where": "DOC-6580592F3A3992AD#p20"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

@@ -40,9 +40,9 @@
     "prompt_version": "research-v2-20260906"
   },
   "commands": {
-    "checked_at": "2026-12-23T06:29:19+00:00",
+    "checked_at": "2026-12-23T14:03:07+00:00",
     "status": "success",
-    "last_success_at": "2026-12-23T06:29:19+00:00",
+    "last_success_at": "2026-12-23T14:03:07+00:00",
     "processed": 0,
     "failed": 0
   },
@@ -121,54 +121,50 @@
     }
   },
   "cards": {
-    "checked_at": "2026-12-23T06:28:15+00:00",
+    "checked_at": "2026-12-23T14:03:19+00:00",
     "status": "success",
-    "last_success_at": "2026-12-23T06:28:15+00:00",
+    "last_success_at": "2026-12-23T14:03:19+00:00",
     "translation": {
       "requested": 2,
-      "translated": 0,
+      "translated": 2,
       "rejected": 0,
       "failed_calls": 0,
-      "calls": 1,
-      "budget_exhausted": true
+      "calls": 1
     },
-    "new_versions": 6,
-    "new_observations": 33,
+    "new_versions": 2,
+    "new_observations": 2,
     "migrated_legacy": 0,
     "cards": 32,
     "unidentified": 0,
     "stale": []
   },
   "candidate_alerts": {
-    "checked_at": "2026-12-23T06:28:28+00:00",
+    "checked_at": "2026-12-23T14:03:23+00:00",
     "status": "success",
-    "last_success_at": "2026-12-23T06:28:28+00:00",
-    "slots": 3,
+    "last_success_at": "2026-12-23T14:03:23+00:00",
+    "slots": 0,
     "bootstrap": false,
     "material_eligible": 0,
     "legacy_unknown_entity": 0,
     "retry_pending": 0,
     "quarantined": 0,
-    "sent": 3,
+    "sent": 0,
     "failed": 0,
     "uncertain": 0,
     "held_unconfirmed": [],
     "released_unconfirmed": [],
     "hold_not_compared": 0,
-    "reservation_persisted": true,
-    "receipts_persisted": true,
-    "selected": 3
+    "selected": 0
   },
   "candidate_context": {
-    "checked_at": "2026-12-23T06:28:13+00:00",
-    "status": "degraded",
-    "last_success_at": "2026-12-22T00:32:40+00:00",
+    "checked_at": "2026-12-23T14:03:14+00:00",
+    "status": "success",
+    "last_success_at": "2026-12-23T14:03:14+00:00",
     "held": [],
-    "researched": 5,
-    "statuses": {
-      "success": 5
-    },
+    "researched": 0,
+    "statuses": {},
     "targets": 33,
+    "drafts_only": true,
     "current": {
       "CAN-53CAB32910212188": "2027-12-31",
       "CAN-7F0690B785E31226": "2027-12-31",
@@ -207,22 +203,14 @@
     "folded": [
       "CAN-FD88AA0D924CF1C8"
     ],
-    "alert_first": [
-      "CAN-700F27957400FC23",
-      "CAN-CB8ED5EF5D00BAE7"
-    ],
-    "http_attempts": 22,
-    "coverage": {
-      "success": 32,
-      "no_relevant_document": 1
-    },
+    "alert_first": [],
     "drafts": {
       "requests": 2,
-      "drafted": 0,
+      "drafted": 1,
       "insufficient_earnings_context": 0,
-      "no_supported_claims": 0,
+      "no_supported_claims": 1,
       "deferred": 0,
-      "failed": 2
+      "failed": 0
     }
   },
   "context_verification": {

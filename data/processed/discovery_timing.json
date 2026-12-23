@@ -18273,7 +18273,21 @@
           "provider-unspecified"
         ]
       },
-      "first_evidence": null,
+      "first_evidence": {
+        "context_id": "CTX-603B05CC004816C8",
+        "generated_at": "2026-12-23T14:03:07+00:00",
+        "validator": "context-check-v11",
+        "claims": 1,
+        "documents": [
+          {
+            "document_id": "DOC-104A3C07C237EAA2",
+            "form": "8-K",
+            "filed_at": "2026-11-18",
+            "observed_at": "2026-12-23T06:28:00+00:00",
+            "url": "https://www.sec.gov/Archives/edgar/data/46765/000004676526000058/q4fy26earningsrelease.htm"
+          }
+        ]
+      },
       "first_alert": {
         "at": "2026-12-23T06:28:26+00:00",
         "status": "sent",
@@ -20326,5 +20340,5 @@
       "bootstrap": null
     }
   },
-  "updated_at": "2026-12-23T06:28:36+00:00"
+  "updated_at": "2026-12-23T14:03:23+00:00"
 }
