@@ -4285,6 +4285,109 @@
       "payload_text": "<b>🆕 새 발굴 후보 · HP Helmerich &amp; Payne, Inc.</b>\n<b>🟢 시스템 판단: 추적 고려</b>\n회사 설명 확인 중 (HP)\n내년 이익 예상(EPS, 2028-09-30 회계연도 말) 90일 전 $2.11 → 지금 $2.88 (+37%) · 주가 같은 기간 -11.3%\n\n👍 최근 30일 분석가 9명 중 4명이 올림\n👍 주가는 같은 90일에 -11%로, 이익 예상 상향(+37%)보다 덜 움직임\n👎 같은 30일에 내린 분석가도 1명\n❓ 왜 올랐는지는 아직 모름(회사 발표 원문 미확인)\n→ 추적하려면 이 메시지에 &#x27;추적&#x27;으로 답장해 주세요. 아니면 &#x27;관심없음&#x27;.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-700F27957400FC23</code> · 추적 <code>/track CAN-700F27957400FC23</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
       "payload_sha256": "158e65603bd1851ff763b01815409782d4cdae65980e08dbe50aafd0b59c0ae9",
       "message_id": 307
+    },
+    "NASDAQ:SMCI|eps-revision-review:v1|material_update|B:OB-CE6B85D4D6227197>OB-D0CEA4560182A22C": {
+      "channel": "screen",
+      "event": "material_update",
+      "entity_id": "NASDAQ:SMCI",
+      "thesis_key": "eps-revision-review:v1",
+      "candidate_id": "CAN-5FD7409FDFE8F5EA",
+      "candidate_version": "CV-CE5F3BC1352F1EA0",
+      "observation_id": "OB-DEC112CAF97E386E",
+      "signal_id": null,
+      "material": {
+        "version": "material-update-v3",
+        "triggers": [
+          "B"
+        ],
+        "comparison_key": [
+          "eps_next_fy_per_share",
+          "2028-06-30",
+          "Yahoo Finance earningsTrend (+1y)",
+          "USD",
+          "provider-unspecified"
+        ],
+        "baseline": {
+          "source": "new_discovery",
+          "baseline_id": "OB-CE6B85D4D6227197",
+          "observed_at": "2026-10-23T05:17:13+00:00",
+          "day": "2026-10-23",
+          "observation_id": "OB-CE6B85D4D6227197",
+          "snapshot_sha256": "076334ac625cf0c876894eb4e147f174b8d16a55324498eecb13f2bbc18d1d3b",
+          "eps_now": 5.58768,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2028-06-30",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "first": {
+          "observation_id": "OB-D0CEA4560182A22C",
+          "baseline_id": "OB-D0CEA4560182A22C",
+          "observed_at": "2026-12-23T06:27:55+00:00",
+          "day": "2026-12-23",
+          "snapshot_sha256": "00283a6f6e7ca34a6d026f53cfa734b19641de944eddbec3e1843eac84ce8253",
+          "eps_now": 6.99895,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2028-06-30",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "current": {
+          "observation_id": "OB-DEC112CAF97E386E",
+          "baseline_id": "OB-DEC112CAF97E386E",
+          "observed_at": "2026-12-24T01:43:39+00:00",
+          "day": "2026-12-24",
+          "snapshot_sha256": "a095aa83f9c25c80121fd0c9da27e32566b16b2f35e44332516527b43aa59af4",
+          "eps_now": 6.99895,
+          "comparison_key": [
+            "eps_next_fy_per_share",
+            "2028-06-30",
+            "Yahoo Finance earningsTrend (+1y)",
+            "USD",
+            "provider-unspecified"
+          ]
+        },
+        "pct": 25.26,
+        "thresholds": {
+          "min_growth_pct": 25.0,
+          "min_growth_base_eps": 0.25
+        },
+        "documents": [],
+        "parts": [
+          "B:OB-CE6B85D4D6227197>OB-D0CEA4560182A22C"
+        ]
+      },
+      "day": "2026-12-24",
+      "status": "reserved",
+      "attempts": [],
+      "reserved_by": "51482674788-1",
+      "reserved_at": "2026-12-24T01:44:07+00:00",
+      "payload_text": "<b>🔁 기존 후보의 재검토 변화 · SMCI Super Micro Computer, Inc.</b>\n기준: 2026-10-23 새 발굴 알림 관측\n내년 EPS 예상(2028-06-30 회계연도 말) 기준 $5.59 → 현재 $7.00 (+25%), 2026-12-23·2026-12-24 두 정상 일간 스크린에서 유지\n제공처 평균 추정치(회계기준 미표시)의 직접 보관값 비교이며 원문 GAAP 실적과 같은 기준이 아님\n사업 원인: 원문 미확인\n상세 <code>/candidate CAN-5FD7409FDFE8F5EA</code> · 추적 <code>/track CAN-5FD7409FDFE8F5EA</code>\n이미 본 후보의 새 변화를 다시 검토하라는 알림이며 투자 권유가 아닙니다.",
+      "payload_sha256": "03925d6af1ffd03d0060d731b52f25dcbe71e2faf26e9c3b2627ea0b16abc97a"
+    },
+    "NASDAQ:LASR|eps-revision-review:v1|new_discovery": {
+      "channel": "screen",
+      "event": "new_discovery",
+      "entity_id": "NASDAQ:LASR",
+      "thesis_key": "eps-revision-review:v1",
+      "candidate_id": "CAN-90D2347867C947C3",
+      "candidate_version": "CV-D4D14441337EF479",
+      "observation_id": "OB-63078CF5E489FBEC",
+      "signal_id": null,
+      "verdict": "watch",
+      "day": "2026-12-24",
+      "status": "reserved",
+      "attempts": [],
+      "reserved_by": "51482674788-1",
+      "reserved_at": "2026-12-24T01:44:07+00:00",
+      "payload_text": "<b>🆕 새 발굴 후보 · LASR nLIGHT, Inc.</b>\n<b>🟡 시스템 판단: 지켜보기</b>\n항공우주, 방위산업, 산업용 및 미세가공 분야에 쓰이는 반도체 레이저와 광섬유 레이저를 설계, 제조, 판매합니다.\n내년 이익 예상(EPS, 2027-12-31 회계연도 말) 90일 전 $0.63 → 지금 $0.86 (+37%) · 주가 같은 기간 +9.3%\n\n👍 최근 30일 분석가 9명 중 8명이 올림(내린 사람 없음)\n👍 주가는 같은 90일에 +9%로, 이익 예상 상향(+37%)보다 덜 움직임\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 20위로 들어옴\n❓ 왜 올랐는지는 아직 모름(회사 발표 원문 미확인)\n→ 지금은 답장 안 하셔도 됩니다. 이익 예상이 알림 때보다 25% 이상 더 오르거나 새 공식 발표가 확인되면 &#x27;재검토&#x27; 알림으로 다시 알려 드립니다.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-90D2347867C947C3</code> · 추적 <code>/track CAN-90D2347867C947C3</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
+      "payload_sha256": "8be06cf91c8930a8e824afc9b37a0a1bb8b383bf393020b69129cefdceddd22c"
     }
   },
   "bootstrap": {

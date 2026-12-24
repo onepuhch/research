@@ -1,0 +1,96 @@
+{
+  "context_id": "CTX-0F23DE5CE753F134",
+  "candidate_id": "CAN-90D2347867C947C3",
+  "ticker": "LASR",
+  "issuer_cik": "0001124796",
+  "document_ids": [
+    "DOC-74AE403840D5EA6E"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-74AE403840D5EA6E#p7",
+    "DOC-74AE403840D5EA6E#t1",
+    "DOC-74AE403840D5EA6E#p9",
+    "DOC-74AE403840D5EA6E#p10",
+    "DOC-74AE403840D5EA6E#p11",
+    "DOC-74AE403840D5EA6E#p12",
+    "DOC-74AE403840D5EA6E#p13",
+    "DOC-74AE403840D5EA6E#p18",
+    "DOC-74AE403840D5EA6E#p19",
+    "DOC-74AE403840D5EA6E#p20",
+    "DOC-74AE403840D5EA6E#t2",
+    "DOC-74AE403840D5EA6E#t3",
+    "DOC-74AE403840D5EA6E#t5",
+    "DOC-74AE403840D5EA6E#p49",
+    "DOC-74AE403840D5EA6E#t8",
+    "DOC-74AE403840D5EA6E#t9",
+    "DOC-74AE403840D5EA6E#p56"
+  ],
+  "input_sha": "0f23de5ce753f1344e1451cabbcb2576d2997ce2baf302e9bf80fedd6ba83127",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2026-12-24T01:43:47+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "작년 같은 기간과 비교하여 매출이 증가했다.",
+      "figures": [
+        "$73,763",
+        "$66,742",
+        "10.5%"
+      ],
+      "quote": "Revenues ; $73,763 ; $66,742 ; 10.5%",
+      "where": "DOC-74AE403840D5EA6E#DOC-74AE403840D5EA6E#t1"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "작년 같은 기간과 비교하여 조정 상각전 영업이익이 늘었다.",
+      "figures": [
+        "$11,050",
+        "$7,109",
+        "55.4%"
+      ],
+      "quote": "Adjusted EBITDA(1) ; $11,050 ; $7,109 ; 55.4%",
+      "where": "DOC-74AE403840D5EA6E#DOC-74AE403840D5EA6E#t1"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "다가오는 분기 매출 전망을 제시했다.",
+      "figures": [
+        "$84 million to $90 million"
+      ],
+      "quote": "For the fourth quarter of 2026, nLIGHT expects revenues to be in the range of $84 million to $90 million.",
+      "where": "DOC-74AE403840D5EA6E#DOC-74AE403840D5EA6E#p11"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "다가오는 분기 조정 상각전 영업이익 전망을 제시했다.",
+      "figures": [
+        "$12 million to $18 million"
+      ],
+      "quote": "nLIGHT expects Adjusted EBITDA to be in the range of $12 million to $18 million.",
+      "where": "DOC-74AE403840D5EA6E#DOC-74AE403840D5EA6E#p12"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "외환 손익을 합리적으로 예측할 수 없어 전망치에 대한 조정을 거치지 않았다.",
+      "figures": [],
+      "quote": "We have not reconciled our outlook for Adjusted EBITDA because unrealized and realized foreign exchange gains and losses cannot be reasonably calculated or predicted nor can the probable significance ",
+      "where": "DOC-74AE403840D5EA6E#DOC-74AE403840D5EA6E#p13"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

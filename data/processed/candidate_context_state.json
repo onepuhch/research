@@ -5550,11 +5550,11 @@
         "exchange": "Nasdaq",
         "name": "MiniMed Group, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
-        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
       },
-      "attempted_at": "2026-12-20T01:16:57+00:00",
-      "eps_key": "2028-04-30|1.09241",
+      "attempted_at": "2026-12-24T01:43:43+00:00",
+      "eps_key": "2028-04-30|1.08696",
       "eps_target_period": "2028-04-30",
       "document_ids": [
         "DOC-6273F54DA08E6B03",
@@ -5601,7 +5601,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-27T01:16:57+00:00",
+      "next_eligible_at": "2026-12-31T01:43:43+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-F3944B61FD58543F",
       "context_input_sha": "f3944b61fd58543f57c16dc3e6999c18b091d270fd54a9fd8955d4e1d8eee19e"
@@ -6086,6 +6086,45 @@
       "draft_failure": "provider_overloaded",
       "context_id": "CTX-603B05CC004816C8",
       "context_input_sha": "603b05cc004816c8ee8e4c7dbcfade5f73bbc8d918b91177858f82a1b4fbf1ae"
+    },
+    "CAN-90D2347867C947C3": {
+      "status": "success",
+      "ticker": "LASR",
+      "issuer": {
+        "cik": "0001124796",
+        "ticker": "LASR",
+        "exchange": "Nasdaq",
+        "name": "nLIGHT, Inc.",
+        "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
+      },
+      "attempted_at": "2026-12-24T01:43:43+00:00",
+      "eps_key": "2027-12-31|0.86111",
+      "eps_target_period": "2027-12-31",
+      "document_ids": [
+        "DOC-74AE403840D5EA6E"
+      ],
+      "quality": "complete",
+      "failures": 0,
+      "examined": [
+        "DOC-74AE403840D5EA6E"
+      ],
+      "notes": [],
+      "update_checks": [
+        {
+          "document_id": "DOC-74AE403840D5EA6E",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        }
+      ],
+      "next_eligible_at": "2026-12-31T01:43:43+00:00",
+      "draft_status": "no_supported_claims",
+      "context_id": "CTX-0F23DE5CE753F134",
+      "context_input_sha": "0f23de5ce753f1344e1451cabbcb2576d2997ce2baf302e9bf80fedd6ba83127"
     }
   },
   "days": {
@@ -6487,6 +6526,10 @@
     "2026-12-23": {
       "companies": 5,
       "http_attempts": 22
+    },
+    "2026-12-24": {
+      "companies": 2,
+      "http_attempts": 7
     }
   },
   "documents_by_source": {
@@ -6946,6 +6989,7 @@
     "0001437749-26-034452|https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/ex_1012509.htm": "DOC-6580592F3A3992AD",
     "0000046765-26-000066|https://www.sec.gov/Archives/edgar/data/46765/000004676526000066/hp-20261209.htm": "DOC-57F6B2494EC16737",
     "0000046765-26-000058|https://www.sec.gov/Archives/edgar/data/46765/000004676526000058/q4fy26earningsrelease.htm": "DOC-104A3C07C237EAA2",
-    "0000046765-26-000055|https://www.sec.gov/Archives/edgar/data/46765/000004676526000055/a20261007guidanceupdate.htm": "DOC-A1180C9E5ADAB0D3"
+    "0000046765-26-000055|https://www.sec.gov/Archives/edgar/data/46765/000004676526000055/a20261007guidanceupdate.htm": "DOC-A1180C9E5ADAB0D3",
+    "0001124796-26-000041|https://www.sec.gov/Archives/edgar/data/1124796/000112479626000041/exhibit991-q32026.htm": "DOC-74AE403840D5EA6E"
   }
 }

@@ -25462,7 +25462,7 @@
     "processed_run": "50440498241-1"
   },
   "0001213900-26-130594": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25473,16 +25473,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130594/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130594/ea031552801ex99-1.htm",
       "published_at": "2026-12-18",
-      "raw_text": "D. Boral Acquisition I Corp. (DBCA, DBCAU, DBCAW) (CIK 0002095161) EX-99.1 2026-12-18. government funding, including a $23.4 million DPA Title III grant and a $27.4 million EXIM loan to expand domestic production of critical materials1 • Executing a five-fold capacity expansion at its Burgettstown, PA headquarters, increasing production from approximately 200 MT to 1,000 MT annually to meet growing demand from defense, aerospace and energy industries2 © 2026 6K Inc. Defense Contracts) HQ Burgettstown, PA Expansion COMMERCIAL PRODUCTION • Headquarters & manufacturing • Serving 100+ customers • Premium metal powders FUTURE GROWTH • 5X capacity expansion • Supported by government funding • Increase domestic supply Notes: (1) https://www.exim.gov/news/jovanovics-first-exim-board-action-critical-minerals-expansion-pennsylvania-department-war (2) https://www.metal-am.com/6k-additive-expansion-to-deliver-five-fold-increase-in-powder/ (3) Based on Q3 2026 revenue of $7.2 million (4) 6K Additive Half Year Investor Webinar Aug 26, 2026 (5) https://6kadditive.com/defense-and-national-security/ 6K Energy Overview Scaling UniMelt® plasma technology to localize battery supply chains beyond China Overview • US-based producer of high-performance nickel cathode active material (CAM), removing dependence on China-linked supply chains • Battery Center of Excellence + pilot line operational (Q4 2023); products qualified by defense and Tier 1 OEMs, backed by DoW and key customer funding • Clear path to 1,061 tpa Stage 1 plant on 50-acre shovel-ready Tennessee site; supported by $50m DoE grant • Secured defense offtakes + strong Tier 1 pipeline, targeting high- value applications Notes: (1) Includes total forecasted non-binding demand from term sheet customers aggregated over five years; exceeds Stage 1 capacity."
+      "raw_text": "D. Boral Acquisition I Corp. (DBCA, DBCAU, DBCAW) (CIK 0002095161) EX-99.1 2026-12-18. government funding, including a $23.4 million DPA Title III grant and a $27.4 million EXIM loan to expand domestic production of critical materials1 • Executing a five-fold capacity expansion at its Burgettstown, PA headquarters, increasing production from approximately 200 MT to 1,000 MT annually to meet growing demand from defense, aerospace and energy industries2 © 2026 6K Inc. Defense Contracts) HQ Burgettstown, PA Expansion COMMERCIAL PRODUCTION • Headquarters & manufacturing • Serving 100+ customers • Premium metal powders FUTURE GROWTH • 5X capacity expansion • Supported by government funding • Increase domestic supply Notes: (1) https://www.exim.gov/news/jovanovics-first-exim-board-action-critical-minerals-expansion-pennsylvania-department-war (2) https://www.metal-am.com/6k-additive-expansion-to-deliver-five-fold-increase-in-powder/ (3) Based on Q3 2026 revenue of $7.2 million (4) 6K Additive Half Year Investor Webinar Aug 26, 2026 (5) https://6kadditive.com/defense-and-national-security/ 6K Energy Overview Scaling UniMelt® plasma technology to localize battery supply chains beyond China Overview • US-based producer of high-performance nickel cathode active material (CAM), removing dependence on China-linked supply chains • Battery Center of Excellence + pilot line operational (Q4 2023); products qualified by defense and Tier 1 OEMs, backed by DoW and key customer funding • Clear path to 1,061 tpa Stage 1 plant on 50-acre shovel-ready Tennessee site; supported by $50m DoE grant • Secured defense offtakes + strong Tier 1 pipeline, targeting high- value applications Notes: (1) Includes total forecasted non-binding demand from term sheet customers aggregated over five years; exceeds Stage 1 capacity.",
+      "_model_response": {
+        "evidence_quote": "government funding, including a $23.4 million DPA Title III grant and a $27.4 million EXIM loan to expand domestic production of critical materials1 • Executing a five-fold capacity expansion at its Burgettstown, PA headquarters, increasing production from approximately 200 MT to 1,000 MT annually to meet growing demand from defense, aerospace and energy industries",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Executing a five-fold capacity expansion at its Burgettstown, PA headquarters, increasing production from approximately 200 MT to 1,000 MT annually",
+          "earnings_leverage": "Based on Q3 2026 revenue of $7.2 million",
+          "supply_demand_tightness": "increasing production from approximately 200 MT to 1,000 MT annually to meet growing demand from defense, aerospace and energy industries",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "government funding, including a $23.4 million DPA Title III grant and a $27.4 million EXIM loan"
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "critical materials / metal powders",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "6K Inc.",
+        "theme": "첨단소재 및 방산 공급망",
+        "signal_type": "CAPEX",
+        "what_happened": "6K Inc.는 정부 자금 지원을 바탕으로 본사 생산 능력을 5배 확충하여 연간 200 MT에서 1,000 MT로 생산량을 늘리는 프로젝트를 실행 중입니다.",
+        "why_it_matters": "정부 보조금과 대출을 바탕으로 한 대규모 생산 시설 증설은 방산·항공우주 분야의 구조적 수요 증가에 대응하고 있으며, 향후 매출 성장 레버리지로 작용할 수 있습니다.",
+        "what_to_watch": [
+          "Burgettstown 본사 생산 시설의 5배 증설 완료 및 가동 시점",
+          "국방 및 항공우주 분야 추가 수주 계약 체결 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 6,
+        "tier": "B",
+        "stage": "초기후반",
+        "glossary": "DPA Title III: 미국 국방물자생산법(Defense Production Act)에 따라 국내 방산 및 핵심 광물 공급망 강화를 위해 자금을 지원하는 프로그램입니다."
+      }
     },
     "content_hash": "ff940761abaa7bfd53631a7fe88212af07f82c8877e36e3596ed25dd3b411c8a",
     "prompt_version": "research-v2-20260906",
-    "attempts": 1,
-    "updated_at": "2026-12-23T06:14:01+00:00",
-    "reason": "deferred_budget"
+    "attempts": 2,
+    "updated_at": "2026-12-24T01:29:09+00:00",
+    "reason": "grounded extraction",
+    "signal_id": "SIG-1008",
+    "processed_day": "2026-12-24",
+    "processed_run": "51482674788-1"
   },
   "0001493152-26-057289": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25493,15 +25533,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/form8-k.htm",
       "published_at": "2026-12-18",
-      "raw_text": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) 8-K 2026-12-18. Mandatory prepayments also apply to specified asset disposal proceeds, insurance proceeds, customer contract termination payments or compensation, equity cure contributions, and, in specified customer contract termination and deposit refund circumstances, amounts in the customer prepayment reserve account, subject to applicable thresholds, exclusions, and replacement or reinstatement periods. false 0002068385 0002068385 2026-12-17 2026-12-17 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 Date of Report (date of earliest event reported): December 17, 2026 SHARONAI HOLDINGS INC. (Exact name of registrant as specified in its charter) Delaware 001-43129 41-2349750 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 201 W. 5th Street , Suite 121 , Level 16 , Austin , TX 78701 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (512) 330-4156 Not Applicable (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instructions A.2. below): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which r"
+      "raw_text": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) 8-K 2026-12-18. Mandatory prepayments also apply to specified asset disposal proceeds, insurance proceeds, customer contract termination payments or compensation, equity cure contributions, and, in specified customer contract termination and deposit refund circumstances, amounts in the customer prepayment reserve account, subject to applicable thresholds, exclusions, and replacement or reinstatement periods. false 0002068385 0002068385 2026-12-17 2026-12-17 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 Date of Report (date of earliest event reported): December 17, 2026 SHARONAI HOLDINGS INC. (Exact name of registrant as specified in its charter) Delaware 001-43129 41-2349750 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 201 W. 5th Street , Suite 121 , Level 16 , Austin , TX 78701 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (512) 330-4156 Not Applicable (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instructions A.2. below): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which r",
+      "_model_response": {
+        "evidence_quote": "SharonAI Holdings Inc. (SHAZ, SHAZW) (CIK 0002068385) 8-K 2026-12-18. Mandatory prepayments also apply to specified asset disposal proceeds, insurance proceeds, customer contract termination payments or compensation, equity cure contributions, and, in specified customer contract termination and deposit refund circumstances, amounts in the customer prepayment reserve account, subject to applicable thresholds, exclusions, and replacement or reinstatement periods.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "루틴한 SEC 8-K 공시의 일반적인 계약 해지 및 선수금 관련 조항 설명으로, 회사의 실적 성장, 수주 증가, 가이던스 상향 등 구체적인 조기 투자 발굴 지표나 신호가 없음.",
+        "subject": "SharonAI Holdings Inc.",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "SharonAI Holdings가 자산 처분 및 고객 계약 해지 관련 조항이 포함된 8-K 보고서를 공시했다.",
+        "why_it_matters": "일반적인 계약 조건에 대한 법적 공시일 뿐 기업의 펀더멘털 변화나 투자 기회를 판단할 구체적인 근거가 되지 않는다.",
+        "what_to_watch": [
+          "후속 실적 보고서의 재무 건전성 지표",
+          "실제 신규 계약 수주 공시"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "8-K: 미국 상장기업이 중요한 경영상 주요 이벤트나 변경 사항이 발생했을 때 증권거래위원회(SEC)에 제출하는 수시 보고서."
+      },
+      "_reject_reason": "루틴한 SEC 8-K 공시의 일반적인 계약 해지 및 선수금 관련 조항 설명으로, 회사의 실적 성장, 수주 증가, 가이던스 상향 등 구체적인 조기 투자 발굴 지표나 신호가 없음."
     },
     "content_hash": "b63f1e75d90e434fab8e1249f4fe0d53a3bdcaaeee8a91fd0505672adba00f96",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-19T03:58:19.848121+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-24T01:29:18+00:00",
+    "reason": "루틴한 SEC 8-K 공시의 일반적인 계약 해지 및 선수금 관련 조항 설명으로, 회사의 실적 성장, 수주 증가, 가이던스 상향 등 구체적인 조기 투자 발굴 지표나 신호가 없음.",
+    "processed_day": "2026-12-24",
+    "processed_run": "51482674788-1"
   },
   "0001628280-26-080461": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25512,12 +25593,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/projectcatalyst-sharepur.htm",
       "published_at": "2026-12-18",
-      "raw_text": "Better Home & Finance Holding Co (BETR, BETRW) (CIK 0001835856) EX-2.1 2026-12-18. 2.3 The Closing Balance Sheet shall be prepared as follows: 50 4150-9413-6687.10 (a) cash and balances with the Bank of England and other banks, high quality liquid assets, customer loan balances (before impairment provisions and effective interest rate adjustments), customer deposit balances (excluding accrued interest), and wholesale funding drawn (including Bank of England facilities) shall be included at their actual amounts as at the Effective Time, and fixed assets and intangible assets shall reflect actual additions and disposals up to the Effective Time, (b) total equity shall be the sum of: (i) total equity as shown in the Reference Accounts, (ii) the profit or loss after tax of the Company for the calendar month in which the TNAV Date falls (the \"TNAV Month\"), as shown in the Company’s monthly management accounts as at the last day of the TNAV Month (the \"TNAV Month Accounts\"), including interest income and expense, effective interest rate adjustments, impairment charges, fee and other income, operating costs, depreciation and amortization, and tax, but excluding the items described in paragraph 2.4, multiplied by the number of days from (but excluding) the Reference Date to (and including) the TNAV Date and divided by the number of days in the TNAV Month, and (iii) the full amount of each item described in paragraph 2.4(a) that arises from a transaction or event occurring before the Effective Time, and (c) all other assets and liabilities, including accrued interest, impairment provisions, effective interest rate adjustments, accruals, prepayments, and tax balances, shall be determined consistently with paragraph (b), so that the Closing Balance Sheet reconciles to total equity as so determined, and the Closing Balance Sheet shall then be adjusted in accordance with the other Specific Policies. Changes since the Accounts Date 5.1 Since the Accounts Date: (a) the Company has"
+      "raw_text": "Better Home & Finance Holding Co (BETR, BETRW) (CIK 0001835856) EX-2.1 2026-12-18. 2.3 The Closing Balance Sheet shall be prepared as follows: 50 4150-9413-6687.10 (a) cash and balances with the Bank of England and other banks, high quality liquid assets, customer loan balances (before impairment provisions and effective interest rate adjustments), customer deposit balances (excluding accrued interest), and wholesale funding drawn (including Bank of England facilities) shall be included at their actual amounts as at the Effective Time, and fixed assets and intangible assets shall reflect actual additions and disposals up to the Effective Time, (b) total equity shall be the sum of: (i) total equity as shown in the Reference Accounts, (ii) the profit or loss after tax of the Company for the calendar month in which the TNAV Date falls (the \"TNAV Month\"), as shown in the Company’s monthly management accounts as at the last day of the TNAV Month (the \"TNAV Month Accounts\"), including interest income and expense, effective interest rate adjustments, impairment charges, fee and other income, operating costs, depreciation and amortization, and tax, but excluding the items described in paragraph 2.4, multiplied by the number of days from (but excluding) the Reference Date to (and including) the TNAV Date and divided by the number of days in the TNAV Month, and (iii) the full amount of each item described in paragraph 2.4(a) that arises from a transaction or event occurring before the Effective Time, and (c) all other assets and liabilities, including accrued interest, impairment provisions, effective interest rate adjustments, accruals, prepayments, and tax balances, shall be determined consistently with paragraph (b), so that the Closing Balance Sheet reconciles to total equity as so determined, and the Closing Balance Sheet shall then be adjusted in accordance with the other Specific Policies. Changes since the Accounts Date 5.1 Since the Accounts Date: (a) the Company has",
+      "_model_response": {
+        "evidence_quote": "Better Home & Finance Holding Co (BETR, BETRW) (CIK 0001835856) EX-2.1 2026-12-18. 2.3 The Closing Balance Sheet shall be prepared as follows: 50 4150-9413-6687.10 (a) cash and balances with the Bank of England and other banks, high quality liquid assets, customer loan balances (before impairment provisions and effective interest rate adjustments), customer deposit balances (excluding accrued interest), and wholesale funding drawn (including Bank of England facilities) shall be included at their actual amounts as at the Effective Time",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "SEC EDGAR의 합병 계약서(EX-2.1) 내 마감 대차대조표 작성 기준 등에 관한 루틴한 법률 및 회계 문구로, 회사의 구체적인 실적 호조, 수주, 가이던스 상향 등 투자 조기 발굴 신호로 볼 수 없음.",
+        "subject": "Better Home & Finance Holding Co",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "Better Home & Finance Holding Co의 SEC 공시서류에 마감 대차대조표 작성 기준에 관한 세부 계약 조항이 기재되었습니다.",
+        "why_it_matters": "기업 간 인수합병이나 계약 시 자산 및 부채 산정 방식을 정의하는 법적 문서로, 투자 관점의 실적 변화나 성장 신호와는 직접적인 관련이 없습니다.",
+        "what_to_watch": [
+          "실제 인수합병 완료 여부",
+          "이후 발표되는 분기 실적 보고서"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "대차대조표: 기업의 특정 시점 자산, 부채, 자본 상태를 보여주는 재무제표입니다."
+      },
+      "_reject_reason": "SEC EDGAR의 합병 계약서(EX-2.1) 내 마감 대차대조표 작성 기준 등에 관한 루틴한 법률 및 회계 문구로, 회사의 구체적인 실적 호조, 수주, 가이던스 상향 등 투자 조기 발굴 신호로 볼 수 없음."
     },
     "content_hash": "f934ddacc59b94edf399aba5e879110a6af8f12b91f3e3dacba32a295b32e24e",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-19T03:58:19.848121+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-24T01:29:28+00:00",
+    "reason": "SEC EDGAR의 합병 계약서(EX-2.1) 내 마감 대차대조표 작성 기준 등에 관한 루틴한 법률 및 회계 문구로, 회사의 구체적인 실적 호조, 수주, 가이던스 상향 등 투자 조기 발굴 신호로 볼 수 없음.",
+    "processed_day": "2026-12-24",
+    "processed_run": "51482674788-1"
   },
   "0001437749-26-040490": {
     "status": "accepted",
@@ -25580,7 +25702,7 @@
     "processed_run": "50933410503-1"
   },
   "0001877939-26-000108": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25591,15 +25713,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1877939/000187793926000108/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1877939/000187793926000108/exhibit991december212026.htm",
       "published_at": "2026-12-21",
-      "raw_text": "Castellum, Inc. (CTM) (CIK 0001877939) EX-99.1 2026-12-21. Forward-looking statements include, but are not limited to, statements regarding the Company’s expectations for revenue growth and new customer opportunities, including opportunities arising from the modification to the NAVAIR PMA-290 contract. EX-99.1 2 exhibit991december212026.htm EX-99.1 Document Exhibit 99.1 Castellum Subsidiary GTMR Awarded $10.6 Million U.S. Navy Task Order VIENNA, Va., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Castellum, Inc. (NYSE-American: CTM) (“Castellum,” “CTM,” or the “Company”), a cybersecurity, electronic warfare, and software services company focused on the federal government, today announced that its subsidiary, Global Technology and Management Resources, Inc. (GTMR), has been awarded a five-year cost-plus-fixed-fee task order with a ceiling value of approximately $10.6 million to provide mission systems and signals intelligence (SIGINT) to support the Persistent Maritime Unmanned Aircraft Systems Program Office (PMA-262). The task order was awarded under a Naval Air Warfare Center Aircraft Division (NAWCAD) Multiple Award Contract (MAC). Under the task order, GTMR will provide engineering and program support to help develop, test, install, and maintain systems that collect intelligence and support military communications throughout the life cycle of the program. The work also includes research and development and training to help the Navy keep these systems ready for operational use. Glen Ives, President and Chief Executive Officer of Castellum, said, “This award reflects the specialized technical expertise of our GTMR team and its ability to support critical Navy missions. It adds a new NAVAIR program office to our customer base and builds on the momentum of our Maritime Patrol and Reconnaissance Aircraft (MPRA) Program Office (PMA-290) Special Missions work, the largest prime contract in Castellum's history. Expanding across Naval Air Systems Command (NAVAIR) programs are central"
+      "raw_text": "Castellum, Inc. (CTM) (CIK 0001877939) EX-99.1 2026-12-21. Forward-looking statements include, but are not limited to, statements regarding the Company’s expectations for revenue growth and new customer opportunities, including opportunities arising from the modification to the NAVAIR PMA-290 contract. EX-99.1 2 exhibit991december212026.htm EX-99.1 Document Exhibit 99.1 Castellum Subsidiary GTMR Awarded $10.6 Million U.S. Navy Task Order VIENNA, Va., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Castellum, Inc. (NYSE-American: CTM) (“Castellum,” “CTM,” or the “Company”), a cybersecurity, electronic warfare, and software services company focused on the federal government, today announced that its subsidiary, Global Technology and Management Resources, Inc. (GTMR), has been awarded a five-year cost-plus-fixed-fee task order with a ceiling value of approximately $10.6 million to provide mission systems and signals intelligence (SIGINT) to support the Persistent Maritime Unmanned Aircraft Systems Program Office (PMA-262). The task order was awarded under a Naval Air Warfare Center Aircraft Division (NAWCAD) Multiple Award Contract (MAC). Under the task order, GTMR will provide engineering and program support to help develop, test, install, and maintain systems that collect intelligence and support military communications throughout the life cycle of the program. The work also includes research and development and training to help the Navy keep these systems ready for operational use. Glen Ives, President and Chief Executive Officer of Castellum, said, “This award reflects the specialized technical expertise of our GTMR team and its ability to support critical Navy missions. It adds a new NAVAIR program office to our customer base and builds on the momentum of our Maritime Patrol and Reconnaissance Aircraft (MPRA) Program Office (PMA-290) Special Missions work, the largest prime contract in Castellum's history. Expanding across Naval Air Systems Command (NAVAIR) programs are central",
+      "_model_response": {
+        "evidence_quote": "Castellum Subsidiary GTMR Awarded $10.6 Million U.S. Navy Task Order VIENNA, Va., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Castellum, Inc. (NYSE-American: CTM) (“Castellum,” “CTM,” or the “Company”), a cybersecurity, electronic warfare, and software services company focused on the federal government, today announced that its subsidiary, Global Technology and Management Resources, Inc. (GTMR), has been awarded a five-year cost-plus-fixed-fee task order with a ceiling value of approximately $10.6 million to provide mission systems and signals intelligence (SIGINT) to support the Persistent Maritime Unmanned Aircraft Systems Program Office (PMA-262).",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Castellum, Inc. (NYSE-American: CTM) (“Castellum,” “CTM,” or the “Company”), a cybersecurity, electronic warfare, and software services company focused on the federal government",
+          "earnings_leverage": "has been awarded a five-year cost-plus-fixed-fee task order with a ceiling value of approximately $10.6 million to provide mission systems and signals intelligence (SIGINT)",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "Expanding across Naval Air Systems Command (NAVAIR) programs are central"
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "방산/사이버보안 서비스",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "CTM",
+        "theme": "방산 및 사이버보안",
+        "signal_type": "수주/백로그",
+        "what_happened": "캐스텔럼(Castellum)의 자회사 GTMR이 미국 해군으로부터 약 1,060만 달러 규모의 5년 간 태스크 오더(수주)를 획득했다.",
+        "why_it_matters": "미국 연방정부와 해군을 상대로 한 지속적인 수주 확대를 통해 실적 성장의 가시성을 높이고 신규 프로그램 오피스로 고객 기반을 넓히고 있기 때문이다.",
+        "what_to_watch": [
+          "추가 해군 프로그램(NAVAIR) 수주 확대 여부",
+          "수주 잔고(Backlog) 증가 추세"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 1,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 4,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "태스크 오더(Task Order): 포괄적인 계약(MAC) 체결 후 구체적인 과업과 예산을 배정받아 진행하는 개별 주문 계약을 말합니다."
+      }
     },
     "content_hash": "cc6e5621bc6d3592c2b078fd2707c213638daaafcef03f6f851b9bf7833112cd",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-22T00:17:45.188763+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-24T01:29:34+00:00",
+    "signal_id": "SIG-1009",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-24",
+    "processed_run": "51482674788-1"
   },
   "0001628280-26-080656": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25610,12 +25773,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/projectcamden-equitypurcha.htm",
       "published_at": "2026-12-21",
-      "raw_text": "Trane Technologies plc (TT) (CIK 0001466258) EX-2.1 2026-12-21. “ Working Capital ” means, as of any time, (a) the sum of current assets of the Group Companies on a consolidated basis included in the “Working Capital” column of the Reference Balance Sheet, minus (b) the sum of current liabilities of the Group Companies on a consolidated basis included in the “Working Capital” column of the Reference Balance Sheet, together with the long-term warranty liabilities and long-term customer deposit liabilities included in such “Working Capital” column, in each case determined and calculated in accordance with the Accounting Principles. EX-2.1 2 projectcamden-equitypurcha.htm EX-2.1 Document Execution Version EQUITY PURCHASE AGREEMENT by and among AMSTED INDUSTRIES INCORPORATED, AMCONSTRUCT CORPORATION, BALTIMORE AIRCOIL COMPANY, INC., TRANE CAMDEN HOLDING COMPANY LLC, and TRANE TECHNOLOGIES PLC Dated as of December 19, 2026 TABLE OF CONTENTS Page 2. EQUITY PURCHASE AND SALE 22 2.1. Purchase and Sale 22 2.2. Closing 22 2.3. Closing Deliveries 22 3. CALCULATION OF THE CLOSING CONSIDERATION 24 3.1. Calculation of the Closing Consideration 24 3.2. Closing Consideration Adjustment 24 3.3. Withholding 27 4. REPRESENTATIONS AND WARRANTIES REGARDING THE SELLER PARENT AND THE SELLER 28 4.1. Organization 28 4.2. Power and Authority 28 4.3. Title to Equity Interests 28 4.4. Noncontravention 28 4.5. Litigation; Outstanding Orders 29 4.6. No Brokers 29 4.7. Disclaimer of Other Representations and Warranties 29 5. REPRESENTATIONS AND WARRANTIES REGARDING THE GROUP COMPANIES 30 5.1. Organization; Subsidiaries 30 5.2. Power and Authority 31 5.3. Authorization of Governmental Authorities 31 5.4. Noncontravention 31 5.5. Capitalization of the Company 32 5.6. Financial Matters 32 5.7. Absence of Undisclosed Liabilities 33 5.8. Absence of Certain Developments 33 5.9. Ownership of Tangible Assets 33 5.10. Real Property 33 5.11. Environmental Matters 35 5.12. Intellectual Property 36 5.13. Dat"
+      "raw_text": "Trane Technologies plc (TT) (CIK 0001466258) EX-2.1 2026-12-21. “ Working Capital ” means, as of any time, (a) the sum of current assets of the Group Companies on a consolidated basis included in the “Working Capital” column of the Reference Balance Sheet, minus (b) the sum of current liabilities of the Group Companies on a consolidated basis included in the “Working Capital” column of the Reference Balance Sheet, together with the long-term warranty liabilities and long-term customer deposit liabilities included in such “Working Capital” column, in each case determined and calculated in accordance with the Accounting Principles. EX-2.1 2 projectcamden-equitypurcha.htm EX-2.1 Document Execution Version EQUITY PURCHASE AGREEMENT by and among AMSTED INDUSTRIES INCORPORATED, AMCONSTRUCT CORPORATION, BALTIMORE AIRCOIL COMPANY, INC., TRANE CAMDEN HOLDING COMPANY LLC, and TRANE TECHNOLOGIES PLC Dated as of December 19, 2026 TABLE OF CONTENTS Page 2. EQUITY PURCHASE AND SALE 22 2.1. Purchase and Sale 22 2.2. Closing 22 2.3. Closing Deliveries 22 3. CALCULATION OF THE CLOSING CONSIDERATION 24 3.1. Calculation of the Closing Consideration 24 3.2. Closing Consideration Adjustment 24 3.3. Withholding 27 4. REPRESENTATIONS AND WARRANTIES REGARDING THE SELLER PARENT AND THE SELLER 28 4.1. Organization 28 4.2. Power and Authority 28 4.3. Title to Equity Interests 28 4.4. Noncontravention 28 4.5. Litigation; Outstanding Orders 29 4.6. No Brokers 29 4.7. Disclaimer of Other Representations and Warranties 29 5. REPRESENTATIONS AND WARRANTIES REGARDING THE GROUP COMPANIES 30 5.1. Organization; Subsidiaries 30 5.2. Power and Authority 31 5.3. Authorization of Governmental Authorities 31 5.4. Noncontravention 31 5.5. Capitalization of the Company 32 5.6. Financial Matters 32 5.7. Absence of Undisclosed Liabilities 33 5.8. Absence of Certain Developments 33 5.9. Ownership of Tangible Assets 33 5.10. Real Property 33 5.11. Environmental Matters 35 5.12. Intellectual Property 36 5.13. Dat",
+      "_model_response": {
+        "evidence_quote": "Trane Technologies plc (TT) (CIK 0001466258) EX-2.1 2026-12-21. EQUITY PURCHASE AGREEMENT by and among AMSTED INDUSTRIES INCORPORATED, AMCONSTRUCT CORPORATION, BALTIMORE AIRCOIL COMPANY, INC., TRANE CAMDEN HOLDING COMPANY LLC, and TRANE TECHNOLOGIES PLC Dated as of December 19, 2026",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "SEC EDGAR 8-K 등의 단순 법률 계약 문서(Equity Purchase Agreement 엑스지비트)로 구체적인 조기 투자 발굴 지표나 실적/수주 변화 데이터가 없는 루틴 공시 메타데이터에 해당합니다.",
+        "subject": "Trane Technologies plc",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "트레인 테크놀로지스가 지분 인수 계약(Equity Purchase Agreement) 관련 엑스비트 공시를 제출했습니다.",
+        "why_it_matters": "단순 계약 체결 문서의 공개로, 구체적인 실적 변동이나 수주 증가의 직접적인 근거를 제공하지 않아 즉각적인 투자 판단 신호로는 활용하기 어렵습니다.",
+        "what_to_watch": [
+          "인수 건과 관련된 본 공시 및 후속 실적 반영 여부",
+          "사업부 재편에 따른 가이던스 변화"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "지분 인수 계약(Equity Purchase Agreement): 한 기업이 다른 기업의 지분을 매입하기 위해 체결하는 법적 계약 문서입니다."
+      },
+      "_reject_reason": "SEC EDGAR 8-K 등의 단순 법률 계약 문서(Equity Purchase Agreement 엑스지비트)로 구체적인 조기 투자 발굴 지표나 실적/수주 변화 데이터가 없는 루틴 공시 메타데이터에 해당합니다."
     },
     "content_hash": "856e26ff8c0f61e0308a9f80baa64255f173530eb813250637bfc577352b9ddc",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-22T00:17:45.188763+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-24T01:29:44+00:00",
+    "reason": "SEC EDGAR 8-K 등의 단순 법률 계약 문서(Equity Purchase Agreement 엑스지비트)로 구체적인 조기 투자 발굴 지표나 실적/수주 변화 데이터가 없는 루틴 공시 메타데이터에 해당합니다.",
+    "processed_day": "2026-12-24",
+    "processed_run": "51482674788-1"
   },
   "0001193125-26-505231": {
     "status": "deferred",
@@ -25673,5 +25877,62 @@
     "prompt_version": "research-v2-20260906",
     "attempts": 0,
     "updated_at": "2026-12-23T06:13:17.102230+00:00"
+  },
+  "0001213900-26-132452": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001213900-26-132452",
+      "entity_id": "CIK:0001854368",
+      "source_role": "candidate",
+      "title": "Digi Power X Inc. (DGXX) (CIK 0001854368) EX-99.1 2026-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea031607401ex99-1.htm",
+      "published_at": "2026-12-23",
+      "raw_text": "Digi Power X Inc. (DGXX) (CIK 0001854368) EX-99.1 2026-12-23. Nasdaq: DGXX | Cboe Canada: DGX A Fully Integrated AI Infrastructure Company Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform 1.6 MW IT load deployment, targeted to commence in June 2027; $45 million in customer deposits expected to fund more than 50% of GPU acquisition costs MIAMI, FL – December 18, 2026 – Digi Power X Inc. Contract Highlights ● $171.6 million total contract value over a five-year term, an average of approximately $34.3 million per year ● 1.6 MW of IT load, representing approximately $107.2 million of contract value per megawatt of IT capacity ● NVIDIA Vera Rubin NVL72 systems built on NVIDIA's reference architecture ● $45 million in customer deposits, expected to fund more than 50% of the GPU acquisition cost ● Deployed on USDC's ARMS VR modular system on existing Company power ● Commencement of services targeted for June 2027 Built for the Inference Era Digi Power X's AI compute business is built for the shift from training models to running them in production. The customer deposit structure reduces Digi Power X's upfront capital requirement and ties new investment directly to contracted demand. Forward-looking statements in this press release include, without limitation, statements regarding: the expected timing of the commencement of services and revenue under the agreement; the expected use of the customer deposits to fund GPU acquisition costs; changes to or modification of the agreement in the future; future capital needs and uncertainty regarding the Company’s ability to raise additional capital; costs associated with the development, manufacturing and deployment of AI infrastructure; the Company’s ability to pursue additional customer contracts and generate recurring revenue; the planned expansion of the Company’s AI infrastructure, including the conversion of its existing infrastructure assets and the use of USDC’s ARMS VR "
+    },
+    "content_hash": "e1188146605295bfe0d24ad85e8789f86adee8ca56edacd11cfec08685a59d97",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-24T01:29:07.465000+00:00"
+  },
+  "0001213900-26-132529": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001213900-26-132529",
+      "entity_id": "CIK:0001218683",
+      "source_role": "candidate",
+      "title": "Big Digital Energy, Inc. (BGDE) (CIK 0001218683) EX-10.2 2026-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026132529/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026132529/ea031627801ex10-2.htm",
+      "published_at": "2026-12-23",
+      "raw_text": "Big Digital Energy, Inc. (BGDE) (CIK 0001218683) EX-10.2 2026-12-23. EX-10.2 2 ea031627801ex10-2.htm FIRST AMENDMENT TO JOINT MINING AGREEMENT, DATED DECEMBER 22, 2026 Exhibit 10.2 FIRST AMENDMENT TO JOINT MINING AGREEMENT This First Amendment to Joint Mining Agreement (this “ Amendment ”) is entered into as of December 22, 2026 (the “ Effective Date ”), by and between Six Thirty AI, LLC (fka Big Digital Energy, LLC) (“ Customer ”) and Big Digital Energy, Inc. (“ BGDE ”). RECITALS WHEREAS, the parties entered into that certain Joint Mining Agreement dated April 27, 2026 (the “ Agreement ”); and WHEREAS, the parties desire to (i) include certain proceeds derived from the liquidation or settlement of power hedges associated with the operation of the Hosted Miners within the profit-sharing framework of the Agreement, (ii) include maintenance costs in the calculation of gross profits to be shared between the Customer and BGDE, (iii) clarify ownership of the Hosted Miners and confirm that no transfer of ownership occurs under the Agreement, and (iv) provide flexibility regarding the timing of equity issuances while preserving the existing calculation methodology. NOW, THEREFORE, the parties agree as follows. 1. New Definitions The following definitions are added to the Agreement: 1.13 Hedge means any financial arrangement, derivative instrument, fixed-price contract, or other risk management mechanism entered into by BGDE or its affiliates in connection with electricity pricing, power costs, or mining-related revenue exposure associated with the Data Center or the Hosted Miners. 1.14 Hedge Liquidation Revenue means the net cash proceeds actually received by BGDE from the settlement, unwinding, termination, liquidation, or monetization of any power hedge, fixed-price energy arrangement, financial derivative, or similar risk-management instrument entered into by BGDE in connection with the electricity requirements of the Hosted Miners operated pursuant to this Agreement, i"
+    },
+    "content_hash": "085be7347ed49c970c66d980efe3c637a18be750146bf4785b9a4a4502b52ad6",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-24T01:29:07.465000+00:00"
+  },
+  "0001084765-26-000087": {
+    "status": "deferred",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001084765-26-000087",
+      "entity_id": "CIK:0001084765",
+      "source_role": "candidate",
+      "title": "RESOURCES CONNECTION, INC. (RGP) (CIK 0001084765) EX-10.1 2026-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/countsy-purchaseagreemente.htm",
+      "published_at": "2026-12-23",
+      "raw_text": "RESOURCES CONNECTION, INC. (RGP) (CIK 0001084765) EX-10.1 2026-12-23. Tax Law) executed prior to the Closing, (ii) any installment sale or open transaction effected prior to the Closing, (iii) any change in method of accounting (including adjustments pursuant to Section 481 of the Code) for a Pre-Closing Tax Period made prior to the Closing, or (iv) any deferred revenue, advance payment, customer deposit, or prepaid amount accrued or received on or prior to the Closing Date. EX-10.1 2 countsy-purchaseagreemente.htm EX-10.1 Document Execution Version MEMBERSHIP INTEREST PURCHASE AGREEMENT by and between RESOURCES CONNECTION, INC. and VENNING ADVISORS GROUP, LLC Dated as of December 23, 2026 MEMBERSHIP INTEREST PURCHASE AGREEMENT This MEMBERSHIP INTEREST PURCHASE AGREEMENT (this “ Agreement ”), dated as of December 23, 2026, is made and entered into by and between (a) Resources Connection, Inc., a Delaware corporation (“ Seller ”), and (b) Venning Advisors Group, LLC, a Delaware limited liability company (“ Buyer ”). Buyer and Seller are sometimes referred to herein, individually, as a “ Party ” and, collectively, as the “ Parties ”. RECITALS WHEREAS, Seller currently operates the Business (as defined herein), and following the consummation of the Restructuring (as defined herein), Countsy LLC, a Delaware limited liability company (the “ Company ”), shall operate the Business; WHEREAS, Seller owns one hundred percent (100%) of the issued and outstanding Equity Securities of the Company (the “ Membership Interests ”); WHEREAS, upon the terms and subject to the conditions of this Agreement, Buyer desires to purchase and acquire from Seller, and Seller desires to sell to Buyer, all of the Membership Interests; and WHEREAS, the sale and purchase of the Membership Interests, along with the related transactions, including the Restructuring, and the Ancillary Agreements (as defined herein), are referred to as the “ Transactions ”. NOW THEREFORE, in consideration of the premi"
+    },
+    "content_hash": "7ca0ee3c7430355fb255ae1f94f4652041021d76e0b02d6b351464c7fd5dca9a",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 0,
+    "updated_at": "2026-12-24T01:29:07.465000+00:00"
   }
 }

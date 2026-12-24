@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-7AFCCBA70E6784F0",
+  "candidate_id": "CAN-029DB18061B03227",
+  "candidate_version": "CV-02544982420CD106",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:NMM",
+    "ticker": "NMM",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-24T01:37:24+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261224T012948Z_51482674788-1.json.gz",
+    "sha256": "a095aa83f9c25c80121fd0c9da27e32566b16b2f35e44332516527b43aa59af4",
+    "run_id": "51482674788-1",
+    "finished_at": "2026-12-24T01:43:39+00:00"
+  },
+  "eps": {
+    "eps_now": 21.81333,
+    "eps_30d": 21.48333,
+    "eps_90d": 18.78,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 3,
+    "up30": 1,
+    "down30": 0,
+    "pct_90": 16.2,
+    "steady": false,
+    "turnaround": false,
+    "yield_change_90_pp": 3.234,
+    "yield_change_30_pp": 0.352
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-25",
+    "price_start_date": "2026-09-25",
+    "price_end_expected": "2026-12-23",
+    "price_end_date": "2026-12-22",
+    "close_start": 91.51000213623047,
+    "close_end": 93.11000061035156,
+    "price_pct_90": 1.7,
+    "adj_return_pct_90": 1.8,
+    "pe_change_pct": -12.4
+  },
+  "display_rank": 26,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 17
+    }
+  ],
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 2697245952,
+  "context_id": "CTX-A64BE7BD142547E1",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-17T06:19:31+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:NMM",
+  "approval_version": null,
+  "rendered_at": "2026-12-24T01:43:54+00:00"
+}

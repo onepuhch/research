@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-BCF268FB410BB264",
+  "candidate_id": "CAN-6791FD80ACF947E8",
+  "candidate_version": "CV-8CF75B9452F56DAF",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:ASPN",
+    "ticker": "ASPN",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-24T01:42:09+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261224T012948Z_51482674788-1.json.gz",
+    "sha256": "a095aa83f9c25c80121fd0c9da27e32566b16b2f35e44332516527b43aa59af4",
+    "run_id": "51482674788-1",
+    "finished_at": "2026-12-24T01:43:39+00:00"
+  },
+  "eps": {
+    "eps_now": 0.016,
+    "eps_30d": -0.155,
+    "eps_90d": -0.17767,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 4,
+    "up30": 1,
+    "down30": 0,
+    "pct_90": null,
+    "steady": true,
+    "turnaround": true,
+    "yield_change_90_pp": 4.183,
+    "yield_change_30_pp": 3.693
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-25",
+    "price_start_date": "2026-09-25",
+    "price_end_expected": "2026-12-23",
+    "price_end_date": "2026-12-22",
+    "close_start": 5.21999979019165,
+    "close_end": 4.539999961853027,
+    "price_pct_90": -13.0,
+    "adj_return_pct_90": -13.0,
+    "pe_change_pct": null
+  },
+  "display_rank": 21,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 14
+    }
+  ],
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 435814688,
+  "context_id": "CTX-6139A8D10236CDFA",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-18T05:49:49+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:ASPN",
+  "approval_version": null,
+  "rendered_at": "2026-12-24T01:43:54+00:00"
+}
