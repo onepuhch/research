@@ -4415,12 +4415,20 @@
       "observation_id": null,
       "signal_id": "SIG-1010",
       "day": "2026-12-25",
-      "status": "reserved",
-      "attempts": [],
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "2026-12-25T06:38:03+00:00",
+          "status": "sent",
+          "message_id": 310,
+          "error": null
+        }
+      ],
       "reserved_by": "51738907221-1",
       "reserved_at": "2026-12-25T06:37:59+00:00",
       "payload_text": "📡 새 발굴 신호 · 2026-12-25\n\n<b>🅱️ QNME · 8/12점</b>\nSIG-1010 · 검토 우선순위 B · 양자컴퓨팅 및 AI 인프라\n근거: contracted · 변화 방향: positive\n\n· 무슨 일: Quanome 테크놀로지스는 1,350만 달러 규모의 고객 선수금을 수령하고 64대의 GPU 서버 구매 계약 및 5년 엔터프라이즈 수주를 확보했다고 공시했습니다.\n· 왜 중요: 대규모 선수금 수령과 멀티 년 단위 계약은 실제 고객 수요가 확보되었음을 보여주어 향후 매출 성장의 가시성을 높여줍니다.\n· 볼 것: [&#x27;GPU 서버 구축 및 배치 진행 상황&#x27;, &#x27;추가 엔터프라이즈 고객 확보 여부&#x27;]\n· 용어: 선수금(Prepayment): 상품이나 서비스를 제공하기 전에 미리 받는 돈으로, 향후 매출 발생의 확실성을 보여주는 지표입니다.\n출처: <a href=\"https://www.sec.gov/Archives/edgar/data/1996192/000121390026131651/ea031463801ex99-1.htm\">SEC EDGAR</a> (2026-12-22)\n\n추적 <code>/track SIG-1010</code>",
-      "payload_sha256": "7c5cabce868d15b62498339c84f07220e637b84ac4a2c1254bf96ab933f1f72b"
+      "payload_sha256": "7c5cabce868d15b62498339c84f07220e637b84ac4a2c1254bf96ab933f1f72b",
+      "message_id": 310
     }
   },
   "bootstrap": {
