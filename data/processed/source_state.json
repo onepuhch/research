@@ -25325,7 +25325,7 @@
     "processed_run": "51263492511-1"
   },
   "0001493152-26-057244": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25336,12 +25336,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/form8-k.htm",
       "published_at": "2026-12-17",
-      "raw_text": "Soluna Holdings, Inc (SLNH, SLNHP) (CIK 0000064463) 8-K 2026-12-17. false 0000064463 0000064463 2026-12-11 2026-12-11 0000064463 SLNH:CommonStockParValue0.001PerShareMember 2026-12-11 2026-12-11 0000064463 SLNH:Sec9.0SeriesCumulativePerpetualPreferredStockParValue0.001PerShareMember 2026-12-11 2026-12-11 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 11, 2026 SOLUNA HOLDINGS, INC. (Exact name of Registrant as Specified in Its Charter) Nevada 001-40261 14-1462255 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 325 Washington Avenue Extension Albany , New York (Address of Principal Executive Offices) 12205 (Zip Code) Registrant’s Telephone Number, Including Area Code: (516) 216-9257 N/A (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.001 per share SLNH The Nasdaq Stock Market LLC 9.0% Series A Cumulative Perpetual Preferred Stock, par value $0.001 per share SLNHP The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth com"
+      "raw_text": "Soluna Holdings, Inc (SLNH, SLNHP) (CIK 0000064463) 8-K 2026-12-17. false 0000064463 0000064463 2026-12-11 2026-12-11 0000064463 SLNH:CommonStockParValue0.001PerShareMember 2026-12-11 2026-12-11 0000064463 SLNH:Sec9.0SeriesCumulativePerpetualPreferredStockParValue0.001PerShareMember 2026-12-11 2026-12-11 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 11, 2026 SOLUNA HOLDINGS, INC. (Exact name of Registrant as Specified in Its Charter) Nevada 001-40261 14-1462255 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 325 Washington Avenue Extension Albany , New York (Address of Principal Executive Offices) 12205 (Zip Code) Registrant’s Telephone Number, Including Area Code: (516) 216-9257 N/A (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.001 per share SLNH The Nasdaq Stock Market LLC 9.0% Series A Cumulative Perpetual Preferred Stock, par value $0.001 per share SLNHP The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth com",
+      "_model_response": {
+        "evidence_quote": "Soluna Holdings, Inc (SLNH, SLNHP) (CIK 0000064463) 8-K 2026-12-17. false 0000064463 0000064463 2026-12-11 2026-12-11 0000064463 SLNH:CommonStockParValue0.001PerShareMember 2026-12-11 2026-12-11 0000064463 SLNH:Sec9.0SeriesCumulativePerpetualPreferredStockParValue0.001PerShareMember 2026-12-11 2026-12-11 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "단순 루틴 8-K 공시 메타데이터로 실적 성장, 수주, 가이던스 상향 등 구체적인 조기 투자 발굴 지표가 포함되어 있지 않습니다.",
+        "subject": "미분류",
+        "theme": "미분류",
+        "signal_type": "기타",
+        "what_happened": "Soluna Holdings가 미국 증권거래소(SEC)에 8-K 양식의 정기 보고서를 제출했습니다.",
+        "why_it_matters": "단순 공시 서류 접수이므로 기업의 펀더멘털 변화나 투자 관점의 구체적인 유의미한 신호로 보기 어렵습니다.",
+        "what_to_watch": [
+          "추가적인 재무 실적 발표",
+          "신규 수주 및 계약 공시"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "8-K: 미국 상장기업이 주가에 중대한 영향을 미치는 주요 사건이 발생했을 때 SEC에 제출하는 임시 보고서입니다."
+      },
+      "_reject_reason": "단순 루틴 8-K 공시 메타데이터로 실적 성장, 수주, 가이던스 상향 등 구체적인 조기 투자 발굴 지표가 포함되어 있지 않습니다."
     },
     "content_hash": "ab30c289b91930973b8f40cd67bebde5b75ba24b56a94808db90fa52ca372512",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-18T05:35:11.621937+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-25T06:23:23+00:00",
+    "reason": "단순 루틴 8-K 공시 메타데이터로 실적 성장, 수주, 가이던스 상향 등 구체적인 조기 투자 발굴 지표가 포함되어 있지 않습니다.",
+    "processed_day": "2026-12-25",
+    "processed_run": "51738907221-1"
   },
   "0001104659-26-138117": {
     "status": "rejected",
@@ -25822,7 +25863,7 @@
     "processed_run": "51482674788-1"
   },
   "0001193125-26-505231": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25833,15 +25874,56 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1853962/000119312526505231/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1853962/000119312526505231/d78114dex991.htm",
       "published_at": "2026-12-21",
-      "raw_text": "i-80 Gold Corp. (IAUX, IAUX-WT) (CIK 0001853962) EX-99.1 2026-12-21. EX-99.1 10 d78114dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 SEC Technical Report Summary Prefeasibility Study Cove Underground Project Nevada Effective Date: September 26, 2026 Report Date: December 17, 2026 Report Prepared for i-80 Gold Corp 150 York Street, Suite 1802 Toronto, ON M5H 3S5 Report Prepared by SRK Consulting (U.S.), Inc. 999 Seventeenth Street, Suite 400 Denver, CO 80202 SRK Project Number: USPR002301 December 17, 2026 SRK Consulting (U.S.), Inc. SEC Technical Report Summary – Cove Underground Project Page ii Table of Contents 1 Executive Summary 1 1.1 Property Description (Including Mineral Rights) and Ownership 1 1.2 Geology and Mineralization 2 1.3 Status of Exploration, Development and Operations 3 1.4 Mineral Resource and Mineral Reserve Estimates 4 1.4.1 Mineral Resource 4 1.4.2 Mineral Reserve 7 1.5 Permitting Requirements 10 1.6 Conclusions and Recommendations 13 1.6.1 Mineral Resource 13 1.6.2 Mineral Reserve 15 1.6.3 Permitting Requirements 15 2 Introduction 17 2.1 Registrant for Whom the Technical Report Summary was Prepared 17 2.2 Terms of Reference and Purpose of the Report 17 2.3 Specific Areas of Responsibility 17 2.4 Sources of Information 18 2.5 Report Version Update 18 3 Property Description 19 3.1 Property Area and Location 19 3.2 Mineral Tenure 20 3.2.1 Type of Mineral Tenure 22 3.2.2 Nature and Extent of Mineral Tenure Interest 23 3.3 Royalties, Agreements and Encumbrances 24 3.3.1 Summa (Maverix) 2% NSR 26 3.3.2 Newmont (Maverix) 1.5% NSR 26 3.3.3 Chiara – 2% NSR 26 3.3.4 Franco Nevada 1.5% to 3% NSR 27 3.3.5 Production Contingent Payment (Victoria – Franco Nevada) 27 3.4 Environmental Liabilities and Permitting 27 3.4.1 Environmental Liabilities 27 3.4.2 Required Permits and Status 28 3.5 Other Significant Factors and Risks 28 4 Accessibility, Climate, Local Resources, Infrastructure and Physiography 29 4.1 Topography, Elevation and Vegetation 29 December 17, 2026"
+      "raw_text": "i-80 Gold Corp. (IAUX, IAUX-WT) (CIK 0001853962) EX-99.1 2026-12-21. EX-99.1 10 d78114dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 SEC Technical Report Summary Prefeasibility Study Cove Underground Project Nevada Effective Date: September 26, 2026 Report Date: December 17, 2026 Report Prepared for i-80 Gold Corp 150 York Street, Suite 1802 Toronto, ON M5H 3S5 Report Prepared by SRK Consulting (U.S.), Inc. 999 Seventeenth Street, Suite 400 Denver, CO 80202 SRK Project Number: USPR002301 December 17, 2026 SRK Consulting (U.S.), Inc. SEC Technical Report Summary – Cove Underground Project Page ii Table of Contents 1 Executive Summary 1 1.1 Property Description (Including Mineral Rights) and Ownership 1 1.2 Geology and Mineralization 2 1.3 Status of Exploration, Development and Operations 3 1.4 Mineral Resource and Mineral Reserve Estimates 4 1.4.1 Mineral Resource 4 1.4.2 Mineral Reserve 7 1.5 Permitting Requirements 10 1.6 Conclusions and Recommendations 13 1.6.1 Mineral Resource 13 1.6.2 Mineral Reserve 15 1.6.3 Permitting Requirements 15 2 Introduction 17 2.1 Registrant for Whom the Technical Report Summary was Prepared 17 2.2 Terms of Reference and Purpose of the Report 17 2.3 Specific Areas of Responsibility 17 2.4 Sources of Information 18 2.5 Report Version Update 18 3 Property Description 19 3.1 Property Area and Location 19 3.2 Mineral Tenure 20 3.2.1 Type of Mineral Tenure 22 3.2.2 Nature and Extent of Mineral Tenure Interest 23 3.3 Royalties, Agreements and Encumbrances 24 3.3.1 Summa (Maverix) 2% NSR 26 3.3.2 Newmont (Maverix) 1.5% NSR 26 3.3.3 Chiara – 2% NSR 26 3.3.4 Franco Nevada 1.5% to 3% NSR 27 3.3.5 Production Contingent Payment (Victoria – Franco Nevada) 27 3.4 Environmental Liabilities and Permitting 27 3.4.1 Environmental Liabilities 27 3.4.2 Required Permits and Status 28 3.5 Other Significant Factors and Risks 28 4 Accessibility, Climate, Local Resources, Infrastructure and Physiography 29 4.1 Topography, Elevation and Vegetation 29 December 17, 2026",
+      "_model_response": {
+        "evidence_quote": "i-80 Gold Corp. (IAUX, IAUX-WT) (CIK 0001853962) EX-99.1 2026-12-21. EX-99.1 10 d78114dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 SEC Technical Report Summary Prefeasibility Study Cove Underground Project Nevada Effective Date: September 26, 2026 Report Date: December 17, 2026 Report Prepared for i-80 Gold Corp",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "planned",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "SEC 규정에 따른 정기적 기술 보고서(Prefeasibility Study) 요약 제출 공시로, 구체적인 가이던스 상향, 수주 변화, 실적 리비전 등 조기 투자 발굴을 위한 핵심 지표나 신호가 부족함.",
+        "subject": "i-80 Gold Corp.",
+        "theme": "광업",
+        "signal_type": "공시(8-K)",
+        "what_happened": "i-80 Gold Corp가 Cove 지하 프로젝트에 대한 예비 타당성 조사(Prefeasibility Study) 기술 보고서 요약을 SEC에 제출했습니다.",
+        "why_it_matters": "광산 개발 프로젝트의 타당성 조사는 장기적인 자산 가치를 평가하는 데 참고되나, 당장의 매출이나 이익 증가를 증명하는 구체적인 수주나 실적 신호는 아닙니다.",
+        "what_to_watch": [
+          "추가적인 자금 조달 계획",
+          "실제 채굴 허가 획득 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "예비 타당성 조사(Prefeasibility Study): 광산 개발 프로젝트의 경제성과 기술적 타당성을 예비적으로 평가하는 조사 보고서입니다."
+      },
+      "_reject_reason": "SEC 규정에 따른 정기적 기술 보고서(Prefeasibility Study) 요약 제출 공시로, 구체적인 가이던스 상향, 수주 변화, 실적 리비전 등 조기 투자 발굴을 위한 핵심 지표나 신호가 부족함."
     },
     "content_hash": "bcddb21fcf4d43b5b863b589599aaa1a68330b68e5e6612b57a9d4263b424f65",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-22T00:17:45.188763+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-25T06:23:30+00:00",
+    "reason": "SEC 규정에 따른 정기적 기술 보고서(Prefeasibility Study) 요약 제출 공시로, 구체적인 가이던스 상향, 수주 변화, 실적 리비전 등 조기 투자 발굴을 위한 핵심 지표나 신호가 부족함.",
+    "processed_day": "2026-12-25",
+    "processed_run": "51738907221-1"
   },
   "0001213900-26-131651": {
-    "status": "deferred",
+    "status": "accepted",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25852,12 +25934,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026131651/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026131651/ea031463801ex99-1.htm",
       "published_at": "2026-12-22",
-      "raw_text": "Quanome Technologies, Inc. (QNME) (CIK 0001996192) EX-99.1 2026-12-22. The US$13.5 million customer prepayment announced in October supports procurement and deployment. Near Term Milestones Our progress to date provides concrete evidence: agreements to purchase 64 GPU servers, an initial five-year enterprise order and receipt of the first US$13.5 million customer prepayment. EX-99.1 2 ea031463801ex99-1.htm PRESS RELEASE, ISSUED ON DECEMBER 22, 2026 Exhibit 99.1 Quanome Issues Open Letter to Shareholders Company Outlines Strategic Value Plan, Near Term Business Catalysts to Unlock Value. NEW YORK, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Quanome Technologies, Inc. (Nasdaq: QNME) recently reported results for the fiscal first quarter ended September 30, 2026, and today issued an open letter to shareholders outlining its strategy and expected near-term milestones . The Business Opportunity Today, quantum computing coupled with rapidly maturing artificial intelligence resources has the potential to accelerate and improve very complex mathematical models. Advances in artificial intelligence and quantum computing are creating opportunities to address increasingly complex computational problems across a range of industries. This technology can positively affect a wide range of industries, including life sciences, materials science, chemicals, batteries, finance and risk management. The opportunity is clear: many emerging businesses in life sciences, fintech, materials science and sustainability lack the financial resources to access the computing infrastructure needed to run complex models. At Quanome, we intend to enable broader access to transformative technology, increasing affordability and accessibility on an access-as-a-service model. We are forging anchor relationships that support the core infrastructure investments required to successfully operate within a computing environment. Our objective is to drive positive, sustainable returns for investors by building out AI infe"
+      "raw_text": "Quanome Technologies, Inc. (QNME) (CIK 0001996192) EX-99.1 2026-12-22. The US$13.5 million customer prepayment announced in October supports procurement and deployment. Near Term Milestones Our progress to date provides concrete evidence: agreements to purchase 64 GPU servers, an initial five-year enterprise order and receipt of the first US$13.5 million customer prepayment. EX-99.1 2 ea031463801ex99-1.htm PRESS RELEASE, ISSUED ON DECEMBER 22, 2026 Exhibit 99.1 Quanome Issues Open Letter to Shareholders Company Outlines Strategic Value Plan, Near Term Business Catalysts to Unlock Value. NEW YORK, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Quanome Technologies, Inc. (Nasdaq: QNME) recently reported results for the fiscal first quarter ended September 30, 2026, and today issued an open letter to shareholders outlining its strategy and expected near-term milestones . The Business Opportunity Today, quantum computing coupled with rapidly maturing artificial intelligence resources has the potential to accelerate and improve very complex mathematical models. Advances in artificial intelligence and quantum computing are creating opportunities to address increasingly complex computational problems across a range of industries. This technology can positively affect a wide range of industries, including life sciences, materials science, chemicals, batteries, finance and risk management. The opportunity is clear: many emerging businesses in life sciences, fintech, materials science and sustainability lack the financial resources to access the computing infrastructure needed to run complex models. At Quanome, we intend to enable broader access to transformative technology, increasing affordability and accessibility on an access-as-a-service model. We are forging anchor relationships that support the core infrastructure investments required to successfully operate within a computing environment. Our objective is to drive positive, sustainable returns for investors by building out AI infe",
+      "_model_response": {
+        "evidence_quote": "The US$13.5 million customer prepayment announced in October supports procurement and deployment. Near Term Milestones Our progress to date provides concrete evidence: agreements to purchase 64 GPU servers, an initial five-year enterprise order and receipt of the first US$13.5 million customer prepayment.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Quanome Technologies, Inc. (Nasdaq: QNME) recently reported results for the fiscal first quarter ended September 30, 2026",
+          "earnings_leverage": "The US$13.5 million customer prepayment announced in October supports procurement and deployment.",
+          "supply_demand_tightness": "agreements to purchase 64 GPU servers, an initial five-year enterprise order",
+          "structural_ai_demand": "Today, quantum computing coupled with rapidly maturing artificial intelligence resources has the potential to accelerate and improve very complex mathematical models.",
+          "revision_momentum": "",
+          "catalyst_visibility": "Near Term Milestones Our progress to date provides concrete evidence: agreements to purchase 64 GPU servers, an initial five-year enterprise order and receipt of the first US$13.5 million customer prepayment."
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "GPU 서버 및 인프라",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "QNME",
+        "theme": "양자컴퓨팅 및 AI 인프라",
+        "signal_type": "수주/백로그",
+        "what_happened": "Quanome 테크놀로지스는 1,350만 달러 규모의 고객 선수금을 수령하고 64대의 GPU 서버 구매 계약 및 5년 엔터프라이즈 수주를 확보했다고 공시했습니다.",
+        "why_it_matters": "대규모 선수금 수령과 멀티 년 단위 계약은 실제 고객 수요가 확보되었음을 보여주어 향후 매출 성장의 가시성을 높여줍니다.",
+        "what_to_watch": [
+          "GPU 서버 구축 및 배치 진행 상황",
+          "추가 엔터프라이즈 고객 확보 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 9,
+        "tier": "A",
+        "stage": "초기",
+        "glossary": "선수금(Prepayment): 상품이나 서비스를 제공하기 전에 미리 받는 돈으로, 향후 매출 발생의 확실성을 보여주는 지표입니다."
+      }
     },
     "content_hash": "efdf57c1e6b4c9bea87a320f2d94800d93f5fce6831d6acbf007ba8de4f284a3",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-23T06:13:17.102230+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-25T06:23:05+00:00",
+    "signal_id": "SIG-1010",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-25",
+    "processed_run": "51738907221-1"
   },
   "0001493152-26-057889": {
     "status": "deferred",
@@ -25879,7 +26002,7 @@
     "updated_at": "2026-12-23T06:13:17.102230+00:00"
   },
   "0001213900-26-132452": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25890,12 +26013,51 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea031607401ex99-1.htm",
       "published_at": "2026-12-23",
-      "raw_text": "Digi Power X Inc. (DGXX) (CIK 0001854368) EX-99.1 2026-12-23. Nasdaq: DGXX | Cboe Canada: DGX A Fully Integrated AI Infrastructure Company Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform 1.6 MW IT load deployment, targeted to commence in June 2027; $45 million in customer deposits expected to fund more than 50% of GPU acquisition costs MIAMI, FL – December 18, 2026 – Digi Power X Inc. Contract Highlights ● $171.6 million total contract value over a five-year term, an average of approximately $34.3 million per year ● 1.6 MW of IT load, representing approximately $107.2 million of contract value per megawatt of IT capacity ● NVIDIA Vera Rubin NVL72 systems built on NVIDIA's reference architecture ● $45 million in customer deposits, expected to fund more than 50% of the GPU acquisition cost ● Deployed on USDC's ARMS VR modular system on existing Company power ● Commencement of services targeted for June 2027 Built for the Inference Era Digi Power X's AI compute business is built for the shift from training models to running them in production. The customer deposit structure reduces Digi Power X's upfront capital requirement and ties new investment directly to contracted demand. Forward-looking statements in this press release include, without limitation, statements regarding: the expected timing of the commencement of services and revenue under the agreement; the expected use of the customer deposits to fund GPU acquisition costs; changes to or modification of the agreement in the future; future capital needs and uncertainty regarding the Company’s ability to raise additional capital; costs associated with the development, manufacturing and deployment of AI infrastructure; the Company’s ability to pursue additional customer contracts and generate recurring revenue; the planned expansion of the Company’s AI infrastructure, including the conversion of its existing infrastructure assets and the use of USDC’s ARMS VR "
+      "raw_text": "Digi Power X Inc. (DGXX) (CIK 0001854368) EX-99.1 2026-12-23. Nasdaq: DGXX | Cboe Canada: DGX A Fully Integrated AI Infrastructure Company Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform 1.6 MW IT load deployment, targeted to commence in June 2027; $45 million in customer deposits expected to fund more than 50% of GPU acquisition costs MIAMI, FL – December 18, 2026 – Digi Power X Inc. Contract Highlights ● $171.6 million total contract value over a five-year term, an average of approximately $34.3 million per year ● 1.6 MW of IT load, representing approximately $107.2 million of contract value per megawatt of IT capacity ● NVIDIA Vera Rubin NVL72 systems built on NVIDIA's reference architecture ● $45 million in customer deposits, expected to fund more than 50% of the GPU acquisition cost ● Deployed on USDC's ARMS VR modular system on existing Company power ● Commencement of services targeted for June 2027 Built for the Inference Era Digi Power X's AI compute business is built for the shift from training models to running them in production. The customer deposit structure reduces Digi Power X's upfront capital requirement and ties new investment directly to contracted demand. Forward-looking statements in this press release include, without limitation, statements regarding: the expected timing of the commencement of services and revenue under the agreement; the expected use of the customer deposits to fund GPU acquisition costs; changes to or modification of the agreement in the future; future capital needs and uncertainty regarding the Company’s ability to raise additional capital; costs associated with the development, manufacturing and deployment of AI infrastructure; the Company’s ability to pursue additional customer contracts and generate recurring revenue; the planned expansion of the Company’s AI infrastructure, including the conversion of its existing infrastructure assets and the use of USDC’s ARMS VR ",
+      "_model_response": {
+        "evidence_quote": "Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform 1.6 MW IT load deployment, targeted to commence in June 2027; $45 million in customer deposits expected to fund more than 50% of GPU acquisition costs MIAMI, FL – December 18, 2026 – Digi Power X Inc. Contract Highlights ● $171.6 million total contract value over a five-year term, an average of approximately $34.3 million per year ● 1.6 MW of IT load, representing approximately $107.2 million of contract value per megawatt of IT capacity ● NVIDIA Vera Rubin NVL72 systems built on NVIDIA's reference architecture ● $45 million in customer deposits, expected to fund more than 50% of the GPU acquisition cost",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Digi Power X Inc. (DGXX) (CIK 0001854368) EX-99.1 2026-12-23. Nasdaq: DGXX | Cboe Canada: DGX A Fully Integrated AI Infrastructure Company",
+          "earnings_leverage": "$171.6 million total contract value over a five-year term, an average of approximately $34.3 million per year",
+          "supply_demand_tightness": "$45 million in customer deposits expected to fund more than 50% of GPU acquisition costs",
+          "structural_ai_demand": "1.6 MW of IT load, representing approximately $107.2 million of contract value per megawatt of IT capacity ● NVIDIA Vera Rubin NVL72 systems built on NVIDIA's reference architecture",
+          "revision_momentum": "",
+          "catalyst_visibility": "Commencement of services targeted for June 2027"
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "AI Compute Infrastructure",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "DGXX",
+        "theme": "AI 인프라 및 컴퓨팅",
+        "signal_type": "수주/백로그",
+        "what_happened": "디지 파워 엑스(Digi Power X)가 선도적인 AI 컴퓨팅 플랫폼과 1억 7,160만 달러 규모의 5년 단위 AI 컴퓨팅 수주 계약을 체결했다고 공시했다.",
+        "why_it_matters": "대규모 고객 예치금을 바탕으로 초기 자본 부담을 줄이면서 AI 인프라 매출을 확보하여 향후 실적 성장의 가시성을 높였다.",
+        "what_to_watch": [
+          "2027년 6월 서비스 개시 일정 준수 여부",
+          "추가 AI 컴퓨팅 인프라 수주 계약 확대 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 2,
+          "structural_ai_demand": 2,
+          "revision_momentum": 0,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 9,
+        "tier": "A",
+        "stage": "초기",
+        "glossary": "IT load: 데이터센터나 서버가 소비하는 전력량으로, AI 인프라의 처리 규모를 나타내는 지표. Vera Rubin: 엔비디아의 차세대 AI 컴퓨팅 아키텍처 및 시스템."
+      }
     },
     "content_hash": "e1188146605295bfe0d24ad85e8789f86adee8ca56edacd11cfec08685a59d97",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-24T01:29:07.465000+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-25T06:23:11+00:00",
+    "reason": "evidence_grounding_failed",
+    "validation_rejected": true
   },
   "0001213900-26-132529": {
     "status": "deferred",
@@ -25917,7 +26079,7 @@
     "updated_at": "2026-12-24T01:29:07.465000+00:00"
   },
   "0001084765-26-000087": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25928,11 +26090,52 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/countsy-purchaseagreemente.htm",
       "published_at": "2026-12-23",
-      "raw_text": "RESOURCES CONNECTION, INC. (RGP) (CIK 0001084765) EX-10.1 2026-12-23. Tax Law) executed prior to the Closing, (ii) any installment sale or open transaction effected prior to the Closing, (iii) any change in method of accounting (including adjustments pursuant to Section 481 of the Code) for a Pre-Closing Tax Period made prior to the Closing, or (iv) any deferred revenue, advance payment, customer deposit, or prepaid amount accrued or received on or prior to the Closing Date. EX-10.1 2 countsy-purchaseagreemente.htm EX-10.1 Document Execution Version MEMBERSHIP INTEREST PURCHASE AGREEMENT by and between RESOURCES CONNECTION, INC. and VENNING ADVISORS GROUP, LLC Dated as of December 23, 2026 MEMBERSHIP INTEREST PURCHASE AGREEMENT This MEMBERSHIP INTEREST PURCHASE AGREEMENT (this “ Agreement ”), dated as of December 23, 2026, is made and entered into by and between (a) Resources Connection, Inc., a Delaware corporation (“ Seller ”), and (b) Venning Advisors Group, LLC, a Delaware limited liability company (“ Buyer ”). Buyer and Seller are sometimes referred to herein, individually, as a “ Party ” and, collectively, as the “ Parties ”. RECITALS WHEREAS, Seller currently operates the Business (as defined herein), and following the consummation of the Restructuring (as defined herein), Countsy LLC, a Delaware limited liability company (the “ Company ”), shall operate the Business; WHEREAS, Seller owns one hundred percent (100%) of the issued and outstanding Equity Securities of the Company (the “ Membership Interests ”); WHEREAS, upon the terms and subject to the conditions of this Agreement, Buyer desires to purchase and acquire from Seller, and Seller desires to sell to Buyer, all of the Membership Interests; and WHEREAS, the sale and purchase of the Membership Interests, along with the related transactions, including the Restructuring, and the Ancillary Agreements (as defined herein), are referred to as the “ Transactions ”. NOW THEREFORE, in consideration of the premi"
+      "raw_text": "RESOURCES CONNECTION, INC. (RGP) (CIK 0001084765) EX-10.1 2026-12-23. Tax Law) executed prior to the Closing, (ii) any installment sale or open transaction effected prior to the Closing, (iii) any change in method of accounting (including adjustments pursuant to Section 481 of the Code) for a Pre-Closing Tax Period made prior to the Closing, or (iv) any deferred revenue, advance payment, customer deposit, or prepaid amount accrued or received on or prior to the Closing Date. EX-10.1 2 countsy-purchaseagreemente.htm EX-10.1 Document Execution Version MEMBERSHIP INTEREST PURCHASE AGREEMENT by and between RESOURCES CONNECTION, INC. and VENNING ADVISORS GROUP, LLC Dated as of December 23, 2026 MEMBERSHIP INTEREST PURCHASE AGREEMENT This MEMBERSHIP INTEREST PURCHASE AGREEMENT (this “ Agreement ”), dated as of December 23, 2026, is made and entered into by and between (a) Resources Connection, Inc., a Delaware corporation (“ Seller ”), and (b) Venning Advisors Group, LLC, a Delaware limited liability company (“ Buyer ”). Buyer and Seller are sometimes referred to herein, individually, as a “ Party ” and, collectively, as the “ Parties ”. RECITALS WHEREAS, Seller currently operates the Business (as defined herein), and following the consummation of the Restructuring (as defined herein), Countsy LLC, a Delaware limited liability company (the “ Company ”), shall operate the Business; WHEREAS, Seller owns one hundred percent (100%) of the issued and outstanding Equity Securities of the Company (the “ Membership Interests ”); WHEREAS, upon the terms and subject to the conditions of this Agreement, Buyer desires to purchase and acquire from Seller, and Seller desires to sell to Buyer, all of the Membership Interests; and WHEREAS, the sale and purchase of the Membership Interests, along with the related transactions, including the Restructuring, and the Ancillary Agreements (as defined herein), are referred to as the “ Transactions ”. NOW THEREFORE, in consideration of the premi",
+      "_model_response": {
+        "evidence_quote": "MEMBERSHIP INTEREST PURCHASE AGREEMENT by and between RESOURCES CONNECTION, INC. and VENNING ADVISORS GROUP, LLC Dated as of December 23, 2026 MEMBERSHIP INTEREST PURCHASE AGREEMENT This MEMBERSHIP INTEREST PURCHASE AGREEMENT (this “ Agreement ”), dated as of December 23, 2026, is made and entered into by and between (a) Resources Connection, Inc., a Delaware corporation (“ Seller ”), and (b) Venning Advisors Group, LLC, a Delaware limited liability company (“ Buyer ”).",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "planned",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "본 문서는 기업 간 지분 인수합병(Membership Interest Purchase Agreement) 관련 법률 계약서의 서두 부분으로, 가이던스 상향, 수주 변화, EPS 리비전 등 실적이나 수급에 직접적인 영향을 미치는 구체적 투자 조기 발굴 신호로 볼 수 없으므로 비신호 처리함.",
+        "subject": "Resources Connection, Inc.",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "Resources Connection이 Venning Advisors Group과 회원권 지분 매매 계약을 체결함.",
+        "why_it_matters": "일반적인 기업 구조조정 및 자산 양수도 계약으로, 실적 성장에 미치는 직접적인 인과관계를 단정하기 어려움.",
+        "what_to_watch": [
+          "인수 완료 후 재무제표 변동",
+          "추가적인 실적 가이던스 발표"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "지분 매매 계약(Membership Interest Purchase Agreement): 회사의 소유권을 이전하기 위해 매수인과 매도인이 체결하는 법적 계약."
+      },
+      "_reject_reason": "본 문서는 기업 간 지분 인수합병(Membership Interest Purchase Agreement) 관련 법률 계약서의 서두 부분으로, 가이던스 상향, 수주 변화, EPS 리비전 등 실적이나 수급에 직접적인 영향을 미치는 구체적 투자 조기 발굴 신호로 볼 수 없으므로 비신호 처리함."
     },
     "content_hash": "7ca0ee3c7430355fb255ae1f94f4652041021d76e0b02d6b351464c7fd5dca9a",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-24T01:29:07.465000+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-25T06:23:17+00:00",
+    "reason": "본 문서는 기업 간 지분 인수합병(Membership Interest Purchase Agreement) 관련 법률 계약서의 서두 부분으로, 가이던스 상향, 수주 변화, EPS 리비전 등 실적이나 수급에 직접적인 영향을 미치는 구체적 투자 조기 발굴 신호로 볼 수 없으므로 비신호 처리함.",
+    "processed_day": "2026-12-25",
+    "processed_run": "51738907221-1"
   }
 }
