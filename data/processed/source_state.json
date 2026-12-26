@@ -25983,7 +25983,7 @@
     "processed_run": "51738907221-1"
   },
   "0001493152-26-057889": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -25994,12 +25994,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/2020737/000149315226057889/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/2020737/000149315226057889/form8-k.htm",
       "published_at": "2026-12-22",
-      "raw_text": "Caring Brands, Inc. (CABR) (CIK 0002020737) 8-K 2026-12-22. false 0002020737 0002020737 2026-12-17 2026-12-17 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 17, 2026 CARING BRANDS, INC. (Exact name of registrant as specified in its charter) Nevada 001-42941 99-4103908 (State of incorporation) (Commission File Number) (IRS Employer Identification No.) 130 S Indian River Drive , Suite 202 pbm# 1232 Fort Pierce , FL 34950 (Address of principal executive offices, including zip code) Registrant’s telephone number: (561) 896-7616 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy any of the following filing obligations: ☐ Written communications pursuant to Securities Act Rule 425 ☐ Soliciting material pursuant to Exchange Act Rule 14a-12 ☐ Pre-commencement communications pursuant to Exchange Act Rule 14d-2(b) ☐ Pre-commencement communications pursuant to Exchange Act Rule 13e-4(c) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol Exchange Common Stock, $0.001 par value CABR The Nasdaq Stock Market LLC Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards under Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Strategic Investment in Forge Power & Infrastructure NA Inc. On December 17, 2026, Caring Brands, Inc. (the “Company”) executed a Share Subscription and Purchase Agreement dated as of December 16, 2026 (the “Subscription Agreement”), with Forge Power & Infrastructure NA Inc. ("
+      "raw_text": "Caring Brands, Inc. (CABR) (CIK 0002020737) 8-K 2026-12-22. false 0002020737 0002020737 2026-12-17 2026-12-17 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 17, 2026 CARING BRANDS, INC. (Exact name of registrant as specified in its charter) Nevada 001-42941 99-4103908 (State of incorporation) (Commission File Number) (IRS Employer Identification No.) 130 S Indian River Drive , Suite 202 pbm# 1232 Fort Pierce , FL 34950 (Address of principal executive offices, including zip code) Registrant’s telephone number: (561) 896-7616 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy any of the following filing obligations: ☐ Written communications pursuant to Securities Act Rule 425 ☐ Soliciting material pursuant to Exchange Act Rule 14a-12 ☐ Pre-commencement communications pursuant to Exchange Act Rule 14d-2(b) ☐ Pre-commencement communications pursuant to Exchange Act Rule 13e-4(c) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol Exchange Common Stock, $0.001 par value CABR The Nasdaq Stock Market LLC Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards under Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Strategic Investment in Forge Power & Infrastructure NA Inc. On December 17, 2026, Caring Brands, Inc. (the “Company”) executed a Share Subscription and Purchase Agreement dated as of December 16, 2026 (the “Subscription Agreement”), with Forge Power & Infrastructure NA Inc. (",
+      "_model_response": {
+        "evidence_quote": "On December 17, 2026, Caring Brands, Inc. (the “Company”) executed a Share Subscription and Purchase Agreement dated as of December 16, 2026 (the “Subscription Agreement”), with Forge Power & Infrastructure NA Inc.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "contracted",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "루틴한 전략적 투자 계약(8-K 공시)으로, 가이던스 상향, 수주 증가, ASP 변화 등 구체적인 조기 투자 발굴 신호에 해당하지 않습니다.",
+        "subject": "Caring Brands, Inc.",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "Caring Brands가 Forge Power & Infrastructure NA Inc.와의 주식 인수 계약을 체결했습니다.",
+        "why_it_matters": "단순 지분 투자 및 계약 체결 공시로 구체적인 실적이나 수주 증가로의 연결고리가 부족하여 투자 관점에서 즉각적인 의미를 파악하기 어렵습니다.",
+        "what_to_watch": [
+          "후속 실적 보고서의 재무 영향",
+          "투자 자산의 구체적 사업 진행 상황"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "8-K: 미국의 상장회사가 중요한 경영상 변화나 사건이 발생했을 때 SEC에 제출하는 임시 보고서입니다."
+      },
+      "_reject_reason": "루틴한 전략적 투자 계약(8-K 공시)으로, 가이던스 상향, 수주 증가, ASP 변화 등 구체적인 조기 투자 발굴 신호에 해당하지 않습니다."
     },
     "content_hash": "8c8d2cd0681a874bc4aad673ca50a8922eb6a8c53a9bdf7138d9c7f7f1190a04",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-23T06:13:17.102230+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-26T02:38:20+00:00",
+    "reason": "루틴한 전략적 투자 계약(8-K 공시)으로, 가이던스 상향, 수주 증가, ASP 변화 등 구체적인 조기 투자 발굴 신호에 해당하지 않습니다.",
+    "processed_day": "2026-12-26",
+    "processed_run": "51885047632-1"
   },
   "0001213900-26-132452": {
     "status": "rejected",
@@ -26060,7 +26101,7 @@
     "validation_rejected": true
   },
   "0001213900-26-132529": {
-    "status": "deferred",
+    "status": "rejected",
     "item": {
       "source_type": "edgar",
       "source_name": "SEC EDGAR",
@@ -26071,12 +26112,53 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026132529/",
       "document_url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026132529/ea031627801ex10-2.htm",
       "published_at": "2026-12-23",
-      "raw_text": "Big Digital Energy, Inc. (BGDE) (CIK 0001218683) EX-10.2 2026-12-23. EX-10.2 2 ea031627801ex10-2.htm FIRST AMENDMENT TO JOINT MINING AGREEMENT, DATED DECEMBER 22, 2026 Exhibit 10.2 FIRST AMENDMENT TO JOINT MINING AGREEMENT This First Amendment to Joint Mining Agreement (this “ Amendment ”) is entered into as of December 22, 2026 (the “ Effective Date ”), by and between Six Thirty AI, LLC (fka Big Digital Energy, LLC) (“ Customer ”) and Big Digital Energy, Inc. (“ BGDE ”). RECITALS WHEREAS, the parties entered into that certain Joint Mining Agreement dated April 27, 2026 (the “ Agreement ”); and WHEREAS, the parties desire to (i) include certain proceeds derived from the liquidation or settlement of power hedges associated with the operation of the Hosted Miners within the profit-sharing framework of the Agreement, (ii) include maintenance costs in the calculation of gross profits to be shared between the Customer and BGDE, (iii) clarify ownership of the Hosted Miners and confirm that no transfer of ownership occurs under the Agreement, and (iv) provide flexibility regarding the timing of equity issuances while preserving the existing calculation methodology. NOW, THEREFORE, the parties agree as follows. 1. New Definitions The following definitions are added to the Agreement: 1.13 Hedge means any financial arrangement, derivative instrument, fixed-price contract, or other risk management mechanism entered into by BGDE or its affiliates in connection with electricity pricing, power costs, or mining-related revenue exposure associated with the Data Center or the Hosted Miners. 1.14 Hedge Liquidation Revenue means the net cash proceeds actually received by BGDE from the settlement, unwinding, termination, liquidation, or monetization of any power hedge, fixed-price energy arrangement, financial derivative, or similar risk-management instrument entered into by BGDE in connection with the electricity requirements of the Hosted Miners operated pursuant to this Agreement, i"
+      "raw_text": "Big Digital Energy, Inc. (BGDE) (CIK 0001218683) EX-10.2 2026-12-23. EX-10.2 2 ea031627801ex10-2.htm FIRST AMENDMENT TO JOINT MINING AGREEMENT, DATED DECEMBER 22, 2026 Exhibit 10.2 FIRST AMENDMENT TO JOINT MINING AGREEMENT This First Amendment to Joint Mining Agreement (this “ Amendment ”) is entered into as of December 22, 2026 (the “ Effective Date ”), by and between Six Thirty AI, LLC (fka Big Digital Energy, LLC) (“ Customer ”) and Big Digital Energy, Inc. (“ BGDE ”). RECITALS WHEREAS, the parties entered into that certain Joint Mining Agreement dated April 27, 2026 (the “ Agreement ”); and WHEREAS, the parties desire to (i) include certain proceeds derived from the liquidation or settlement of power hedges associated with the operation of the Hosted Miners within the profit-sharing framework of the Agreement, (ii) include maintenance costs in the calculation of gross profits to be shared between the Customer and BGDE, (iii) clarify ownership of the Hosted Miners and confirm that no transfer of ownership occurs under the Agreement, and (iv) provide flexibility regarding the timing of equity issuances while preserving the existing calculation methodology. NOW, THEREFORE, the parties agree as follows. 1. New Definitions The following definitions are added to the Agreement: 1.13 Hedge means any financial arrangement, derivative instrument, fixed-price contract, or other risk management mechanism entered into by BGDE or its affiliates in connection with electricity pricing, power costs, or mining-related revenue exposure associated with the Data Center or the Hosted Miners. 1.14 Hedge Liquidation Revenue means the net cash proceeds actually received by BGDE from the settlement, unwinding, termination, liquidation, or monetization of any power hedge, fixed-price energy arrangement, financial derivative, or similar risk-management instrument entered into by BGDE in connection with the electricity requirements of the Hosted Miners operated pursuant to this Agreement, i",
+      "_model_response": {
+        "evidence_quote": "FIRST AMENDMENT TO JOINT MINING AGREEMENT This First Amendment to Joint Mining Agreement (this “ Amendment ”) is entered into as of December 22, 2026 (the “ Effective Date ”), by and between Six Thirty AI, LLC (fka Big Digital Energy, LLC) (“ Customer ”) and Big Digital Energy, Inc. (“ BGDE ”). RECITALS WHEREAS, the parties entered into that certain Joint Mining Agreement dated April 27, 2026 (the “ Agreement ”); and WHEREAS, the parties desire to (i) include certain proceeds derived from the liquidation or settlement of power hedges associated with the operation of the Hosted Miners within the profit-sharing framework of the Agreement",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "contracted",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "기존 공동 채굴 계약(Joint Mining Agreement)의 수익 분배 구조 및 전력 헤지 정산 관련 조항을 수정하는 계약 변경(Amendment) 공시로, 구체적인 수주 확대, 가이던스 상향, 실적 성장의 조기 지표로 볼 수 없는 루틴한 계약 변경 사항임.",
+        "subject": "Big Digital Energy, Inc.",
+        "theme": "미분류",
+        "signal_type": "공시(8-K)",
+        "what_happened": "Big Digital Energy가 파트너와 기존 공동 채굴 계약에 대한 첫 번째 수정 계약을 체결하여 전력 헤지 정산금 및 유지보수 비용을 수익 분배 구조에 포함하기로 합의했습니다.",
+        "why_it_matters": "계약 조건의 세부 사항 조정은 기업의 내부 정산 방식에 관한 것이며, 단기적인 실적 급증이나 신규 수요를 증명하는 투자 발굴 신호로는 부족합니다.",
+        "what_to_watch": [
+          "실제 전력 헤지 정산 수익이 분기 실적에 미치는 영향",
+          "향후 가동 중인 호스팅 채굴기의 매출 성장세"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "전력 헤지(Power Hedge): 전기 가격 변동 위험을 줄이기 위해 미리 고정된 가격으로 전력을 거래하거나 파생상품을 활용하는 위험 관리 기법입니다."
+      },
+      "_reject_reason": "기존 공동 채굴 계약(Joint Mining Agreement)의 수익 분배 구조 및 전력 헤지 정산 관련 조항을 수정하는 계약 변경(Amendment) 공시로, 구체적인 수주 확대, 가이던스 상향, 실적 성장의 조기 지표로 볼 수 없는 루틴한 계약 변경 사항임."
     },
     "content_hash": "085be7347ed49c970c66d980efe3c637a18be750146bf4785b9a4a4502b52ad6",
     "prompt_version": "research-v2-20260906",
-    "attempts": 0,
-    "updated_at": "2026-12-24T01:29:07.465000+00:00"
+    "attempts": 1,
+    "updated_at": "2026-12-26T02:38:26+00:00",
+    "reason": "기존 공동 채굴 계약(Joint Mining Agreement)의 수익 분배 구조 및 전력 헤지 정산 관련 조항을 수정하는 계약 변경(Amendment) 공시로, 구체적인 수주 확대, 가이던스 상향, 실적 성장의 조기 지표로 볼 수 없는 루틴한 계약 변경 사항임.",
+    "processed_day": "2026-12-26",
+    "processed_run": "51885047632-1"
   },
   "0001084765-26-000087": {
     "status": "rejected",
