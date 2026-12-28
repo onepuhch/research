@@ -2560,10 +2560,10 @@
         "exchange": "NYSE",
         "name": "Frontline plc",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
-        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
       },
-      "attempted_at": "2026-12-21T06:07:15+00:00",
+      "attempted_at": "2026-12-28T07:08:11+00:00",
       "eps_key": "2027-12-31|8.01515",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -2578,8 +2578,7 @@
         "DOC-36703E479FF791ED",
         "DOC-89709108A0931E87",
         "DOC-5BC482F136ACE91C",
-        "DOC-9257C52A1302173B",
-        "DOC-E3806234A273B4D0"
+        "DOC-9257C52A1302173B"
       ],
       "notes": [],
       "update_checks": [
@@ -2632,17 +2631,9 @@
           "alert_eligible": true,
           "reason": "update-check-v5:acquisition:p103",
           "alert_reasons": []
-        },
-        {
-          "document_id": "DOC-E3806234A273B4D0",
-          "eligible": false,
-          "search_eligible": false,
-          "alert_eligible": false,
-          "reason": "update-check-v5:no_event_sentence",
-          "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-28T06:07:15+00:00",
+      "next_eligible_at": "2027-01-04T07:08:11+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-389A35DB71F19684",
       "context_input_sha": "389a35db71f196845238fd8141da38905faf0b9d1b5f19656e3dbcfbe6526f97"
@@ -4939,10 +4930,10 @@
         "exchange": "NYSE",
         "name": "Burford Capital Limited",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "cd9375d460014202dd9ba009ac0db514451d0a9d423211d676c4e727ba2b4375",
-        "mapping_observed_at": "2026-12-19T03:58:50+00:00"
+        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
+        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
       },
-      "attempted_at": "2026-12-21T06:07:15+00:00",
+      "attempted_at": "2026-12-28T07:08:11+00:00",
       "eps_key": "2027-12-31|0.69003",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4992,7 +4983,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-28T06:07:15+00:00",
+      "next_eligible_at": "2027-01-04T07:08:11+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-08B0588058F8007E",
       "context_input_sha": "08b0588058f8007e5882346c54da21e84c225fed61351ccf341aac34cff4b0f5"
@@ -6651,6 +6642,10 @@
       "companies": 7,
       "http_attempts": 22,
       "folded_companies": 1
+    },
+    "2026-12-28": {
+      "companies": 2,
+      "http_attempts": 8
     }
   },
   "documents_by_source": {
