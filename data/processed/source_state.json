@@ -26219,5 +26219,185 @@
     "reason": "본 문서는 기업 간 지분 인수합병(Membership Interest Purchase Agreement) 관련 법률 계약서의 서두 부분으로, 가이던스 상향, 수주 변화, EPS 리비전 등 실적이나 수급에 직접적인 영향을 미치는 구체적 투자 조기 발굴 신호로 볼 수 없으므로 비신호 처리함.",
     "processed_day": "2026-12-25",
     "processed_run": "51738907221-1"
+  },
+  "0001104659-26-141005": {
+    "status": "accepted",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-141005",
+      "entity_id": "CIK:0001662684",
+      "source_role": "candidate",
+      "title": "KULR Technology Group, Inc. (KULR) (CIK 0001662684) EX-99.1 2026-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926141005/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926141005/tm2632825d1_ex99-1.htm",
+      "published_at": "2026-12-28",
+      "raw_text": "KULR Technology Group, Inc. (KULR) (CIK 0001662684) EX-99.1 2026-12-28. WHAT WE DID JUNE 2026 PRIORITIES RESULTS THROUGH DECEMBER 22, 2026 Grow product revenue ● Q3 product sales rose 299% year over year to $6.5M, including $5.7M from two new customer orders in Japan. Q3 SALES $5.7M of module sales in Q3 2026, from two new customer orders. EX-99.1 2 tm2632825d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 KULR TECHNOLOGY GROUP, INC. NYSE AMERICAN: KULR INVESTOR PRESENTATION · WINTER 2026 THE U.S. BATTERY COMPANY FOR MISSIONS THAT CAN’T FAIL NASA-grade safety heritage, an NDAA-compliant supply chain and Texas engineering, assembly and testing for U.S. defense, drone and space programs. Energy storage systems for power infrastructure. KULR TECHNOLOGY GROUP · INVESTOR PRESENTATION FORWARD - LOOKING STATEMENTS SAFE HARBOR FORWARD - LOOKING STATEMENTS This presentation and other written or oral statements made from time to time by representatives of KULR Technology Group, Inc. (“KULR” or the “Company”) contain “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Forward-looking statements reflect current views about future events and can be identified by words such as “anticipate,” “believe,” “expect,” “intend,” “plan,” “project,” “will,” “should,” “could,” “may,” “target” and similar expressions. They include, without limitation, statements about expected revenue growth, gross margin improvement, operating expense reductions, production capacity and ramp, customer demand, market opportunities, product development timelines and business strategy. Forward-looking statements are based on management’s current expectations and assumptions and are subject to risks and uncertainties that could cause actual results to differ materially, including: customer concentration; the timing and size of customer orders, including government and defense programs; our ability to",
+      "_model_response": {
+        "evidence_quote": "KULR Technology Group, Inc. (KULR) (CIK 0001662684) EX-99.1 2026-12-28. WHAT WE DID JUNE 2026 PRIORITIES RESULTS THROUGH DECEMBER 22, 2026 Grow product revenue ● Q3 product sales rose 299% year over year to $6.5M, including $5.7M from two new customer orders in Japan. Q3 SALES $5.7M of module sales in Q3 2026, from two new customer orders.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "KULR Technology Group, Inc. (KULR) (CIK 0001662684) EX-99.1 2026-12-28",
+          "earnings_leverage": "Q3 product sales rose 299% year over year to $6.5M, including $5.7M from two new customer orders in Japan.",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "Q3 SALES $5.7M of module sales in Q3 2026, from two new customer orders."
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "배터리 안전성 및 전력 인프라",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "KULR",
+        "theme": "이차전지/방산",
+        "signal_type": "수주/백로그",
+        "what_happened": "KULR 테크놀로지는 3분기 제품 매출이 전년 동기 대비 299% 급증한 650만 달러를 기록했으며, 이 중 570만 달러가 일본의 신규 고객 주문에서 발생했다고 공시했다.",
+        "why_it_matters": "대규모 신규 수주로 인해 가파른 매출 성장이 확인되었으며, 해외 시장(일본)으로의 고객사 다변화와 실적 레버리지 효과를 기대할 수 있다.",
+        "what_to_watch": [
+          "일본 신규 고객향 추가 수주 규모",
+          "분기별 제품 매출 및 총이익률 개선 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 0,
+          "revision_momentum": 1,
+          "catalyst_visibility": 2
+        },
+        "upside_score": 7,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "실적 레버리지: 매출이 증가할 때 고정비 효과로 인해 이익이 훨씬 더 큰 폭으로 증가하는 현상."
+      }
+    },
+    "content_hash": "0a345dc794b4b7b294d8bf9e188870f7e3cc8bb8bff7416f4521b6af6b13c6a1",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2026-12-29T07:21:41+00:00",
+    "signal_id": "SIG-1011",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-29",
+    "processed_run": "52471982513-1"
+  },
+  "0001104659-26-140824": {
+    "status": "accepted",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-140824",
+      "entity_id": "CIK:0002089283",
+      "source_role": "candidate",
+      "title": "Eagle Nuclear Energy Corp. (NUCL, NUCLW) (CIK 0002089283) EX-99.1 2026-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/2089283/000110465926140824/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/2089283/000110465926140824/tm2632519d1_ex99-1.htm",
+      "published_at": "2026-12-28",
+      "raw_text": "Eagle Nuclear Energy Corp. (NUCL, NUCLW) (CIK 0002089283) EX-99.1 2026-12-28. EX-99.1 4 tm2632519d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Eagle Nuclear Energy Enters into Definitive Agreement to Acquire Noble Plains Uranium Agreement Advances Strategic Acquisition to Expand Eagle’s U.S. Uranium Portfolio RENO, NV – December 28, 2026 – Eagle Nuclear Energy Corp. (“Eagle” or the “Company”) (NASDAQ: NUCL), a next-generation nuclear energy company, today announced that it has entered into a definitive agreement to acquire 100% of Noble Plains Uranium Corp. (TSX-V: NOBL, OTCQB: NBLXF, FSE: INE0) (“Noble Plains”) in an all-stock transaction. The agreement follows the binding Letter of Intent (LOI) announced on November 4, 2026, and advances the proposed acquisition toward closing, subject to required approvals and customary closing conditions. The proposed acquisition expands Eagle’s domestic uranium portfolio into Wyoming, adding approximately 5,965 acres across the Powder River and Shirley basins. Noble Plains’ projects complement Eagle’s existing conventional uranium development in Oregon by adding exposure to In-Situ Recovery (“ISR”) opportunities and additional resource growth potential. This combination would enhance Eagle’s geographic and operational diversification across established U.S. uranium jurisdictions while providing exposure to assets with potentially faster development timelines, lower capital requirements and simpler operating characteristics. Strategic Rationale for the Acquisition · Furthering U.S. Jurisdictional Diversification . The acquisition expands Eagle’s domestic uranium portfolio into Wyoming, complementing its existing presence in Oregon and providing entry into one of the most business-friendly states in the U.S., with an established uranium industry and favorable permitting environment. · Exposure to Two Historically Prolific Uranium Districts. Wyoming has produced more than 238 million pounds of uranium since 1951, with the Powder River a",
+      "_model_response": {
+        "evidence_quote": "Eagle Nuclear Energy Corp. (“Eagle” or the “Company”) (NASDAQ: NUCL), a next-generation nuclear energy company, today announced that it has entered into a definitive agreement to acquire 100% of Noble Plains Uranium Corp. (TSX-V: NOBL, OTCQB: NBLXF, FSE: INE0) (“Noble Plains”) in an all-stock transaction.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Eagle Nuclear Energy Corp. (NASDAQ: NUCL), a next-generation nuclear energy company",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "The agreement follows the binding Letter of Intent (LOI) announced on November 4, 2026, and advances the proposed acquisition toward closing"
+        },
+        "event_state": "planned",
+        "signal_direction": "positive",
+        "bottleneck_id": "uranium",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "NUCL",
+        "theme": "원자력/우라늄",
+        "signal_type": "수주/백로그",
+        "what_happened": "이글 뉴클리어 에너지(Eagle Nuclear Energy)가 노블 플레인스 우라늄(Noble Plains Uranium)을 전액 주식 거래로 인수하는 최종 계약을 체결했다.",
+        "why_it_matters": "미국 내 우라늄 포트폴리오를 확장하고 ISR(지하 침출) 자산을 확보하여 향후 원자력 연료 공급망 수혜를 노릴 수 있다.",
+        "what_to_watch": [
+          "인수 완료(Closing) 여부 및 규제 승인",
+          "와이오밍주 자산의 개발 진척도"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 3,
+        "tier": "관망",
+        "stage": "관찰",
+        "glossary": "ISR(In-Situ Recovery): 지하에 용액을 주입해 우라늄을 녹여 채굴하는 친환경적이고 저비용인 회수 공법."
+      }
+    },
+    "content_hash": "0d5ddc030726d900aaa42e91f6b531ed30dd382f60b6e43bd6612de27845c142",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2026-12-29T07:21:54+00:00",
+    "signal_id": "SIG-1013",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-29",
+    "processed_run": "52471982513-1"
+  },
+  "0001104659-26-141046": {
+    "status": "accepted",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001104659-26-141046",
+      "entity_id": "CIK:0001526243",
+      "source_role": "candidate",
+      "title": "PERPETUA RESOURCES CORP. (PPTA) (CIK 0001526243) EX-10.1 2026-12-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1526243/000110465926141046/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1526243/000110465926141046/tm2632787d1_ex10-1.htm",
+      "published_at": "2026-12-28",
+      "raw_text": "PERPETUA RESOURCES CORP. (PPTA) (CIK 0001526243) EX-10.1 2026-12-28. The estimated lead time needed to issue a Purchase Order for Seller to deliver the applicable Equipment to Buyer on Buyer’s requested delivery date will be set forth in the quote provided by Buyer to Seller pursuant to Section 9(a) below. EX-10.1 2 tm2632787d1_ex10-1.htm EXHIBIT 10.1 Exhibit 10.1 CERTAIN IDENTIFIED INFORMATION HAS BEEN OMITTED FROM THIS EXHIBIT BECAUSE THE REGISTRANT CUSTOMARILY AND ACTUALLY TREATS THE OMITTED INFORMATION AS PRIVATE OR CONFIDENTIAL, AND SUCH INFORMATION IS NOT MATERIAL. OMISSIONS ARE IDENTIFIED AS [***]. Master Sale and Purchase of Equipment Agreement This Master Sale and Purchase of Equipment Agreement (the “ Agreement ”) dated as of December 18, 2026 (the “ Effective Date ”) is entered into between Perpetua Resources Idaho, Inc., an Idaho corporation (“ Buyer ”) and Western States Equipment Company, an Idaho corporation (“ Seller ” and together with Buyer, the “ Parties ” and each a “ Party ”). Seller is an authorized Caterpillar equipment and machinery dealer; and Buyer desires to purchase from Seller, and Seller desires to sell to Buyer, certain Equipment as described herein. In consideration of the mutual covenants and agreements hereinafter set forth and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties agree as follows: 1. Sale of Equipment . Subject to the terms of this Agreement, Seller shall sell to Buyer and Buyer shall purchase from Seller equipment manufactured by Caterpillar or other approved OEMs (the “ Equipment ”) at the prices set forth in Exhibit A. Buyer is not obligated to purchase any minimum quantities from Seller under this Agreement; however, Buyer intends to purchase the quantities and types of Equipment listed on Exhibit A. 2. Terms of Sale . This Agreement is comprised of the terms of this Agreement and the Basic Purchase Order Terms (as defined below) contained in the ap",
+      "_model_response": {
+        "evidence_quote": "Master Sale and Purchase of Equipment Agreement This Master Sale and Purchase of Equipment Agreement (the “ Agreement ”) dated as of December 18, 2026 (the “ Effective Date ”) is entered into between Perpetua Resources Idaho, Inc., an Idaho corporation (“ Buyer ”) and Western States Equipment Company, an Idaho corporation (“ Seller ” and together with Buyer, the “ Parties ” and each a “ Party ”). Seller is an authorized Caterpillar equipment and machinery dealer; and Buyer desires to purchase from Seller, and Seller desires to sell to Buyer, certain Equipment as described herein.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Perpetua Resources Idaho, Inc., an Idaho corporation (\" Buyer \") and Western States Equipment Company, an Idaho corporation (\" Seller \")",
+          "earnings_leverage": "Buyer intends to purchase the quantities and types of Equipment listed on Exhibit A.",
+          "supply_demand_tightness": "The estimated lead time needed to issue a Purchase Order for Seller to deliver the applicable Equipment to Buyer on Buyer’s requested delivery date will be set forth in the quote",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "This Master Sale and Purchase of Equipment Agreement dated as of December 18, 2026"
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "Mining Equipment / Antimony & Gold Supply",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "Perpetua Resources",
+        "theme": "원자재 및 광산 장비",
+        "signal_type": "수주/백로그",
+        "what_happened": "퍼페추아 리소스를 자회사로 둔 퍼페추아 리소스 코퍼레이션이 캐터필러 장비 공식 딜러와 대규모 장비 구매 마스터 계약을 체결했다.",
+        "why_it_matters": "광산 개발 및 생산을 위한 핵심 장비 확보를 본격화하며 프로젝트 실행 단계로 진입하고 있음을 보여준다.",
+        "what_to_watch": [
+          "실제 구매 오더(PO) 발행 규모",
+          "광산 건설 및 생산 가이던스 진행 상황"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 4,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "마스터 계약(Master Agreement): 향후 지속적인 거래의 기본 조건들을 미리 합의해 두는 포괄적 계약입니다."
+      }
+    },
+    "content_hash": "30c8dafa8ab033e4397f882d0cca467af516bc9bf94a335789d40c8a8e049074",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2026-12-29T07:21:48+00:00",
+    "signal_id": "SIG-1012",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-29",
+    "processed_run": "52471982513-1"
   }
 }

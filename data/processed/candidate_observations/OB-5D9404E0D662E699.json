@@ -1,0 +1,90 @@
+{
+  "observation_id": "OB-5D9404E0D662E699",
+  "candidate_id": "CAN-7F0690B785E31226",
+  "candidate_version": "CV-CD5931B60146E202",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:CLF",
+    "ticker": "CLF",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2026-12-29T07:26:32+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20261229T072159Z_52471982513-1.json.gz",
+    "sha256": "98a4e37af5ed8056179fa3e38a4f45d72d9f1edf3745b903699783d67505d108",
+    "run_id": "52471982513-1",
+    "finished_at": "2026-12-29T07:35:49+00:00"
+  },
+  "eps": {
+    "eps_now": 2.42588,
+    "eps_30d": 1.86189,
+    "eps_90d": 0.73867,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 8,
+    "up30": 2,
+    "down30": 0,
+    "pct_90": 228.4,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 12.315,
+    "yield_change_30_pp": 4.117
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-09-30",
+    "price_start_date": "2026-09-30",
+    "price_end_expected": "2026-12-28",
+    "price_end_date": "2026-12-28",
+    "close_start": 11.010000228881836,
+    "close_end": 13.699999809265137,
+    "price_pct_90": 24.4,
+    "adj_return_pct_90": 24.4,
+    "pe_change_pct": -62.1
+  },
+  "display_rank": 2,
+  "memberships": [
+    {
+      "list": "B",
+      "rank": 1
+    },
+    {
+      "list": "A",
+      "rank": 3
+    }
+  ],
+  "lists": [
+    "A",
+    "B"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 7817013760,
+  "context_id": "CTX-A4CFBAA9A2E0C494",
+  "research_status": "draft_ready",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-25T06:37:31+00:00",
+  "source_status": "success",
+  "last_valid_context": {
+    "context_id": "CTX-A4CFBAA9A2E0C494",
+    "generated_at": "2026-11-26T08:50:13+00:00",
+    "eps_target_period": "2027-12-31"
+  },
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NYSE:CLF",
+  "approval_version": null,
+  "rendered_at": "2026-12-29T07:36:05+00:00"
+}
