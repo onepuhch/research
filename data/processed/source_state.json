@@ -26399,5 +26399,185 @@
     "reason": "grounded extraction",
     "processed_day": "2026-12-29",
     "processed_run": "52471982513-1"
+  },
+  "0001437749-26-040825": {
+    "status": "accepted",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001437749-26-040825",
+      "entity_id": "CIK:0001378590",
+      "source_role": "candidate",
+      "title": "Bridgeline Digital, Inc. (BLIN) (CIK 0001378590) EX-99.1 2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378590/000143774926040825/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1378590/000143774926040825/ex_1062162.htm",
+      "published_at": "2026-12-29",
+      "raw_text": "Bridgeline Digital, Inc. (BLIN) (CIK 0001378590) EX-99.1 2026-12-29. EX-99.1 2 ex_1062162.htm EXHIBIT 99.1 ex_1062162.htm Exhibit 99.1 Bridgeline Announces Financial Results for the Fourth Quarter and Fiscal Year 2026 Record new-customer year with 37 new customers, including a record 12 in the fourth quarter; new-customer ARR grows 78%. For the year, we completed 75 license sales, including 37 new customers, and grew new-customer ARR sales by 78% to $1.2 million, all while cutting operating expenses by 8% to position us for a cash positive FY27.\" \"We enter fiscal 2027 with a pipeline 20% larger than a year ago,\" continued Mr. \"Partners are becoming an increasingly important source of new customers. Sales Highlights – Fourth Quarter of Fiscal Year 2026 ● Record quarter for new customer acquisitions. ● New customers : 12 license sales with $1.4 million TCV and $400K ARR. Sales Highlights – Fiscal Year 2026 ● Record year for new customer acquisitions. ● New customers: 37 license sales with $3.9 million TCV and $1.2 million ARR. These forward-looking statements are not guarantees of future results and are subject to risks, uncertainties and assumptions, including, but not limited to, business operations and the business of our customers, suppliers and partners; our ability to retain and upgrade current customers, increasing our recurring revenue, our ability to attract new customers, our revenue growth rate; our history of net loss and our ability to achieve or maintain profitability; instability in the financial markets, including the banking sector; our liability for any unauthorized access to our data or our users' content, including through privacy and data security breaches; any decline in demand for our platform or products; changes in the interoperability of our platform across devices, operating systems, and third party applications that we do not control; competition in our markets; our ability to respond to rapid technological changes, extend our platform, dev",
+      "_model_response": {
+        "evidence_quote": "Bridgeline Announces Financial Results for the Fourth Quarter and Fiscal Year 2026 Record new-customer year with 37 new customers, including a record 12 in the fourth quarter; new-customer ARR grows 78%. For the year, we completed 75 license sales, including 37 new customers, and grew new-customer ARR sales by 78% to $1.2 million, all while cutting operating expenses by 8% to position us for a cash positive FY27.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Bridgeline Digital, Inc. (BLIN)",
+          "earnings_leverage": "cutting operating expenses by 8% to position us for a cash positive FY27",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": "We enter fiscal 2027 with a pipeline 20% larger than a year ago"
+        },
+        "event_state": "realized",
+        "signal_direction": "positive",
+        "bottleneck_id": "SaaS / Digital Marketing Software",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "BLIN",
+        "theme": "SaaS and Digital Commerce",
+        "signal_type": "수주/백로그",
+        "what_happened": "브리지라인 디지털이 2026 회계연도에 신규 고객 37개사를 확보하고 반복매출(ARR)이 78% 성장했다고 발표했다.",
+        "why_it_matters": "신규 고객 유치 증가와 비용 절감이 동시에 이루어져 2027 회계연도 흑자 전환(현금 흐름 긍정) 기대를 높이기 때문이다.",
+        "what_to_watch": [
+          "2027 회계연도 분기별 현금 흐름 및 흑자 달성 여부",
+          "파트너십 기반의 신규 고객 ARR 성장세 유지 여부"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 2,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 1,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 5,
+        "tier": "B",
+        "stage": "초기후반",
+        "glossary": "ARR(Annual Recurring Rate): 구독 경제에서 매년 고정적으로 발생하는 반복 매출을 의미한다."
+      }
+    },
+    "content_hash": "9874b50f622f29e9d4fe257823dfe46904cde7e63748f7cb6a7620d6f8bbafa5",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2026-12-30T06:46:27+00:00",
+    "signal_id": "SIG-1014",
+    "reason": "grounded extraction",
+    "processed_day": "2026-12-30",
+    "processed_run": "52697262496-1"
+  },
+  "0001145197-26-000231": {
+    "status": "rejected",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001145197-26-000231",
+      "entity_id": "CIK:0001145197",
+      "source_role": "candidate",
+      "title": "INSULET CORP (PODD) (CIK 0001145197) EX-10.1 2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/exhibit101-nxpxamendmentno.htm",
+      "published_at": "2026-12-29",
+      "raw_text": "INSULET CORP (PODD) (CIK 0001145197) EX-10.1 2026-12-29. The term “ Supply Failure ” means either of the following, in each case other than a failure caused by a Force Majeure Event or by Purchaser, its Affiliates or Higher-Level Suppliers (including Purchaser’s failure to maintain the Purchase Order coverage required under Section 3.6): (a) a “ Delivery Failure ”, being Supplier’s failure to supply Covered Products ordered under accepted Purchase Orders (placed within the applicable standard lead time in accordance with the terms of the Agreement, Quality Agreement and Specifications, and within the volume commitments set out in Exhibit B , including the Upside Volumes (as defined in Exhibit B ) that Supplier is required to supply under paragraph 4 of Exhibit B) by the confirmed delivery dates, where the quantity of a Covered Product not delivered by the confirmed delivery dates exceeds [***] of the quantity of that Covered Product scheduled for delivery in the applicable Half (as defined in Exhibit B ), and Supplier has not delivered such undelivered quantities by the end of the immediately following Half; or (b) an Unremedied Capacity Shortfall (as defined in Section 3.14). [***] If the safety stock is depleted or falls below the agreed quantity, Supplier will replenish the safety stock on a commercially reasonable basis, taking into account applicable lead times, manufacturing capacity, and material availability. The following Exhibits are hereby deleted in their entirety and replaced with the exhibits attached to this Amendment : Exhibit A (Covered Product(s), Pricing, Specifications, Lead Time, Initial Forecast) Exhibit B (Volume Commitments and Flexibility) Exhibit D (Disaster Recovery Plan) Exhibit H (POR Programs) (new) Exhibit I (Product Geographic Diversity & Qualification Schedule) (new) 4. INSULET CORPORATION By: /s/ Katherine Haight ______ By: /s/ Prem Singh ______ Name: Katherine Haight Name: Prem Singh Title: Authorized Signatory Title: SVP Operation",
+      "_model_response": {
+        "evidence_quote": "INSULET CORP (PODD) (CIK 0001145197) EX-10.1 2026-12-29. The term “ Supply Failure ” means either of the following, in each case other than a failure caused by a Force Majeure Event or by Purchaser, its Affiliates or Higher-Level Suppliers (including Purchaser’s failure to maintain the Purchase Order coverage required under Section 3.6): (a) a “ Delivery Failure ”, being Supplier’s failure to supply Covered Products ordered under accepted Purchase Orders... The following Exhibits are hereby deleted in their entirety and replaced with the exhibits attached to this Amendment : Exhibit A (Covered Product(s), Pricing, Specifications, Lead Time, Initial Forecast) Exhibit B (Volume Commitments and Flexibility)",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "unknown",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "법적 계약서 내 정의 조항 및 부속서 교체에 관한 루틴 공시(EX-10.1)로, 구체적인 수주 잔고 변화, 실적 가이던스 상향, 신규 공급 계약 체결 규모 등의 투자 발굴 조기 지표를 확인할 수 없습니다.",
+        "subject": "PODD",
+        "theme": "미분류",
+        "signal_type": "기타",
+        "what_happened": "인슐렛(Insulet Corp)이 공급 계약서의 공급 실패 정의 및 부속서(가격, 리드타임, 물량 약정 등)를 수정하는 계약 개정(EX-10.1) 공시를 제출했습니다.",
+        "why_it_matters": "단순 계약 조항의 변경 및 정의 수정에 관한 법적 문서이므로, 기업의 실적 성장이나 구체적인 수주 증가를 직접적으로 유추할 수 있는 투자 신호가 아닙니다.",
+        "what_to_watch": [
+          "실적 발표에서의 구체적인 제품 판매량 및 매출 가이던스 상향 여부",
+          "향후 분기 보고서에서의 실제 수주 및 백로그 변화 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "EX-10.1: 증권거래위원회(SEC)에 제출되는 주요 계약 문서(Material Contracts)로, 기업 간 계약의 세부 조항 변경 사항을 담고 있습니다."
+      },
+      "_reject_reason": "법적 계약서 내 정의 조항 및 부속서 교체에 관한 루틴 공시(EX-10.1)로, 구체적인 수주 잔고 변화, 실적 가이던스 상향, 신규 공급 계약 체결 규모 등의 투자 발굴 조기 지표를 확인할 수 없습니다."
+    },
+    "content_hash": "9cfa2625f5b9c6c9996dfaf5b0daf4c945ae5f77c828554675407ad174b9ed0b",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2026-12-30T06:46:34+00:00",
+    "reason": "법적 계약서 내 정의 조항 및 부속서 교체에 관한 루틴 공시(EX-10.1)로, 구체적인 수주 잔고 변화, 실적 가이던스 상향, 신규 공급 계약 체결 규모 등의 투자 발굴 조기 지표를 확인할 수 없습니다.",
+    "processed_day": "2026-12-30",
+    "processed_run": "52697262496-1"
+  },
+  "0001628280-26-081433": {
+    "status": "rejected",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001628280-26-081433",
+      "entity_id": "CIK:0001825088",
+      "source_role": "candidate",
+      "title": "Dream Finders Homes, Inc. (DFH) (CIK 0001825088) EX-99.1 2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026081433/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026081433/ex991bzh-fy2026financials.htm",
+      "published_at": "2026-12-29",
+      "raw_text": "Dream Finders Homes, Inc. (DFH) (CIK 0001825088) EX-99.1 2026-12-29. Other Liabilities Our other liabilities principally include accrued compensations and benefits, accrued interest on our outstanding borrowings, customer deposits, warranty reserves, litigation accruals, income tax liabilities, obligations related to land not owned under option agreements and other accruals related to our operations. Contract liabilities include customer deposits related to sold but undelivered homes and totaled $12.1 million and $14.3 million as of September 30, 2026 and 2025 , respectively. Of the customer deposits outstanding as of September 30, 2025, $12.6 million was recognized in revenue during the fiscal year ended September 30, 2026 upon closing of the related homes, and $1.4 million was refunded to or forfeited by the buyer. Certain of the fully developed lots in this category are reserved by a customer deposit or sales contract. 23 At September 30, 2026 and 2025, weighted-average remaining lease term and discount rate were as follows: September 30, 2026 2025 Weighted-average remaining lease term 5.1 years 5.0 years Weighted-average discount rate 6.38% 4.64% The following is a maturity analysis of the annual undiscounted cash flows reconciled to the carrying value of the operating lease liabilities as of September 30, 2026: Fiscal Years Ending September 30, in thousands 2027 $ 7,514 2028 5,492 2029 4,678 2030 3,867 2031 2,750 Thereafter 5,236 Total lease payments 29,537 Less: imputed interest 4,863 Total operating lease liabilities $ 24,674 (11) Other Liabilities Other liabilities include the following as of September 30, 2026 and 2025: in thousands September 30, 2026 September 30, 2025 Accrued compensation and benefits $ 37,994 $ 43,793 Customer deposits 12,056 14,260 Accrued interest 22,876 23,211 Warranty reserves 10,605 13,564 Litigation accruals 12,762 9,930 Income tax liabilities — 32 Obligations related to land not owned under option agreements 11,863 — Other 58,326 ",
+      "_model_response": {
+        "evidence_quote": "Contract liabilities include customer deposits related to sold but undelivered homes and totaled $12.1 million and $14.3 million as of September 30, 2026 and 2025 , respectively.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "",
+          "revision_momentum": "",
+          "catalyst_visibility": ""
+        },
+        "event_state": "realized",
+        "signal_direction": "neutral",
+        "bottleneck_id": "",
+        "is_signal": false,
+        "reject_reason": "전통적인 주택 건설업체의 정기 공시(EX-99.1)에 포함된 부채 및 고객 예치금 내역으로, 조기 투자 발굴을 위한 구체적인 수주 변화나 성장 지표라기보다는 일상적인 재무제표 주석 공시에 해당합니다.",
+        "subject": "미분류",
+        "theme": "미분류",
+        "signal_type": "기타",
+        "what_happened": "드림 파인더 홈즈의 2026년 9월 30일 기준 계약 부채 및 고객 예치금 등 기타 부채 내역이 공시되었습니다.",
+        "why_it_matters": "기업의 재무 상태와 계약 부채 규모를 확인할 수 있으나, AI 수요나 공급망 타이트함 등 특별한 투자 모멘텀을 제공하지는 않습니다.",
+        "what_to_watch": [
+          "주택 인도 실적",
+          "계약 부채 추이"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 0,
+          "earnings_leverage": 0,
+          "supply_demand_tightness": 0,
+          "structural_ai_demand": 0,
+          "revision_momentum": 0,
+          "catalyst_visibility": 0
+        },
+        "upside_score": 0,
+        "tier": "관망",
+        "stage": "제외",
+        "glossary": "계약부채: 고객으로부터 재화나 용역을 이전하기 전에 미리 받은 대가로, 향후 매출로 인식될 금액입니다."
+      },
+      "_reject_reason": "전통적인 주택 건설업체의 정기 공시(EX-99.1)에 포함된 부채 및 고객 예치금 내역으로, 조기 투자 발굴을 위한 구체적인 수주 변화나 성장 지표라기보다는 일상적인 재무제표 주석 공시에 해당합니다."
+    },
+    "content_hash": "e300e784747ae5ab3387f58db6a11a32704aa07eba4443b62e1887b28b55eb3c",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2026-12-30T06:46:50+00:00",
+    "reason": "전통적인 주택 건설업체의 정기 공시(EX-99.1)에 포함된 부채 및 고객 예치금 내역으로, 조기 투자 발굴을 위한 구체적인 수주 변화나 성장 지표라기보다는 일상적인 재무제표 주석 공시에 해당합니다.",
+    "processed_day": "2026-12-30",
+    "processed_run": "52697262496-1"
   }
 }

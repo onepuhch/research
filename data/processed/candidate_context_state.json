@@ -3680,10 +3680,10 @@
         "exchange": "Nasdaq",
         "name": "Super Micro Computer, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
-        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
+        "mapping_sha256": "e9e87a6f8a8a678a7072636fa0c0f67db8a77d603ccf74402ac339bbf151cf33",
+        "mapping_observed_at": "2026-12-30T06:46:55+00:00"
       },
-      "attempted_at": "2026-12-23T06:28:00+00:00",
+      "attempted_at": "2026-12-30T07:00:59+00:00",
       "eps_key": "2028-06-30|6.99895",
       "eps_target_period": "2028-06-30",
       "document_ids": [
@@ -3715,7 +3715,7 @@
           "alert_reasons": []
         }
       ],
-      "next_eligible_at": "2026-12-30T06:28:00+00:00",
+      "next_eligible_at": "2027-01-06T07:00:59+00:00",
       "draft_status": "draft_ready",
       "context_id": "CTX-C5486213E97D104D",
       "context_input_sha": "c5486213e97d104dcfa75d96c2794609c6344c186c2c8caec21ecdf49e38e6ba",
@@ -4004,10 +4004,10 @@
         "exchange": "NYSE",
         "name": "Glaukos Corporation",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
-        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
+        "mapping_sha256": "e9e87a6f8a8a678a7072636fa0c0f67db8a77d603ccf74402ac339bbf151cf33",
+        "mapping_observed_at": "2026-12-30T06:46:55+00:00"
       },
-      "attempted_at": "2026-12-23T06:28:00+00:00",
+      "attempted_at": "2026-12-30T07:00:59+00:00",
       "eps_key": "2027-12-31|1.40928",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -4040,7 +4040,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-30T06:28:00+00:00",
+      "next_eligible_at": "2027-01-06T07:00:59+00:00",
       "draft_status": "no_supported_claims",
       "context_id": "CTX-835362EEDB8D2239",
       "context_input_sha": "835362eedb8d2239f229fa996404081a0c6baa2e4d300a87c91952589ad065cc"
@@ -6090,10 +6090,10 @@
         "exchange": "Nasdaq",
         "name": "Lattice Semiconductor Corporation",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
-        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
+        "mapping_sha256": "e9e87a6f8a8a678a7072636fa0c0f67db8a77d603ccf74402ac339bbf151cf33",
+        "mapping_observed_at": "2026-12-30T06:46:55+00:00"
       },
-      "attempted_at": "2026-12-23T06:28:00+00:00",
+      "attempted_at": "2026-12-30T07:00:59+00:00",
       "eps_key": "2027-12-31|4.39036",
       "eps_target_period": "2027-12-31",
       "document_ids": [
@@ -6117,7 +6117,7 @@
           ]
         }
       ],
-      "next_eligible_at": "2026-12-30T06:28:00+00:00",
+      "next_eligible_at": "2027-01-06T07:00:59+00:00",
       "draft_status": "no_supported_claims",
       "draft_error": "HTTPError",
       "draft_http_status": 503,
@@ -6650,6 +6650,10 @@
     "2026-12-29": {
       "companies": 5,
       "http_attempts": 18
+    },
+    "2026-12-30": {
+      "companies": 3,
+      "http_attempts": 8
     }
   },
   "documents_by_source": {
