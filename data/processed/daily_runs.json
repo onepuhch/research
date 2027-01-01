@@ -27490,6 +27490,23 @@
           "finished_at": "2027-01-01T00:32:28+00:00",
           "code_version": "f965f1268683",
           "policy_hash": "171cefb46b8c"
+        },
+        {
+          "run_id": "53105120023-1",
+          "mode": "auto",
+          "event": "schedule",
+          "planned": [
+            "eps",
+            "views"
+          ],
+          "reasons": {
+            "eps": "failed",
+            "views": "dependency_rerun"
+          },
+          "started_at": "2027-01-01T07:11:30+00:00",
+          "finished_at": "2027-01-01T07:11:40+00:00",
+          "code_version": "f9eb3064285e",
+          "policy_hash": "171cefb46b8c"
         }
       ],
       "steps": {
@@ -27545,18 +27562,18 @@
         },
         "eps": {
           "execution_status": "failed",
-          "planned_by": "53060933936-1",
-          "planned_at": "2027-01-01T00:17:20+00:00",
-          "plan_reason": "not_run",
-          "run_id": "53060933936-1",
-          "started_at": "2027-01-01T00:17:41+00:00",
-          "finished_at": "2027-01-01T00:17:43+00:00",
+          "planned_by": "53105120023-1",
+          "planned_at": "2027-01-01T07:11:30+00:00",
+          "plan_reason": "failed",
+          "run_id": "53105120023-1",
+          "started_at": "2027-01-01T07:11:30+00:00",
+          "finished_at": "2027-01-01T07:11:32+00:00",
           "exit_code": 1,
           "quality_status": "unknown",
           "inputs": {
             "@tracking": "a0de1eafa9d4994f"
           },
-          "revision": "53060933936-1@2027-01-01T00:17:43+00:00",
+          "revision": "53105120023-1@2027-01-01T07:11:32+00:00",
           "attempts": [
             {
               "run_id": "53060933936-1",
@@ -27566,6 +27583,16 @@
               "finished_at": "2027-01-01T00:17:43+00:00",
               "exit_code": 1,
               "revision": "53060933936-1@2027-01-01T00:17:43+00:00",
+              "blocked_reason": null
+            },
+            {
+              "run_id": "53105120023-1",
+              "execution_status": "failed",
+              "quality_status": "unknown",
+              "started_at": "2027-01-01T07:11:30+00:00",
+              "finished_at": "2027-01-01T07:11:32+00:00",
+              "exit_code": 1,
+              "revision": "53105120023-1@2027-01-01T07:11:32+00:00",
               "blocked_reason": null
             }
           ]
@@ -27849,17 +27876,17 @@
         },
         "views": {
           "execution_status": "success",
-          "planned_by": "53060933936-1",
-          "planned_at": "2027-01-01T00:17:20+00:00",
-          "plan_reason": "not_run",
-          "run_id": "53060933936-1",
-          "started_at": "2027-01-01T00:32:19+00:00",
-          "finished_at": "2027-01-01T00:32:28+00:00",
+          "planned_by": "53105120023-1",
+          "planned_at": "2027-01-01T07:11:30+00:00",
+          "plan_reason": "dependency_rerun",
+          "run_id": "53105120023-1",
+          "started_at": "2027-01-01T07:11:32+00:00",
+          "finished_at": "2027-01-01T07:11:40+00:00",
           "exit_code": 0,
           "quality_status": "unknown",
           "inputs": {
             "extract": "53060933936-1@2027-01-01T00:17:41+00:00",
-            "eps": "53060933936-1@2027-01-01T00:17:43+00:00",
+            "eps": "53105120023-1@2027-01-01T07:11:32+00:00",
             "quarterly": "53060933936-1@2027-01-01T00:17:45+00:00",
             "screen": "53060933936-1@2027-01-01T00:31:45+00:00",
             "prices": "53060933936-1@2027-01-01T00:31:46+00:00",
@@ -27870,8 +27897,8 @@
             "candidate_prices": "53060933936-1@2027-01-01T00:32:19+00:00"
           },
           "version": "views-v4",
-          "revision": "53060933936-1@2027-01-01T00:32:28+00:00",
-          "last_success_at": "2027-01-01T00:32:28+00:00",
+          "revision": "53105120023-1@2027-01-01T07:11:40+00:00",
+          "last_success_at": "2027-01-01T07:11:40+00:00",
           "attempts": [
             {
               "run_id": "53060933936-1",
@@ -27881,6 +27908,16 @@
               "finished_at": "2027-01-01T00:32:28+00:00",
               "exit_code": 0,
               "revision": "53060933936-1@2027-01-01T00:32:28+00:00",
+              "blocked_reason": null
+            },
+            {
+              "run_id": "53105120023-1",
+              "execution_status": "success",
+              "quality_status": "unknown",
+              "started_at": "2027-01-01T07:11:32+00:00",
+              "finished_at": "2027-01-01T07:11:40+00:00",
+              "exit_code": 0,
+              "revision": "53105120023-1@2027-01-01T07:11:40+00:00",
               "blocked_reason": null
             }
           ]
