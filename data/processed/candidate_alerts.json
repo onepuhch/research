@@ -4441,12 +4441,20 @@
       "signal_id": null,
       "verdict": "watch",
       "day": "2027-01-01",
-      "status": "reserved",
-      "attempts": [],
+      "status": "sent",
+      "attempts": [
+        {
+          "at": "2027-01-01T00:32:08+00:00",
+          "status": "sent",
+          "message_id": 314,
+          "error": null
+        }
+      ],
       "reserved_by": "53060933936-1",
       "reserved_at": "2027-01-01T00:32:03+00:00",
       "payload_text": "<b>🆕 새 발굴 후보 · MPWR Monolithic Power Systems, Inc.</b>\n<b>🟡 시스템 판단: 지켜보기</b>\n다양한 전자 기기와 시스템에서 전압을 변환하고 제어하는 반도체 기반 전력 전자 솔루션을 제공합니다.\n내년 이익 예상(EPS, 2027-12-31 회계연도 말) 90일 전 $34.80 → 지금 $46.65 (+34%) · 주가 같은 기간 -3.9%\n\n👍 최근 30일 분석가 15명 중 10명이 올림(내린 사람 없음)\n👍 주가는 같은 90일에 -4%로, 이익 예상 상향(+34%)보다 덜 움직임\n👎 이 회사 숫자는 지난번 관측과 같음 — 다른 회사가 순위에서 빠지면서 20위로 들어옴\n❓ 왜 올랐는지는 아직 모름(회사 발표 원문 미확인)\n→ 지금은 답장 안 하셔도 됩니다. 이익 예상이 알림 때보다 25% 이상 더 오르거나 새 공식 발표가 확인되면 &#x27;재검토&#x27; 알림으로 다시 알려 드립니다.\n\n자세히: 이 메시지에 '자세히' 답장 또는 <code>/candidate CAN-3452BD6615EF009F</code> · 추적 <code>/track CAN-3452BD6615EF009F</code>\n시스템 판단은 정해진 규칙으로 계산한 참고 의견이며 투자 권유가 아닙니다.",
-      "payload_sha256": "15fdf330fb9bbb24b73d5cf6143bfe8270ae0e0d102e57a8b75a4de936ad9810"
+      "payload_sha256": "15fdf330fb9bbb24b73d5cf6143bfe8270ae0e0d102e57a8b75a4de936ad9810",
+      "message_id": 314
     }
   },
   "bootstrap": {
