@@ -1,0 +1,125 @@
+{
+  "context_id": "CTX-DEB7CA1E6F66A7E3",
+  "candidate_id": "CAN-3452BD6615EF009F",
+  "ticker": "MPWR",
+  "issuer_cik": "0001280452",
+  "document_ids": [
+    "DOC-6BA6244190685F81"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-6BA6244190685F81#t3",
+    "DOC-6BA6244190685F81#t4",
+    "DOC-6BA6244190685F81#t5",
+    "DOC-6BA6244190685F81#p12",
+    "DOC-6BA6244190685F81#p14",
+    "DOC-6BA6244190685F81#p16",
+    "DOC-6BA6244190685F81#p19",
+    "DOC-6BA6244190685F81#p21",
+    "DOC-6BA6244190685F81#p31",
+    "DOC-6BA6244190685F81#p32",
+    "DOC-6BA6244190685F81#p33",
+    "DOC-6BA6244190685F81#p34",
+    "DOC-6BA6244190685F81#p35",
+    "DOC-6BA6244190685F81#p36",
+    "DOC-6BA6244190685F81#p37",
+    "DOC-6BA6244190685F81#p38",
+    "DOC-6BA6244190685F81#p39",
+    "DOC-6BA6244190685F81#p40",
+    "DOC-6BA6244190685F81#p42",
+    "DOC-6BA6244190685F81#p45",
+    "DOC-6BA6244190685F81#p48",
+    "DOC-6BA6244190685F81#p49",
+    "DOC-6BA6244190685F81#p56",
+    "DOC-6BA6244190685F81#p58",
+    "DOC-6BA6244190685F81#t6",
+    "DOC-6BA6244190685F81#p59",
+    "DOC-6BA6244190685F81#p60",
+    "DOC-6BA6244190685F81#p61",
+    "DOC-6BA6244190685F81#p62",
+    "DOC-6BA6244190685F81#p63",
+    "DOC-6BA6244190685F81#p84",
+    "DOC-6BA6244190685F81#p97",
+    "DOC-6BA6244190685F81#t9",
+    "DOC-6BA6244190685F81#p100",
+    "DOC-6BA6244190685F81#t10",
+    "DOC-6BA6244190685F81#p105",
+    "DOC-6BA6244190685F81#t12"
+  ],
+  "input_sha": "deb7ca1e6f66a7e3a5a463d9fc8a1655c5e6a0ed57cb1b809f3da9dd8695b6df",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2027-01-01T00:31:50+00:00",
+  "source_coverage": "partial",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "매출이 발생했다",
+      "figures": [
+        "$ 1,202.4"
+      ],
+      "quote": "Revenue ($M) ; $ 1,202.4 ; $ 980.6 ; $ 737.2 ; 22.6% ; 63.1%",
+      "where": "DOC-6BA6244190685F81#DOC-6BA6244190685F81#t3"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "매출총이익률을 기록했다",
+      "figures": [
+        "55.4%"
+      ],
+      "quote": "Gross Margin ; 55.4% ; 55.2% ; 55.1% ; 0.2 pts ; 0.3 pts",
+      "where": "DOC-6BA6244190685F81#DOC-6BA6244190685F81#t3"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "희석 주당순이익을 기록했다",
+      "figures": [
+        "$ 5.51"
+      ],
+      "quote": "Diluted EPS ; $ 5.51 ; $ 5.22 ; $ 3.74 ; 5.6% ; 47.3%",
+      "where": "DOC-6BA6244190685F81#DOC-6BA6244190685F81#t3"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "매출액 전망치를 제시했다",
+      "figures": [
+        "$1,315 million to $1,385 million"
+      ],
+      "quote": "•Revenue in the range of $1,315 million to $1,385 million.",
+      "where": "DOC-6BA6244190685F81#DOC-6BA6244190685F81#p61"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "순이익을 기록했다",
+      "figures": [
+        "$402.7"
+      ],
+      "quote": "Net income ($M) ; $ 402.7 ; $ 320.1 ; $ 227.1 ; 25.8% ; 77.3%",
+      "where": "DOC-6BA6244190685F81#DOC-6BA6244190685F81#t4"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "주당 수치 변화는 주식보상비용 등의 항목을 포함하여 산정되었다",
+      "figures": [
+        "$ 5.51",
+        "$ 8.19"
+      ],
+      "quote": "The differences between non-GAAP operating expenses and GAAP operating expenses for the quarters discussed here are primarily stock-based compensation and related expenses and deferred compensation pl",
+      "where": "DOC-6BA6244190685F81#DOC-6BA6244190685F81#p45"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

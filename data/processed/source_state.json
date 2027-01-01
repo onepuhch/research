@@ -26830,5 +26830,123 @@
     "attempts": 0,
     "updated_at": "2026-12-31T00:17:31.747356+00:00",
     "reason": "financing/loan language without a commercial demand event"
+  },
+  "0001213900-26-134622": {
+    "status": "accepted",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001213900-26-134622",
+      "entity_id": "CIK:0001854368",
+      "source_role": "candidate",
+      "title": "Digi Power X Inc. (DGXX) (CIK 0001854368) EX-99.1 2026-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026134622/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026134622/ea031707001ex99-1.htm",
+      "published_at": "2026-12-31",
+      "raw_text": "Digi Power X Inc. (DGXX) (CIK 0001854368) EX-99.1 2026-12-31. We received the first customer deposit of $21.4 million on December 23, 2026, out of approximately $42.9 million in expected customer deposits in total. Cash and cash equivalents include $21.4 million customer deposit received on December 23, 2026. Expected customer deposits of $42.9 million represent approximately 25% of total contract value and approximately 60% of the anticipated $70 million GPU acquisition cost. Assuming customer deposits of 25% of contract value, equivalent to 60% of GPU acquisition cost, the indicative GPU financing model is as follows: Funding source Share of GPU acquisition cost Additional 8.4 MW (USD millions) Customer deposits 60 % $ 225.00 Project and equipment financing 25 % $ 93.75 Company capital 15 % $ 56.25 Total indicative GPU acquisition cost 100 % $ 375.00 The additional 8.4 MW and related financing are illustrative targets, not customer or lender commitments or confirmed purchase prices. We intend to use the ATM Equity Program selectively, for the purposes described in the prospectus supplement and only as necessary, after considering customer deposits, debt and available cash. The second customer deposit of about $21.4 million being received, once contract milestones are met. New customer contracts being signed toward the 10 MW target. Forward-looking statements in this letter include, without limitation, statements regarding: the Company’s revenue and capacity targets, including the 10 MW AI compute target and associated annual revenue expectations; the timing of Alabama Phase 1 commissioning and billing; the closing of Phase 2 financing; the receipt of customer deposits; the Company’s agreements with its customers and the revenue expected under them; the Company’s funding model, including the use of customer deposits, project debt and the ATM program; the ATM Equity Program, including the timing and amount of any sales thereunder and the anticipated use of proceeds ",
+      "_model_response": {
+        "evidence_quote": "We received the first customer deposit of $21.4 million on December 23, 2026, out of approximately $42.9 million in expected customer deposits in total. Cash and cash equivalents include $21.4 million customer deposit received on December 23, 2026. Expected customer deposits of $42.9 million represent approximately 25% of total contract value and approximately 60% of the anticipated $70 million GPU acquisition cost.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Digi Power X Inc. (DGXX) (CIK 0001854368) EX-99.1 2026-12-31. We received the first customer deposit of $21.4 million on December 23, 2026",
+          "earnings_leverage": "Expected customer deposits of $42.9 million represent approximately 25% of total contract value and approximately 60% of the anticipated $70 million GPU acquisition cost.",
+          "supply_demand_tightness": "We received the first customer deposit of $21.4 million on December 23, 2026, out of approximately $42.9 million in expected customer deposits in total.",
+          "structural_ai_demand": "Total indicative GPU acquisition cost 100 % $ 375.00 The additional 8.4 MW and related financing are illustrative targets",
+          "revision_momentum": "",
+          "catalyst_visibility": "The second customer deposit of about $21.4 million being received, once contract milestones are met. New customer contracts being signed toward the 10 MW target."
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "AI 인프라 및 GPU 확보",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "DGXX",
+        "theme": "AI 인프라/GPU",
+        "signal_type": "수주/백로그",
+        "what_happened": "디기 파워 엑스(Digi Power X)가 2026년 12월 23일 총 4,290만 달러 규모의 예상 고객 예치금 중 첫 번째 계약금인 2,140만 달러를 수취했다고 공시했다.",
+        "why_it_matters": "대규모 GPU 기반 AI 연산 인프라 구축을 위한 계약금(디포짓)이 실제로 유입됨에 따라 향후 실적 가시성과 수주 잔고의 신뢰도가 높아지고 있음을 보여준다.",
+        "what_to_watch": "1) 두 번째 고객 예치금(2,140만 달러) 수취 여부 2) 추가 10MW AI 연산 목표 달성을 위한 신규 고객 계약 체결 추이",
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 2,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 6,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "고객 예치금(Customer Deposit): 본격적인 서비스 제공이나 장비 배치 전에 고객이 계약 이행의 보증으로 사전에 납입하는 자금으로, 수주 실현 가능성을 보여주는 선행 지표입니다."
+      }
+    },
+    "content_hash": "4c39f2ceb93658488606ac8b2084da32a0b43231884eb68f4a950877419f1e4d",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2027-01-01T00:17:35+00:00",
+    "signal_id": "SIG-1016",
+    "reason": "grounded extraction",
+    "processed_day": "2027-01-01",
+    "processed_run": "53060933936-1"
+  },
+  "0001213900-26-134379": {
+    "status": "accepted",
+    "item": {
+      "source_type": "edgar",
+      "source_name": "SEC EDGAR",
+      "source_id": "0001213900-26-134379",
+      "entity_id": "CIK:0001996192",
+      "source_role": "candidate",
+      "title": "Quanome Technologies, Inc. (QNME) (CIK 0001996192) 8-K 2026-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026134379/",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026134379/ea0317100-8k_quanome.htm",
+      "published_at": "2026-12-31",
+      "raw_text": "Quanome Technologies, Inc. (QNME) (CIK 0001996192) 8-K 2026-12-31. (the “Company”), entered into a Master Compute Services Agreement (the “MSA”) with a new customer (the “Customer”) on December 26, 2026, together with certain supplemental arrangements specific to the transaction, as part of the continued expansion of the Company’s compute services business. false 0001996192 0001996192 2026-12-26 2026-12-26 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 26, 2026 Quanome Technologies, Inc. (Exact Name of Registrant as Specified in Its Charter) Nevada 001-42140 82-1978491 (State or other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 112 W 34th St, FL 18 , Room 18022 New York , NY 10120 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: ( 778 ) 888-7232 Not Applicable (Former name or former address if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock, $0.0001 par value per share QNME The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging gro",
+      "_model_response": {
+        "evidence_quotation": "",
+        "evidence_quote": "Quanome Technologies, Inc. (QNME) (CIK 0001996192) 8-K 2026-12-31. (the “Company”), entered into a Master Compute Services Agreement (the “MSA”) with a new customer (the “Customer”) on December 26, 2026, together with certain supplemental arrangements specific to the transaction, as part of the continued expansion of the Company’s compute services business.",
+        "axes_evidence": {
+          "underfollowed_pure_play": "Quanome Technologies, Inc. (QNME) (CIK 0001996192) 8-K 2026-12-31. (the “Company”), entered into a Master Compute Services Agreement (the “MSA”) with a new customer (the “Customer”) on December 26, 2026",
+          "earnings_leverage": "",
+          "supply_demand_tightness": "",
+          "structural_ai_demand": "entered into a Master Compute Services Agreement (the “MSA”) with a new customer (the “Customer”) on December 26, 2026, together with certain supplemental arrangements specific to the transaction, as part of the continued expansion of the Company’s compute services business.",
+          "revision_momentum": "",
+          "catalyst_visibility": "entered into a Master Compute Services Agreement (the “MSA”) with a new customer (the “Customer”) on December 26, 2026"
+        },
+        "event_state": "contracted",
+        "signal_direction": "positive",
+        "bottleneck_id": "Compute Services",
+        "is_signal": true,
+        "reject_reason": "",
+        "subject": "QNME",
+        "theme": "AI Compute",
+        "signal_type": "수주/백로그",
+        "what_happened": "콴옴 테크놀로지스가 신규 고객과 마스터 컴퓨팅 서비스 계약(MSA)을 체결했다.",
+        "why_it_matters": "컴퓨팅 서비스 사업 확장에 따른 매출 성장 가능성을 보여주는 수주 계약이다.",
+        "what_to_watch": [
+          "추가 고객 확보 여부",
+          "컴퓨팅 서비스 부문 매출 기여도"
+        ],
+        "upside_axes": {
+          "underfollowed_pure_play": 1,
+          "earnings_leverage": 1,
+          "supply_demand_tightness": 1,
+          "structural_ai_demand": 1,
+          "revision_momentum": 0,
+          "catalyst_visibility": 1
+        },
+        "upside_score": 5,
+        "tier": "B",
+        "stage": "초기",
+        "glossary": "Master Compute Services Agreement (MSA): 장기 컴퓨팅 서비스 제공을 위해 고객과 체결하는 포괄적 계약."
+      }
+    },
+    "content_hash": "26b713fdf91ad3b37d5a261d5801d84a037c7b758baa84c8c9bb4a2788146c26",
+    "prompt_version": "research-v2-20260906",
+    "attempts": 1,
+    "updated_at": "2027-01-01T00:17:41+00:00",
+    "signal_id": "SIG-1017",
+    "reason": "grounded extraction",
+    "processed_day": "2027-01-01",
+    "processed_run": "53060933936-1"
   }
 }

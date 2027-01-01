@@ -5635,36 +5635,22 @@
         "exchange": "Nasdaq",
         "name": "MiniMed Group, Inc.",
         "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
-        "mapping_sha256": "960da091e7c4ef77afc0362d6a89b084e399d1bde7104faf5cf9a9973dc11fcd",
-        "mapping_observed_at": "2026-12-22T00:18:26+00:00"
+        "mapping_sha256": "8e3e7364ce1b9c8e25b1f2fe286991e1d6e10cf386321d2d1e086f858eedf470",
+        "mapping_observed_at": "2027-01-01T00:17:45+00:00"
       },
-      "attempted_at": "2026-12-24T01:43:43+00:00",
+      "attempted_at": "2027-01-01T00:31:46+00:00",
       "eps_key": "2028-04-30|1.08696",
       "eps_target_period": "2028-04-30",
       "document_ids": [
-        "DOC-6273F54DA08E6B03",
-        "DOC-95AE0CB37CB9AD83",
-        "DOC-A861548B93EB7E70"
+        "DOC-95AE0CB37CB9AD83"
       ],
       "quality": "complete",
       "failures": 0,
       "examined": [
-        "DOC-6273F54DA08E6B03",
-        "DOC-95AE0CB37CB9AD83",
-        "DOC-A861548B93EB7E70"
+        "DOC-95AE0CB37CB9AD83"
       ],
       "notes": [],
       "update_checks": [
-        {
-          "document_id": "DOC-6273F54DA08E6B03",
-          "eligible": true,
-          "search_eligible": true,
-          "alert_eligible": false,
-          "reason": "update-check-v5:guidance:p26",
-          "alert_reasons": [
-            "guidance_no_comparable_key"
-          ]
-        },
         {
           "document_id": "DOC-95AE0CB37CB9AD83",
           "eligible": true,
@@ -5674,22 +5660,12 @@
           "alert_reasons": [
             "guidance_no_comparable_key"
           ]
-        },
-        {
-          "document_id": "DOC-A861548B93EB7E70",
-          "eligible": true,
-          "search_eligible": true,
-          "alert_eligible": false,
-          "reason": "update-check-v5:capacity:p16",
-          "alert_reasons": [
-            "event_date_unknown"
-          ]
         }
       ],
-      "next_eligible_at": "2026-12-31T01:43:43+00:00",
+      "next_eligible_at": "2027-01-08T00:31:46+00:00",
       "draft_status": "no_supported_claims",
-      "context_id": "CTX-F3944B61FD58543F",
-      "context_input_sha": "f3944b61fd58543f57c16dc3e6999c18b091d270fd54a9fd8955d4e1d8eee19e"
+      "context_id": "CTX-92396CECA0597AC2",
+      "context_input_sha": "92396ceca0597ac2037982c18ecc5b9b5dbc48fde3917d8f6680d0e120a1a066"
     },
     "CAN-A863BD6318B26C0F": {
       "status": "success",
@@ -6224,6 +6200,63 @@
       "draft_status": "no_supported_claims",
       "context_id": "CTX-0F23DE5CE753F134",
       "context_input_sha": "0f23de5ce753f1344e1451cabbcb2576d2997ce2baf302e9bf80fedd6ba83127"
+    },
+    "CAN-3452BD6615EF009F": {
+      "status": "success",
+      "ticker": "MPWR",
+      "issuer": {
+        "cik": "0001280452",
+        "ticker": "MPWR",
+        "exchange": "Nasdaq",
+        "name": "Monolithic Power Systems, Inc.",
+        "mapping_source": "screen snapshot (SEC company_tickers_exchange)",
+        "mapping_sha256": "8e3e7364ce1b9c8e25b1f2fe286991e1d6e10cf386321d2d1e086f858eedf470",
+        "mapping_observed_at": "2027-01-01T00:17:45+00:00"
+      },
+      "attempted_at": "2027-01-01T00:31:46+00:00",
+      "eps_key": "2027-12-31|46.64835",
+      "eps_target_period": "2027-12-31",
+      "document_ids": [
+        "DOC-6BA6244190685F81"
+      ],
+      "quality": "complete",
+      "failures": 0,
+      "examined": [
+        "DOC-70BA891EE596BC6E",
+        "DOC-D25776DF4FDC271B",
+        "DOC-6BA6244190685F81"
+      ],
+      "notes": [],
+      "update_checks": [
+        {
+          "document_id": "DOC-70BA891EE596BC6E",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-D25776DF4FDC271B",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        },
+        {
+          "document_id": "DOC-6BA6244190685F81",
+          "eligible": false,
+          "search_eligible": false,
+          "alert_eligible": false,
+          "reason": "update-check-v5:no_event_sentence",
+          "alert_reasons": []
+        }
+      ],
+      "next_eligible_at": "2027-01-08T00:31:46+00:00",
+      "draft_status": "no_supported_claims",
+      "context_id": "CTX-DEB7CA1E6F66A7E3",
+      "context_input_sha": "deb7ca1e6f66a7e3a5a463d9fc8a1655c5e6a0ed57cb1b809f3da9dd8695b6df"
     }
   },
   "days": {
@@ -6658,6 +6691,10 @@
     "2026-12-31": {
       "companies": 0,
       "http_attempts": 0
+    },
+    "2027-01-01": {
+      "companies": 2,
+      "http_attempts": 8
     }
   },
   "documents_by_source": {
@@ -7131,6 +7168,9 @@
     "0001171843-26-008227|https://www.sec.gov/Archives/edgar/data/1145986/000117184326008227/f8k_122226.htm": "DOC-1F58CEA4B41B91A4",
     "0000930413-26-002901|https://www.sec.gov/Archives/edgar/data/1434754/000093041326002901/c117712_6k.htm": "DOC-C24BA27541A18912",
     "0001628280-26-068300|https://www.sec.gov/Archives/edgar/data/886977/000162828026068300/ncib2026.htm": "DOC-342DC984608F09A3",
-    "0001193125-26-504333|https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm": "DOC-C5582D740D3989D7"
+    "0001193125-26-504333|https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm": "DOC-C5582D740D3989D7",
+    "0001628280-26-078385|https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-ex991x12102026.htm": "DOC-70BA891EE596BC6E",
+    "0001628280-26-078385|https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm": "DOC-D25776DF4FDC271B",
+    "0001628280-26-068202|https://www.sec.gov/Archives/edgar/data/1280452/000162828026068202/mpwr-20260930xexx991.htm": "DOC-6BA6244190685F81"
   }
 }
