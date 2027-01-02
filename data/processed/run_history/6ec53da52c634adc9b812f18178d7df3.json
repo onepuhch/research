@@ -1,0 +1,18 @@
+{
+  "component": "eps",
+  "checked_at": "2027-01-02T09:01:08+00:00",
+  "status": "degraded",
+  "last_success_at": "2026-12-31T00:18:03+00:00",
+  "targets": 3,
+  "observations": 4,
+  "failures": [
+    {
+      "ticker": "ALAB",
+      "error_type": "ValueError",
+      "http_status": null
+    }
+  ],
+  "provider": "yahoo",
+  "run_id": "53275531478",
+  "run_attempt": "1"
+}
