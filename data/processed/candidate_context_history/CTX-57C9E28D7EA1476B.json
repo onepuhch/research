@@ -1,0 +1,84 @@
+{
+  "context_id": "CTX-57C9E28D7EA1476B",
+  "candidate_id": "CAN-D5381380E1067E0B",
+  "ticker": "BXDC",
+  "issuer_cik": "0002100161",
+  "document_ids": [
+    "DOC-A79C57B5AD607C11",
+    "DOC-D30B1741C3A1AC16"
+  ],
+  "eps_target_period": "2027-12-31",
+  "source_blocks": [
+    "DOC-A79C57B5AD607C11#p4",
+    "DOC-A79C57B5AD607C11#p5",
+    "DOC-A79C57B5AD607C11#p9",
+    "DOC-D30B1741C3A1AC16#p4",
+    "DOC-D30B1741C3A1AC16#p10",
+    "DOC-D30B1741C3A1AC16#p26",
+    "DOC-D30B1741C3A1AC16#p27",
+    "DOC-D30B1741C3A1AC16#t1"
+  ],
+  "input_sha": "57c9e28d7ea1476b346321fff294b66b611f750ffbf47ba9623b17f6612819cc",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "context-ko-v4",
+  "parser_version": "context-check-v11",
+  "generated_at": "2027-01-02T06:56:44+00:00",
+  "source_coverage": "complete",
+  "review": "자동 정리·미검토",
+  "claims": [],
+  "limitations": [],
+  "next_check": [],
+  "link": "unconfirmed",
+  "link_note": null,
+  "rejected": [
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "해당 기간 순이익을 기록했다.",
+      "figures": [
+        "$15.6 million"
+      ],
+      "quote": "Net income for the quarter was $15.6 million, and net income per share was $0.15.",
+      "where": "DOC-D30B1741C3A1AC16#DOC-D30B1741C3A1AC16#p4"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "주당 순이익을 기록했다.",
+      "figures": [
+        "$0.15"
+      ],
+      "quote": "Net income for the quarter was $15.6 million, and net income per share was $0.15.",
+      "where": "DOC-D30B1741C3A1AC16#DOC-D30B1741C3A1AC16#p4"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "주당 자금운영표를 기록했다.",
+      "figures": [
+        "$0.15"
+      ],
+      "quote": "Funds from Operations (“FFO”) per share, and adjusted FFO (“AFFO”) per share were $0.15 and $0.17, respectively.",
+      "where": "DOC-D30B1741C3A1AC16#DOC-D30B1741C3A1AC16#p4"
+    },
+    {
+      "what": "claim",
+      "reason": "unknown_block",
+      "note_ko": "주당 조정 자금운영표를 기록했다.",
+      "figures": [
+        "$0.17"
+      ],
+      "quote": "Funds from Operations (“FFO”) per share, and adjusted FFO (“AFFO”) per share were $0.15 and $0.17, respectively.",
+      "where": "DOC-D30B1741C3A1AC16#DOC-D30B1741C3A1AC16#p4"
+    },
+    {
+      "what": "limitation",
+      "reason": "unknown_block",
+      "note_ko": "인수 거래의 자본화율과 가치가 반영되었다.",
+      "figures": [],
+      "quote": "completed its previously announced acquisition of a 75% majority interest in two joint ventures with Amazon Web Services, in a transaction valued at approximately $5 billion reflecting an initial capi",
+      "where": "DOC-A79C57B5AD607C11#DOC-A79C57B5AD607C11#p5"
+    }
+  ],
+  "context_status": "no_supported_claims"
+}

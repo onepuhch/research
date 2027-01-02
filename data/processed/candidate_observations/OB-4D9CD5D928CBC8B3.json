@@ -1,0 +1,81 @@
+{
+  "observation_id": "OB-4D9CD5D928CBC8B3",
+  "candidate_id": "CAN-A863BD6318B26C0F",
+  "candidate_version": "CV-E02F665AF897A9AC",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NASDAQ:SHIP",
+    "ticker": "SHIP",
+    "exchange": "NASDAQ",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2027-01-02T06:55:10+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20270102T064233Z_53261597321-1.json.gz",
+    "sha256": "f8de77de16ba4f14641ae58ce5fd738f9c8272e2fbb1827651a22c925c9c483e",
+    "run_id": "53261597321-1",
+    "finished_at": "2027-01-02T06:56:18+00:00"
+  },
+  "eps": {
+    "eps_now": 3.36667,
+    "eps_30d": 2.54,
+    "eps_90d": 2.54,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 3,
+    "up30": 1,
+    "down30": 0,
+    "pct_90": 32.5,
+    "steady": false,
+    "turnaround": false,
+    "yield_change_90_pp": 4.713,
+    "yield_change_30_pp": 4.713
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-10-04",
+    "price_start_date": "2026-10-02",
+    "price_end_expected": "2026-12-31",
+    "price_end_date": "2026-12-31",
+    "close_start": 17.81999969482422,
+    "close_end": 17.540000915527344,
+    "price_pct_90": -1.6,
+    "adj_return_pct_90": 0.9,
+    "pe_change_pct": -25.7
+  },
+  "display_rank": 18,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 11
+    }
+  ],
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 380051456,
+  "context_id": "CTX-8EDF66ED29EB78B3",
+  "research_status": "source_linked",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-29T07:35:56+00:00",
+  "source_status": "success",
+  "last_valid_context": null,
+  "display_state": "card",
+  "industry_group": null,
+  "entity_id": "NASDAQ:SHIP",
+  "approval_version": null,
+  "rendered_at": "2027-01-02T06:56:54+00:00"
+}

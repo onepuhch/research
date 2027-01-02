@@ -1,0 +1,100 @@
+{
+  "observation_id": "OB-988EB4752EE0D1B0",
+  "candidate_id": "CAN-7506B6BECE695B39",
+  "candidate_version": "CV-6D1ED343610996F2",
+  "thesis_key": "eps-revision-review:v1",
+  "identity": {
+    "entity_id": "NYSE:FRO",
+    "ticker": "FRO",
+    "exchange": "NYSE",
+    "source": "SEC company_tickers_exchange",
+    "verified": true
+  },
+  "observed_at": "2027-01-02T06:46:10+00:00",
+  "source_snapshot": {
+    "path": "data/processed/revision_screen/20270102T064233Z_53261597321-1.json.gz",
+    "sha256": "f8de77de16ba4f14641ae58ce5fd738f9c8272e2fbb1827651a22c925c9c483e",
+    "run_id": "53261597321-1",
+    "finished_at": "2027-01-02T06:56:18+00:00"
+  },
+  "eps": {
+    "eps_now": 8.01515,
+    "eps_30d": 6.24214,
+    "eps_90d": 5.23414,
+    "eps_target_period": "2027-12-31",
+    "eps_currency": "USD",
+    "eps_basis": "provider-unspecified",
+    "analysts": 5,
+    "up30": 2,
+    "down30": 1,
+    "pct_90": 53.1,
+    "steady": true,
+    "turnaround": false,
+    "yield_change_90_pp": 5.068,
+    "yield_change_30_pp": 3.231
+  },
+  "price": {
+    "price_status": "success",
+    "price_note": "",
+    "price_basis": "Yahoo chart close: split-adjusted, not dividend-adjusted",
+    "price_start_target": "2026-10-04",
+    "price_start_date": "2026-10-02",
+    "price_end_expected": "2026-12-31",
+    "price_end_date": "2026-12-31",
+    "close_start": 52.7400016784668,
+    "close_end": 54.869998931884766,
+    "price_pct_90": 4.0,
+    "adj_return_pct_90": 9.1,
+    "pe_change_pct": -32.1
+  },
+  "display_rank": 12,
+  "memberships": [
+    {
+      "list": "A",
+      "rank": 8
+    }
+  ],
+  "lists": [
+    "A"
+  ],
+  "missing": [],
+  "run_quality": "complete",
+  "scope_note": "전체 조회 범위 순위",
+  "classification": "found",
+  "policy_version": "171cefb46b8c",
+  "generator_version": "cards-v10",
+  "market_cap": 12215318528,
+  "context_id": "CTX-389A35DB71F19684",
+  "research_status": "draft_ready",
+  "research_note": null,
+  "source_quality": "complete",
+  "source_failures": 0,
+  "source_failure_reasons": [],
+  "source_attempt_at": "2026-12-28T07:08:11+00:00",
+  "source_status": "success",
+  "last_valid_context": {
+    "context_id": "CTX-389A35DB71F19684",
+    "generated_at": "2026-11-21T07:38:32+00:00",
+    "eps_target_period": "2027-12-31"
+  },
+  "display_state": "card",
+  "industry_group": {
+    "industry": "Oil & Gas Midstream",
+    "count": 6,
+    "shown": [
+      "VG",
+      "FRO",
+      "CMBT",
+      "INSW"
+    ],
+    "folded": [
+      "DHT"
+    ],
+    "outside": [
+      "LNG"
+    ]
+  },
+  "entity_id": "NYSE:FRO",
+  "approval_version": null,
+  "rendered_at": "2027-01-02T06:56:54+00:00"
+}
